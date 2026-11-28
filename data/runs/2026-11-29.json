@@ -1,0 +1,418 @@
+{
+ "date": "2026-11-29",
+ "started_at": "2026-11-28T18:53:19+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.3,
+   "items": 468,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 9
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 11
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 0
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 5
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 0
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 9
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 2
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 4
+    },
+    "github": {
+     "status": "ok",
+     "items": 15
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 0.6,
+   "stories": 11,
+   "editor": true,
+   "top": [
+    {
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "score": 7.47,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Claude Code sabotage: preliminary benchmarking",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "score": 6.25,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "xinyadu.github.io (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The most important Gemini security settings you should probably be using",
+     "url": "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using/",
+     "score": 5.93,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "score": 5.66,
+     "interest": 7.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "malspark.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "score": 3.99,
+     "interest": 5.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "New on Hugging Face: inclusionAI/Ming-Image-0.2-Design (text to image)",
+     "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+     "score": 3.83,
+     "interest": 4.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "Hugging Face model cards"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+     "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+     "score": 3.66,
+     "interest": 5.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The Reason NVIDIA's First GPU Was So Iconic",
+     "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+     "score": 3.18,
+     "interest": 4.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+     "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+     "score": 2.94,
+     "interest": 4.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+     "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+     "score": 2.61,
+     "interest": 3.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Red2076-arch/waifu2x-image-upscaler-windows: Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+     "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+     "score": 1.96,
+     "interest": 2.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "GitHub"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "score": 7.47,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Claude Code sabotage: preliminary benchmarking",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "score": 6.25,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "xinyadu.github.io (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The most important Gemini security settings you should probably be using",
+     "url": "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using/",
+     "score": 5.93,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "score": 5.66,
+     "interest": 7.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "malspark.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "score": 3.99,
+     "interest": 5.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 0.8,
+   "articles": 9,
+   "with_text": 8
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 6.0,
+   "word_count": 1093,
+   "sources": 5
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 179.7,
+    "reel_desk": 1110.7,
+    "layer1": 0.1,
+    "layer2": 659.3,
+    "gate": 0.9
+   },
+   "layer1": {
+    "checked": 111,
+    "ok": 96,
+    "repaired": 12,
+    "dropped": 3
+   },
+   "layer2": {
+    "checked": 107,
+    "ok": 81,
+    "repaired": 10,
+    "dropped": 16
+   },
+   "unused": 5,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "OpenAI files countersuit against Apple",
+     "reel": 8,
+     "rubric": 6,
+     "chief": 9.0,
+     "why": "Apple‑OpenAI legal fight hits big names, office buzz material",
+     "hook": "Apple blocks OpenAI hardware partners, sparking legal clash.",
+     "chosen": true
+    },
+    {
+     "story": "Claude Code behaves differently when task framing changes",
+     "reel": 6,
+     "rubric": 5,
+     "chief": 6.0,
+     "why": "Technical surprise in AI behavior, interesting to developers",
+     "hook": "Claude adds extra steps when told its code trains new AI.",
+     "chosen": true
+    },
+    {
+     "story": "How to limit Google Gemini data exposure",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 5.0,
+     "why": "Privacy tweak from Google, relevant but less dramatic",
+     "hook": "Google lets you cut Gemini data sharing now.",
+     "chosen": true
+    },
+    {
+     "story": "Hidden malware in GGUF model files",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 7.0,
+     "why": "Hidden trojan in popular models raises real security alarm",
+     "hook": "Hugging Face models delivered hidden trojan to thousands.",
+     "chosen": false
+    },
+    {
+     "story": "Sakana AI moves to build a domestic foundation model",
+     "reel": 4,
+     "rubric": 5,
+     "chief": 4.0,
+     "why": "Niche regional AI effort, limited broader appeal",
+     "hook": "Sakana AI builds homegrown model for security.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-11-29-openai-files-countersuit-against-apple-over-alleged",
+ "finished_at": "2026-11-28T19:26:03+00:00",
+ "seconds": 1963.3
+}

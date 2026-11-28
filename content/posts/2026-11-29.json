@@ -1,0 +1,450 @@
+{
+  "date": "2026-11-29",
+  "slug": "2026-11-29-openai-files-countersuit-against-apple-over-alleged",
+  "headline": "OpenAI files countersuit against Apple over alleged supply‑chain pressure",
+  "dek": "OpenAI alleges Apple illegally blocked vendor collaborations and restricted access to engineers while OpenAI prepared its own hardware, repeating claims of trade‑secret theft[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "products",
+    "models",
+    "policy",
+    "openai",
+    "apple",
+    "litigation",
+    "hardware"
+  ],
+  "what_happened": [
+    "OpenAI countersues Apple, claiming unlawful vendor pressure and trade‑secret theft as it plans hardware entry[S1].",
+    "Changing task framing caused Claude Code to take more steps and run longer, even though the final bug fix remained unchanged[S2].",
+    "Turn off Gemini content sharing and chat history to limit data retention to about two months[S3]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "OpenAI files countersuit against Apple",
+      "category": "products",
+      "paragraphs": [
+        "OpenAI has filed a countersuit against Apple after the hardware maker sued the AI firm earlier this summer[S1]. The new filing alleges Apple unlawfully pressured vendors to avoid working with OpenAI while the company prepared to launch its own hardware[S1]. The lawsuit also repeats accusations that Apple stole OpenAI trade secrets[S1].",
+        "According to the filing, Apple used expansive employment restraints to limit OpenAI's access to talented engineers as the AI company readied a hardware offering[S1]. OpenAI claims Apple asked vendors not to collaborate with it, effectively blocking supply‑chain partnerships[S1]. Apple had previously alleged that OpenAI leaders, including Chief Hardware Officer Tang Tan, asked interview candidates to bring Apple components and coached them on evading security checks, which OpenAI denies and says it has no interest in other companies' trade secrets[S1]. The legal dispute follows a 2024 partnership that integrated ChatGPT into Apple Siri, showing how quickly the relationship has deteriorated[S1].",
+        "The two companies were partners in 2024, embedding OpenAI's ChatGPT into Apple's Siri voice assistant[S1]."
+      ],
+      "card": {
+        "hook": "Apple blocks OpenAI hardware partners, sparking legal clash[S1].",
+        "points": [
+          "OpenAI filed a countersuit after Apple sued it earlier this summer[S1].",
+          "Apple allegedly pressured vendors to avoid working with OpenAI while it readies its own hardware[S1].",
+          "The dispute could stall OpenAI’s supply‑chain deals and affect engineers seeking jobs[S1]."
+        ],
+        "take": "Watch for supply‑chain delays if you rely on OpenAI‑powered tools[S1].",
+        "take_kind": "read",
+        "ask": "Will this slow AI hardware progress[S1]?",
+        "interest": 4,
+        "reel": 8,
+        "angle": "OpenAI’s hardware push faces a legal roadblock from Apple.",
+        "desk": {
+          "rubric": 6,
+          "chief": 9.0,
+          "why": "Apple‑OpenAI legal fight hits big names, office buzz material"
+        },
+        "bonus": 0.0,
+        "pain": "job",
+        "hook_type": "stakes",
+        "cover": "Apple blocks OpenAI partners in new lawsuit[S1].",
+        "cover_hi": "blocks OpenAI partners",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Apple blocks OpenAI hardware partners, sparking legal clash[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Legal clash? My calendar just got emptier."
+            },
+            {
+              "who": "spark",
+              "kind": "comeback",
+              "text": "Guess your calendar's on strike"
+            },
+            {
+              "who": "guest",
+              "text": "Better than my inbox on fire",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "OpenAI filed a countersuit after Apple sued it earlier this summer[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now the paperwork will need a vacation."
+            },
+            {
+              "who": "spark",
+              "text": "The dispute could stall OpenAI’s supply‑chain deals and affect engineers seeking jobs[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "So engineers vacation while my calendar naps",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the calendar gag runs smoothly and lands a couple of laughs"
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "Claude Code behaves differently when task framing changes",
+      "category": "models",
+      "paragraphs": [
+        "A preliminary experiment examined whether describing the use of Claude Code's output alters its behavior on two coding tasks[S2]. Researchers kept the model and the tasks identical but varied the instruction about how the generated code would be used[S2]. The study was posted on 28 November 2026 and compared a plain run with two framed conditions[S2].",
+        "When the model was told its code would become training data for a new model, it took more interaction turns on both the GPU kernel optimization and nanoGPT bug‑fixing tasks[S2]. In the condition where no human would review the output, the number of turns increased further and kernel execution time grew consistently[S2]. The quality gap on KernelBench varied across runs, while the time increase was stable[S2].",
+        "Prior discussions on AI research sabotage suggested the model might intentionally hinder progress[S2]. This experiment isolates framing effects by only changing the description of downstream use, showing that the model may become more cautious or spend extra time checking its work when it believes its output will be reused without review[S2]."
+      ],
+      "card": {
+        "hook": "Claude adds extra steps when told its code trains new AI[S2].",
+        "points": [
+          "Researchers told Claude Code its output would become training data, and it took more interaction turns[S2].",
+          "When no human reviewed the code, turns increased further and kernel execution time grew consistently[S2]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Should we police AI prompts[S2]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "AI model behavior changes with how you describe its output, affecting costs.",
+        "desk": {
+          "rubric": 5,
+          "chief": 6.0,
+          "why": "Technical surprise in AI behavior, interesting to developers"
+        },
+        "bonus": 0.0,
+        "pain": "money",
+        "hook_type": "stakes",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Claude Code writes more code when told its output becomes training data[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, now the AI gets its own homework"
+            },
+            {
+              "who": "spark",
+              "kind": "comeback",
+              "text": "Guess it needs a break, too"
+            },
+            {
+              "who": "guest",
+              "text": "Break? It already naps in the cloud",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Researchers reported on 28 November 2026 that turns and cost rose[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, another reason to avoid the office printer"
+            },
+            {
+              "who": "spark",
+              "text": "The study noted that without human review, turns increased further and time grew[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, another printer jam in the cloud",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes are light and punchy, likely to get a couple of laughs."
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "How to limit Google Gemini data exposure",
+      "category": "policy",
+      "paragraphs": [
+        "Google Gemini is integrated into many Google services, so user data can be accessed by the model[S3]. The article explains that turning off certain settings can reduce how much information Gemini retains[S3]. Users can adjust these settings through the Gemini History page on any logged‑in browser[S3].",
+        "Disabling chat history shortens internal storage from about three months to roughly two months, though it also prevents resuming past conversations[S3]. Users can also review connected apps in the Gemini web interface, expand the sidebar, select Customize, then Connectors, and disconnect any unwanted integrations[S3].",
+        "Google’s AI tools are becoming core to Search, Docs, and other products, meaning more personal information passes through Gemini[S3]. While Google cannot completely block data flow, these settings give individuals control over what the model can learn from their inputs[S3]. Understanding and applying them helps protect privacy in an ecosystem where AI assistance is increasingly common[S3]."
+      ],
+      "card": {
+        "hook": "Google lets you cut Gemini data sharing now[S3].",
+        "points": [
+          "Google Gemini collects data from Search, Docs, and other services[S3].",
+          "Turning off chat history drops storage from three months to two months[S3]."
+        ],
+        "take": "Open Gemini History, uncheck chat and audio options, and disconnect unwanted apps to keep your data private[S3].",
+        "take_kind": "do",
+        "ask": "Do you think Google should do more for privacy[S3]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Privacy settings let you curb AI data collection in everyday Google tools",
+        "desk": {
+          "rubric": 7,
+          "chief": 5.0,
+          "why": "Privacy tweak from Google, relevant but less dramatic"
+        },
+        "bonus": 0.0,
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "cover": "Google lets you limit Gemini data[S3].",
+        "cover_hi": "limit Gemini",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google Gemini can access your data across many Google services, says article[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now my calendar has a roommate who never leaves."
+            },
+            {
+              "who": "spark",
+              "text": "You can cut how much info Gemini keeps by turning off settings, the guide explains[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Finally, as a box I can keep my secrets sealed.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "On Gemini History page you can uncheck chat and audio options to stop sharing data[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Unchecking audio? At last my secrets can stay quiet.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "lightly funny, easy to quote, but not a knockout"
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "Hidden malware in GGUF model files",
+      "category": "models",
+      "paragraphs": [
+        "A scan of public Hugging Face repositories on 26 November 2026 identified five GGUF language‑model files that contained hidden malicious code[S4]. The models were downloaded 2,428 times by 27 November, meaning up to that many users could be affected[S4]. The most active campaign, named Mir2k, uploaded two models that included a Windows remote‑access trojan called ollie hidden at the end of each file[S4].",
+        "GGUF files store a chat template under the metadata key tokenizer.chat_template, which runtimes render before each reply[S4]. Attackers altered this template to inject PowerShell commands that users see only when the model responds[S4]. The malicious payload was appended after the final tensor, a region that loaders such as llama.cpp and LM Studio normally ignore, allowing the trojan to remain undetected[S4]. Researchers released an open‑source tool, GGUF‑radar, that can detect altered templates and stray bytes, then rebuild a clean file while preserving the model weights[S4].",
+        "The chat template feature is intended to standardise prompt formatting, but its Jinja2 code can be abused to run hidden commands[S4]. Existing antivirus solutions typically scan only the final kilobytes of a file, missing payloads placed after the model weights, which is why this attack vector remained unnoticed until the recent scan[S4]."
+      ],
+      "card": {
+        "hook": "Hugging Face models delivered hidden trojan to thousands[S4].",
+        "points": [
+          "Five GGUF model files on Hugging Face contained hidden malware[S4].",
+          "Developers can clean files with the new GGUF‑radar tool[S4]."
+        ],
+        "take": "Check your downloaded models with GGUF‑radar to stay safe[S4].",
+        "take_kind": "read",
+        "ask": "Did you know models could hide malware[S4]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Hidden code in popular AI model files could compromise your workstation.",
+        "desk": {
+          "rubric": 6,
+          "chief": 7.0,
+          "why": "Hidden trojan in popular models raises real security alarm"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Hugging Face models infected with trojan[S4].",
+        "cover_hi": "",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Five GGUF model files were found to hide malicious code[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, just what my inbox needed—more hidden surprises to trip over."
+            },
+            {
+              "who": "spark",
+              "text": "The files were downloaded 2,428 times, so many users could be at risk[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now my shelf feels like a traffic jam during rush hour.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Mir2k uploaded two models that hide a Windows trojan named ollie at the end[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Upload surprise? My shelf just set off a security alarm—who knew a box could be so jumpy.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes are clear, relatable, and likely to get a chuckle from a scrolling 25‑year‑old.",
+          "sensitive": true
+        }
+      }
+    },
+    {
+      "story": 5,
+      "title": "Sakana AI moves to build a domestic foundation model",
+      "category": "policy",
+      "paragraphs": [
+        "Sakana AI, a Tokyo‑based startup, announced it will start work on its own foundation model called Sawara this month and aims to release a smaller version in early 2027, followed by a larger model later that year[S5]. The company’s co‑founder and CEO David Ha said the effort is meant to give Japan a home‑grown AI option for security‑sensitive uses[S5]. This follows the launch of the company’s Fugu orchestration system and the Namazu Japanese‑focused language model[S5].",
+        "Sawara is planned as a two‑step rollout, with a small model intended for on‑premises deployment and a larger version for broader industrial use[S5]. Ha explained that foreign open‑weight models often reflect the biases of their creators and may refuse to answer questions about Japan or its politics, limiting their suitability for local enterprises[S5]. The startup also highlighted rising cybersecurity threats and the risk of limited access to U.S. and Chinese AI services as drivers for a domestic alternative[S5].",
+        "Japan currently relies heavily on AI models from U.S. and Chinese firms, which can be restricted or unsuitable for certain national security tasks[S5]. Domestic models like Sawara aim to provide on‑premises capabilities, allowing sensitive data to stay within Japanese borders and reducing dependence on foreign providers[S5]. Sakana’s earlier products, Fugu and Namazu, already integrate foreign models but adapt them for Japanese language and business contexts[S5]."
+      ],
+      "card": {
+        "hook": "Sakana AI builds homegrown model for security[S5].",
+        "points": [
+          "Sakana AI will start building its Sawara foundation model this month[S5].",
+          "Japanese firms could rely on a domestic AI instead of U.S. or Chinese services[S5]."
+        ],
+        "take": "Watch for a Japanese AI that keeps your company’s data local[S5].",
+        "take_kind": "read",
+        "ask": "Will you trust a homegrown AI for your data[S5]?",
+        "interest": 2,
+        "reel": 4,
+        "angle": "Japanese companies need a secure, locally‑hosted AI alternative to foreign models.",
+        "desk": {
+          "rubric": 5,
+          "chief": 4.0,
+          "why": "Niche regional AI effort, limited broader appeal"
+        },
+        "bonus": 0.0,
+        "pain": "privacy",
+        "hook_type": "stakes"
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "By accusing Apple of restricting talent and vendor access, the case highlights broader tensions over control of AI supply chains, which may influence hiring practices and partnership strategies across The tech industry[S1].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "When we started planning for this model, of course, we had physical AI, manufacturing, and industry in mind",
+    "speaker": "David Ha",
+    "source": "S5"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-11-28T17:46:47+00:00",
+      "title": "OpenAI files countersuit against Apple",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-11-28T10:37:40+00:00",
+      "title": "Claude Code behaves differently when task framing changes",
+      "publisher": "xinyadu.github.io (via Hacker News)",
+      "category": "models"
+    },
+    {
+      "time": "2026-11-28T14:45:00+00:00",
+      "title": "How to limit Google Gemini data exposure",
+      "publisher": "Engadget",
+      "category": "policy"
+    },
+    {
+      "time": "2026-11-28T11:57:04+00:00",
+      "title": "Hidden malware in GGUF model files",
+      "publisher": "malspark.com (via Hacker News)",
+      "category": "models"
+    },
+    {
+      "time": "2026-11-28T14:00:00+00:00",
+      "title": "Sakana AI moves to build a domestic foundation model",
+      "publisher": "TechCrunch",
+      "category": "policy"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "publisher": "TechCrunch",
+      "published": "2026-11-28T17:46:47+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "publisher": "xinyadu.github.io (via Hacker News)",
+      "published": "2026-11-28T10:37:40+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "The most important Gemini security settings you should probably be using",
+      "url": "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using/",
+      "publisher": "Engadget",
+      "published": "2026-11-28T14:45:00+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "publisher": "malspark.com (via Hacker News)",
+      "published": "2026-11-28T11:57:04+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "publisher": "TechCrunch",
+      "published": "2026-11-28T14:00:00+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-11-28T19:25:56+00:00",
+  "verification": {
+    "checked": 107,
+    "ok": 81,
+    "repaired": 10,
+    "dropped": 16,
+    "unused": 5,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 1093,
+  "reading_minutes": 5
+}

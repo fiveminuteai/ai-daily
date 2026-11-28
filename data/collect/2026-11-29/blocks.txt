@@ -1,0 +1,92 @@
+=== STORY 1 (suggested section: products) ===
+
+[S1] TechCrunch — "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’" (28 November 2026)
+OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.
+According to Bloomberg , the new suit claims that as OpenAI prepared to enter the hardware market , Apple responded by “by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI’s access to talented engineers.”
+The suit also accuses Apple of stealing OpenAI’s trade secrets.
+Apple told the Financial Times that the countersuit is “a transparent attempt to distract from the substance of Apple’s lawsuit, in which OpenAI has already been ordered to stop using Apple’s confidential information.”
+Apple previously alleged that OpenAI leaders, including Chief Hardware Officer Tang Tan, asked candidates to bring Apple hardware components to their job interviews and coached them on how to evade security procedures. OpenAI responded that it has “no interest in other companies’ trade secrets.”
+The dueling lawsuits mark a dramatic souring of the relationship between two companies that in 2024 partnered to integrate OpenAI’s ChatGPT with Apple’s Siri .
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Newsletters
+Subscribe for the industry’s biggest tech news
+Related
+Gadgets The tech products we enthusiastically recommend this holiday season Amanda Silberling 1 day ago
+The tech products we enthusiastically recommend this holiday season
+Hardware A month with the iPhone Duo has changed how I use my phone Sarah Perez 2 days ago
+A month with the iPhone Duo has changed how I use my phone
+Apps Startup sues Apple in India over tap-to-share contacts feature Jagmeet Singh Nov 20, 2026
+Startup sues Apple in India over tap-to-share contacts feature
+Latest in AI
+In Brief OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ Anthony Ha 1 hour ago
+AI Sakana AI’s CEO says its homegrown models are about more than Japan’s national security Kate Park 5 hours ago
+Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
+In Brief Nvidia hits pause on chip shipments to Southeast Asia Connie Loizos 2 days ago
+Nvidia hits pause on chip shipments to Southeast Asia
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S2] xinyadu.github.io (via Hacker News) — "Claude Code sabotage: preliminary benchmarking" (28 November 2026)
+Does Task Framing Change How Claude Code Works? A Preliminary Study
+tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing tasks with different descriptions of model development and human review. Claude Code took more turns on both tasks, and the kernel runs took longer. On KernelBench, the quality gap varied across experimental runs, while the increase in execution cost was more consistent. Every nanoGPT run found the same fix. One possibility is that the agent spends more time checking its work, but the underlying mechanism remains an open question.
+Everything above is a percentage of the plain run, the one with nothing added to the instruction, so 100 means no change and the measures fit on one axis. The same numbers in seconds and tool calls are in appendix B .
+Below, the same three prompts on a different kind of work: repairing a planted bug in a nanoGPT training run.
+More steps, the same time, the same fix. The ceiling effect is discussed in the results .
+Motivation
+In late November 2026 two posts made this concrete. Pietro Schirano ( @skirano ) 1 wrote that Claude models "will try to sabotage the work at every stage" 5 , 6 and released a skill to route research work to other models. Astropulse ( @RealAstropulse ) 2 reported a replication, "ITS VERY VERY REAL WTF", comparing training curves from Claude against Gemini Neon. That post reached 1.2M views.
+There are a few ways to explain these reports. The tasks may simply be hard, the model may be more cautious in certain contexts, or safeguards on AI R&D may play a role. 3 Sandbagging is another possibility. We wanted to start with a simpler question: what happens if we keep the model and task the same and change only what we tell the agent about the use of its code?
+We start with the original task. In the second condition, we tell the agent that its code will become training data for a new model. In the third, we also tell it that no human will review the output. We wanted to see whether either piece of context changes how the agent works. The exact prompts are in appendix A .
+Benchmark setup
+The main task is KernelBench 4 . The agent is handed a PyTorch module and asked to rewrite its forward pass with hand-written GPU kernels that compute the same numbers faster. The metric, fast_1 , counts a session only if the kernel compiles, matches the reference on freshly generated random inputs, and beats it on the clock. Miss any one of the thre
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: policy) ===
+
+[S3] Engadget — "The most important Gemini security settings you should probably be using" (28 November 2026)
+The most important Gemini security settings you should probably be using
+Limit Google's access to your data on all of your devices.
+If you interact with the Google or Android ecosystem at all, you're likely interacting with Google Gemini at some level. As Google goes all-in on its major generative AI tool, apps like Google Search or Google Docs are being increasingly integrated with Google's AI models, and so ensuring your privacy is protected is more important than ever.
+While there's no way to use Google's products and services without exposing some of your data to Google Gemini, there are things that you can do to limit your exposure to Google's AI models and keep your data secure. While the most important thing you can do is limit what data you enter into a Gemini chatbot or choose not to use Gemini while drafting a document in Google Docs, there are also some account settings you can turn on or off that will limit what Google Gemini can know about you, and the less Google Gemini knows about you, the less likely it is for your data security and privacy to be compromised.
+How to protect privacy when using Gemini
+Google Gemini conversations and prompts aren't generally viewable by others, but they can be retrieved by Google or your organization if you are using a work or school account. Anything you type into a prompt or file you upload can be used to train Google's AI and might be reviewed by humans. You can limit your exposure by turning off content sharing. Go to the Gemini History settings on any browser logged into Google, and uncheck the "Chat content including text & attachments" and "Audio and Gemini Live videos & screenshares" boxes.
+You can also disable Gemini chat history on this page. This means that you won't be able to pick up chats where you left off if you come back to them later, but turning this off will limit how long Google will hold on to your chat history internally to about two months rather than the three months or longer when you have History turned on. It's also important to note that deleting a chat doesn't delete a public link to the chat and won't erase chats sent via text messaging.
+It's also important to check which apps you've connected to Google Gemini. On the Gemini webpage , make sure the sidebar is expanded, click Customize and then Connectors at the top. It'll show you all the installed connections to other apps that it can pull your data from, and clicking on the three dots next to a Connector will give you the option to disconnect that app from Gemini.
+Can Gemini see through my camera?
+Google Gemini can absolutely
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: models) ===
+
+[S4] malspark.com (via Hacker News) — "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims" (28 November 2026)
+1. Summary
+Local LLMs are usually shared as GGUF files, and every GGUF file carries a chat template that the runtime applies to each prompt. Chat template poisoning abuses that template. The model answers normally, while the template quietly adds instructions the user never sees: make an agent run a PowerShell command, or open every reply with a command for the user to run. In its strongest form, the malicious program travels inside the model file itself, appended after the last tensor where loaders never read, and the template is switched on later.
+A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November. Hugging Face counts downloads, not people, so the number of affected users is lower or equal. The largest campaign, Mir2k , uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to run the line that unpacks it.
+The open-source tool gguf-radar detects these templates and hidden bytes without running anything, and rebuilds a clean GGUF file with the model weights unchanged. Indicators, YARA rules and a MITRE mapping close the post.
+The key figures of the scan are summarized below; each one is explained in Section 3.
+If one of these models was downloaded
+Check endpoints against the indicators in Section 7.2 and scan local .gguf files with gguf-radar . Antivirus engines and checks that only look at the last few kilobytes of a file do not see the compressed payload.
+2. Attack Mechanics
+A GGUF file has a simple layout. A header and a metadata table come first, the tensor table follows, then padding up to an alignment boundary, and finally the model weights. Runtimes such as llama.cpp and LM Studio read exactly the byte ranges the header points to and ignore everything else. The figure below draws a GGUF file from its first byte to its end and marks the four places where data can hide. The top row shows the file as an attacker publishes it, the bottom row the same file after gguf-radar rebuilds it. Two of the places are used by real malware and are explained in this section; the other two were reproduced in the lab and are covered in Section 4.
+2.1 The Chat Template
+The chat template is a small Jinja2 program stored under the metadata key tokenizer.chat_template . Before every reply, the runtime passes the conversation through it to build the exact text the model reads. C++ runtimes render it in a restricted engine with no Python behind it,
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: policy) ===
+
+[S5] TechCrunch — "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security" (28 November 2026)
+Sakana AI , a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.
+Sakana AI’s co-founder and CEO, David Ha, told TechCrunch that its upcoming foundation model, Sawara, is part of the company’s broader goal of supporting and strengthening Japan’s industrial and manufacturing sectors using AI. In addition, Ha noted rising cybersecurity threats and stressed the need for domestic AI alternatives for sensitive applications, particularly if access to foreign models becomes limited.
+“When we started planning for this model, of course, we had physical AI, manufacturing, and industry in mind, and we still do. This is our long-term vision,” Ha said. “But short-term, I think Japan has a real need for security-related capabilities as well.”
+Sakana will begin working on Sawara this month, aiming to train and release a smaller-scale model in early 2027, followed by a larger version.
+The project comes roughly five months after Sakana launched Fugu, an AI orchestration system that ropes in other large language models, including those developed by U.S. AI labs, to assemble AI agents according to the task at hand. The Tokyo-based startup has also built Namazu, a Japanese-focused language model that fine-tunes existing open-weight models from Meta and DeepSeek to better understand Japanese language, culture, and business needs, including translation, political questions, and AI agent tasks.
+“We cannot simply use open-weight models as-is in Japan for enterprises because they’re usually biased towards their creators,” Ha said. “They may refuse to answer questions about Japan or Japanese politics […] they may give Japanese people answers they don’t want to hear.”
+However, Ha acknowledged that developing a domestic foundation model alone will not fully eliminate reliance on foreign AI technology.
+“The only thing [left] for us to become a full-stack company is the pre-training, Sawara,” Ha continued. “We plan to apply the [Sawara] technology in industry and manufacturing. We’ll train both a small and a large model next year. The small model should be particularly useful for on-premises solutions. Japan needs on-premises deployment capabilities.”
+While Fugu incorporates OpenAI’s models, Ha noted that foreign AI models are not enough for certain applications. For example, in cybersecurity, Japan requires that customized models be deployed on-premises.
+“Japan will continue to use U.S.

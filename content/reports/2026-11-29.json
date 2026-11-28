@@ -1,0 +1,1060 @@
+{
+  "checked": 107,
+  "ok": 81,
+  "repaired": 10,
+  "dropped": 16,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI files countersuit against Apple over alleged supply‑chain pressure",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "When we started planning for this model, of course, we had physical AI, manufacturing, and industry in mind",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "OpenAI alleges Apple illegally blocked vendor collaborations and restricted access to engineers while OpenAI prepared its own hardware, repeating claims of trade‑secret theft",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "OpenAI countersues Apple, claiming unlawful vendor pressure and trade‑secret theft as it plans hardware entry.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Changing task framing caused Claude Code to take more steps and run longer, even though the final bug fix remained unchanged.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Turn off Gemini content sharing and chat history to limit data retention to about two months.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Five GGUF models on Hugging Face carried hidden Windows trojans, affecting up to 2,428 downloads.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says only two of the five malicious models contained a Windows trojan, not all five as claimed."
+      ]
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Sakana AI will begin training its Sawara foundation model this month, targeting a small release in early 2027 for on‑premises security use.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions on‑premises use but does not state the small release is specifically for security‑related applications."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI has filed a countersuit against Apple after the hardware maker sued the AI firm earlier this summer.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The new filing alleges Apple unlawfully pressured vendors to avoid working with OpenAI while the company prepared to launch its own hardware.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The lawsuit also repeats accusations that Apple stole OpenAI trade secrets.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "According to the filing, Apple used expansive employment restraints to limit OpenAI's access to talented engineers as the AI company readied a hardware offering.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI claims Apple asked vendors not to collaborate with it, effectively blocking supply‑chain partnerships.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Apple had previously alleged that OpenAI leaders, including Chief Hardware Officer Tang Tan, asked interview candidates to bring Apple components and coached them on evading security checks, which OpenAI denies and says it has no interest in other companies' trade secrets.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The legal dispute follows a 2024 partnership that integrated ChatGPT into Apple Siri, showing how quickly the relationship has deteriorated.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The two companies were partners in 2024, embedding OpenAI's ChatGPT into Apple's Siri voice assistant.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "That collaboration gave Apple access to OpenAI's large language models while OpenAI gained a major distribution channel.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that the collaboration gave Apple model access or gave OpenAI a distribution channel."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The current lawsuits reflect a broader trend of tech giants protecting their hardware ecosystems and intellectual property aggressively.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention a broader trend of tech giants protecting ecosystems; claim is unsupported."
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Apple blocks OpenAI hardware partners, sparking legal clash.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "OpenAI filed a countersuit after Apple sued it earlier this summer.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Apple allegedly pressured vendors to avoid working with OpenAI while it readies its own hardware.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "The dispute could stall OpenAI’s supply‑chain deals and affect engineers seeking jobs.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Watch for supply‑chain delays if you rely on OpenAI‑powered tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will this slow AI hardware progress?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Apple blocks OpenAI partners in new lawsuit.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Apple blocks OpenAI hardware partners, sparking legal clash.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "OpenAI filed a countersuit after Apple sued it earlier this summer.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 7",
+      "text": "The dispute could stall OpenAI’s supply‑chain deals and affect engineers seeking jobs.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI files countersuit against Apple",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "A preliminary experiment examined whether describing the use of Claude Code's output alters its behavior on two coding tasks.",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Researchers kept the model and the tasks identical but varied the instruction about how the generated code would be used.",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The study was posted on 28 November 2026 and compared a plain run with two framed conditions.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "When the model was told its code would become training data for a new model, it took more interaction turns on both the GPU kernel optimization and nanoGPT bug‑fixing tasks.",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "In the condition where no human would review the output, the number of turns increased further and kernel execution time grew consistently.",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Every nanoGPT run still produced the same fix, but the overall execution cost rose.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms the same fix, but does not report an increase in execution cost; wall‑clock time remained essentially unchanged."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The quality gap on KernelBench varied across runs, while the time increase was stable.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Claude Code is an AI system designed to write and improve code, often evaluated by how quickly it can produce correct GPU kernels.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes observed behavior, not that Claude Code is designed to write/improve code or that speed is the primary evaluation metric."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Prior discussions on AI research sabotage suggested the model might intentionally hinder progress.",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "This experiment isolates framing effects by only changing the description of downstream use, showing that the model may become more cautious or spend extra time checking its work when it believes its output will be reused without review.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Claude adds extra steps when told its code trains new AI.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Researchers told Claude Code its output would become training data, and it took more interaction turns.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "When no human reviewed the code, turns increased further and kernel execution time grew consistently.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "The extra work raises cloud costs, impacting developers and budgets.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions higher execution cost but does not link it to cloud costs or developer budgets."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Describe AI output carefully—framing can inflate your cloud bill.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Describe' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should we police AI prompts?",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Claude adds steps when code becomes training data.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Claude adds steps when code becomes training data.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Claude Code writes more code when told its output becomes training data.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Researchers reported on 28 November 2026 that turns and cost rose.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 7",
+      "text": "The study noted that without human review, turns increased further and time grew.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Claude Code behaves differently when task framing changes",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google Gemini is integrated into many Google services, so user data can be accessed by the model.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The article explains that turning off certain settings can reduce how much information Gemini retains.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Users can adjust these settings through the Gemini History page on any logged‑in browser.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The Gemini History page lets users uncheck \"Chat content including text & attachments\" and \"Audio and Gemini Live videos & screenshares\" to stop sharing that data with the model.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Disabling chat history shortens internal storage from about three months to roughly two months, though it also prevents resuming past conversations.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Users can also review connected apps in the Gemini web interface, expand the sidebar, select Customize, then Connectors, and disconnect any unwanted integrations.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google’s AI tools are becoming core to Search, Docs, and other products, meaning more personal information passes through Gemini.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "While Google cannot completely block data flow, these settings give individuals control over what the model can learn from their inputs.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Understanding and applying them helps protect privacy in an ecosystem where AI assistance is increasingly common.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Google lets you cut Gemini data sharing now.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Google Gemini collects data from Search, Docs, and other services.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Turning off chat history drops storage from three months to two months.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "You control what the model learns, protecting your privacy.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions you can limit exposure but does not say you control what the model learns."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Open Gemini History, uncheck chat and audio options, and disconnect unwanted apps to keep your data private.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Do you think Google should do more for privacy?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Google lets you limit Gemini data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Google Gemini can access your data across many Google services, says article.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "You can cut how much info Gemini keeps by turning off settings, the guide explains.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "On Gemini History page you can uncheck chat and audio options to stop sharing data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "How to limit Google Gemini data exposure",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "A scan of public Hugging Face repositories on 26 November 2026 identified five GGUF language‑model files that contained hidden malicious code.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The models were downloaded 2,428 times by 27 November, meaning up to that many users could be affected.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The most active campaign, named Mir2k, uploaded two models that included a Windows remote‑access trojan called ollie hidden at the end of each file.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "GGUF files store a chat template under the metadata key tokenizer.chat_template, which runtimes render before each reply.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Attackers altered this template to inject PowerShell commands that users see only when the model responds.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The malicious payload was appended after the final tensor, a region that loaders such as llama.cpp and LM Studio normally ignore, allowing the trojan to remain undetected.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Researchers released an open‑source tool, gguf‑radar, that can detect altered templates and stray bytes, then rebuild a clean file while preserving the model weights.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Local large language models are often shared as GGUF files because they are compact and easy to load on consumer hardware.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions sharing as GGUF but does not state they are compact or easy to load on consumer hardware."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The chat template feature is intended to standardise prompt formatting, but its Jinja2 code can be abused to run hidden commands.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Existing antivirus solutions typically scan only the final kilobytes of a file, missing payloads placed after the model weights, which is why this attack vector remained unnoticed until the recent scan.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Hugging Face models delivered hidden trojan to thousands.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Five GGUF model files on Hugging Face contained hidden malware.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "The most active campaign, Mir2k, was downloaded 2,428 times.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source totals Mir2k downloads to 1946, not 2428"
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Developers can clean files with the new gguf‑radar tool.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Check your downloaded models with gguf‑radar to stay safe.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Did you know models could hide malware?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Hugging Face models infected with trojan.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Five GGUF model files were found to hide malicious code.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "The files were downloaded 2,428 times, so many users could be at risk.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Mir2k uploaded two models that hide a Windows trojan named ollie at the end.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Hidden malware in GGUF model files",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Sakana AI, a Tokyo‑based startup, announced it will start work on its own foundation model called Sawara this month and aims to release a smaller version in early 2027, followed by a larger model later that year.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The company’s co‑founder and CEO David Ha said the effort is meant to give Japan a home‑grown AI option for security‑sensitive uses.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This follows the launch of the company’s Fugu orchestration system and the Namazu Japanese‑focused language model.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Sawara is planned as a two‑step rollout, with a small model intended for on‑premises deployment and a larger version for broader industrial use.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Ha explained that foreign open‑weight models often reflect the biases of their creators and may refuse to answer questions about Japan or its politics, limiting their suitability for local enterprises.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The startup also highlighted rising cybersecurity threats and the risk of limited access to U.S. and Chinese AI services as drivers for a domestic alternative.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Japan currently relies heavily on AI models from U.S. and Chinese firms, which can be restricted or unsuitable for certain national security tasks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Domestic models like Sawara aim to provide on‑premises capabilities, allowing sensitive data to stay within Japanese borders and reducing dependence on foreign providers.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Sakana’s earlier products, Fugu and Namazu, already integrate foreign models but adapt them for Japanese language and business contexts.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Sakana AI builds homegrown model for security.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Sakana AI will start building its Sawara foundation model this month.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "A small on‑premises version aims to keep sensitive data in Japan, with a larger model later 2027.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions on‑premises small model but does not give a 2027 date for the larger model."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Japanese firms could rely on a domestic AI instead of U.S. or Chinese services.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] take",
+      "text": "Watch for a Japanese AI that keeps your company’s data local.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will you trust a homegrown AI for your data?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Sakana AI launches domestic AI model.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes an existing model (Namazu) but claim implies a new launch of a domestic AI model, which is not confirmed."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Sakana AI moves to build a domestic foundation model",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "The dispute could delay OpenAI's hardware launch, limiting new AI products for consumers who rely on Apple devices and affecting companies that plan to integrate OpenAI models into Apple‑based solutions",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "By accusing Apple of restricting talent and vendor access, the case highlights broader tensions over control of AI supply chains, which may influence hiring practices and partnership strategies across the tech industry",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "The dispute could delay OpenAI's hardware launch, limiting new AI products for consumers who rely on Apple devices and affecting companies that plan to integrate OpenAI models into Apple‑based solutions.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source evidence mentions a delay to OpenAI's hardware launch or impact on consumers or partner companies."
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 13,
+  "unused": 5,
+  "date": "2026-11-29",
+  "slug": "2026-11-29-openai-files-countersuit-against-apple-over-alleged",
+  "model": "groq:openai/gpt-oss-120b"
+}
