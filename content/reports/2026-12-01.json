@@ -1,0 +1,1116 @@
+{
+  "checked": 97,
+  "ok": 57,
+  "repaired": 22,
+  "dropped": 18,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Amazon launches AI‑driven office suite Quick Docs, Sheets, Slides",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Amazon announced Quick Docs, Quick Sheets and Quick Slides, AI‑enhanced cloud apps that let agents edit, comment and keep data current, with preview starting December 2026 and pricing from $3‑$20 per user per month",
+      "sources": [
+        "S1",
+        "S4",
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Amazon launches AI‑driven Quick Docs, Sheets and Slides to let agents edit files alongside users, previewing Dec 2026.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Dec' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Google now separates search history storage from AI training, offering a dedicated opt‑out toggle.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Apple partners with dozens of news outlets to feed Siri AI with real‑time reporting, improving answer accuracy.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Amazon launches AI‑enabled Quick Docs, Sheets and Slides for business users, previewing in Dec 2026 and Jan 2027, priced from $3 per user per month.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source",
+        "name 'Dec' not in cited source",
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "OpenAI sues Apple for alleged trade‑secret theft and supplier intimidation, escalating a two‑year partnership dispute.",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Amazon Web Services announced new AI‑powered productivity apps called Quick Docs, Quick Sheets and Quick Slides on 30 November 2026.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The tools are part of the AWS Quick workspace and are positioned as alternatives to Microsoft Word, Excel and PowerPoint.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Amazon says the apps let human users and AI agents collaborate directly inside cloud files.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Each app embeds an AI agent named Quick that can edit text, update data, leave comments and make tracked changes while showing a visible cursor so users see where the agent is working.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Users can also feed personal context such as project history or recent emails to guide the agent’s actions.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Quick Docs will enter preview in December 2026, with Quick Sheets and Quick Slides following in January 2027, and pricing starts at $20 per user per month.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The suite builds on AWS Quick, originally launched last year as Amazon Quick Suite, and uses live data connectivity to keep files up‑to‑date with new information like colleague comments or breaking news.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "AWS Quick is Amazon’s AI‑native workspace that aims to move beyond “bolted‑on” AI features in traditional office software.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Competitors such as Microsoft 365 and Google Workspace dominate the market, while newer entrants like OpenAI’s Space and Pages and Anthropic’s Docs and Slides have recently appeared.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Amazon’s earlier office product, WorkDocs, was discontinued, making Quick its latest attempt to capture the productivity segment.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Amazon launches AI Docs that could replace your Office tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not claim the apps could replace Office tools; it only says they are alternatives."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Amazon unveiled Quick Docs, Sheets, and Slides, AI‑powered office apps.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "The AI agent “Quick” edits, updates, and comments inside files for $20 per user per month.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Competing with Microsoft and Google, it targets professionals who use cloud productivity tools.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Consider trying the free preview to see if AI assistance fits your workflow.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources mention a preview but do not state it is free, so the claim of a free preview is unsupported."
+      ]
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will AI assistants change how you work?",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Amazon launches AI Docs for $20/month.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Amazon adds AI agents that edit Docs, Sheets, Slides inside cloud files.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Amazon says the AI agents let you and bots edit files together.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Quick Docs previews in December; Sheets and Slides follow January, at $20 per user monthly.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Amazon adds AI‑native Docs, Sheets and Slides",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Google announced a new setting that lets users keep their Search Services History while opting out of future use of that activity to train generative AI models.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The change reverses an earlier policy that automatically included search history in AI training unless users disabled history entirely.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The rollout will begin globally over the coming months.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The new control applies to activity in Google Search, Maps, Shopping and other Search services such as Google Flights and Google News.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Users can manage the setting on their Search Services History page, where the option appears as a separate toggle rather than the previous all‑or‑nothing opt‑out.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Google did not explain why it backtracked, but advocacy groups like the Electronic Frontier Foundation had criticized the earlier approach for burdening consumers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "An investigation by Migliaccio & Rathod LLP into possible privacy violations also preceded the update.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Earlier in 2026 Google’s policy allowed model training on any user data linked to its services unless the user turned off search history entirely, a choice many found opaque.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Critics argued this created a de‑facto consent problem, prompting legal scrutiny and public backlash.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions a de‑facto consent problem or that critics framed it as such."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The new granular opt‑out aims to separate data retention from model training, aligning with broader industry moves toward clearer data‑use controls.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source shows the opt‑out separates retention from training, but does not mention broader industry moves toward clearer data‑use controls."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Google lets you keep search history but blocks AI training.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Google added a toggle to stop using Search history for AI model training.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Previously the data was automatically used unless you turned off history entirely.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "This change protects users’ privacy while keeping their personalized services.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that the change protects privacy while keeping personalized services; claim adds unsupported implications."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Check your Search Services History settings to protect your data.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should Google give more data controls?",
+      "sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Google adds AI training opt‑out for search history.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Google now lets you keep search history but stop AI training.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "You can still keep Search, Maps, Shopping history while blocking AI use.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 7",
+      "text": "The Electronic Frontier Foundation said the old policy burdened consumers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google adds granular opt‑out for AI training on search history",
+      "sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Apple announced new commercial partnerships with a range of news publishers to feed Siri AI with up‑to‑date reporting on 30 November 2026.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The agreements let Siri AI draw from sources such as the Associated Press, BBC, CNN and the Atlantic when answering user queries.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Apple said the program will start with these partners and expand over time.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The partnership list includes major outlets like the Associated Press, The Atlantic, Australian Broadcasting Corporation, Axios, BBC, The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, Telegraph, Toronto Star, The Washington Post, USA TODAY and local papers such as The Arizona Republic, The Detroit News, The Indianapolis Star and The Tennessean.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source sentence containing the full list exceeds the 40‑word limit, so no exact phrase under 40 words can be provided as evidence."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Apple will integrate the publishers’ reporting into Siri’s “broad world knowledge” and provide source links with each answer.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The move follows similar licensing deals by OpenAI, Google, Meta and other firms, and comes after Apple upgraded Siri with Apple Intelligence in September to make it more conversational and context‑aware.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Siri has long been seen as less capable than competing chatbots, often failing at simple tasks.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Apple’s September 2023 update introduced Apple Intelligence, giving Siri conversational abilities and personal‑context awareness.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2023' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Adding licensed news content aims to improve Siri’s factual accuracy and keep it current, a strategy many AI companies are using to address copyright concerns while enhancing user trust.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Apple adds news to Siri, boosting answers for your daily queries.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Apple announced deals with dozens of news outlets to feed Siri AI with current reporting.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Siri will now cite sources like AP and BBC, improving factual accuracy.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Users get more reliable answers, and Apple competes with other AI assistants.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"These partnerships allow Siri AI to reference up-to-date news sources, helping deliver more timely and accurate answers, and Apple isn’t alone as OpenAI and Google have similar deals.\""
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Expect Siri to give you up‑to‑date news answers, so you can rely on it for quick info.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will you trust Siri’s new news answers?",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Apple feeds Siri with news sources.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Apple adds news publishers to Siri AI",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Amazon announced three new cloud‑based office applications—Quick Docs, Quick Sheets and Quick Slides—targeted at business users and built around AI agents that can edit, comment and keep data current.",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The apps are part of the AWS Quick suite, which launched in October 2025 and includes a generative chatbot and workflow automation.",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Quick Docs will be preview‑available in December 2026, with Quick Sheets and Quick Slides following in January 2027, and access requires an AWS Quick subscription starting at $3 per user per month.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The AI agents in the new suite can proactively make tracked edits, leave comments, and highlight information from emails or breaking news that may affect a document.",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Amazon describes scenarios such as a sales lead tagging an agent to update a slide paragraph with recent customer feedback, or a finance partner asking an agent to insert new pricing data into a spreadsheet based on a chat discussion.",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The agents also display a cursor so collaborators can see where the AI is working in real time.",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Pricing starts at $3 per month per user for AWS business customers, and the apps run on the AWS cloud infrastructure.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Amazon previously offered a productivity tool called WorkDocs, released in 2014 (originally Zocalo) and discontinued in 2025 after limited adoption against Microsoft and Google suites.",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The new AI‑enhanced apps aim to provide a more integrated alternative by leveraging Amazon's cloud services and the AI capabilities introduced with AWS Quick.",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "This move positions Amazon to compete more directly with established office suites that have begun adding AI assistants of their own.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Amazon adds AI office apps that edit your docs.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Amazon launched Quick Docs, Sheets, Slides with AI agents.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Agents can auto‑update slides with real‑time customer feedback, costing $3 per user.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Businesses can streamline docs, saving time on manual edits.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Try the free preview to see AI boost productivity.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will AI assistants replace your office work?",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Amazon AI apps edit docs for $3.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Amazon announced three AI‑driven office apps that edit and comment automatically.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "Business users get AI agents that update Slides with fresh customer feedback instantly.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says agents can update a slide with feedback, but does not state the update is instant; claim adds 'instantly' which is not supported."
+      ]
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "The new Quick Docs, Sheets and Slides start at $3 each month.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source gives a $3 per month price for the overall subscription, not for each individual Quick Docs, Sheets, or Slides product as the claim suggests."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Amazon adds AI‑driven office apps",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "OpenAI filed a lawsuit in a California court on Friday accusing Apple of stealing trade secrets and blocking its access to hardware suppliers.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The complaint says Apple is using its size and wealth to forestall competition and is coercing suppliers that also work with OpenAI.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The legal action follows a partnership two years earlier that embedded ChatGPT into the iPhone and a $6.4 billion acquisition of the io studio led by former Apple design chief Sir Jony Ive.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "OpenAI alleges Apple threatened suppliers to prevent them from supporting OpenAI's upcoming personal devices, which the AI lab says could outcompete Apple on its own turf.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The suit also claims a former OpenAI hardware officer, Tang Tan, returned to Apple and shared product plans and supplier details, while another ex‑Apple engineer exploited a network storage vulnerability to steal files after leaving the company.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Apple responded that OpenAI's counterclaims aim to distract from its own lawsuit, which already ordered OpenAI to stop using Apple’s confidential information.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The complaint quotes a complaint line describing Apple as setting a trap for employees, likening it to “Hotel California”.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Apple has historically used its supply‑chain power to lock in component capacity by paying suppliers upfront, ensuring its products receive the latest chips.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "OpenAI’s move into hardware marks a shift from pure software, prompting the AI lab to secure its own supply chain and protect its designs.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions OpenAI’s hardware plans but does not state a shift from pure software nor that it is securing its own supply chain and protecting designs."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The lawsuit reflects broader tensions as AI firms seek to compete in hardware markets traditionally dominated by companies like Apple.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source details the lawsuit but does not explicitly frame it as reflecting broader AI‑firm tensions to compete in hardware markets dominated by Apple."
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "OpenAI sues Apple, accusing it of blocking hardware rivals.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "OpenAI filed a lawsuit claiming Apple stole trade secrets and blocked supplier access.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Apple allegedly used its size to coerce suppliers, threatening OpenAI’s upcoming devices.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "The clash could reshape AI hardware competition, affecting developers and users alike.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not provide evidence that the clash will reshape AI hardware competition or affect developers and users."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Watch for supply‑chain battles that may delay new AI gadgets.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will big tech lawsuits slow AI progress?",
+      "sources": [
+        "S10"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "OpenAI sues Apple over hardware blockade.",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "OpenAI says Apple stole trade secrets and blocked suppliers.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "The complaint says Apple uses its size to pressure suppliers, hurting competition.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 7",
+      "text": "The suit claims former OpenAI officer Tang Tan went back to Apple, sharing product plans.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI sues Apple over hardware rivalry",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Businesses can automate document updates and collaborate with visible AI agents, reducing manual editing time and improving data accuracy, while the low‑cost subscription makes advanced AI tools accessible to smaller teams",
+      "sources": [
+        "S1",
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The launch intensifies competition with Microsoft 365 and Google Workspace, potentially driving broader AI integration across office software and influencing enterprise budgeting for productivity tools",
+      "sources": [
+        "S2",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "Agents can auto‑update Slides with real‑time customer feedback, costing $3 per user.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes feedback from a past email, not real‑time, and does not state the $3 cost applies specifically to slide updates."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Businesses can streamline Docs, saving time on manual edits.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions editing capability but does not claim businesses save time on manual edits."
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 14,
+  "cards_fallback": 2,
+  "unused": 15,
+  "date": "2026-12-01",
+  "slug": "2026-12-01-amazon-launches-ai-driven-office-suite-quick",
+  "model": "groq:openai/gpt-oss-120b"
+}
