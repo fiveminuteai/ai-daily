@@ -1,0 +1,1295 @@
+{
+  "checked": 77,
+  "ok": 49,
+  "repaired": 2,
+  "dropped": 26,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Amazon launches Ergo, a 1.1‑trillion‑parameter open‑weight model",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "I made serious mistakes in my personal life.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "quotation not verbatim in source"
+      ]
+    },
+    {
+      "where": "dek",
+      "text": "Amazon unveiled Ergo, a 1.1 trillion‑parameter open‑weight model for coding and agentic workloads that can be run on‑premises or via AWS Bedrock, delivering up to 2 200 tokens per second in turbo mode.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '200' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Amazon released Ergo, a 1.1 trillion‑parameter open‑weight model that can output up to 2 200 tokens per second in turbo mode.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '200' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Meta's $299 Muse Charm offers a wearable AI chat device with a year of free 5G service.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Nvidia’s CEO testified on 1 December 2026 about his affair with a suspected Chinese spy and the company’s $4.8 billion chip sales to Megaspeed, prompting a congressional probe.",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Google plans to evolve Search into a personal knowledge agent that learns user preferences and can act on their behalf.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "OpenAI countersues Apple, claiming the iPhone maker stole its AI hardware plans via a rehired ex‑employee.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'iPhone' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Amazon announced Ergo, a 1.1 trillion‑parameter open‑weight model designed for long‑horizon tasks, on 1 December 2026.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"TechCrunch article published 1 December 2026 reports Amazon announced Ergo, a 1.1 trillion‑parameter open‑weight model designed for long‑horizon tasks.\""
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The model can be downloaded and run on a company’s own hardware or accessed through AWS Bedrock.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Amazon says the model targets coding and agentic workloads while letting enterprises keep prompts and data private.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Ergo is already geared for coding tasks, is intended for agentic tasks, and Amazon designed it to let enterprises protect their prompts and data.\""
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Ergo runs on Amazon’s Trainium 3 chips and can generate over 400 output tokens per second via Bedrock, with a turbo mode reaching more than 2 200 tokens per second.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '200' not in cited source",
+        "name 'Trainium' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Benchmarks released by Amazon place Ergo at the top or second‑best among open‑weight models, trailing only China’s Kimi and behind closed models like Claude and GPT‑4.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '4' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The model is already tuned for coding tasks but can be further trained by customers for other multi‑step applications.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Open‑weight models let users run AI locally, avoiding reliance on proprietary services that may retain prompt data.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Open‑weight models can be downloaded and run on different hardware, giving developers more control and avoiding reliance on proprietary services that may retain prompt data.\""
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Amazon introduced Ergo to provide a U.S.‑based alternative after concerns about data privacy raised by competitors such as Microsoft.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Amazon designed its first open‑weight model to address the need for a U.S.-made model that protects prompts and data, after enterprises were warned by Microsoft’s Satya Nadella not to trust proprietar\""
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "While open models generally lag behind closed‑source leaders in raw performance, they are gaining interest for security and cost reasons.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Amazon launches 1.1 trillion‑parameter Ergo, keeping your data private.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Amazon unveiled Ergo, a 1.1 trillion‑parameter model you can run yourself.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "It can generate over 400 tokens per second, up to 2 200 in turbo mode.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '200' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Enterprises can keep prompts private and avoid other providers’ data collection.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Consider running AI on your own servers to protect data and cut costs.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will you move AI in‑house?",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Amazon’s 1.1 trillion‑parameter Ergo keeps data private.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Amazon announced a 1.1‑trillion‑parameter AI model called Ergo.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Amazon says businesses can run Ergo on their own servers and keep data private.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 7",
+      "text": "Amazon says in turbo mode it reaches over 2,200 tokens per second.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Amazon unveils Ergo, its first open‑weight model",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Meta announced that its Muse Charm AI gadget is now for sale, priced at $299, and can be ordered by asking the Muse assistant.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The device, roughly the size of a stopwatch, is a small wearable that lets users talk to the Muse AI without using a phone or glasses.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "It became available in Meta stores on Thursday and can also be bought through the Muse app.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Muse Charm includes a front and back camera, up to 24 hours of battery life, and an IP54 rating for splash and dust resistance.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "It ships with 12 months of Verizon 5G service at no extra cost, allowing use away from Wi‑Fi.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The gadget pairs with the Muse AI system, which Meta launched earlier this year and has already reached over 10 million monthly active users.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The device’s design resembles a Tamagotchi, offering cartoonish personas that users can customize on the companion app.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Meta entered the AI hardware market with Muse Charm after earlier attempts by startups failed, marking its first standalone AI device beyond smart glasses.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The Muse AI assistant, introduced in summer 2026, quickly gained millions of downloads, showing strong consumer interest in personal AI companions.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Providing a dedicated device aims to simplify interactions, letting users speak to their AI without pulling out a phone or wearing glasses.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Meta launches Muse Charm for $299, letting you talk AI hands‑free.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Meta released the stopwatch‑sized Muse Charm wearable AI gadget today.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "It ships with 12‑month Verizon 5G at no extra cost and 24‑hour battery life.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Tech workers can now chat with Muse without pulling out their phone.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Consider buying if you want AI on your wrist, not your phone.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will you ditch your phone for a wrist AI?",
+      "sources": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Meta’s Muse Charm sells for $299.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Meta releases Muse Charm AI gadget",
+      "sources": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Jensen Huang, chief executive of Nvidia, testified before the House Foreign Affairs and China committees on 1 December 2026, marking the start of a congressional investigation into his personal relationships and the company’s compliance with AI chip export controls.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "He acknowledged an extramarital affair and said he had made serious mistakes in his personal life, expressing remorse for the impact on his family.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Lawmakers questioned him about the alleged involvement of Megaspeed executive Alice Huang, described by U.S. officials as a suspected Chinese spy, and the potential national‑security risk of Nvidia’s chip sales to that firm.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "During the hearing, Huang stated he never received a defensive intelligence briefing about Alice Huang from the U.S. government and did not believe she was a Chinese asset.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "He also noted that Nvidia’s board reinstated him on 23 November 2026 after senior U.S. officials reviewed the situation and concluded his return posed no national‑security threat.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Megaspeed, a Singapore‑based AI infrastructure company, has reportedly bought $4.8 billion of Nvidia chips over the past two years, and both the United States and Singapore have investigated it for possibly illegal chip transfers to China.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The Justice Department now leads the federal probe into Megaspeed, and a transcript of Huang’s interview is expected to be released later this week.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Nvidia, founded 33 years ago by Jensen Huang, builds graphics and AI accelerators that power advanced computing tasks beyond ordinary PCs.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The company’s chips are central to many AI models, making export controls a focus of U.S. policy to limit China’s access to high‑performance hardware.",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Congressional committees on foreign affairs and China oversee such matters, and they have the authority to summon CEOs for testimony when national‑security concerns arise.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The current scrutiny combines personal misconduct with broader geopolitical tensions over technology transfer, a pattern seen in other high‑profile AI leaders’ encounters with regulators.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source discusses only Huang’s case; it does not mention a broader pattern involving other high‑profile AI leaders."
+      ]
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Nvidia's CEO admits affair, sparks export probe.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources show Huang admitted an affair but do not state the affair sparked the export probe"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Jensen Huang testified before Congress about personal ties and chip exports.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Nvidia sold $4.8 billion of chips to Megaspeed, now under investigation for China leaks.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "The Justice Department leads the probe, which could limit AI chip availability for developers.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes Justice Department leads the investigation but does not say it could limit AI chip availability for developers"
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Watch for Nvidia chip supply delays that could impact your AI projects.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will this hurt your AI workflow?",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Nvidia CEO admits affair, $4.8B chip probe.",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Nvidia CEO admits extramarital affair while under congressional probe.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "Lawmakers say Nvidia chip sales to Megaspeed could aid China.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source states that lawmakers say Nvidia chip sales to Megaspeed could aid China."
+      ]
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Nvidia board reinstated Huang after review found no national‑security threat.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia CEO faces congressional scrutiny over personal ties and chip exports",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google Search head Liz Reid outlined an internal roadmap for 2027 that describes turning Search into a personal knowledge agent that can answer more personal questions and act on behalf of users.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The plan was reported by Business Insider and highlighted in a document viewed by The Verge on 1 December 2026.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The roadmap says the new Search will combine the traditional engine with chatbot and AI‑agent capabilities.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The document says Google will improve Search’s learning, advice and action abilities by merging its engine with a chatbot and an AI agent that knows a user’s favorite sites, subscriptions, third‑party apps, interests and projects.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "It adds that the system will become more useful the more it is used, because it will learn detailed personal preferences.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The roadmap also mentions an AI‑driven Discover feed that can surface relevant information even when no existing article covers the topic, building on AI news summaries added last year and feed‑tweaking tools released in August.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions AI‑driven feed but does not include the claim about AI news summaries added last year or feed‑tweaking tools in August."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google has already added AI‑generated search summaries and a chatbot‑like experience to its homepage, signaling a shift toward more conversational interactions.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says these features are in the search engine, not specifically added to the homepage as the claim states."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The new personal knowledge agent is intended to go beyond providing information, aiming to save time by taking actions for users, a step beyond earlier AI features that only presented answers.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms taking action but does not mention that earlier AI features only presented answers, so the claim adds unsupported detail."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "This reflects a broader industry trend of embedding generative AI into core web services to increase user engagement and utility.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source discusses only Google’s plans; it does not address a broader industry trend of embedding generative AI into core web services."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Google plans personal search agent that handles your tasks instantly.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions a personal knowledge agent that can act, but does not claim it will handle tasks instantly as the claim asserts."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Google’s roadmap says Search will merge with a chatbot and AI‑agent to answer personal queries.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "The agent will learn your favorite sites, subscriptions, and projects, becoming more useful the more you use it.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "It aims to save time by taking actions for you, not just giving answers.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Expect your search bar to become a proactive assistant that can act on your behalf.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will you let AI manage your daily tasks?",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Google plans personal search agent to act for you.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "9 words, card limit is 8"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Google aims to turn Search into a personal knowledge agent",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "OpenAI filed a countersuit in California on 30 November 2026, alleging Apple stole its confidential engineering data through a former employee who left after six months.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The filing accuses Apple of using “threats and coercion” to block competition and of pressuring shared suppliers not to work with OpenAI.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The legal dispute follows Apple’s earlier lawsuit that claimed former engineers took Apple trade secrets to help OpenAI develop its first AI hardware device.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "OpenAI says Apple obtained product plans by rehiring the ex‑employee and by encouraging staff to use personal iCloud and iMessage accounts for work, creating “trapdoors” in policy that could be used against any departing worker.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The countersuit seeks relief for misappropriation of trade secrets, interference with supplier contracts, and unlawful enforcement of employment restrictions.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Apple’s original case is scheduled for trial on 19 July 2027, and OpenAI’s response frames Apple’s actions as an attempt to forestall competition through unlawful conduct.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Trade‑secret lawsuits between tech firms are common when talent moves between rivals, especially in the fast‑moving AI hardware space.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that trade‑secret lawsuits are common in the AI hardware space"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "OpenAI’s first AI hardware device is a strategic priority, prompting heightened sensitivity to leaked designs.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the hardware device but does not describe it as a strategic priority or heightened sensitivity to leaks"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The dispute highlights how large companies may use employment policies and supplier pressure to protect market position, a practice that can trigger legal challenges when alleged to cross legal lines.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Apple sued by OpenAI over stolen hardware plans.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says Apple sued OpenAI, not the reverse."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "OpenAI filed a countersuit accusing Apple of stealing its confidential engineering data via a former employee.",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "The claim says Apple used threats, coerced suppliers, and exploited iCloud/iMessage “trapdoors” to block competition.",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "The legal fight could delay OpenAI’s AI hardware launch and affect tech workers’ job moves.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention any delay to OpenAI's hardware launch or impact on tech workers' job moves."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Keep an eye on employer policies; your data could become a legal battleground.",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Should companies police employee data more?",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Apple sued by OpenAI over stolen hardware plans.",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "OpenAI sued Apple, claiming it stole engineering data through a former employee.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "The filing says Apple used threats and pressured suppliers to block OpenAI’s AI hardware plans.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "OpenAI says Apple rehired the ex‑employee and pushed staff to use iCloud accounts, creating trapdoors.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI countersues Apple over trade‑secret claims",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Enterprises can host the model locally, keeping prompts and data private and avoiding reliance on proprietary services that may retain information.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The high token‑generation speed and Bedrock access lower latency and cost for AI‑driven applications, helping businesses accelerate development and deployment.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[2]",
+      "text": "Increasing interest in open‑weight models may shift market dynamics toward more secure and cost‑effective alternatives to closed‑source AI systems.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "Congressional committees on Foreign Affairs and China oversee such matters, and they have the authority to summon CEOs for testimony when national‑security concerns arise.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"He fielded questions from the top Republicans and Democrats on the House Foreign Affairs and China committees. Lawmakers have the authority to summon CEOs for testimony when national‑security concerns\""
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Nvidia CEO admits affair, faces export probe.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Jensen Huang testified before Congress about his personal affair and chip export compliance.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Megaspeed bought $4.8 billion of Nvidia chips, now under U.S. and Singapore investigations.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "The Justice Department leads a probe that could impact Nvidia’s AI chip sales worldwide.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources note the Justice Department took over the investigation into Megaspeed, but do not say the probe could impact Nvidia’s AI chip sales worldwide."
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Watch the hearing transcript to see how export rules might affect the AI tools you use.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Should personal conduct impact tech leadership?",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Nvidia CEO admits affair amid export probe.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Google will turn Search into personal knowledge agent for you.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Search head Liz Reid unveiled a roadmap to add an AI agent to Search.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The new system will learn your favorite sites, subscriptions, apps, interests and projects.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "It will get more useful the more you use it, acting on personal questions.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Expect Search to become a personal assistant that learns your habits.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will you trust Google with your personal data?",
+      "sources": [
+        "S9"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Google to make Search a personal knowledge agent.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "Apple accused of stealing OpenAI's hardware plans.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "OpenAI filed a California countersuit alleging Apple stole confidential engineering data through a former employee.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "The filing says Apple used threats, coercion and supplier pressure to block competition.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "The dispute could affect how big firms handle employee data and supplier contracts.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source evidence about the dispute affecting how big firms handle employee data or supplier contracts."
+      ]
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Watch the legal battle to see how corporate hiring practices might impact your tech career.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Will this change how companies hire engineers?",
+      "sources": [
+        "S10"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "Apple accused of stealing OpenAI's hardware plans",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair layer2",
+      "text": "OpenAI says Apple rehired the ex‑employee and pushed staff to use iCloud accounts, creating trapdoors.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"OpenAI says Apple rehired the former employee and created “trapdoors” in policies, encouraging staff to use personal iCloud and iMessage accounts for work.\""
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 18,
+  "cards_repaired": 3,
+  "unused": 32,
+  "date": "2026-12-02",
+  "slug": "2026-12-02-amazon-launches-ergo-a-1-1-trillion",
+  "model": "groq:openai/gpt-oss-120b"
+}

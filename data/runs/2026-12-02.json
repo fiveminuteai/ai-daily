@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-02",
+ "started_at": "2026-12-02T00:15:34+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 10.0,
+   "items": 658,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 10
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 5
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 5
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 11
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 5
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 1
+    },
+    "github": {
+     "status": "ok",
+     "items": 17
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.9,
+   "stories": 253,
+   "editor": true,
+   "top": [
+    {
+     "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "score": 7.65,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta’s Muse Charm is officially on sale",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "score": 7.03,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+     "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "score": 7.01,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The unfolding Jensen Huang scandal: a timeline",
+     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "score": 6.89,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+     "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "score": 6.82,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "score": 6.55,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "OpenAI"
+     ],
+     "picked": false
+    },
+    {
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "score": 6.46,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Anthropic seemed poised to end privacy — then its research dropped",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+     "score": 6.22,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+     "score": 6.12,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+     "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+     "score": 6.1,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Google's push for AI in schools sparks class action suit from parents",
+     "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+     "score": 5.95,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+     "score": 5.86,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "score": 7.65,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta’s Muse Charm is officially on sale",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "score": 7.03,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+     "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "score": 7.01,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+     "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "score": 6.82,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "score": 6.46,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.1,
+   "articles": 14,
+   "with_text": 14
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 5.1,
+   "word_count": 988,
+   "sources": 10
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.4,
+    "reel_desk": 930.8,
+    "layer1": 0.1,
+    "layer2": 901.5,
+    "gate": 239.6
+   },
+   "layer1": {
+    "checked": 108,
+    "ok": 93,
+    "repaired": 7,
+    "dropped": 8
+   },
+   "layer2": {
+    "checked": 77,
+    "ok": 49,
+    "repaired": 2,
+    "dropped": 26
+   },
+   "unused": 32,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "Meta releases Muse Charm AI gadget",
+     "reel": 7,
+     "rubric": 7,
+     "chief": 7.0,
+     "why": "hands‑free AI wearable feels fresh for tech workers",
+     "hook": "Meta launches Muse Charm for $299, letting you talk AI hands‑free.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia CEO faces congressional scrutiny over personal ties and chip exports",
+     "reel": 7,
+     "hook": "Nvidia CEO admits affair, faces export probe.",
+     "chosen": true
+    },
+    {
+     "story": "Google aims to turn Search into a personal knowledge agent",
+     "reel": 6,
+     "hook": "Google will turn Search into personal knowledge agent for you.",
+     "chosen": false
+    },
+    {
+     "story": "OpenAI countersues Apple over trade‑secret claims",
+     "reel": 7,
+     "hook": "Apple accused of stealing OpenAI's hardware plans.",
+     "chosen": true
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-02-amazon-launches-ergo-a-1-1-trillion",
+ "finished_at": "2026-12-02T00:53:22+00:00",
+ "seconds": 2268.5
+}

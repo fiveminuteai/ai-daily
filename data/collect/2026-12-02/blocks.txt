@@ -1,0 +1,124 @@
+=== STORY 1 (suggested section: models) ===
+
+[S1] TechCrunch — "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’" (01 December 2026)
+Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model. Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks, making it particularly suited for use with AI agents.
+As an open-weight model, Ergo can be downloaded and run on an enterprise’s own infrastructure or served via SGLang and vLLM, the most popular tools for running open-weight models, the company said. But it’s a little unclear how easy that will be to do at first. Ergo has, perhaps unsurprisingly, been optimized to run on Amazon’s homegrown chips and AI systems.
+Still, that tight coupling with Amazon’s hardware is where Ergo’s biggest performance claims live: Ergo generates more than 400 output tokens per second when served up through AWS’s AI service, Amazon Bedrock, and run on AWS’s homegrown Trainium3 chip.
+But there’s also a “turbo mode” that can crank out five times as many tokens per second: “We also have turbo mode that achieves more than a 2,000 output tokens per second — 2,200 output tokens per second. That’s an insane speed,” AWS chips vice president Ron Diamant told TechCrunch in a recent interview.
+Ergo is intended to offer a faster option for agentic tasks, or a lower cost-per-task option, depending on the mode chosen, to the proprietary reasoning models also served on Amazon’s cloud such as Anthropic’s Claude and OpenAI’s GPT.
+“There are cases where we like using Claude, and again, there are cases where the time per task and cost per task are the main objective for us to to optimize for, and then then we use our Ergo,” Diamant said about the use of AI models within Amazon’s own engineering teams.
+Ergo is already geared for coding tasks, but as an open-weight model, it can be trained by enterprises for other long-horizon tasks of their choosing.
+More importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”
+Interestingly, enterprises were first warned not to trust proprietary model makers with their prompts and data last summer by Amazon’s arch cloud rival, Microsoft CEO Satya Nadella . Microsoft is also building its own models on its own hardware. It, like AWS, advocates for enterprise customers to separate their use of model from their choice of harnesses, authentication and security systems, and other scaffolding required to use AI.
+The accusation is that model makers can’t be fully trusted not to take context exhaust and use it for their own gain, with potential uses ranging from bui
+
+[S2] WIRED — "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date" (01 December 2026)
+Amazon today released what it claims is one of the world’s most capable open-weight AI models to date, good enough to rival Chinese competitors —and provide a powerful stateside alternative to OpenAI’s and Anthropic’s closed models.
+The new model, called Ergo, is designed to carry out complex coding and agentic chores that involve many steps. Amazon released several benchmark scores that showed Ergo to be either the top or second-best open-weight model after China-based Moonshot AI’s Kimi.
+Like other open models, Ergo lags behind the best closed models from Anthropic and OpenAI . But Amazon claims its own private benchmarks put Ergo at the open-weight frontier when it comes to doing useful agentic coding work.
+“We think this is the most capable open-weight model on day one,” Peter DeSantis, the executive leading Amazon ’s AI efforts, told WIRED ahead of the announcement at Re:Invent, a company event in Las Vegas Tuesday.
+While the most powerful frontier AI models are still largely proprietary—think OpenAI’s GPT and Anthropic’s Claude—open-weight alternatives are gaining traction. Par
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S3] TechCrunch — "Meta’s Muse Charm is officially on sale" (01 December 2026)
+Meta’s Muse Charm is officially on sale
+Muse Charm, Meta’s new Tamagotchi-like AI device , officially goes on sale this week, CEO Mark Zuckerberg said Tuesday, posting on Threads that the device was available to order.
+Charm, which is roughly the size and shape of a stopwatch, is designed to be paired with Muse, the consumer-facing AI system that Meta launched earlier this year. It costs $299 and will be available in Meta’s stores as early as Thursday, Bloomberg reports . Users can also order one of the devices via the Muse app just by asking the assistant.
+Muse acts as a personal AI assistant and comes with cute, cartoonish personas that users can customize. The device itself is designed to be carried or worn, allowing users to interface with the assistant by speaking to it, giving it commands, or asking it for information.
+The cute bauble represents a notable new entrance into the AI hardware market — a landscape littered with the corpses of startups that staked their claim on the idea that Americans want a dedicated AI device. (Meta already offers AI smartglasses, but not a standalone AI device like this.)
+For Meta, the new device represents an experimental side quest — albeit one that has already received a substantial amount of buzz.
+If the popularity of Muse is any indicator, the company could be in for some success. The AI agent has already gained significant traction with consumers despite the fact that it only launched this summer, having garnered millions of downloads over the course of just a few months. Meta recently said the app has over 10 million monthly active users and is still growing.
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Newsletters
+Subscribe for the industry’s biggest tech news
+Related
+AI US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court Amanda Silberling 7 hours ago
+US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court
+Social Meta’s next social app, IRL, is designed to get people offline Sarah Perez 7 hours ago
+Meta’s next social app, IRL, is designed to get people offline
+Biotech & Health FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome Aisha Malik 10 hours ago
+FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome
+Latest in AI
+AI The unfolding Jensen Huang scandal: a timeline Amanda Silberling 26 minutes ago
+The unfolding Jensen Huang scandal: a timeline
+In Brief You can
+
+[S4] The Verge — "Muse Charm launches this week, and it’s going on sale today" (01 December 2026)
+Muse Charm launches this week, and it’s going on sale today
+Meta’s AI gadget will cost $299, and you can order one by asking Muse.
+Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta’s stores on Thursday, according to Bloomberg .
+The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your phone, type chats into an app or browser, or use smart glasses.
+The Muse Charm is compatible with iPhone and Android. However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge so that you can use it while away from your phone or while you aren’t on Wi-Fi. The Muse Charm also offers up to 24 hours of battery, has a front and back camera, and has an IP54 splash and dust resistance rating.
+Meta already lets you make Muse gadgets out of open-source hardware, with a whole website dedicated to showing how you can do it. My colleague Sean Ho
+
+[S5] Engadget — "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one" (01 December 2026)
+The Tamagotchi-like AI device comes with a year of free cellular service.
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: policy) ===
+
+[S6] The Verge — "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’" (01 December 2026)
+Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’
+Huang said he ‘did not believe’ Alice Huang was a Chinese spy.
+Nvidia CEO Jensen Huang says he “did not believe” Alice Huang was a spy or a Chinese asset during his “interactions” with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed executive.
+His statement says that he “never received” a “defensive intelligence briefing” about Alice Huang from the US government. Last month, Huang stepped down as CEO of Nvidia after reports suggested he had an extramarital affair with Alice Huang — an alleged Chinese spy — and two Nvidia employees, including healthcare executive Kimberly Powell. Nvidia’s board reinstated Huang on November 23rd after receiving input from “senior levels” of the US government and determining that his return doesn’t pose a national security risk.
+“I made serious mistakes in my personal life,” Huang says. “I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal… I take full responsibility for these mistakes, and I am deeply sorry.”
+You can read Huang’s full statement here:
+Chairman Mast, Ranking Member Meeks, Chairman Moolenaar, Ranking Member Khanna, and congressional staff, thank you for the opportunity to appear today. My name is Jensen Huang. I am Chief Executive Officer of NVIDIA. I am a proud American who has lived a dream I could not have experienced anywhere else in the world. My parents sent me to the United States when I was nine years old because they believed in the American dream. I went to middle school in Kentucky, where I learned English, and high school in Oregon, where I worked as a busboy and dishwasher at Denny’s on weekends. I was interested in math and computing from an early age, and I studied electrical engineering in school before co-founding NVIDIA 33 years ago here in the United States. I am proud to share the NVIDIA story because it is an American success story. My parents believed America could give their son a better future. They could not have imagined that he would one day help build a company shaping the future of computing. We started the company to build graphics chips that would make video games more realistic. But at NVIDIA’s core was a more fundamental idea: designing chips that could tackle problems ordinary computers could not handle efficiently. Our success was far from assured. Early design mistakes nearly put the company o
+
+[S7] The Verge — "Jensen Huang’s congressional gauntlet is just getting started" (01 December 2026)
+Jensen Huang’s congressional gauntlet is just getting started
+The Nvidia CEO arrived for the first of two grillings by lawmakers this week.
+Nvidia’s newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company’s compliance with AI chip export controls and national security concerns connected to his affairs, reportedly including one with a suspected Chinese spy whose company, Megaspeed, is under investigation by the US government.
+Huang silently entered a room closely guarded by congressional staff shortly before 9AM, and he remained inside for hours fielding questions from just four congressmen, the top Republicans and Democrats on the House Foreign Affairs and China committees. Lawmakers in the room largely declined to speak to reporters as they exited before the interview was finished.
+This is just the beginning of Congress’ planned investigation. A transcription of the interview is expected to
+
+[S8] TechCrunch — "The unfolding Jensen Huang scandal: a timeline" (01 December 2026)
+Nvidia co-founder and CEO Jensen Huang has never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk. But the 63-year-old industry kingpin recently admitted that he cheated on his wife of 40 years in affairs that could have ramifications beyond Huang’s personal life and U.S. national security.
+U.S. officials believe that one of Huang’s likely romantic interests, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.)
+Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken over the federal investigation into the company, The New York Times has reported.
+The story took a sudden turn when the Times reported — citing five people who worked at Nvidia — that Huang also had an extra
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: products) ===
+
+[S9] The Verge — "Google reportedly plans to ‘fundamentally shift’ Search with AI" (01 December 2026)
+Google reportedly plans to ‘fundamentally shift’ Search with AI
+A document viewed by Business Insider highlights Google’s plans to turn Search into a ‘personal knowledge agent.’
+Google plans to turn Search into a “personal knowledge agent” that knows your interests and can take action on your behalf, according to a report from Business Insider . In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to “fundamentally shift the perception of Google Search as something that now can help you with your more personal questions about life.”
+As reported by Business Insider , the document says Google aims to make Search better at “learning, advice, and action” by combining its search engine with the capabilities of a chatbot and AI agent. The company also plans to take into account a user’s favorite sites, subscriptions, third-party apps, interests, and projects. “We cannot build the most personal knowledge agent without knowing you extremely well,” the document says. “Search will get better the more you use it.”
+Related
+Google’s AI search changes upended online publishing
+Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free
+The roadmap seen by Business Insider appears to line up with Google’s plans to do the Googling for you . The company has already filled its search engine with AI-generated search summaries and a chatbot-like search experience . Google also updated its homepage to include AI searches last month. “Knowing isn’t enough,” the document says. “We will save you time and effort by taking action for you.”
+It also reportedly mentions making its Discover feed “driven by AI” to surface the most relevant information “even if no one has written about the topic before.” Google brought AI news summaries to Discover last year, and started allowing users to use AI to tweak their feed in August.
+Most Popular
+The best last-minute deals to grab for Cyber Monday
+Xbox finds a way forward for its Blade game and Arkane
+Uber and Lyft now required to pay Massachusetts rideshare drivers $32 an hour
+This is the title for the native ad
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: products) ===
+
+[S10] The Verge — "OpenAI countersues Apple for allegedly stealing trade secrets" (30 November 2026)
+OpenAI countersues Apple for allegedly stealing trade secrets
+OpenAI claims Apple employees are caught in a Hotel California-style trap.﻿
+Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with “threats and coercion,” and using unfair staffing policies to prevent employees from jumping ship.
+In July Apple alleged that former engineers who joined OpenAI stole Apple’s trade secrets to advance plans for OpenAI’s first AI hardware device. The two companies have traded blows over the accusations ever since . Now, OpenAI says Apple’s complaint “might not be so galling if Apple were not itself stealing OpenAI’s trade secrets,” having claimed last month that a former employee at the AI startup took product plans to Apple leadership after switching jobs.
+Related
+The 6 wildest claims in Apple’s lawsuit against OpenAI
+Sam Altman didn’t need another lawsuit
+OpenAI drags Apple’s lawsuit into the court of public opinion
+“Apple set quite a trap for employees. Bright young minds thought they would work in Cupertino. Instead they were joining Hotel California: ‘you can check out any time you like, but you can never leave,’” OpenAI said in the filing. “If Apple could compete with OpenAI on the merits, it would. But it can’t. So Apple is instead trying to leverage its size and wealth to forestall competition from OpenAI through a wide variety of unlawful, unfair, and tortious conduct.”
+In its countersuit, OpenAI alleges that Apple obtained confidential engineering and manufacturing information by rehiring a former employee who had worked at OpenAI for six months. OpenAI says Apple has created a situation in which it can accuse virtually any former employee and their new employer of stealing trade secrets, by using “trapdoors” in policies and products, and encouraging employees to utilize their personal iCloud and iMessage accounts for work purposes.
+The lawsuit also alleges that Apple has pressured shared suppliers into not assigning resources to OpenAI projects. OpenAI is seeking relief for misappropriation of trade secrets, supplier contract interference, and unlawful enforcement of employment restrictions. The trial for Apple’s lawsuit against OpenAI is still expected to start on July 19th, 2027.
+Most Popular
+The best last-minute deals to grab for Cyber Monday
+Xbox finds a way forward for i
