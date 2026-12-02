@@ -5,13 +5,13 @@
   "2026-12-02"
  ],
  "this_week": {
-  "reels": 0,
-  "reach": null,
-  "skip_rate": null,
-  "avg_watch_s": null,
-  "likes_per_1k": null,
-  "sends_per_1k": null,
-  "saves_per_1k": null,
+  "reels": 4,
+  "reach": 86.0,
+  "skip_rate": 49.2,
+  "avg_watch_s": 7.4,
+  "likes_per_1k": 0.0,
+  "sends_per_1k": 0.0,
+  "saves_per_1k": 0.0,
   "comments": 0,
   "follows_per_week": 1
  },
@@ -29,31 +29,31 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": null,
+   "value": 49.2,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
-   "met": null
+   "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": null,
+   "value": 7.4,
    "target": "at least 15",
    "what": "s watched on average",
-   "met": null
+   "met": false
   },
   {
    "metric": "sends_per_1k",
-   "value": null,
+   "value": 0.0,
    "target": "at least 5",
    "what": "sends per 1,000 reached",
-   "met": null
+   "met": false
   },
   {
    "metric": "likes_per_1k",
-   "value": null,
+   "value": 0.0,
    "target": "at least 30",
    "what": "likes per 1,000 reached",
-   "met": null
+   "met": false
   },
   {
    "metric": "follows_per_week",
@@ -63,5 +63,48 @@
    "met": false
   }
  ],
- "best": []
+ "best": [
+  {
+   "id": "18027366788712363",
+   "day": "2026-12-02",
+   "caption": "Google will turn Search into personal knowledge agent for you.",
+   "reach": 62,
+   "skip_rate": 36.5,
+   "avg_watch_s": 12.6,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-02-reel-4",
+   "youtube": null
+  },
+  {
+   "id": "18059911514583926",
+   "day": "2026-12-02",
+   "caption": "Apple accused of stealing OpenAI's hardware plans.",
+   "reach": 121,
+   "skip_rate": 48.4,
+   "avg_watch_s": 7.6,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-02-reel-3",
+   "youtube": null
+  },
+  {
+   "id": "17948758896362501",
+   "day": "2026-12-02",
+   "caption": "Meta launches Muse Charm for $299, letting you talk AI hands-free.",
+   "reach": 20,
+   "skip_rate": 50,
+   "avg_watch_s": 7.2,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-02-reel-1",
+   "youtube": "https://www.youtube.com/shorts/w7G8BYjXhJg"
+  }
+ ]
 }

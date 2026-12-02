@@ -1,16 +1,20 @@
 # Growth scoreboard, 2026-12-02
 
-Followers: **14**. Reels this week: 0 (last week 19).
+Followers: **14**. Reels this week: 4 (last week 19).
 
 | Gate | This week | Last week | Target | |
 |---|---|---|---|---|
-| % leave in the first 3 s | n/a | 53.1 | at most 45 | n/a |
-| s watched on average | n/a | 6.1 | at least 15 | n/a |
-| sends per 1,000 reached | n/a | 0 | at least 5 | n/a |
-| likes per 1,000 reached | n/a | 0 | at least 30 | n/a |
+| % leave in the first 3 s | 49.2 | 53.1 | at most 45 | **not yet** |
+| s watched on average | 7.4 | 6.1 | at least 15 | **not yet** |
+| sends per 1,000 reached | 0 | 0 | at least 5 | **not yet** |
+| likes per 1,000 reached | 0 | 0 | at least 30 | **not yet** |
 | new followers a week | 1 | n/a | at least 15 | **not yet** |
 
-Median reach per Reel: n/a (last week 110). Comments: 0.
+Median reach per Reel: 86 (last week 110). Comments: 0.
 
-**Bottleneck: new followers a week.** Seen but not followed: profile and pinned Reels must say what you get by following.
+**Bottleneck: % leave in the first 3 s.** People scroll past in the first 3 s: test stronger first lines and covers (the hook, not the facts).
 
+Best Reels this week (by watch time):
+- Google will turn Search into personal knowledge agent for you. (12.6 s, reach 62, skip 36.5%)
+- Apple accused of stealing OpenAI's hardware plans. (7.6 s, reach 121, skip 48.4%)
+- Meta launches Muse Charm for $299, letting you talk AI hands-free. (7.2 s, reach 20, skip 50%)

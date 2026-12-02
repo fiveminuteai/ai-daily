@@ -1,10 +1,10 @@
 {
  "date": "2026-12-02",
- "collected_at": "2026-12-02T04:20:01+00:00",
+ "collected_at": "2026-12-02T15:00:17+00:00",
  "website": {
   "status": "ok",
-  "visitors_28d": 140,
-  "visitors_day": 0,
+  "visitors_28d": 144,
+  "visitors_day": 4,
   "daily": [
    {
     "day": "2026-11-05",
@@ -116,7 +116,7 @@
    },
    {
     "day": "2026-12-02",
-    "visitors": 0
+    "visitors": 4
    },
    {
     "day": "2026-12-03",
@@ -127,7 +127,7 @@
    {
     "path": "/",
     "title": "Five Minute AI",
-    "visitors": 4
+    "visitors": 7
    },
    {
     "path": "/posts/2026-11-03-anthropic-warns-it-may-soon-cross-its",
@@ -140,6 +140,11 @@
     "visitors": 1
    },
    {
+    "path": "/posts/2026-11-24-spacex-faces-lawsuits-over-xai-s-grok",
+    "title": "SpaceX faces lawsuits over xAI's Grok generating sexualized images · Five Minute AI",
+    "visitors": 1
+   },
+   {
     "path": "/posts/2026-11-18-google-expands-gemini-tasks-to-hundreds-of",
     "title": "Google expands Gemini Tasks to more users · Five Minute AI",
     "visitors": 1
@@ -148,33 +153,122 @@
   "top_refs": [
    {
     "name": "(direct)",
-    "visitors": 7
+    "visitors": 10
    },
    {
     "name": "Google",
     "visitors": 2
+   },
+   {
+    "name": "fiveminuteai.net",
+    "visitors": 1
    }
   ],
   "reads_7d": {
-   "post_views": 3,
+   "post_views": 4,
    "read_30s": 0,
    "read_half": 1,
    "read_end": 1,
-   "read_end_rate": 0.333
+   "read_end_rate": 0.25
   }
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 14,
-  "media_count": 85,
+  "media_count": 90,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 59,
+   "views": 76,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18133571056871282",
+    "timestamp": "2026-12-02T05:31:23+0000",
+    "permalink": "https://www.instagram.com/p/DgbzxuDkhLD/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "Amazon launches Ergo, a 1.1-trillion-parameter open-weight model",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "18027366788712363",
+    "timestamp": "2026-12-02T04:30:52+0000",
+    "permalink": "https://www.instagram.com/reel/Dgbsz1CB1qR/",
+    "type": "VIDEO",
+    "caption": "Google will turn Search into personal knowledge agent for you.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 62,
+    "views": 74,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 12.6,
+    "skip_rate": 36.5,
+    "reposts": 0
+   },
+   {
+    "id": "18059911514583926",
+    "timestamp": "2026-12-02T04:30:11+0000",
+    "permalink": "https://www.instagram.com/reel/Dgbsu2YMo7t/",
+    "type": "VIDEO",
+    "caption": "Apple accused of stealing OpenAI's hardware plans.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 121,
+    "views": 134,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 7.6,
+    "skip_rate": 48.4,
+    "reposts": 0
+   },
+   {
+    "id": "18107366213352505",
+    "timestamp": "2026-12-02T04:29:25+0000",
+    "permalink": "https://www.instagram.com/reel/DgbspV9RoHe/",
+    "type": "VIDEO",
+    "caption": "Nvidia CEO admits affair, faces export probe.",
+    "likes": 1,
+    "comments": 0,
+    "reach": 110,
+    "views": 113,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "avg_watch_s": 4.3,
+    "skip_rate": 60.2,
+    "reposts": 0
+   },
+   {
+    "id": "17948758896362501",
+    "timestamp": "2026-12-02T04:22:58+0000",
+    "permalink": "https://www.instagram.com/reel/Dgbr6EBuskT/",
+    "type": "VIDEO",
+    "caption": "Meta launches Muse Charm for $299, letting you talk AI hands-free.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 20,
+    "views": 28,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 7.2,
+    "skip_rate": 50,
+    "reposts": 0
+   },
    {
     "id": "18126137063515702",
     "timestamp": "2026-11-23T10:31:14+0000",
@@ -188,7 +282,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "avg_watch_s": 7.0,
+    "avg_watch_s": 6.9,
     "skip_rate": 64.7,
     "reposts": 0
    },
@@ -1279,91 +1373,6 @@
     "avg_watch_s": 7.9,
     "skip_rate": 46.1,
     "reposts": 0
-   },
-   {
-    "id": "18085532438355560",
-    "timestamp": "2026-11-07T03:31:27+0000",
-    "permalink": "https://www.instagram.com/reel/DfbOGzojaRR/",
-    "type": "VIDEO",
-    "caption": "GPT-6 Cyber went out of bounds less than 1% of the time in testing.",
-    "likes": 3,
-    "comments": 0,
-    "reach": 111,
-    "views": 135,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 4,
-    "avg_watch_s": 6.9,
-    "skip_rate": 53.4,
-    "reposts": 1
-   },
-   {
-    "id": "18018580688960509",
-    "timestamp": "2026-11-06T13:31:15+0000",
-    "permalink": "https://www.instagram.com/reel/DfZt_AggoNH/",
-    "type": "VIDEO",
-    "caption": "Meta says the midterm results will make data centres harder to build.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 134,
-    "views": 166,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 8.1,
-    "skip_rate": 58.4,
-    "reposts": 0
-   },
-   {
-    "id": "18108967532213167",
-    "timestamp": "2026-11-06T07:31:15+0000",
-    "permalink": "https://www.instagram.com/reel/DfZEyGDmf2_/",
-    "type": "VIDEO",
-    "caption": "Claude can now read your bank accounts, but it can't move money.",
-    "likes": 4,
-    "comments": 0,
-    "reach": 118,
-    "views": 132,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 4,
-    "avg_watch_s": 9.0,
-    "skip_rate": 58.3,
-    "reposts": 0
-   },
-   {
-    "id": "18236013835323296",
-    "timestamp": "2026-11-05T07:31:20+0000",
-    "permalink": "https://www.instagram.com/reel/DfWgAmjDtf2/",
-    "type": "VIDEO",
-    "caption": "Amazon adds decision models to Bedrock AgentCore, boosting AI safety compliance.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 14,
-    "views": 25,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 1.6,
-    "skip_rate": 94.4,
-    "reposts": 0
-   },
-   {
-    "id": "17884128393629513",
-    "timestamp": "2026-11-05T03:31:25+0000",
-    "permalink": "https://www.instagram.com/reel/DfWEikLj-yj/",
-    "type": "VIDEO",
-    "caption": "AT&T adds Gemini AI to its security system, letting users ask video questions instantly.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 8,
-    "views": 12,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 3.5,
-    "skip_rate": 80,
-    "reposts": 0
    }
   ]
  },
@@ -1375,6 +1384,13 @@
    "w7G8BYjXhJg": {
     "title": "Meta’s Muse Charm sells for $299",
     "published": "2026-12-02T03:40:49Z",
+    "viewCount": 5,
+    "likeCount": 0,
+    "commentCount": 1
+   },
+   "j6qp2-QOeuY": {
+    "title": "Nvidia CEO admits affair amid export probe",
+    "published": "2026-12-02T04:30:01Z",
     "viewCount": 0,
     "likeCount": 0,
     "commentCount": 1
@@ -1689,7 +1705,7 @@
    }
   },
   "summary": {
-   "shorts": 45,
+   "shorts": 46,
    "zero_views": 4,
    "median_views": 4
   }
