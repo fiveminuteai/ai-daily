@@ -87,7 +87,7 @@ def test_system_user_token_reads_through_facebook_graph():
     r[f"{fb}/1784/insights?"] = FakeResponse(403, json_data={"error": {"message": "needs permission", "code": 10}})
     ig = stats.collect(FakeHttp(r), "2026-10-31", {**SITE, "instagram_id": "1784"}, ENV)["instagram"]
     assert ig["status"] == "ok" and ig["username"] == "fiveminute_ai" and ig["posts"][0]["reach"] == 410
-    assert ig["day_error"] == "HTTP 403 (Meta error 10)"
+    assert ig["day_error"].startswith("HTTP 403 (Meta error 10")      # 2 Dec 2026: with Meta's reason
 
 
 def test_reels_get_average_watch_time():
@@ -112,3 +112,11 @@ def test_reading_is_counted_from_the_post_pages_events():
             {"path": "read-end", "count": 10, "event": True}]
     assert reads(hits) == {"post_views": 40, "read_30s": 22, "read_half": 15, "read_end": 10, "read_end_rate": 0.25}
     assert reads([])["read_end_rate"] is None
+
+
+def test_metas_reason_is_kept_without_tokens_or_links():
+    """2 Dec 2026: a week of failed posts said only "Meta error 200"; its own words say why."""
+    from fma.instagram import meta_reason
+    why = meta_reason({"code": 200, "error_subcode": 2207050, "message": "Permissions error: the token "
+                       "EAAGm0PX4ZCpsBAKZB3xyzxyzxyzxyzxyz12 lost access, see https://developers.facebook.com/x?y=1"})
+    assert why.startswith("subcode 2207050, Permissions error") and "EAAG" not in why and "http" not in why

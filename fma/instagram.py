@@ -39,13 +39,24 @@ def find_posted(http, ig_id: str, token: str, caption: str) -> dict | None:
     return None
 
 
+def meta_reason(err: dict) -> str:
+    """Meta's own words for an error, safe to log (2 Dec 2026: posting failed for a week as "Meta error 200" and the
+    record didn't say why). Its subcode and message, with anything like a token or a link taken out."""
+    sub = err.get("error_subcode")
+    msg = str(err.get("error_user_msg") or err.get("message") or "")
+    msg = re.sub(r"https?://\S+|[A-Za-z0-9_\-]{24,}", "…", msg)[:160].strip()
+    return ", ".join(x for x in ((f"subcode {sub}" if sub else ""), msg) if x)
+
+
 def _json(resp, what: str) -> dict:
     if resp.status_code >= 400:
         try:
-            code = (resp.json().get("error") or {}).get("code")
+            err = resp.json().get("error") or {}
         except Exception:  # noqa: BLE001
-            code = None
-        raise PublishError(f"{what}: HTTP {resp.status_code}" + (f" (Meta error {code})" if isinstance(code, int) else ""))
+            err = {}
+        code, why = err.get("code"), meta_reason(err) if isinstance(err, dict) else ""
+        raise PublishError(f"{what}: HTTP {resp.status_code}" + (f" (Meta error {code}" + (f": {why}" if why else "") + ")"
+                                                               if isinstance(code, int) else ""))
     try:
         return resp.json()
     except ValueError:

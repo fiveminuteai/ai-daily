@@ -131,8 +131,8 @@ def test_failed_post_is_recorded_without_the_token_or_metas_text(root):
     with pytest.raises(PublishError):
         sq.act(root, "2026-10-31-instagram", "approve", None, LIVE_SITE, FakeGraph(publish_status=400), "SECRET-T0K")
     it = item(root, "instagram")
-    assert it["status"] == "failed" and it["error"] == "publish: HTTP 400 (Meta error 190)"
-    assert "SECRET-T0K" not in json.dumps(it) and "bad token" not in json.dumps(it)
+    assert it["status"] == "failed" and it["error"].startswith("publish: HTTP 400 (Meta error 190")
+    assert "SECRET-T0K" not in json.dumps(it)      # 2 Dec 2026: Meta's reason is kept (scrubbed), never the token
     with pytest.raises(PublishError, match="no carousel slides"):
         sq.act(root, "2026-10-31-instagram", "approve", None, LIVE_SITE, FakeGraph(slides=0), "SECRET-T0K")
 

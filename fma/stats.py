@@ -52,11 +52,15 @@ def _get_json(http, url: str, headers: dict | None = None) -> dict:
     except Exception as exc:  # noqa: BLE001 - a network error's message can include the URL (and a token)
         raise StatsError(type(exc).__name__) from None
     if r.status_code >= 400:
-        try:                       # Meta's error code says why (190 bad token, 10/200 missing permission); never its text
-            code = (r.json().get("error") or {}).get("code")
+        try:                       # Meta's error code says why (190 bad token, 10/200 missing permission)
+            err = r.json().get("error") or {}
         except Exception:  # noqa: BLE001
-            code = None
-        raise StatsError(f"HTTP {r.status_code}" + (f" (Meta error {code})" if isinstance(code, int) else ""))
+            err = {}
+        from .instagram import meta_reason   # 2 Dec 2026: its words too, with anything token- or link-like removed
+        code = err.get("code") if isinstance(err, dict) else None
+        why = meta_reason(err) if isinstance(err, dict) else ""
+        raise StatsError(f"HTTP {r.status_code}" + (f" (Meta error {code}" + (f": {why}" if why else "") + ")"
+                                                    if isinstance(code, int) else ""))
     try:
         return r.json()
     except ValueError:
