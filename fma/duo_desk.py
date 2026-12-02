@@ -176,6 +176,46 @@ def is_fact(ln: dict) -> bool:
 MIN_KEPT_FACTS = 2
 
 
+# The last resort (3 Dec 2026, Pavan: "no reel should be spark only going forward, fix it permanently"). On 2 Dec the
+# Muse Charm Reel went out as Spark alone: the facts step dropped an "up to", the check rightly refused that line, and
+# with only two checked lines left no duo could be written. Now a card that still has no duo after every model step
+# gets one built here, in code: Spark says the card's own checked lines (they passed both fact-check layers) and the
+# guest answers with stock reactions from this fixed bank. Each is a reaction, not a fact: no names, numbers or
+# claims, clean and gentle (they suit a private-life story too), and they pass every rule in problems().
+STOCK = {
+    "doubt": ["Fascinating. I'll pretend I understood that.", "Great. Another thing to worry about.",
+              "I'm a box. I've seen this before.", "Wake me when it does my laundry.",
+              "Interesting. Mildly. Very mildly.", "Sure. And I'm a sports car.",
+              "Bold move. Let's see if it lasts.", "I have questions. Mostly sighs.",
+              "Noted. Filed under maybe.", "So, the usual chaos. Lovely."],
+    "rex": ["Back in my day, we just roared.", "I've seen meteors with better plans.",
+            "Even fossils are impressed. Slightly.", "That's new. And I'm very old.",
+            "Big news. Bigger than my tiny arms.", "I'll add it to my extinct list.",
+            "Fine. I'll allow it.", "Bold. Like a comet. Hmm.", "Noted. Roar.", "Huh. Times have changed."],
+}
+
+
+def stock_duo(card: dict, guest: str = "doubt", seed: str = "") -> dict | None:
+    """A duo made in code from the card's checked lines and stock reactions (see STOCK). None only when the card has
+    fewer than two checked lines to say, which a Reel card never has (its hook and at least one point)."""
+    import hashlib
+    facts = [x for x in [card.get("hook"), *(card.get("points") or [])] if x][:4]
+    if len(facts) < MIN_KEPT_FACTS:
+        return None
+    bank = STOCK.get(guest) or STOCK["doubt"]
+    start = int(hashlib.md5((seed or facts[0]).encode("utf-8")).hexdigest(), 16) % len(bank)
+    for shift in range(len(bank)):
+        said = [bank[(start + shift + k) % len(bank)] for k in range(len(facts))]
+        lines = []
+        for k, (f, r) in enumerate(zip(facts, said)):
+            lines += [{"who": "spark", "text": f}, {"who": "guest", "text": r, **({"fx": ["beat"]} if k == len(facts) - 1 else {})}]
+        duo = {"guest": guest, "lines": lines, "stock": True, "laughs": 0, "laughs_why": "stock reactions (last resort)"}
+        left = [p for p in problems(duo) if not re.fullmatch(r"\d+ (?:lines|words); write \d+ to \d+", p)]
+        if not left:
+            return duo
+    return None
+
+
 def prune(duo: dict | None, bad) -> dict | None:
     """The duo without the Spark lines in `bad` (lines the fact-check refused), each taken out together with the
     guest's answer and any comeback that follow it, so every joke left still answers the line before it.
@@ -871,14 +911,18 @@ def top_up(chain, post: dict, slots: int, min_seconds: float = 300.0) -> dict:
         card = sec.get("card") or {}
         if card.get("duo"):
             continue
+        duo = None
         if hasattr(chain, "time_left") and chain.time_left() < min_seconds:
             log.warning("no time left to write a duo for %r", sec.get("title"))
-            break
-        try:
-            duo = write(chain, sec, card, card_only=True)
-        except Exception as exc:  # noqa: BLE001 - a missing duo never costs the post
-            log.warning("duo top-up for %r failed: %s", sec.get("title"), exc)
-            continue
+        else:
+            try:
+                duo = write(chain, sec, card, card_only=True)
+            except Exception as exc:  # noqa: BLE001 - a missing duo never costs the post
+                log.warning("duo top-up for %r failed: %s", sec.get("title"), exc)
+        if not duo:
+            duo = stock_duo(card, pick_guest(sec))     # 3 Dec 2026: never Spark alone
+            if duo:
+                log.warning("stock duo for %r (no written duo passed)", sec.get("title"))
         if duo:
             card["duo"] = duo
             log.info("duo written after the checks for %r", sec.get("title"))

@@ -115,7 +115,8 @@ def check_media(r: Report, media: dict | None, post: dict | None) -> None:
         elif has_duo:
             r.fail("media", f"{name}: the card has a duo but the Reel is plain ({reel.get('plain_because', '?')})")
         else:
-            r.warn("media", f"{name}: {'Spark alone, no duo' if reel.get('solo') else 'plain Reel'} "
+            # 3 Dec 2026, Pavan: no Reel is Spark alone, so one that is is a failure (was a warning)
+            r.fail("media", f"{name}: {'Spark alone, no duo' if reel.get('solo') else 'plain Reel'} "
                             f"({reel.get('plain_because', 'card has no duo')})")
         secs = reel.get("seconds")
         if secs is None:

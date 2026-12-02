@@ -35,7 +35,7 @@ def test_a_plain_reel_for_a_card_with_a_duo_fails():
     got = levels(r)
     assert ("OK", "reels/01.mp4: duo with doubt") in got
     assert any(lv == "FAIL" and "02.mp4" in m and "cap" in m for lv, m in got)
-    assert any(lv == "WARN" and "03.mp4: plain Reel" in m for lv, m in got)
+    assert any(lv == "FAIL" and "03.mp4: plain Reel" in m for lv, m in got)     # 3 Dec 2026: never Spark alone
     assert any(lv == "FAIL" and "50.2 s" in m for lv, m in got) and any("no audio" in m for _, m in got)
 
 

@@ -36,7 +36,9 @@ def test_the_health_check_fails_a_still_duo_and_warns_on_a_still_plain_reel():
     fails = [i["msg"] for i in r.items if i["level"] == "FAIL"]
     warns = [i["msg"] for i in r.items if i["level"] == "WARN"]
     assert any("reels/01.mp4" in d and "still" in d for d in fails)
-    assert any("reels/02.mp4" in d and "still" in d for d in warns) and not any("reels/02.mp4" in d for d in fails)
+    assert any("reels/02.mp4" in d and "still" in d for d in warns) and not any("reels/02.mp4" in d and "still" in d
+                                                                                for d in fails)
+    assert any("reels/02.mp4" in d and "plain Reel" in d for d in fails)        # 3 Dec 2026: a plain Reel fails
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="needs ffmpeg")

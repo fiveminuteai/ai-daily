@@ -316,7 +316,8 @@ def test_a_story_promoted_into_a_reel_slot_after_the_checks_still_gets_a_duo(mon
     post["sections"][3]["card"].pop("duo")
     asked.clear()
     duo_desk.top_up(Late(), post, slots=4)
-    assert asked == [] and "duo" not in post["sections"][3]["card"]     # out of time: a plain Reel, not a lost post
+    assert asked == [] and post["sections"][3]["card"]["duo"]["stock"]   # out of time: no model call, the stock duo
+    #                                                                       (3 Dec 2026: never Spark alone)
 
 
 def test_a_story_without_a_duo_gets_spark_alone_from_its_own_checked_lines():
@@ -374,3 +375,25 @@ def test_tuned_prompts_belong_to_the_model_they_were_tuned_on(tmp_path, monkeypa
     assert duo_desk.tuned_path("qwen3.6-35b-a3b").name == "qwen3.6-35b-a3b.json"
     (tmp_path / "data/tuned/qwen3.6-35b-a3b.json").write_text(json.dumps({"model": "qwen2.5:7b", "facts": t}), encoding="utf-8")
     assert duo_desk.tuned("facts", "qwen3.6-35b-a3b") is None                 # a file tuned on another model is ignored
+
+
+def test_a_card_with_no_written_duo_still_gets_one_never_spark_alone():
+    """3 Dec 2026, Pavan: "no reel should be spark only". 2 Dec's Muse Charm Reel had two checked lines and no duo."""
+    from fma.duo_desk import STOCK, joke_problems, problems, stock_duo, top_up
+    card = {"hook": "Meta launches Muse Charm for $299[S3].",
+            "points": ["It comes with 12 months of Verizon 5G at no extra cost[S4].", "It offers up to 24 hours of battery[S4]."]}
+    for guest in STOCK:
+        d = stock_duo(card, guest)
+        assert d and d["guest"] == guest and d["stock"]
+        assert [ln["text"] for ln in d["lines"] if ln["who"] == "spark"] == [card["hook"], *card["points"]]   # checked lines only
+        assert all("; write " in p for p in problems(d))        # only the writer's minimum length, by design
+    assert all(not joke_problems(r) for b in STOCK.values() for r in b)
+    assert stock_duo({"hook": "Only a hook[S1]."}) is None                                  # nothing to say
+
+    class NoTime:
+        def time_left(self):
+            return 0
+    post = {"date": "2026-12-02", "sections": [{"title": "Meta releases Muse Charm", "paragraphs": ["x[S3]."],
+                                                "card": dict(card)}]}
+    out = top_up(NoTime(), post, 4)
+    assert out["sections"][0]["card"]["duo"]["stock"]

@@ -204,6 +204,13 @@ def social_media(folder: Path, post: dict, site: dict) -> dict:
     stories = card_stories(post, limit=len(reel_slots(site)))      # one Reel per slot (up to 5 from 7 Nov 2026)
     for k, ((n, sec), pal) in enumerate(zip(stories, palettes_for(stories, post["date"]))):   # up to three, each its own colours
         path = folder / "reels" / f"{k + 1:02d}.mp4"
+        card = sec.get("card") or {}
+        if card.get("hook") and not card.get("duo") and str(post.get("date", "")) >= DUO_FROM:
+            # 3 Dec 2026, Pavan: no Reel is Spark alone. A card that reached the site without a duo gets the stock one
+            from .duo_desk import pick_guest, stock_duo
+            made = stock_duo(card, pick_guest(sec))
+            if made:
+                sec = {**sec, "card": {**card, "duo": made}}
         if duo_ok(post, sec):      # the duo Reel (5 Nov 2026); on any failure the story gets its ordinary Reel
             try:
                 from .duo_desk import script as duo_script
@@ -229,6 +236,24 @@ def social_media(folder: Path, post: dict, site: dict) -> dict:
             except Exception as exc:  # noqa: BLE001
                 logging.getLogger(__name__).warning("duo reel %d failed, using the ordinary Reel: %s", k + 1, exc)
                 why = f"duo render failed: {exc}"[:300]
+                if not (sec.get("card") or {}).get("duo", {}).get("stock"):
+                    # 3 Dec 2026: before Spark alone, the short stock duo (three lines and three reactions)
+                    from .duo_desk import pick_guest, stock_duo
+                    made = stock_duo(sec["card"], pick_guest(sec))
+                    if made:
+                        try:
+                            from .duo_desk import script as duo_script
+                            from .duo_reel import duo_reel
+                            from .voice import OUTRO
+                            ssec = {**sec, "card": {**sec["card"], "duo": made}}
+                            guest, lines = duo_script(ssec["card"], OUTRO, pick=0)
+                            duo_reel(post, ssec, n, site, path, lines, guest=guest)
+                            reel_cover(post, ssec, path.with_suffix(".jpg"), guest=guest, lines=lines)
+                            out["story_reels"].append({"file": f"reels/{k + 1:02d}.mp4", "hook": plain(sec["card"]["hook"]),
+                                                       "duo": guest, "story": n, "stock": True})
+                            continue
+                        except Exception as exc2:  # noqa: BLE001
+                            why += f"; stock duo failed too: {exc2}"[:200]
         else:
             from . import voice as _voice
             why = ("card has no duo" if not (sec.get("card") or {}).get("duo") else
