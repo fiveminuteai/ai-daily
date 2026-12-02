@@ -419,6 +419,10 @@ def due(root: Path, site: dict, http, token: str | None, now: datetime | None = 
                 out.append(_post(root, item["id"], plan, site, http, token, item.get("edited_text"), tried, now=now))
             except PublishError as exc:
                 out.append(f"{item['id']} FAILED (recorded): {exc}")
+                if item["platform"] == "instagram_reel" and not waiting(str(exc)):
+                    note = mirror(root, item["id"], site, http)      # YouTube doesn't wait on Instagram (2 Dec)
+                    if note:
+                        out.append(f"{item['id']} (Instagram failed){note}")
     return out
 
 

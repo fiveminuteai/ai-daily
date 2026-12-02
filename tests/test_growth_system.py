@@ -276,3 +276,25 @@ def test_a_failed_playlist_add_is_tried_again_later_without_a_second_comment(tmp
     assert seen[1] == ""                                                                  # no second comment
     item = json.loads((q / "2026-11-23.json").read_text())["items"][0]
     assert item["youtube_playlist"] is True and item["playlist_tries"] == 1
+
+
+def test_a_reel_failing_on_instagram_goes_to_youtube_in_the_same_run(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from fma import instagram, social_queue, youtube
+    q = tmp_path / "data" / "social"
+    q.mkdir(parents=True)
+    (q / "2026-12-02.json").write_text(json.dumps({"items": [{"id": "2026-12-02-reel-1", "platform": "instagram_reel",
+        "status": "approved", "scheduled_at": "2026-12-02T03:30:00+00:00", "media": ["https://x.net/r/01.mp4"],
+        "text": "t", "hook": "h"}]}))
+    monkeypatch.setattr(youtube, "configured", lambda env=None: True)
+    monkeypatch.setattr(youtube, "upload_short", lambda *a, **k: "https://www.youtube.com/shorts/abcdefghijk")
+    monkeypatch.setattr(youtube, "extras", lambda *a, **k: "")
+
+    def blocked(*a, **k):
+        raise instagram.PublishError("publish: HTTP 400 (Meta error 200: subcode 5258005, API access blocked.)")
+    monkeypatch.setattr(instagram, "find_posted", blocked)
+    monkeypatch.setattr(instagram, "publish_reel", blocked)
+    monkeypatch.setattr(social_queue, "media_problem", lambda *a, **k: "")
+    out = social_queue.due(tmp_path, {"growth": {"youtube": True}, "instagram_id": "1", "base_url": "https://x.net/"},
+                           None, "T", now=datetime(2026, 12, 2, 3, 35, tzinfo=timezone.utc))
+    assert any("FAILED" in ln for ln in out) and any("Instagram failed" in ln and "YouTube Short" in ln for ln in out)
