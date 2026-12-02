@@ -317,7 +317,17 @@ def mirror(root: Path, iid: str, site: dict, http) -> str:
         return ""
     path = queue_path(root, iid[:10])
     item = next(i for i in json.loads(path.read_text(encoding="utf-8"))["items"] if i["id"] == iid)
-    if item.get("youtube_url") or item.get("youtube_tries", 0) >= MAX_ATTEMPTS:
+    if item.get("youtube_url"):
+        # 2 Dec 2026: on 23 Nov both Shorts' playlist adds failed with "409 SERVICE_UNAVAILABLE" (a brand-new video
+        # is still processing); a later run adds it, up to MAX_ATTEMPTS times. The comment is never posted twice.
+        if item.get("youtube_playlist") is False and item.get("playlist_tries", 0) < MAX_ATTEMPTS:
+            from .youtube import extras
+            topic, _ask = _story_of(root, iid[:10], item)
+            note = extras(http, item["youtube_url"], topic, "")
+            _save_item(root, iid, youtube_playlist="in playlist" in note, playlist_tries=item.get("playlist_tries", 0) + 1)
+            return note
+        return ""
+    if item.get("youtube_tries", 0) >= MAX_ATTEMPTS:
         return ""
     try:
         url = upload_short(http, item["media"][0], item.get("edited_text") or item["text"],
@@ -331,7 +341,9 @@ def mirror(root: Path, iid: str, site: dict, http) -> str:
     _save_item(root, iid, youtube_url=url, youtube_error=None)
     from .youtube import extras
     topic, ask = _story_of(root, iid[:10], item)
-    return f"; YouTube Short: {url}" + extras(http, url, topic, ask)
+    note = extras(http, url, topic, ask)
+    _save_item(root, iid, youtube_playlist="in playlist" in note)
+    return f"; YouTube Short: {url}" + note
 
 
 def _story_of(root: Path, date: str, item: dict) -> tuple[str, str]:

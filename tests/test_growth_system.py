@@ -252,3 +252,27 @@ def test_a_reel_whose_instagram_post_failed_still_goes_to_youtube_once(tmp_path,
     assert any("Instagram failed" in ln and "YouTube Short" in ln for ln in out)
     social_queue.due(tmp_path, {"growth": {"youtube": True}, "instagram_id": "1"}, None, "T", now=now)
     assert len(ups) == 1                                                          # once
+
+
+def test_a_failed_playlist_add_is_tried_again_later_without_a_second_comment(tmp_path, monkeypatch):
+    """2 Dec 2026: 23 Nov's playlist adds failed with 409 SERVICE_UNAVAILABLE while the new Shorts processed."""
+    from fma import social_queue, youtube
+    q = tmp_path / "data" / "social"
+    q.mkdir(parents=True)
+    (q / "2026-11-23.json").write_text(json.dumps({"items": [{"id": "2026-11-23-reel-1", "status": "posted",
+        "media": ["https://x.net/r/01.mp4"], "text": "t", "hook": "h"}]}))
+    monkeypatch.setattr(youtube, "configured", lambda env=None: True)
+    monkeypatch.setattr(youtube, "upload_short", lambda *a, **k: "https://www.youtube.com/shorts/abcdefghijk")
+    seen = []
+
+    def extras(http, url, topic, question, env=None):
+        seen.append(question)
+        return "; playlist failed: 409" if len(seen) == 1 else "; in playlist AI news"
+    monkeypatch.setattr(youtube, "extras", extras)
+    site = {"growth": {"youtube": True}}
+    social_queue.mirror(tmp_path, "2026-11-23-reel-1", site, None)
+    assert "in playlist" in social_queue.mirror(tmp_path, "2026-11-23-reel-1", site, None)
+    assert social_queue.mirror(tmp_path, "2026-11-23-reel-1", site, None) == ""          # done: left alone
+    assert seen[1] == ""                                                                  # no second comment
+    item = json.loads((q / "2026-11-23.json").read_text())["items"][0]
+    assert item["youtube_playlist"] is True and item["playlist_tries"] == 1
