@@ -386,6 +386,14 @@ def due(root: Path, site: dict, http, token: str | None, now: datetime | None = 
                 if note:
                     out.append(f"{item['id']}{note}")
                 continue
+            if (item["platform"] == "instagram_reel" and item["status"] == "failed" and item.get("scheduled_at")
+                    and datetime.fromisoformat(item["scheduled_at"]) <= now and not waiting(item.get("error") or "")):
+                # 2 Dec 2026: Meta blocked our API access from 24 Nov and YouTube went quiet with it, because a Short
+                # was only made after its Instagram post. YouTube no longer depends on Instagram: a Reel whose post
+                # failed still goes to YouTube at its time (once; mirror skips one already there)
+                note = mirror(root, item["id"], site, http)
+                if note:
+                    out.append(f"{item['id']} (Instagram failed){note}")
             tried = item.get("attempts", 1 if item["status"] == "failed" else 0)
             retry = item["status"] == "failed" and tried < MAX_ATTEMPTS
             if item["status"] != "approved" and not retry:

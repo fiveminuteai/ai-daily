@@ -231,3 +231,24 @@ def test_youtube_gets_a_short_description_and_only_the_days_first_two_reels():
     assert "Send this" not in d and "fiveminuteai.net" in d and d.endswith("#ai #ainews #nvidia #shorts")
     assert [youtube.wanted(f"2026-11-22-reel-{k}", {}) for k in (1, 2, 3, 4)] == [True, True, False, False]
     assert youtube.wanted("2026-11-22-reel-3", {"youtube_slots": [3]})
+
+
+def test_a_reel_whose_instagram_post_failed_still_goes_to_youtube_once(tmp_path, monkeypatch):
+    """2 Dec 2026: Meta blocked our API access from 24 Nov and YouTube went quiet too: Shorts only followed a
+    successful Instagram post."""
+    from datetime import datetime, timezone
+    from fma import social_queue, youtube
+    q = tmp_path / "data" / "social"
+    q.mkdir(parents=True)
+    (q / "2026-12-01.json").write_text(json.dumps({"items": [{"id": "2026-12-01-reel-1", "platform": "instagram_reel",
+        "status": "failed", "attempts": 99, "error": "recent posts: HTTP 400 (Meta error 200)",
+        "scheduled_at": "2026-12-01T03:30:00+00:00", "media": ["https://x.net/r/01.mp4"], "text": "t", "hook": "h"}]}))
+    monkeypatch.setattr(youtube, "configured", lambda env=None: True)
+    ups = []
+    monkeypatch.setattr(youtube, "upload_short", lambda *a, **k: ups.append(a) or "https://www.youtube.com/shorts/abcdefghijk")
+    monkeypatch.setattr(youtube, "extras", lambda *a, **k: "")
+    now = datetime(2026, 12, 1, 4, 0, tzinfo=timezone.utc)
+    out = social_queue.due(tmp_path, {"growth": {"youtube": True}, "instagram_id": "1"}, None, "T", now=now)
+    assert any("Instagram failed" in ln and "YouTube Short" in ln for ln in out)
+    social_queue.due(tmp_path, {"growth": {"youtube": True}, "instagram_id": "1"}, None, "T", now=now)
+    assert len(ups) == 1                                                          # once

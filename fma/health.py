@@ -337,6 +337,10 @@ def main(argv: list[str] | None = None) -> int:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(f"## Health {date}: {d['status'].upper()}\n\n| Level | Area | Finding |\n|---|---|---|\n")
             f.writelines(f"| {i['level']} | {i['area']} | {i['msg'].replace('|', '/')} |\n" for i in rep.items)
+    if http is not None and os.environ.get("GITHUB_ACTIONS"):
+        from .alert import notify            # 2 Dec 2026: a red run alone reached no one for a week
+        for note in notify(http, d, date):
+            print(f"alert: {note}")
     if a.write:
         out = config.ROOT / "data/health" / f"{date}.json"
         out.parent.mkdir(parents=True, exist_ok=True)
