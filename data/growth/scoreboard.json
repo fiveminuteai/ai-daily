@@ -13,19 +13,19 @@
   "sends_per_1k": null,
   "saves_per_1k": null,
   "comments": 0,
-  "follows_per_week": 0
+  "follows_per_week": 1
  },
  "last_week": {
-  "reels": 0,
-  "reach": null,
-  "skip_rate": null,
-  "avg_watch_s": null,
-  "likes_per_1k": null,
-  "sends_per_1k": null,
-  "saves_per_1k": null,
+  "reels": 19,
+  "reach": 110,
+  "skip_rate": 53.1,
+  "avg_watch_s": 6.1,
+  "likes_per_1k": 0.0,
+  "sends_per_1k": 0.0,
+  "saves_per_1k": 0.0,
   "comments": 0
  },
- "followers": 13,
+ "followers": 14,
  "gates": [
   {
    "metric": "skip_rate",
@@ -57,7 +57,7 @@
   },
   {
    "metric": "follows_per_week",
-   "value": 0,
+   "value": 1,
    "target": "at least 15",
    "what": "new followers a week",
    "met": false
