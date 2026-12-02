@@ -57,8 +57,14 @@ STEP 2. Write the Reel script as a story a friend would tell, not a headline:
   Bad: "Zero financial payoff from AI for non-tech firms" (a label, no verb).
   Good: "A judge says villagers can sue Acme over the smoke from its AI servers[S1]."
   Good: "One AI model refused to touch the patient. A second one went ahead[S1]."
-- points: exactly three beats, each at most 18 words with one concrete detail. Beat 1: what happened, plainly.
-  Beat 2: the twist, the number or the detail that raises the stakes. Beat 3: who is affected or what happens next.
+- points: exactly three beats, each at most 18 words, told from the viewer's side ("what it means for you", 3 Dec
+  2026, Pavan: "Yes, switch"). Beat 1: the key fact, with its number or name. Beat 2: what changes for an ordinary
+  person (someone who uses AI at work or at home), only as far as the text supports it. Beat 3: what to watch for
+  next, taken from the text: a date, a condition, a limit or an open question. Never advice the text doesn't give
+  ("use it more", "buy it", "switch to").
+- HEDGES: keep every limit and hedge the text has, word for word: "reportedly", "plans", "may", "could", "up to",
+  "as early as", "at least", "about". A plan stays a plan ("Google reportedly plans", never "Google will"). Code
+  refuses a line that drops one.
 - take: at most 22 words: what it means for the viewer. take_kind "do" if it is a practical step they can take,
   otherwise "read".
 - ask: an opinion question for the comments, at most 10 words, stating no facts.

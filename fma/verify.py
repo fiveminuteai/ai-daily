@@ -346,6 +346,42 @@ class SourceCasing:
         return "".join(out) + text[last:]
 
 
+# 3 Dec 2026 (the "what it means for you" trial): rewriting a story from the viewer's side kept dropping its hedges,
+# and both check layers let three through: "Search will" for "Google reportedly plans", "on Thursday" for "as early
+# as Thursday", "24-hour battery" for "up to 24 hours". A card line that drops a hedge its sources have is refused.
+NUM_LIMIT = re.compile(r"\b(at least|more than|over|up to|as many as|nearly|about|around|almost|as early as|as soon as)"
+                       r"\s+(\$?\d[\d,.]*|monday|tuesday|wednesday|thursday|friday|saturday|sunday|today|tomorrow|next \w+)",
+                       re.I)
+TITLE_HEDGE = re.compile(r"\b(reportedly|plans?|planning|may|might|could|considers?|weighs?|rumou?r\w*|report|leak\w*|"
+                         r"would|aims?|wants?|is said to|expected)\b", re.I)
+LINE_HEDGE = re.compile(r"\b(reportedly|reports?|plans?|planning|planned|may|might|could|would|aims?|wants?|considers?|"
+                        r"weighs?|says?|said|according|expected|expects?|rumou?r\w*|leak\w*|document|roadmap|proposal|"
+                        r"proposed|hopes?|intends?|if)\b", re.I)
+
+
+def hedge_problems(line: str, sources: list[dict], headline: bool = True) -> list[str]:
+    """What hedge `line` drops that its cited `sources` keep: a limit on a number or a day ("up to 24", "as early as
+    Thursday"), or, for a headline-like line (hook, cover) when every source's own headline hedges ("reportedly plans",
+    "may", "could"), any hedge at all. A point states one specific fact and may be certain where the headline isn't
+    (replayed on every published card: "Apple posted a job" under "Apple may be developing")."""
+    t = plain(line)
+    out = []
+    for src in sources:
+        for m in NUM_LIMIT.finditer(f"{src.get('title', '')}. {src.get('text', '')}"):
+            qual, what = m.group(1).lower(), m.group(2).lower().rstrip(".,")
+            # not part of a model name or a longer number: "LTX-2.5" holds no "5", "12.4" no "12"
+            for hit in re.finditer(r"(?<![\w$.\-‑])" + re.escape(what) + r"(?!\w|[.,]\d)", t, re.I):
+                before = t[:hit.start()].lower()
+                if not re.search(r"(at least|more than|over|up to|as many as|nearly|about|around|almost|as early as|"
+                                 r"as soon as|from|by|starting|expected|plans?|aims?|would|could|may)\s*\$?$", before.rstrip()):
+                    out.append(f'the source says "{qual} {what}"; keep "{qual}"')
+    titles = [s.get("title", "") for s in sources if s.get("title")]
+    predicts = re.search(r"\b(will|won't|is going to|are going to|is set to|launches|launched)\b", t, re.I)
+    if (headline or predicts) and titles and all(TITLE_HEDGE.search(x) for x in titles) and not LINE_HEDGE.search(t):
+        out.append(f'every source hedges ("{titles[0][:60]}"); say it is a plan or a report')
+    return list(dict.fromkeys(out))
+
+
 class Verifier:
     def __init__(self, sources: list[dict], max_quotes: int = 1):
         self.sources = {s["id"]: s for s in sources}
@@ -432,6 +468,12 @@ class Verifier:
             if words > limit:
                 self.log.append({"where": where, "text": plain(text), "sources": cites(text), "status": "dropped",
                                  "problems": [f"{words} words, card limit is {limit}"]})
+                return None
+            cited = [self.sources[i] for i in (cites(text) or ids) if i in self.sources]
+            bad = hedge_problems(text, cited, headline=where.endswith(("hook", "cover")))
+            if bad:
+                self.log.append({"where": where, "text": plain(text), "sources": cites(text), "status": "dropped",
+                                 "problems": bad[:3]})
                 return None
             return self.sentence(text, where, ids)
 

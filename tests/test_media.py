@@ -66,7 +66,9 @@ def test_build_with_media_links_the_reel_and_slides(tmp_path, monkeypatch):
     assert "carousel.zip" in page and "reel.mp4" in page
     from fma.story_reel import card_stories
     newest = json.loads(sorted((site_mod.config.CONTENT_DIR / "posts").glob("*.json"))[-1].read_text(encoding="utf-8"))
-    for k in range(len(card_stories(newest))):                 # one Story Reel per carded story, linked on the page
+    from fma.social_queue import reel_slots
+    slots = len(reel_slots(site_mod.config.site_config()))     # 3 Dec 2026: 2 Reels a day, one per slot
+    for k in range(len(card_stories(newest, limit=slots))):    # one Story Reel per Reel slot, linked on the page
         assert f"reels/{k + 1:02d}.mp4" in page
     latest = sorted(p.name for p in (out / "share").iterdir() if p.is_dir())[-1]
     assert (out / f"share/{latest}/carousel/01.jpg").exists() and (out / f"share/{latest}/carousel.zip").exists()

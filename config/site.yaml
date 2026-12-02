@@ -52,7 +52,7 @@ reel_fx: {impact: true, comment: true}
 # daily.yml, post-scheduled.yml and collect-stats.yml are fixed backups: a daily backup before `daily` skips itself.
 schedule:
   daily: "05:45"
-  reels: ["09:00", "13:00", "16:00", "19:00"]
+  reels: ["09:00", "18:00"]    # 3 Dec 2026, Pavan: "Yes, switch": 2 "what it means for you" Reels a day, not 4 headlines
   carousel: "11:00"
   stats: "23:30"
 

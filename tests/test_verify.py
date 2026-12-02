@@ -696,3 +696,20 @@ def test_evidence_with_an_aside_left_out_or_a_frame_added_is_found_but_scrambled
     assert evidence_found("The Verge article published 19 November 2026 reports Anthropic began trading at $111.50 per "
                           "share under ticker “ANT”.", c)
     assert not evidence_found("Shares of the foundation were allotted to OpenAI under the Nasdaq ticker symbol PBF", c)
+
+
+def test_a_card_line_that_drops_its_sources_hedge_is_refused():
+    """3 Dec 2026: "24-hour battery" for "up to 24 hours", "on Thursday" for "as early as Thursday", and "Google
+    will" for "Google reportedly plans" all passed both layers."""
+    from fma.verify import hedge_problems
+    src = [{"title": "Google reportedly plans to change Search", "text": "It offers up to 24 hours of battery and "
+            "goes on sale as early as Thursday. Apple posted a job for an AI lead. The LTX-2.5 model is about 5 times faster."}]
+    assert hedge_problems("It has a 24-hour battery[S1].", src, headline=False)
+    assert hedge_problems("It goes on sale on Thursday[S1].", src, headline=False)
+    assert hedge_problems("Search will act for you[S1].", src, headline=False)
+    assert hedge_problems("Google's new Search[S1].", src, headline=True)
+    assert not hedge_problems("It offers up to 24 hours of battery[S1].", src, headline=False)
+    assert not hedge_problems("It goes on sale as early as Thursday[S1].", src, headline=False)
+    assert not hedge_problems("Google reportedly plans a new Search[S1].", src, headline=True)
+    assert not hedge_problems("Apple posted a job for an AI lead[S1].", src, headline=False)     # a plain fact
+    assert not hedge_problems("The LTX-2.5 model is out[S1].", src, headline=False)              # "5" in a name
