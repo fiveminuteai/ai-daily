@@ -79,7 +79,10 @@ def build_queue(post: dict, site: dict, existing: dict | None = None) -> dict:
         items.append(item)
     from .social import reel_caption
     from .story_reel import card_stories
-    slots = reel_slots(site)
+    # 3 Dec 2026: each slot's time for this date, learned and sometimes trying a nearby hour (fma/slot_times.py)
+    from .learn import learned_settings
+    from .slot_times import times_for
+    slots = times_for(post["date"], site, learned_settings())
     for k, (n, sec) in enumerate(card_stories(post, limit=len(slots))):
         iid = f"{post['date']}-reel-{k + 1}"
         item = {"id": iid, "platform": "instagram_reel", **REEL, "story": n, "hook": sec["card"]["hook"],

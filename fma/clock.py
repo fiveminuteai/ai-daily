@@ -103,6 +103,28 @@ def next_event(now: datetime, ev: tuple[tuple[str, str], ...] = EVENTS) -> tuple
     raise AssertionError("unreachable")
 
 
+def queue_events(root: Path, now: datetime) -> tuple[tuple[str, str], ...]:
+    """3 Dec 2026: a Reel may be queued for a time that is not one of the usual slots (fma/slot_times.py tries a
+    nearby hour). Every approved item in today's and tomorrow's queues gets its own posting run. Standard library
+    only, and any unreadable file just adds nothing."""
+    import json
+    out = set()
+    for day in (0, 1):
+        d = (now.astimezone(timezone(IST)) + timedelta(days=day)).strftime("%Y-%m-%d")
+        try:
+            items = json.loads((root / "data" / "social" / f"{d}.json").read_text(encoding="utf-8")).get("items", [])
+        except (OSError, ValueError):
+            continue
+        for it in items:
+            try:
+                if it.get("status") == "approved" and it.get("scheduled_at"):
+                    out.add((datetime.fromisoformat(it["scheduled_at"]).astimezone(timezone.utc).strftime("%H:%M"),
+                             "post-scheduled.yml"))
+            except (TypeError, ValueError):
+                continue
+    return tuple(sorted(out))
+
+
 def plan(now: datetime, max_sleep: timedelta = MAX_SLEEP, ev: tuple[tuple[str, str], ...] = EVENTS) -> tuple[int, str]:
     """(seconds to sleep, workflow to start after the sleep or "" for a hop that only passes time)."""
     when, workflow = next_event(now, ev)
@@ -115,7 +137,8 @@ if __name__ == "__main__":
     test_hop = os.environ.get("CLOCK_TEST_HOP_MINUTES")      # a short hop, to check the chain by hand
     site = Path(__file__).resolve().parents[1] / "config" / "site.yaml"
     sched = read_schedule(site.read_text(encoding="utf-8")) if site.exists() else dict(DEFAULT)
-    seconds, workflow = plan(datetime.now(timezone.utc), timedelta(minutes=int(test_hop)) if test_hop else MAX_SLEEP,
-                             events(sched))
+    now = datetime.now(timezone.utc)
+    ev = tuple(sorted(set(events(sched)) | set(queue_events(site.parents[1], now))))
+    seconds, workflow = plan(now, timedelta(minutes=int(test_hop)) if test_hop else MAX_SLEEP, ev)
     print(f"sleep={seconds}\nworkflow={workflow}")
     sys.exit(0)

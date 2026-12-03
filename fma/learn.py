@@ -355,6 +355,17 @@ def update(root: Path, chain=None, now: datetime | None = None, lessons: bool = 
         bonus = category_bonus(table, old.get("category_bonus", {}), yt_table)
         if bonus != old.get("category_bonus", {}):
             learned.update(category_bonus=bonus, bonus_changed=now.isoformat(timespec="seconds"))
+    # 3 Dec 2026: each Reel slot's usual time moves to a nearby hour that confidently did better (fma/slot_times.py),
+    # once a week at most; the clock's rules still bind every list of times
+    last_t = old.get("times_changed")
+    if allow_changes and (not last_t or now - datetime.fromisoformat(last_t) >= timedelta(days=7)):
+        from .slot_times import base_times, learn_times, valid
+        site = config.site_config()
+        base = base_times(site, old)
+        moved = learn_times(rows, base)
+        if moved != base and valid(moved, site):
+            learned.update(reel_times=moved, times_changed=now.isoformat(timespec="seconds"))
+            log.info("reel times move: %s -> %s", base, moved)
     # a lesson lives only while it is young AND today's table still marks its group confident: every run re-tests
     # what was learned, so a lesson can't outlive its evidence
     kept = [x for x in old.get("lessons", []) if now - datetime.fromisoformat(x["added"]) < timedelta(days=LESSON_DAYS)
@@ -378,7 +389,7 @@ def update(root: Path, chain=None, now: datetime | None = None, lessons: bool = 
 
 
 CHANGES = "data/learning/changes.jsonl"
-TRACKED = ("category_bonus", "lessons")       # the settings the loop may change on its own
+TRACKED = ("category_bonus", "lessons", "reel_times")       # the settings the loop may change on its own
 
 
 def _shape(d: dict) -> str:
