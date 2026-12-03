@@ -1,9 +1,176 @@
 {
  "date": "2026-12-03",
- "collected_at": "2026-12-03T06:36:41+00:00",
+ "collected_at": "2026-12-03T10:19:25+00:00",
  "website": {
-  "status": "error",
-  "error": "HTTP 404"
+  "status": "ok",
+  "visitors_28d": 144,
+  "visitors_day": 5,
+  "daily": [
+   {
+    "day": "2026-11-06",
+    "visitors": 5
+   },
+   {
+    "day": "2026-11-07",
+    "visitors": 7
+   },
+   {
+    "day": "2026-11-08",
+    "visitors": 10
+   },
+   {
+    "day": "2026-11-09",
+    "visitors": 7
+   },
+   {
+    "day": "2026-11-10",
+    "visitors": 8
+   },
+   {
+    "day": "2026-11-11",
+    "visitors": 6
+   },
+   {
+    "day": "2026-11-12",
+    "visitors": 14
+   },
+   {
+    "day": "2026-11-13",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-14",
+    "visitors": 2
+   },
+   {
+    "day": "2026-11-15",
+    "visitors": 8
+   },
+   {
+    "day": "2026-11-16",
+    "visitors": 5
+   },
+   {
+    "day": "2026-11-17",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-18",
+    "visitors": 11
+   },
+   {
+    "day": "2026-11-19",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-20",
+    "visitors": 6
+   },
+   {
+    "day": "2026-11-21",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-22",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-23",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-24",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-25",
+    "visitors": 2
+   },
+   {
+    "day": "2026-11-26",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-27",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-28",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-29",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-30",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-01",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-02",
+    "visitors": 4
+   },
+   {
+    "day": "2026-12-03",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-04",
+    "visitors": 0
+   }
+  ],
+  "top_paths": [
+   {
+    "path": "/",
+    "title": "Five Minute AI",
+    "visitors": 8
+   },
+   {
+    "path": "/posts/2026-11-24-spacex-faces-lawsuits-over-xai-s-grok",
+    "title": "SpaceX faces lawsuits over xAI's Grok generating sexualized images · Five Minute AI",
+    "visitors": 2
+   },
+   {
+    "path": "/posts/2026-12-03-openai-adds-proactive-dots-assistants-to-chatgpt",
+    "title": "OpenAI adds proactive “dots” assistants to ChatGPT Plus · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/posts/2026-11-03-anthropic-warns-it-may-soon-cross-its",
+    "title": "Anthropic warns it may soon cross its own threshold for faster AI progress · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/posts/2026-11-18-google-expands-gemini-tasks-to-hundreds-of",
+    "title": "Google expands Gemini Tasks to more users · Five Minute AI",
+    "visitors": 1
+   }
+  ],
+  "top_refs": [
+   {
+    "name": "(direct)",
+    "visitors": 11
+   },
+   {
+    "name": "fiveminuteai.net",
+    "visitors": 5
+   },
+   {
+    "name": "Google",
+    "visitors": 1
+   }
+  ],
+  "reads_7d": {
+   "post_views": 5,
+   "read_30s": 1,
+   "read_half": 2,
+   "read_end": 1,
+   "read_end_rate": 0.2
+  }
  },
  "instagram": {
   "status": "ok",
@@ -11,10 +178,10 @@
   "followers": 14,
   "media_count": 92,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 1,
+   "views": 3,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
    {
@@ -25,8 +192,8 @@
     "caption": "OpenAI adds proactive “dots” assistants to ChatGPT Plus",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 2,
+    "reach": 2,
+    "views": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -42,13 +209,13 @@
     "caption": "OpenAI adds proactive dots that can cut your monthly bills.",
     "likes": 0,
     "comments": 0,
-    "reach": 16,
-    "views": 18,
+    "reach": 20,
+    "views": 23,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 7.6,
-    "skip_rate": 70.6,
+    "avg_watch_s": 6.4,
+    "skip_rate": 72.7,
     "reposts": 0
    },
    {
@@ -1212,12 +1379,12 @@
  "youtube": {
   "status": "ok",
   "subscribers": 6,
-  "channel_views": 530,
+  "channel_views": 532,
   "shorts": {
    "aYBH1DJRGis": {
     "title": "OpenAI launches proactive dots on ChatGPT",
     "published": "2026-12-03T03:31:49Z",
-    "viewCount": 0,
+    "viewCount": 2,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1546,7 +1713,7 @@
   },
   "summary": {
    "shorts": 47,
-   "zero_views": 5,
+   "zero_views": 4,
    "median_views": 4
   }
  }
