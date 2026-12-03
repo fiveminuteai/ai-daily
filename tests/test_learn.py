@@ -139,3 +139,32 @@ def test_every_self_change_is_logged_and_can_be_reverted(tmp_path):
     assert len(log) == 2 and log[0]["reverted"] and log[1]["undo_of"] == log[0]["at"]
     assert learn.revert(tmp_path, now=NOW) is None             # nothing left to undo
     assert learn.update(tmp_path, now=NOW + timedelta(days=1))["category_bonus"] == {"policy": 0.5}   # held a week
+
+
+def test_youtube_views_are_a_second_outcome_under_the_same_guards(tmp_path):
+    """3 Dec 2026, Pavan: "build the YouTube learning". Shorts' views join the loop, at half weight."""
+    from fma import learn
+    (tmp_path / "data/stats").mkdir(parents=True)
+    (tmp_path / "data/social").mkdir(parents=True)
+    (tmp_path / "content/posts").mkdir(parents=True)
+    items, shorts, secs = [], {}, []
+    for k in range(20):
+        vid = f"vid{k:08d}"[:11]
+        cat = "models" if k < 10 else "policy"
+        secs.append({"category": cat, "title": f"T{k}", "card": {"hook": f"Hook {k}[S1]."}})
+        items.append({"id": f"2026-11-20-reel-{k + 1}", "platform": "instagram_reel", "status": "posted", "story": k,
+                      "hook": f"Hook {k}", "youtube_url": f"https://www.youtube.com/shorts/{vid}"})
+        shorts[vid] = {"viewCount": 100 if cat == "models" else 2, "published": "2026-11-20T04:00:00Z"}
+    (tmp_path / "data/social/2026-11-20.json").write_text(json.dumps({"items": items}))
+    (tmp_path / "content/posts/2026-11-20.json").write_text(json.dumps({"sections": secs}))
+    (tmp_path / "data/stats/2026-11-25.json").write_text(json.dumps(
+        {"collected_at": "2026-11-25T18:00:00+00:00", "youtube": {"shorts": shorts}}))
+    rows = learn.youtube_dataset(tmp_path)
+    assert len(rows) == 20 and {r["category"] for r in rows} == {"models", "policy"}
+    table = learn.effects(rows)
+    models = next(e for e in table if e["feature"] == "category" and e["value"] == "models")
+    assert models["effect"] > 0
+    ig_none = []                                                   # no Instagram evidence at all
+    bonus = learn.category_bonus(ig_none, {}, [{**models, "confident": True}])
+    assert 0 < bonus["models"] <= learn.STEP                       # half weight, moving at most a STEP
+    assert learn.category_bonus(ig_none, {}, [{**models, "confident": False}]) == {}   # not confident: no lean

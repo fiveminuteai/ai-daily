@@ -72,6 +72,65 @@ def latest_numbers(root: Path) -> dict[str, dict]:
     return out
 
 
+def _features(item: dict, post: dict, date: str, players: dict) -> dict:
+    """What we decided for one Reel (shared by the Instagram and YouTube datasets)."""
+    secs = post.get("sections") or []
+    sec = secs[item["story"]] if isinstance(item.get("story"), int) and item["story"] < len(secs) else {}
+    card = sec.get("card") or {}
+    hook = re.sub(r"\[S\d+\]", "", item.get("hook") or card.get("hook") or "")
+    return {"id": item["id"], "date": date, "slot": int(item["id"].rsplit("-", 1)[-1]),
+            "time": _ist_hhmm(item.get("scheduled_at")),
+            "category": sec.get("category") or "unknown",
+            "player": player_of(" ".join([sec.get("title") or "", hook]), players) or "other",
+            "hook_number": bool(re.search(r"\d", hook)), "hook_words": len(hook.split()),
+            "desk": card.get("reel"), "hook": hook.strip(), "pain": card.get("pain") or "untagged",
+            "pace": _pace(card), "hook_type": card.get("hook_type") or "untagged",
+            **({"arm": card["arm"]} if card.get("arm") else {})}
+
+
+# ---------------------------------------------------------------- YouTube (3 Dec 2026)
+# Pavan: "go ahead and build the YouTube learning". The same decisions, judged by a second audience: each Short's
+# views once it is MATURE_HOURS old (fma/stats.youtube, data/stats). Its own table under the same guards
+# (shrinkage, MIN_N a side, twice the standard error, the newest third agreeing); a confident YouTube effect counts
+# at YT_WEIGHT in the category lean, since YouTube is the smaller and later audience.
+YT_WEIGHT = 0.5
+
+
+def youtube_numbers(root: Path) -> dict[str, dict]:
+    """Views per Short (video id), from the newest stats snapshot that has it, with its age in hours."""
+    out: dict[str, dict] = {}
+    for path in sorted((root / "data/stats").glob("20*.json")):
+        snap = _load(path) or {}
+        at = snap.get("collected_at")
+        for vid, v in ((snap.get("youtube") or {}).get("shorts") or {}).items():
+            if not at or not v.get("published"):
+                continue
+            age = (datetime.fromisoformat(at.replace("Z", "+00:00"))
+                   - datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 3600
+            out[vid] = {**v, "age_h": round(age, 1)}
+    return out
+
+
+def youtube_dataset(root: Path) -> list[dict]:
+    """One row per Short with mature views; outcome = z(log views) among them."""
+    from .youtube import video_id
+    numbers = youtube_numbers(root)
+    players = (_yaml(root / "config/sources.yaml") or {}).get("players", {})
+    rows = []
+    for qpath in sorted((root / "data/social").glob("20*.json")):
+        queue = _load(qpath) or {}
+        post = _load(root / "content/posts" / qpath.name) or {}
+        for item in queue.get("items", []):
+            got = numbers.get(video_id(item.get("youtube_url") or ""))
+            if item.get("platform") != "instagram_reel" or not got or got["age_h"] < MATURE_HOURS:
+                continue
+            rows.append({**_features(item, post, qpath.stem, players), "views": int(got.get("viewCount", 0)),
+                         "likes": int(got.get("likeCount", 0)), "age_h": got["age_h"]})
+    for r, z in zip(rows, _z([math.log1p(r["views"]) for r in rows]) if rows else []):
+        r["outcome"] = round(z, 3)
+    return rows
+
+
 def dataset(root: Path) -> list[dict]:
     """One row per posted Reel with mature numbers: what we decided (features) and what happened (outcome)."""
     numbers = latest_numbers(root)
@@ -86,22 +145,11 @@ def dataset(root: Path) -> list[dict]:
             got = numbers.get(str(item.get("media_id")))
             if not got or got["age_h"] < MATURE_HOURS or got.get("reach") is None:
                 continue
-            secs = post.get("sections") or []
-            sec = secs[item["story"]] if isinstance(item.get("story"), int) and item["story"] < len(secs) else {}
-            card = sec.get("card") or {}
-            hook = re.sub(r"\[S\d+\]", "", item.get("hook") or card.get("hook") or "")
-            rows.append({
-                "id": item["id"], "date": qpath.stem, "slot": int(item["id"].rsplit("-", 1)[-1]), "time": _ist_hhmm(item.get("scheduled_at")),
-                "category": sec.get("category") or "unknown",
-                "player": player_of(" ".join([sec.get("title") or "", hook]), players) or "other",
-                "hook_number": bool(re.search(r"\d", hook)), "hook_words": len(hook.split()),
-                "desk": card.get("reel"), "hook": hook.strip(), "pain": card.get("pain") or "untagged",
-                "pace": _pace(card),
-                "hook_type": card.get("hook_type") or "untagged",
+            rows.append({**_features(item, post, qpath.stem, players),
                 "reach": got["reach"], "watch_s": got.get("avg_watch_s"), "shares": got.get("shares") or 0,
                 "saved": got.get("saved") or 0, "comments": got.get("comments") or 0, "age_h": got["age_h"],
                 # 15 Nov 2026: the share that left in the first seconds (for fma/multiplier.py) and the test arm
-                "skip": got.get("skip_rate"), **({"arm": card["arm"]} if card.get("arm") else {})})
+                "skip": got.get("skip_rate")})
     _score(rows)
     return rows
 
@@ -204,11 +252,16 @@ def held_out_agrees(rows: list[dict], key, value: str, effect: float) -> bool | 
     return (mean(a) - mean(b)) * effect > 0
 
 
-def category_bonus(table: list[dict], previous: dict[str, float]) -> dict[str, float]:
+def category_bonus(table: list[dict], previous: dict[str, float], yt_table: list[dict] | None = None) -> dict[str, float]:
     """A bounded lean towards categories that do well, only from confident effects, moving at most STEP a week.
-    Without confident evidence a bonus decays towards zero by STEP, so an old lean does not outlive its data."""
-    target = {e["value"]: max(-MAX_BONUS, min(MAX_BONUS, e["effect"] * 2))
-              for e in table if e["feature"] == "category" and e["confident"]}
+    Without confident evidence a bonus decays towards zero by STEP, so an old lean does not outlive its data.
+    A confident YouTube effect (3 Dec 2026) adds YT_WEIGHT times its pull."""
+    raw: dict[str, float] = {}
+    for tab, w in ((table, 1.0), (yt_table or [], YT_WEIGHT)):
+        for e in tab:
+            if e["feature"] == "category" and e["confident"]:
+                raw[e["value"]] = raw.get(e["value"], 0.0) + w * e["effect"] * 2
+    target = {k: max(-MAX_BONUS, min(MAX_BONUS, v)) for k, v in raw.items()}
     out = {}
     for cat in set(previous) | set(target):
         old, want = previous.get(cat, 0.0), target.get(cat, 0.0)
@@ -286,12 +339,20 @@ def update(root: Path, chain=None, now: datetime | None = None, lessons: bool = 
         multiplier_update(root, rows, now)
     except Exception as exc:  # noqa: BLE001
         log.warning("multiplier report failed: %s", exc)
+    yt_rows = youtube_dataset(root)
+    yt_table = effects(yt_rows) if len(yt_rows) >= 2 else []
+    (root / "data/learning/youtube.json").write_text(
+        json.dumps({"updated": now.isoformat(timespec="seconds"), "shorts": yt_rows, "effects": yt_table},
+                   ensure_ascii=False, indent=1), encoding="utf-8")
     path = root / "data/learned.json"
     old = _load(path) or {}
-    learned = {**old, "reels_counted": len(rows), "checked": now.isoformat(timespec="seconds")}
+    learned = {**old, "reels_counted": len(rows), "checked": now.isoformat(timespec="seconds"),
+               "youtube": {"shorts_counted": len(yt_rows),
+                           "confident": [f"{e['feature']} = {e['value']}: n {e['n']}, effect {e['effect']}"
+                                         for e in yt_table if e["confident"]]}}
     last = old.get("bonus_changed")
     if allow_changes and (not last or now - datetime.fromisoformat(last) >= timedelta(days=7)):
-        bonus = category_bonus(table, old.get("category_bonus", {}))
+        bonus = category_bonus(table, old.get("category_bonus", {}), yt_table)
         if bonus != old.get("category_bonus", {}):
             learned.update(category_bonus=bonus, bonus_changed=now.isoformat(timespec="seconds"))
     # a lesson lives only while it is young AND today's table still marks its group confident: every run re-tests
