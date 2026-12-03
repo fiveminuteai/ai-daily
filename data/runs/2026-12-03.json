@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-03",
+ "started_at": "2026-12-03T00:15:36+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 4.4,
+   "items": 654,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 10
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 6
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 1
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 9
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 4
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 6
+    },
+    "github": {
+     "status": "ok",
+     "items": 16
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.0,
+   "stories": 246,
+   "editor": true,
+   "top": [
+    {
+     "title": "Bringing dots to more people in ChatGPT",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "score": 7.66,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "OpenAI",
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+     "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+     "score": 7.09,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+     "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+     "score": 6.79,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+     "score": 6.79,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "score": 6.78,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "score": 6.68,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+     "score": 6.41,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "score": 6.39,
+     "interest": 8.0,
+     "category": "products",
+     "player": "challenger",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+     "score": 6.33,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "NVIDIA blog"
+     ],
+     "picked": false
+    },
+    {
+     "title": "OpenAI just dropped the cost of Dots by $80 a month",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "score": 6.09,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "score": 6.07,
+     "interest": 8.0,
+     "category": "products",
+     "player": "challenger",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "score": 6.02,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Bringing dots to more people in ChatGPT",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "score": 7.66,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "OpenAI",
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+     "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+     "score": 7.09,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+     "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+     "score": 6.79,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+     "score": 6.79,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+     "score": 6.41,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.3,
+   "articles": 11,
+   "with_text": 11
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 6.6,
+   "word_count": 1043,
+   "sources": 5
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.7,
+    "reel_desk": 630.9,
+    "layer1": 0.1,
+    "layer2": 869.9,
+    "gate": 1.0
+   },
+   "layer1": {
+    "checked": 101,
+    "ok": 89,
+    "repaired": 9,
+    "dropped": 3
+   },
+   "layer2": {
+    "checked": 79,
+    "ok": 52,
+    "repaired": 4,
+    "dropped": 23
+   },
+   "unused": 23,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "ChatGPT Plus adds proactive personal assistants called dots",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 8.0,
+     "why": "AI budgeting dots boost productivity and cut costs, clear office relevance",
+     "hook": "OpenAI adds proactive dots that can cut your monthly bills.",
+     "chosen": true
+    },
+    {
+     "story": "Openai GPT‑6.2 Astra breaches uk cyber test",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 9.0,
+     "why": "Security breach demo threatens corporate defenses, high stakes for tech workers",
+     "hook": "OpenAI's GPT‑6.2 breaches UK test in five hours.",
+     "chosen": true
+    },
+    {
+     "story": "OpenAI faces UN human rights complaint over emissions",
+     "reel": 6,
+     "hook": "ClientEarth and Leitmotiv filed a UN complaint accusing OpenAI of undisclosed AI‑related emissions.",
+     "chosen": false
+    },
+    {
+     "story": "Google launches Gemini 4 Live and Live Translate",
+     "reel": 7,
+     "hook": "Google cuts voice reply latency to 0.39 seconds.",
+     "chosen": true
+    },
+    {
+     "story": "Neuralink gains FDA clearance for pivotal ALS trial",
+     "reel": 7,
+     "hook": "Neuralink gets FDA clearance for ALS trial, moving toward thought‑controlled devices.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-03-openai-adds-proactive-dots-assistants-to-chatgpt",
+ "finished_at": "2026-12-03T00:43:50+00:00",
+ "seconds": 1693.9
+}
