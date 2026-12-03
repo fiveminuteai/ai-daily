@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
- "collected_at": "2026-12-03T10:19:25+00:00",
+ "collected_at": "2026-12-03T18:00:42+00:00",
  "website": {
   "status": "ok",
-  "visitors_28d": 144,
-  "visitors_day": 5,
+  "visitors_28d": 156,
+  "visitors_day": 17,
   "daily": [
    {
     "day": "2026-11-06",
@@ -116,7 +116,7 @@
    },
    {
     "day": "2026-12-03",
-    "visitors": 5
+    "visitors": 17
    },
    {
     "day": "2026-12-04",
@@ -127,37 +127,62 @@
    {
     "path": "/",
     "title": "Five Minute AI",
-    "visitors": 8
-   },
-   {
-    "path": "/posts/2026-11-24-spacex-faces-lawsuits-over-xai-s-grok",
-    "title": "SpaceX faces lawsuits over xAI's Grok generating sexualized images · Five Minute AI",
-    "visitors": 2
+    "visitors": 9
    },
    {
     "path": "/posts/2026-12-03-openai-adds-proactive-dots-assistants-to-chatgpt",
     "title": "OpenAI adds proactive “dots” assistants to ChatGPT Plus · Five Minute AI",
+    "visitors": 3
+   },
+   {
+    "path": "/posts/2026-11-24-spacex-faces-lawsuits-over-xai-s-grok",
+    "title": "SpaceX faces lawsuits over xAI's Grok generating sexualized images · Five Minute AI",
+    "visitors": 3
+   },
+   {
+    "path": "/posts/2026-11-18-google-expands-gemini-tasks-to-hundreds-of",
+    "title": "Google expands Gemini Tasks to more users · Five Minute AI",
+    "visitors": 2
+   },
+   {
+    "path": "/posts/2026-11-15-nvidia-faces-pressure-to-reinstate-ceo-jensen",
+    "title": "Board members warn AI leadership cannot be trusted · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/posts/2026-11-27-nvidia-pauses-ai-server-shipments-to-southeast",
+    "title": "Nvidia pauses AI server shipments to Southeast Asia amid export compliance review · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/posts/2026-11-28-openai-sues-apple-over-alleged-trade-secret",
+    "title": "OpenAI sues Apple over alleged trade‑secret theft · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/posts/2026-11-30-nvidia-ceo-jensen-huang-to-testify-before",
+    "title": "Nvidia CEO Jensen Huang to testify before Congress on chip exports · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/privacy",
+    "title": "Privacy policy · Five Minute AI",
     "visitors": 1
    },
    {
     "path": "/posts/2026-11-03-anthropic-warns-it-may-soon-cross-its",
     "title": "Anthropic warns it may soon cross its own threshold for faster AI progress · Five Minute AI",
     "visitors": 1
-   },
-   {
-    "path": "/posts/2026-11-18-google-expands-gemini-tasks-to-hundreds-of",
-    "title": "Google expands Gemini Tasks to more users · Five Minute AI",
-    "visitors": 1
    }
   ],
   "top_refs": [
    {
     "name": "(direct)",
-    "visitors": 11
+    "visitors": 22
    },
    {
     "name": "fiveminuteai.net",
-    "visitors": 5
+    "visitors": 6
    },
    {
     "name": "Google",
@@ -165,25 +190,42 @@
    }
   ],
   "reads_7d": {
-   "post_views": 5,
+   "post_views": 13,
    "read_30s": 1,
    "read_half": 2,
    "read_end": 1,
-   "read_end_rate": 0.2
+   "read_end_rate": 0.077
   }
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 14,
-  "media_count": 92,
+  "media_count": 93,
   "day": {
-   "reach": 1,
-   "views": 3,
+   "reach": 7,
+   "views": 15,
    "accounts_engaged": 0,
    "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18135405980494397",
+    "timestamp": "2026-12-03T12:32:16+0000",
+    "permalink": "https://www.instagram.com/reel/DgfIqUZz2W8/",
+    "type": "VIDEO",
+    "caption": "OpenAI's GPT-6.2 breaches UK test in five hours.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 3,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 5.1,
+    "skip_rate": 50,
+    "reposts": 0
+   },
    {
     "id": "17963386623267553",
     "timestamp": "2026-12-03T05:31:14+0000",
@@ -209,13 +251,13 @@
     "caption": "OpenAI adds proactive dots that can cut your monthly bills.",
     "likes": 0,
     "comments": 0,
-    "reach": 20,
-    "views": 23,
+    "reach": 23,
+    "views": 26,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 6.4,
-    "skip_rate": 72.7,
+    "avg_watch_s": 6.5,
+    "skip_rate": 76,
     "reposts": 0
    },
    {
@@ -481,13 +523,13 @@
     "caption": "Meta's $300 Muse Charm launches before holidays.",
     "likes": 0,
     "comments": 0,
-    "reach": 106,
-    "views": 115,
+    "reach": 107,
+    "views": 116,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
     "avg_watch_s": 5.5,
-    "skip_rate": 36.4,
+    "skip_rate": 37,
     "reposts": 0
    },
    {
@@ -1356,23 +1398,6 @@
     "avg_watch_s": 5.0,
     "skip_rate": 58.4,
     "reposts": 0
-   },
-   {
-    "id": "18022386755954819",
-    "timestamp": "2026-11-07T13:31:10+0000",
-    "permalink": "https://www.instagram.com/reel/DfcSxDEGGxq/",
-    "type": "VIDEO",
-    "caption": "You can now text Alexa to find and buy things on Amazon.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 119,
-    "views": 132,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 10.7,
-    "skip_rate": 42.5,
-    "reposts": 0
    }
   ]
  },
@@ -1384,7 +1409,14 @@
    "aYBH1DJRGis": {
     "title": "OpenAI launches proactive dots on ChatGPT",
     "published": "2026-12-03T03:31:49Z",
-    "viewCount": 2,
+    "viewCount": 3,
+    "likeCount": 0,
+    "commentCount": 1
+   },
+   "5odJv9qHghM": {
+    "title": "OpenAI’s GPT‑6.2 cracks UK cyber test",
+    "published": "2026-12-03T12:33:35Z",
+    "viewCount": 0,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1447,7 +1479,7 @@
    "-Sd99PhBXEk": {
     "title": "Levent Alpöge says Claude helped him draft a proof of the Riemann hypothesis, but the result is…",
     "published": "2026-11-21T03:31:49Z",
-    "viewCount": 217,
+    "viewCount": 218,
     "likeCount": 1,
     "commentCount": 0
    },
@@ -1712,8 +1744,8 @@
    }
   },
   "summary": {
-   "shorts": 47,
-   "zero_views": 4,
+   "shorts": 48,
+   "zero_views": 5,
    "median_views": 4
   }
  }
