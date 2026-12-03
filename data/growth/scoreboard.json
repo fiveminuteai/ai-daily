@@ -1,14 +1,14 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "window": [
-  "2026-11-26",
-  "2026-12-02"
+  "2026-11-27",
+  "2026-12-03"
  ],
  "this_week": {
-  "reels": 4,
-  "reach": 112.0,
-  "skip_rate": 53.3,
-  "avg_watch_s": 7.0,
+  "reels": 5,
+  "reach": 111,
+  "skip_rate": 60.6,
+  "avg_watch_s": 7.6,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -16,10 +16,10 @@
   "follows_per_week": 1
  },
  "last_week": {
-  "reels": 19,
-  "reach": 110,
-  "skip_rate": 53.1,
-  "avg_watch_s": 6.1,
+  "reels": 15,
+  "reach": 107,
+  "skip_rate": 55.1,
+  "avg_watch_s": 5.9,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 53.3,
+   "value": 60.6,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.0,
+   "value": 7.6,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -68,9 +68,9 @@
    "id": "18027366788712363",
    "day": "2026-12-02",
    "caption": "Google will turn Search into personal knowledge agent for you.",
-   "reach": 113,
-   "skip_rate": 34.2,
-   "avg_watch_s": 9.5,
+   "reach": 115,
+   "skip_rate": 33.6,
+   "avg_watch_s": 9.7,
    "likes_per_1k": 0.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
@@ -84,7 +84,7 @@
    "caption": "Apple accused of stealing OpenAI's hardware plans.",
    "reach": 121,
    "skip_rate": 48.4,
-   "avg_watch_s": 7.5,
+   "avg_watch_s": 7.8,
    "likes_per_1k": 0.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
@@ -93,18 +93,18 @@
    "youtube": null
   },
   {
-   "id": "17948758896362501",
-   "day": "2026-12-02",
-   "caption": "Meta launches Muse Charm for $299, letting you talk AI hands-free.",
-   "reach": 23,
-   "skip_rate": 58.3,
-   "avg_watch_s": 6.6,
+   "id": "17973654024195969",
+   "day": "2026-12-03",
+   "caption": "OpenAI adds proactive dots that can cut your monthly bills.",
+   "reach": 16,
+   "skip_rate": 70.6,
+   "avg_watch_s": 7.6,
    "likes_per_1k": 0.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
    "comments": 0,
-   "ours": "2026-12-02-reel-1",
-   "youtube": "https://www.youtube.com/shorts/w7G8BYjXhJg"
+   "ours": "2026-12-03-reel-1",
+   "youtube": "https://www.youtube.com/shorts/aYBH1DJRGis"
   }
  ]
 }
