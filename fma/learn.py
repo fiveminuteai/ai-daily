@@ -79,7 +79,7 @@ def _features(item: dict, post: dict, date: str, players: dict) -> dict:
     card = sec.get("card") or {}
     hook = re.sub(r"\[S\d+\]", "", item.get("hook") or card.get("hook") or "")
     return {"id": item["id"], "date": date, "slot": int(item["id"].rsplit("-", 1)[-1]),
-            "time": _ist_hhmm(item.get("scheduled_at")),
+            "time": posted_time(item), "late": bool(item.get("scheduled_at")) and posted_time(item) is None,
             "category": sec.get("category") or "unknown",
             "player": player_of(" ".join([sec.get("title") or "", hook]), players) or "other",
             "hook_number": bool(re.search(r"\d", hook)), "hook_words": len(hook.split()),
@@ -195,11 +195,29 @@ def _ist_hhmm(iso: str | None) -> str | None:
         return None
 
 
+LATE_MIN = 30
+
+
+def posted_time(item: dict) -> str | None:
+    """The slot time (IST HH:MM) a Reel counts under, or None when it went out more than LATE_MIN minutes after it
+    was scheduled (4 Dec 2026: the 17:00 trial posted ~17:50 when the clock missed it; that is not a 17:00 result).
+    decided_at is when the post went out; items without it keep their scheduled time."""
+    at, done = item.get("scheduled_at"), item.get("decided_at")
+    if at and done and item.get("status") == "posted":
+        try:
+            late = (datetime.fromisoformat(done) - datetime.fromisoformat(at)).total_seconds() / 60
+        except (TypeError, ValueError):
+            late = 0
+        if abs(late) > LATE_MIN:
+            return None
+    return _ist_hhmm(at)
+
+
 FEATURES = {
     "category": lambda r: r["category"],
     "player": lambda r: r.get("player", "other"),
     # the time it was scheduled for (schedule.reels can change); older rows fall back to the original slot times
-    "slot": lambda r: r.get("time") or {1: "09:00", 2: "13:00", 3: "19:00"}.get(r["slot"], str(r["slot"])),
+    "slot": lambda r: r.get("time") or ("posted late" if r.get("late") else None) or {1: "09:00", 2: "13:00", 3: "19:00"}.get(r["slot"], str(r["slot"])),
     "number in hook": lambda r: "yes" if r["hook_number"] else "no",
     "hook length": lambda r: "short (<=10 words)" if r["hook_words"] <= 10 else "long (11+ words)",
     "desk score": lambda r: "none" if r["desk"] is None else ("7+" if r["desk"] >= 7 else "under 7"),

@@ -48,3 +48,26 @@ def test_the_clock_fires_at_every_queued_time(tmp_path):
         {"id": "x-reel-2", "status": "posted", "scheduled_at": "2026-12-04T13:30:00+00:00"}]}))
     ev = queue_events(tmp_path, datetime(2026, 12, 4, 2, 0, tzinfo=timezone.utc))
     assert ev == (("11:30", "post-scheduled.yml"),)
+
+
+def test_clock_checkout_includes_the_queue():
+    """4 Dec 2026: the clock's sparse checkout had only clock.py and site.yaml, so queue_events never saw
+    data/social and the first time trial (17:00) was not fired. Every path the clock reads must be checked out."""
+    import yaml
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    wf = yaml.safe_load((root / ".github" / "workflows" / "clock.yml").read_text(encoding="utf-8"))
+    steps = wf["jobs"]["tick"]["steps"]
+    sparse = next(s["with"]["sparse-checkout"] for s in steps if "actions/checkout" in s.get("uses", ""))
+    paths = sparse.split()
+    for needed in ("fma/clock.py", "config/site.yaml", "data/social/2026-12-04.json"):
+        assert any(needed == p or (p.endswith("/") and needed.startswith(p)) for p in paths), needed
+
+
+def test_late_post_does_not_count_as_its_slot_time():
+    from fma.learn import posted_time
+    on_time = {"status": "posted", "scheduled_at": "2026-12-04T03:30:00+00:00", "decided_at": "2026-12-04T03:31:34+00:00"}
+    late = {"status": "posted", "scheduled_at": "2026-12-04T11:30:00+00:00", "decided_at": "2026-12-04T12:20:00+00:00"}
+    assert posted_time(on_time) == "09:00"
+    assert posted_time(late) is None
+    assert posted_time({"scheduled_at": "2026-12-04T11:30:00+00:00"}) == "17:00"

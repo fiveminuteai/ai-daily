@@ -138,6 +138,8 @@ if __name__ == "__main__":
     site = Path(__file__).resolve().parents[1] / "config" / "site.yaml"
     sched = read_schedule(site.read_text(encoding="utf-8")) if site.exists() else dict(DEFAULT)
     now = datetime.now(timezone.utc)
+    if not (site.parents[1] / "data" / "social").is_dir():   # 4 Dec 2026: a sparse checkout left it out, trial missed
+        print("clock: data/social is not checked out, so queued off-slot times are invisible", file=sys.stderr)
     ev = tuple(sorted(set(events(sched)) | set(queue_events(site.parents[1], now))))
     seconds, workflow = plan(now, timedelta(minutes=int(test_hop)) if test_hop else MAX_SLEEP, ev)
     print(f"sleep={seconds}\nworkflow={workflow}")

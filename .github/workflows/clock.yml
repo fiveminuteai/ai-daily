@@ -33,6 +33,7 @@ jobs:
           sparse-checkout: |
             fma/clock.py
             config/site.yaml
+            data/social/
           sparse-checkout-cone-mode: false
       - name: Work out the next event
         id: plan
