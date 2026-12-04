@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-04",
+ "started_at": "2026-12-04T00:15:41+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 4.9,
+   "items": 649,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 11
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 7
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 6
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 5
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 6
+    },
+    "github": {
+     "status": "ok",
+     "items": 8
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.2,
+   "stories": 234,
+   "editor": true,
+   "top": [
+    {
+     "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+     "score": 8.93,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "score": 7.74,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+     "score": 7.4,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Introducing mid-conversation instructions in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "score": 6.85,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+     "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+     "score": 6.73,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "score": 6.42,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Redmond WA Police secretly implemented AI mass surveillance",
+     "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+     "score": 6.36,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "eastsidewatch.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+     "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+     "score": 6.17,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+     "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+     "score": 6.16,
+     "interest": 7.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "score": 6.12,
+     "interest": 7.0,
+     "category": "products",
+     "player": "rivalry",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "score": 6.03,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "score": 5.46,
+     "interest": 7.0,
+     "category": "products",
+     "player": "challenger",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+     "score": 8.93,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "score": 7.74,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Introducing mid-conversation instructions in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "score": 6.85,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "score": 6.42,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+     "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+     "score": 6.17,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.1,
+   "articles": 11,
+   "with_text": 11
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 8.4,
+   "word_count": 996,
+   "sources": 7
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.1,
+    "reel_desk": 661.5,
+    "layer1": 0.1,
+    "layer2": 751.8,
+    "gate": 1.4
+   },
+   "layer1": {
+    "checked": 106,
+    "ok": 95,
+    "repaired": 6,
+    "dropped": 5
+   },
+   "layer2": {
+    "checked": 87,
+    "ok": 66,
+    "repaired": 4,
+    "dropped": 17
+   },
+   "unused": 19,
+   "fails": [
+    "'Nvidia CEO Jensen Huang testifies on chip diversio' opens on a dangling word: 'He is scheduled to appear before the Senate Bankin'"
+   ],
+   "reel_desk": [
+    {
+     "story": "Nvidia CEO Jensen Huang testifies on chip diversion and conduct",
+     "reel": 8,
+     "rubric": 8,
+     "chief": 9.0,
+     "why": "High‑impact security breach involving Nvidia, a household name, and potential AI service disruption",
+     "hook": "Nvidia CEO Jensen Huang admits chips went to China, sparking security alarm.",
+     "chosen": true
+    },
+    {
+     "story": "Amazon tightens rules for AI‑enabled children’s toys",
+     "reel": 7,
+     "rubric": 6,
+     "chief": 8.0,
+     "why": "Amazon’s ban on AI toys touches kids’ safety and data, a clear surprise with big brand stakes",
+     "hook": "Amazon bans AI toys that taught kids about knives.",
+     "chosen": true
+    },
+    {
+     "story": "Mid‑conversation instructions added to Gemini API",
+     "reel": 5,
+     "hook": "Google lets developers tweak AI rules mid‑chat, keeping cache intact.",
+     "chosen": false
+    },
+    {
+     "story": "Claude runs on‑premises via AWS AI Factories",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 5.0,
+     "why": "On‑prem Claude is notable for enterprises, but niche compared to broader consumer impact",
+     "hook": "Amazon lets Claude run on‑premises, protecting your data.",
+     "chosen": false
+    },
+    {
+     "story": "Noise from Microsoft data center harms New Jersey families",
+     "reel": 8,
+     "hook": "Microsoft faces lawsuit over noisy data center.",
+     "chosen": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "model": "groq:qwen/qwen3.8-27b",
+   "seconds": {
+    "write": 175.4,
+    "reel_desk": 570.8,
+    "layer1": 0.1,
+    "layer2": 479.0,
+    "gate": 0.4
+   },
+   "layer1": {
+    "checked": 103,
+    "ok": 81,
+    "repaired": 19,
+    "dropped": 3
+   },
+   "layer2": {
+    "checked": 96,
+    "ok": 50,
+    "repaired": 17,
+    "dropped": 29
+   },
+   "unused": 8,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "Nvidia CEO Jensen Huang faces congressional scrutiny",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 9.0,
+     "why": "high‑stakes export scandal with Nvidia, huge office buzz",
+     "hook": "Nvidia CEO Jensen Huang admits chips went to China.",
+     "chosen": true
+    },
+    {
+     "story": "Amazon tightens rules for AI‑enabled children’s toys",
+     "reel": 7,
+     "hook": "Amazon announced a pre‑approval process for AI toys after dangerous advice incidents.",
+     "chosen": true
+    },
+    {
+     "story": "Mid‑conversation instructions added to Gemini API",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 6.0,
+     "why": "technical tweak interesting to devs but less office chatter",
+     "hook": "Google adds mid‑conversation AI instructions, cutting compute cost for agents.",
+     "chosen": true
+    },
+    {
+     "story": "Anthropic Claude runs on‑premises via AWS",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 5.0,
+     "why": "on‑prem Claude relevant to regulated firms, niche interest",
+     "hook": "AWS offers Claude on‑premises, keeping your data locked inside.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-04-nvidia-ceo-faces-congressional-grilling-as-amazon",
+ "finished_at": "2026-12-04T01:02:56+00:00",
+ "seconds": 2835.2
+}

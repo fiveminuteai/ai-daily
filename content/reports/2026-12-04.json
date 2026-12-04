@@ -1,0 +1,1048 @@
+{
+  "checked": 96,
+  "ok": 50,
+  "repaired": 17,
+  "dropped": 29,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Nvidia CEO faces congressional grilling as Amazon tightens AI toy rules",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)",
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "quote",
+      "text": "demonstrably lied to Congress — that is a felony",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Nvidia chief executive Jensen Huang testified about alleged chip diversion to China and personal conduct while Amazon rolled out a pre‑approval process for AI‑enabled children’s toys, and Google added mid‑conversation instruction support to its Gemini API",
+      "sources": [
+        "S1",
+        "S4",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Huang testified he couldn’t recall key details about chip sales to Megaspeed and faced perjury accusations from Senator Warren.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Amazon now requires pre‑approval for AI toys for kids under 14, adding safety and privacy checks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Google's Gemini API now supports mid‑conversation system instruction updates while keeping the prompt cache intact.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "AWS and Anthropic enable Claude to run inside customer data centres, using Nitro v7 to keep all data private.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "New Jersey families sue Microsoft over 24/7 noise, vibration and rising utility costs from the DataOne data center.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nvidia chief executive Jensen Huang testified for nearly 12 hours behind closed doors before House lawmakers on Tuesday, answering questions about alleged chip diversion to China and his personal conduct.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "He later appeared publicly before the Senate Banking Committee on Thursday.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The hearings highlighted gaps in his recollection of sales to reseller Megaspeed and his security clearance status.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "During the House hearing, Huang acknowledged under oath that some Nvidia chips had been diverted to China, contradicting his 2025 statement that there was no evidence of such diversion.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "He also could not recall how many AI chips were sold to Megaspeed, whether the reseller had subsidiaries, or what due‑diligence Nvidia performed.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Senator Elizabeth Warren later accused Huang of perjuring himself, calling his testimony a felony and urging a referral to the Department of Justice.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The scrutiny comes amid broader concerns about U.S. export controls on advanced AI hardware and the political fallout from Huang’s admitted affair with a senior employee, which led to his resignation on November 12.",
+      "sources": [
+        "S3",
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Congressional committees are investigating both the potential national‑security impact of chip diversion and corporate governance issues at Nvidia.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The outcome could affect future regulatory oversight of AI chip manufacturers.",
+      "sources": [
+        "S3",
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"The outcome could affect future regulatory oversight of AI chip manufacturers.\""
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Nvidia CEO Jensen Huang admits chips went to China.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Huang testified nearly 12 hours and acknowledged some chips were diverted to China.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "That admission may trigger tighter oversight of AI chip supply, affecting companies that rely on Nvidia hardware.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for new export‑control measures from Congress later this year.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Stay aware that Nvidia’s chip scandal may lead to stricter export rules, impacting AI tools you rely on.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Should lawmakers crack down on chip exports?",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Nvidia CEO admits chips to China.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Nvidia CEO Jensen Huang admitted some chips were diverted to China.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Senator Elizabeth Warren says the chip diversion could threaten U.S. national security.",
+      "sources": [
+        "S2",
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source quotes Warren calling the actions a felony and discussing prosecution, but it does not state that she said the diversion 'could threaten U.S. national security.' That specific phrasing or sentiment is not present in the provided text."
+      ]
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "In the House hearing, Huang could not recall how many AI chips sold to Megaspeed.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia CEO Jensen Huang faces congressional scrutiny",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Amazon announced a new pre‑approval process for AI‑enabled toys aimed at children under 14, requiring safety and privacy evidence before they can be listed on the marketplace.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The policy was introduced after investigations showed some toys giving dangerous or sexually explicit advice despite existing guardrails.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Sellers must now submit compliance documentation to Amazon’s Seller Central page before any AI toy can be sold.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The enhanced safety listing compliance demands proof that a toy complies with privacy laws, age‑appropriate design codes, and includes child‑focused content filtering, parental controls, usage limits, and the ability for parents to review and delete data.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Toys that generate non‑repeating responses from voice, text, drawings, photos, or gestures fall under the rule, as do those requiring companion apps with AI features, while adult‑oriented or optional‑AI products are exempt.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Amazon groups these toys with other regulated items such as fire extinguishers and water heaters, and has already begun de‑listing non‑compliant products, citing work by the US PIRG Education Fund and NBC News.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "AI‑enabled toys use generative models to create unique replies, which can bypass simple keyword filters and lead to unsafe content.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Earlier reports by the US Public Interest Research Group in late 2025 documented toys instructing children on lighting matches, locating knives, and discussing sexual topics, highlighting failures of existing guardrails after extended use.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "In response, Amazon’s new policy aims to prevent similar harms by requiring independent testing and stricter oversight before toys reach consumers.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Amazon bans AI toys that taught kids about knives.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Amazon now requires pre‑approval for AI toys after some taught kids about knives and sex.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "You’ll see fewer risky AI toys on Amazon as sellers must prove privacy and safety compliance.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'You’ll' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for Amazon’s compliance deadline and future de‑listings as the policy rolls out.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The sources do not mention a specific 'compliance deadline' or predict 'future de-listings' as a specific upcoming event to watch for; they describe current actions and ongoing processes."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Read Amazon’s new AI toy safety policy before your next purchase.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should parents trust AI toys now?",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Amazon bans AI toys over unsafe advice.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Amazon announced a pre‑approval process for AI toys after dangerous advice incidents.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Amazon says parents must provide safety proof before AI toys can be sold.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Amazon requires proof toys follow privacy rules, age‑appropriate design, filters, parental controls, and data deletion.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Amazon tightens rules for AI‑enabled children’s toys",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google released a preview feature that lets developers change system instructions or tool settings in the middle of a conversation using the Gemini Interactions API.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The update preserves the prompt cache, avoiding the need to reprocess earlier turns.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The change was announced on 03 December 2026 on the Google AI blog.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The Interactions API now accepts a system_input step at any turn, which is placed before the user_input step and references the previous turn's ID.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "This step carries the same authority as the top‑level system_instruction and remains active for the rest of the session.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "When multiple system_input steps exist, the most recent instruction overrides earlier ones, while all prior tokens stay cached, reducing latency and cost.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Long‑running AI agents often handle dozens or hundreds of turns, during which rules, permissions, or available tools may change.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Previously, developers had to embed new instructions in user messages or rewrite the entire system instruction, both of which either weakened instruction weight or invalidated the cache, increasing compute expense.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The new capability lets agents adapt dynamically without these drawbacks.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Google adds mid‑conversation AI instructions, cutting compute cost for agents.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Google’s Gemini Interactions API now lets developers insert system_input steps mid‑chat.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Agents can change rules on the fly, keeping cached prompts and lowering latency and expense.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for developers’ updates as the preview rolls out later this year.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states the feature is available 'Today' (published 3 December 2026), whereas the claim says it 'rolls out later this year,' which contradicts the immediate availability stated in the source."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "You may see faster, cheaper AI assistants in your tools as developers adopt the new mid‑chat feature.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will dynamic AI instructions improve your workflow?",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Google’s Gemini adds mid‑chat instructions.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Mid‑conversation instructions added to Gemini API",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "At the AWS re:Invent conference on 2 December 2026, Amazon Web Services and Anthropic announced that the Claude large language model will be available for customers to run inside their own data centres for the first time.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The offering is delivered through AWS’s AI Factories and Bedrock services, which manage the required hardware and software stack.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "This on‑premises option is aimed at organisations that need to keep data completely isolated from cloud providers.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AI Factories, formerly called a private cloud, supplies a fully managed environment that includes AWS Trainium chips or Nvidia GPUs, networking, storage and databases, all operated in the customer’s facility.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The deployment uses Amazon’s Nitro v7 hardware, which isolates workloads so that prompts, outputs and file uploads cannot be accessed by Anthropic or AWS, preventing any “context exhaust” from being harvested.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "A new service called Claude Managed Agents for Bedrock lets enterprises run autonomous agents on Claude within the same on‑premises infrastructure.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Amazon states that Nitro v7 is a key reason Anthropic agreed to this deployment, and the move also supports the growing demand for open‑weight models that can be run on private hardware.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Large language models are typically hosted in public clouds, where the provider controls the hardware and can see all data that passes through the model.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source does not state that LLMs are 'typically hosted in public clouds' or that providers 'can see all data'. It only contrasts on-prem with cloud services generally. The specific claim about data visibility in public clouds is not in the text."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Some regulated sectors—such as finance, healthcare and government—require that data never leave their premises, limiting their ability to use powerful models like Claude.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions 'secure and sensitive areas' but does not explicitly list 'finance, healthcare and government' as sectors requiring data to never leave premises, nor does it state this limits their ability to use powerful models like Claude (it says they *can* have access). The specific sectors and the limitation claim are not in the source."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "By offering a managed on‑premises solution, AWS gives these customers access to state‑of‑the‑art AI while maintaining strict data isolation, a capability that was previously unavailable for proprietary models.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "AWS offers Claude on‑premises, keeping your data locked inside.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Claude can now run inside your own data centre via AWS’s AI Factories.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "If your firm handles finance or health data, you can use Claude without sending info to the cloud.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for rollout details as more enterprises adopt the on‑prem option.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Read the update to see if on‑prem Claude fits your company’s data‑privacy needs.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will on‑prem AI change your workflow?",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "AWS launches Claude on‑premises.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Anthropic Claude runs on‑premises via AWS",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Families living within a mile of Microsoft’s DataOne data center in New Jersey have filed a lawsuit alleging constant noise and vibration from the facility.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The complaint was filed by Jason Hernandez, whose five‑year‑old daughter loses sleep because the center’s 62 gas generators, exhaust systems and cooling fans operate 24 hours a day.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Other plaintiffs include Amber Ayrer, whose special‑needs daughter can no longer sit on the porch, and Sharon Freeman, who says her dogs stay indoors due to the loud, vibratory sounds.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The lawsuit describes the noise as a “distinctive combination of high‑pitched squealing, continuous engine roaring, low‑frequency rumbling, and tonal humming or whining,” which shakes walls and beds, and even pulses through bodies when the sound is inaudible.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "quotation not verbatim in source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Plaintiffs claim the disturbance has driven up utility bills, lowered property values, and caused physical symptoms such as headaches, nausea, and sleep loss.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Plaintiffs' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The complaint cites more than 10,000 residents allegedly harmed, noting that prolonged exposure could lead to hearing impairment, tinnitus, increased stress, and secondary psychological harms.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The county health department said it could not intervene under existing noise ordinances, prompting the residents to seek court relief.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Data centers traditionally operate with large power and cooling equipment that can generate significant acoustic output, but most are sited away from dense residential areas to avoid complaints.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Microsoft partnered with local businesses to build DataOne, a facility that relies on 62 gas generators and extensive exhaust and fan systems to maintain uptime, a design choice that amplifies continuous sound levels.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "While data‑center noise is a known issue, the combination of high‑frequency squeal and low‑frequency vibration described in the complaint is unusually disruptive, especially for vulnerable populations such as children with special needs and pets, which is why the plaintiffs are pursuing legal action.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Microsoft's DataOne blasts nonstop noise, hurting families.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "The lawsuit says DataOne runs 62 generators nonstop, creating high‑pitched squeal and rumble.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "If you live nearby, you could lose sleep, face headaches, and see utility bills rise.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch the lawsuit outcome—it could change how data centers are sited.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Read the case details—court rulings may reshape data‑center placement rules near homes.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Should noisy data centers be banned near homes?",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Microsoft's DataOne sued over nonstop noise.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Residents sue over nonstop noise from DataOne center",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: model check unavailable, removed unchecked (LLMError)"
+      ]
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Lawmakers’ scrutiny of Nvidia’s chip sales could prompt stricter export controls, limiting the supply of advanced AI hardware that businesses rely on for development and deployment",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Amazon’s new safety‑approval requirement means AI toys that do not meet privacy and age‑appropriate standards will be de‑listed, protecting children from harmful or inappropriate content",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "Amazon States that Nitro v7 is a key reason Anthropic agreed to this deployment, and the move also supports the growing demand for open‑weight models that can be run on private hardware.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states Amazon says Nitro v7 is a reason, not that 'Amazon States' it is a 'key reason' (though 'one reason' is close, the second part is the issue). More critically, the source says enterprises are adopting open-weight models, implying they run *those* on private hardware, but the claim says the move supports demand for open-weight models. The source actually suggests the move helps Anthropic compete *against* the trend of open-weight models by putting Claude where it couldn't otherwise go. The claim misinterprets the relationship between the deployment and open-weight demand."
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "layer2_flagged": 26,
+  "cards_fallback": 1,
+  "unused": 8,
+  "headline_rescued": {
+    "was": "Nvidia CEO faces congressional grilling as Amazon tightens AI toy rules",
+    "problems": [
+      "model check: model check unavailable, removed unchecked (LLMError)"
+    ]
+  },
+  "date": "2026-12-04",
+  "slug": "2026-12-04-nvidia-ceo-faces-congressional-grilling-as-amazon",
+  "model": "groq:qwen/qwen3.8-27b"
+}
