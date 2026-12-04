@@ -1,214 +1,73 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-03T19:26:10+00:00",
+ "collected_at": "2026-12-04T18:00:39+00:00",
  "website": {
-  "status": "ok",
-  "visitors_28d": 151,
-  "visitors_day": 0,
-  "daily": [
-   {
-    "day": "2026-11-07",
-    "visitors": 7
-   },
-   {
-    "day": "2026-11-08",
-    "visitors": 10
-   },
-   {
-    "day": "2026-11-09",
-    "visitors": 7
-   },
-   {
-    "day": "2026-11-10",
-    "visitors": 8
-   },
-   {
-    "day": "2026-11-11",
-    "visitors": 6
-   },
-   {
-    "day": "2026-11-12",
-    "visitors": 14
-   },
-   {
-    "day": "2026-11-13",
-    "visitors": 9
-   },
-   {
-    "day": "2026-11-14",
-    "visitors": 2
-   },
-   {
-    "day": "2026-11-15",
-    "visitors": 8
-   },
-   {
-    "day": "2026-11-16",
-    "visitors": 5
-   },
-   {
-    "day": "2026-11-17",
-    "visitors": 1
-   },
-   {
-    "day": "2026-11-18",
-    "visitors": 11
-   },
-   {
-    "day": "2026-11-19",
-    "visitors": 3
-   },
-   {
-    "day": "2026-11-20",
-    "visitors": 6
-   },
-   {
-    "day": "2026-11-21",
-    "visitors": 9
-   },
-   {
-    "day": "2026-11-22",
-    "visitors": 4
-   },
-   {
-    "day": "2026-11-23",
-    "visitors": 0
-   },
-   {
-    "day": "2026-11-24",
-    "visitors": 9
-   },
-   {
-    "day": "2026-11-25",
-    "visitors": 2
-   },
-   {
-    "day": "2026-11-26",
-    "visitors": 1
-   },
-   {
-    "day": "2026-11-27",
-    "visitors": 0
-   },
-   {
-    "day": "2026-11-28",
-    "visitors": 4
-   },
-   {
-    "day": "2026-11-29",
-    "visitors": 3
-   },
-   {
-    "day": "2026-11-30",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-01",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-02",
-    "visitors": 4
-   },
-   {
-    "day": "2026-12-03",
-    "visitors": 17
-   },
-   {
-    "day": "2026-12-04",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-05",
-    "visitors": 0
-   }
-  ],
-  "top_paths": [
-   {
-    "path": "/",
-    "title": "Five Minute AI",
-    "visitors": 9
-   },
-   {
-    "path": "/posts/2026-12-03-openai-adds-proactive-dots-assistants-to-chatgpt",
-    "title": "OpenAI adds proactive “dots” assistants to ChatGPT Plus · Five Minute AI",
-    "visitors": 3
-   },
-   {
-    "path": "/posts/2026-11-24-spacex-faces-lawsuits-over-xai-s-grok",
-    "title": "SpaceX faces lawsuits over xAI's Grok generating sexualized images · Five Minute AI",
-    "visitors": 3
-   },
-   {
-    "path": "/posts/2026-11-18-google-expands-gemini-tasks-to-hundreds-of",
-    "title": "Google expands Gemini Tasks to more users · Five Minute AI",
-    "visitors": 2
-   },
-   {
-    "path": "/posts/2026-11-15-nvidia-faces-pressure-to-reinstate-ceo-jensen",
-    "title": "Board members warn AI leadership cannot be trusted · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/posts/2026-11-27-nvidia-pauses-ai-server-shipments-to-southeast",
-    "title": "Nvidia pauses AI server shipments to Southeast Asia amid export compliance review · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/posts/2026-11-28-openai-sues-apple-over-alleged-trade-secret",
-    "title": "OpenAI sues Apple over alleged trade‑secret theft · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/posts/2026-11-30-nvidia-ceo-jensen-huang-to-testify-before",
-    "title": "Nvidia CEO Jensen Huang to testify before Congress on chip exports · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/privacy",
-    "title": "Privacy policy · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/posts/2026-11-03-anthropic-warns-it-may-soon-cross-its",
-    "title": "Anthropic warns it may soon cross its own threshold for faster AI progress · Five Minute AI",
-    "visitors": 1
-   }
-  ],
-  "top_refs": [
-   {
-    "name": "(direct)",
-    "visitors": 22
-   },
-   {
-    "name": "fiveminuteai.net",
-    "visitors": 6
-   },
-   {
-    "name": "Google",
-    "visitors": 1
-   }
-  ],
-  "reads_7d": {
-   "post_views": 13,
-   "read_30s": 1,
-   "read_half": 2,
-   "read_end": 1,
-   "read_end_rate": 0.077
-  }
+  "status": "error",
+  "error": "HTTP 404"
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 14,
-  "media_count": 93,
+  "media_count": 96,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 10,
+   "views": 22,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18141273748726698",
+    "timestamp": "2026-12-04T12:19:04+0000",
+    "permalink": "https://www.instagram.com/reel/Dghr_AfK0My/",
+    "type": "VIDEO",
+    "caption": "Amazon announced a pre-approval process for AI toys after dangerous advice incidents.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 4,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 6.5,
+    "skip_rate": 62.5,
+    "reposts": 0
+   },
+   {
+    "id": "17891551113621540",
+    "timestamp": "2026-12-04T05:31:11+0000",
+    "permalink": "https://www.instagram.com/p/Dgg9WAlDp7T/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "Nvidia CEO Jensen Huang faces congressional scrutiny",
+    "likes": 1,
+    "comments": 0,
+    "reach": 2,
+    "views": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "17942393133123021",
+    "timestamp": "2026-12-04T03:31:22+0000",
+    "permalink": "https://www.instagram.com/reel/DggvlxGBK_m/",
+    "type": "VIDEO",
+    "caption": "Nvidia CEO Jensen Huang admits chips went to China.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 122,
+    "views": 138,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 8.8,
+    "skip_rate": 37.6,
+    "reposts": 0
+   },
    {
     "id": "18135405980494397",
     "timestamp": "2026-12-03T12:32:16+0000",
@@ -217,13 +76,13 @@
     "caption": "OpenAI's GPT-6.2 breaches UK test in five hours.",
     "likes": 0,
     "comments": 0,
-    "reach": 3,
-    "views": 7,
+    "reach": 8,
+    "views": 13,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 5.1,
-    "skip_rate": 50,
+    "avg_watch_s": 6.5,
+    "skip_rate": 44.4,
     "reposts": 0
    },
    {
@@ -234,7 +93,7 @@
     "caption": "OpenAI adds proactive “dots” assistants to ChatGPT Plus",
     "likes": 0,
     "comments": 0,
-    "reach": 2,
+    "reach": 3,
     "views": 7,
     "saved": 0,
     "shares": 0,
@@ -251,13 +110,13 @@
     "caption": "OpenAI adds proactive dots that can cut your monthly bills.",
     "likes": 0,
     "comments": 0,
-    "reach": 23,
-    "views": 26,
+    "reach": 33,
+    "views": 36,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 6.5,
-    "skip_rate": 76,
+    "avg_watch_s": 5.0,
+    "skip_rate": 82.9,
     "reposts": 0
    },
    {
@@ -1347,69 +1206,32 @@
     "avg_watch_s": 5.6,
     "skip_rate": 61.2,
     "reposts": 0
-   },
-   {
-    "id": "18057447428804643",
-    "timestamp": "2026-11-09T06:56:17+0000",
-    "permalink": "https://www.instagram.com/reel/DfgvKZ2lkKd/",
-    "type": "VIDEO",
-    "caption": "Nvidia's board is investigating CEO Jensen Huang's link to a suspected Chinese spy.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 142,
-    "views": 165,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 8.8,
-    "skip_rate": 45.1,
-    "reposts": 0
-   },
-   {
-    "id": "18640741858041838",
-    "timestamp": "2026-11-08T10:31:27+0000",
-    "permalink": "https://www.instagram.com/reel/DfejARtGTiO/",
-    "type": "VIDEO",
-    "caption": "Microsoft dissolves its AI Frontiers team, ending a dedicated research hub.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 109,
-    "views": 118,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 2,
-    "avg_watch_s": 5.4,
-    "skip_rate": 62.3,
-    "reposts": 0
-   },
-   {
-    "id": "17910466977332990",
-    "timestamp": "2026-11-08T07:31:16+0000",
-    "permalink": "https://www.instagram.com/reel/DfeOYC2G1-6/",
-    "type": "VIDEO",
-    "caption": "Anthropic’s AI tools doubled research speed, making employees 12× more productive.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 106,
-    "views": 117,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 5.0,
-    "skip_rate": 58.4,
-    "reposts": 0
    }
   ]
  },
  "youtube": {
   "status": "ok",
   "subscribers": 6,
-  "channel_views": 532,
+  "channel_views": 547,
   "shorts": {
+   "jvTyJ-TM-_U": {
+    "title": "Nvidia CEO admits chips to China",
+    "published": "2026-12-04T03:31:53Z",
+    "viewCount": 2,
+    "likeCount": 0,
+    "commentCount": 1
+   },
+   "Bbdk5ffqHAU": {
+    "title": "Amazon announced a pre‑approval process for AI toys after dangerous advice incidents",
+    "published": "2026-12-04T12:19:38Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "aYBH1DJRGis": {
     "title": "OpenAI launches proactive dots on ChatGPT",
     "published": "2026-12-03T03:31:49Z",
-    "viewCount": 4,
+    "viewCount": 10,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1423,7 +1245,7 @@
    "w7G8BYjXhJg": {
     "title": "Meta’s Muse Charm sells for $299",
     "published": "2026-12-02T03:40:49Z",
-    "viewCount": 7,
+    "viewCount": 8,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1451,7 +1273,7 @@
    "qqt-6S20uCo": {
     "title": "Nvidia halted H200 sales in China after board ousted CEO Jensen Huang. #Shorts",
     "published": "2026-11-22T03:31:47Z",
-    "viewCount": 42,
+    "viewCount": 43,
     "likeCount": 1,
     "commentCount": 0
    },
@@ -1744,8 +1566,8 @@
    }
   },
   "summary": {
-   "shorts": 48,
-   "zero_views": 5,
+   "shorts": 50,
+   "zero_views": 6,
    "median_views": 4
   }
  }

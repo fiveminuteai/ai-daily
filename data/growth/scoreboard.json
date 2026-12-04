@@ -1,14 +1,14 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "window": [
-  "2026-11-27",
-  "2026-12-03"
+  "2026-11-28",
+  "2026-12-04"
  ],
  "this_week": {
-  "reels": 6,
-  "reach": 68.0,
-  "skip_rate": 55.3,
-  "avg_watch_s": 6.4,
+  "reels": 8,
+  "reach": 72.0,
+  "skip_rate": 54.5,
+  "avg_watch_s": 6.5,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -16,9 +16,9 @@
   "follows_per_week": 1
  },
  "last_week": {
-  "reels": 15,
-  "reach": 107,
-  "skip_rate": 55.1,
+  "reels": 11,
+  "reach": 110,
+  "skip_rate": 50,
   "avg_watch_s": 5.9,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 55.3,
+   "value": 54.5,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 6.4,
+   "value": 6.5,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -79,6 +79,20 @@
    "youtube": null
   },
   {
+   "id": "17942393133123021",
+   "day": "2026-12-04",
+   "caption": "Nvidia CEO Jensen Huang admits chips went to China.",
+   "reach": 122,
+   "skip_rate": 37.6,
+   "avg_watch_s": 8.8,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-04-reel-1",
+   "youtube": "https://www.youtube.com/shorts/jvTyJ-TM-_U"
+  },
+  {
    "id": "18059911514583926",
    "day": "2026-12-02",
    "caption": "Apple accused of stealing OpenAI's hardware plans.",
@@ -91,20 +105,6 @@
    "comments": 0,
    "ours": "2026-12-02-reel-3",
    "youtube": null
-  },
-  {
-   "id": "17973654024195969",
-   "day": "2026-12-03",
-   "caption": "OpenAI adds proactive dots that can cut your monthly bills.",
-   "reach": 23,
-   "skip_rate": 76,
-   "avg_watch_s": 6.5,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-03-reel-1",
-   "youtube": "https://www.youtube.com/shorts/aYBH1DJRGis"
   }
  ]
 }
