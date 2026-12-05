@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T00:48:56+00:00",
+ "updated": "2026-12-05T18:01:53+00:00",
  "window_days": 90,
  "judged_at_days": 11,
  "medians": {
   "duo": {
-   "n": 45,
+   "n": 47,
    "reach": 111,
    "watch_s": 6.2,
    "held": 0.426,
@@ -279,9 +279,9 @@
    "hook": "Google will turn Search into personal knowledge agent for you.",
    "judged": "early",
    "x": {
-    "reach": 1.04,
-    "watch_s": 1.56,
-    "held": 1.56,
+    "reach": 1.05,
+    "watch_s": 1.55,
+    "held": 1.54,
     "sent_saved": null
    },
    "overall": 1.36,
@@ -1338,6 +1338,27 @@
    "time": "13:00"
   },
   {
+   "id": "2026-12-03-reel-2",
+   "date": "2026-12-03",
+   "kind": "duo",
+   "hook": "OpenAI's GPT‑6.2 breaches UK test in five hours.",
+   "judged": "early",
+   "x": {
+    "reach": 0.07,
+    "watch_s": 1.58,
+    "held": 1.31,
+    "sent_saved": null
+   },
+   "overall": 0.53,
+   "category": "models",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "job",
+   "pace": "slow",
+   "hook_number": true,
+   "time": "18:00"
+  },
+  {
    "id": "2026-11-18-reel-4",
    "date": "2026-11-18",
    "kind": "duo",
@@ -1377,6 +1398,27 @@
    "hook_type": "untagged",
    "pain": "untagged",
    "pace": "no duo",
+   "hook_number": false,
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-03-reel-1",
+   "date": "2026-12-03",
+   "kind": "duo",
+   "hook": "OpenAI adds proactive dots that can cut your monthly bills.",
+   "judged": "early",
+   "x": {
+    "reach": 0.3,
+    "watch_s": 0.81,
+    "held": 0.4,
+    "sent_saved": null
+   },
+   "overall": 0.46,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "tools",
+   "pace": "slow",
    "hook_number": false,
    "time": "09:00"
   },
