@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-05",
+  "slug": "2026-12-05-openai-reports-50-billion-revenue-as-new",
+  "headline": "OpenAI reports $50 billion revenue as new models launch amid billing glitch",
+  "dek": "OpenAI’s annualized revenue was about $50 billion by the end of November, according to sources cited by the Wall Street Journal[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "products",
+    "tools",
+    "openai",
+    "revenue",
+    "ai-models",
+    "security",
+    "cryptography"
+  ],
+  "what_happened": [
+    "OpenAI’s revenue sits near $50 billion, new GPT‑6.2 models launched with a billing glitch, and ad sales hit a $3 billion one‑day run rate[S1].",
+    "AI reproduced a 2015‑known ECC attack, exposing risk to 256‑bit curves used widely[S3].",
+    "Nvidia halted AI chip shipments to Megaspeed in June 2025 over inspection refusal and smuggling worries[S4]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "OpenAI reports $50 billion revenue, new model rollout",
+      "category": "products",
+      "paragraphs": [
+        "OpenAI’s annualized revenue was about $50 billion by the end of November, according to sources cited by the Wall Street Journal[S1]. The figure was essentially unchanged from two months earlier, indicating flat growth for the quarter[S1]. New versions of its flagship models were launched on November 17, but the revenue dip suggests they have not driven immediate sales[S1].",
+        "OpenAI corrected the mistake and warned that users would reach their limits 40 % faster on Astra and 25 % faster on Sol, potentially prompting higher credit purchases or plan upgrades[S1]. She cautioned that the figure may not reflect a steady rate, but it marks a new one‑day high for ad sales[S1].",
+        "The company remains private, so detailed financials are unavailable until it chooses to go public again, a decision likely tied to presenting a stronger growth narrative[S1]."
+      ],
+      "card": {
+        "hook": "OpenAI’s annualized revenue was about $50 billion by the end of November, according to sources cited by the Wall Street Journal[S1].",
+        "points": [
+          "The figure was essentially unchanged from two months earlier, indicating flat growth for the quarter[S1].",
+          "The company remains private, so detailed financials are unavailable until it chooses to go public again, a decision likely tied to presenting a stronger growth narrative[S1]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will OpenAI’s pricing changes affect your workflow?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "pain": "money",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 3,
+      "title": "AI reveals old NSA weakness in elliptic curve cryptography",
+      "category": "tools",
+      "paragraphs": [
+        "A large language model reproduced a cryptographic attack that the NSA has reportedly known since 2015, showing the weakness applies to 256‑bit elliptic curve systems such as Curve25519[S3]. The finding was posted on Hacker News on 04 December 2026 and references an NSA advisory about Recent discoveries affecting some cryptographic systems[S3]. The post argues that the AI‑generated proof makes the vulnerability effectively public, reducing any surveillance advantage the Five Eyes might have had[S3].",
+        "The NSA’s advisory mentions elliptic curve cryptography (ECC) as the class of algorithms impacted, while RSA and post‑quantum lattice schemes remain unaffected[S3]. NSA’s CNSA 1.0 list, released in 2015, still approves algorithms like P‑384 and modular‑exponentiation DH with 128‑bit security, but excludes the compromised 256‑bit curves[S3]. The advisory recommends enabling post‑quantum cryptography where possible and otherwise using the strongest approved classical options[S3].",
+        "If an attack can solve these problems faster than expected, the encryption can be broken[S3]. The NSA’s earlier knowledge of such a weakness meant agencies could potentially decrypt traffic using these curves, but the AI‑driven rediscovery forces a shift to stronger curves or post‑quantum methods[S3]."
+      ],
+      "card": {
+        "hook": "An AI just recreated an NSA‑known attack on 256‑bit curves like Curve25519[S3].",
+        "points": [
+          "Now the AI proof makes the Curve25519 weakness public, ending NSA’s secret edge[S3]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will you switch to post‑quantum crypto soon?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "An AI just recreated an NSA‑known attack on 256‑bit curves like Curve25519[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, my data just got invited to a party"
+            },
+            {
+              "who": "spark",
+              "kind": "comeback",
+              "text": "So your data’s the life of party?"
+            },
+            {
+              "who": "guest",
+              "text": "Even the coffee mug showed up late.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Now the AI proof makes the Curve25519 weakness public, ending NSA’s secret edge[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Now my coffee crashes like the data did",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The box’s deadpan coffee jokes riff on the tech scare in a family‑friendly way."
+        },
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 4,
+      "title": "Nvidia halts chips to Megaspeed",
+      "category": "products",
+      "paragraphs": [
+        "The halt was linked to concerns that chips could be diverted to China[S4]. Huang said the decision was made by Nvidia general counsel Tim Teter[S4].",
+        "Huang explained that Megaspeed receives computers built with Nvidia chips that sometimes sit in boxes awaiting deployment[S4]. When Nvidia asked to examine those boxes, Megaspeed allegedly refused, prompting Teter to place the shipments on a no‑ship list[S4]. Huang also disclosed a personal relationship with former Megaspeed executive Alice Huang, whom U.S. officials suspect of espionage for China[S4].",
+        "The Senate hearing highlighted the tension between commercial partnerships and national security oversight in the fast‑growing AI hardware market[S4]."
+      ],
+      "card": {
+        "hook": "Nvidia halts Megaspeed shipments over China concerns[S4].",
+        "points": [
+          "Nvidia placed Megaspeed shipments on a no‑ship list, citing diversion risk to China[S4].",
+          "If your AI workloads use Nvidia chips, those boxes may now sit idle instead of deploying[S4].",
+          "The Senate hearing highlighted tension between partnerships and national‑security oversight[S4]."
+        ],
+        "take": "Read the details on Nvidia's shipment halt and its security implications[S4].",
+        "take_kind": "read",
+        "ask": "Should tech firms police their partners more[S4]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Nvidia’s supply‑chain move could affect AI workloads that rely on its chips.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Nvidia bans Megaspeed shipments over China risk[S4].",
+        "cover_hi": "bans Megaspeed",
+        "repaired": true
+      }
+    },
+    {
+      "story": 5,
+      "title": "NightFalcon automates security review of business workflows",
+      "category": "products",
+      "paragraphs": [
+        "Intuit and OpenAI announced NightFalcon on 3 December 2026 as an AI‑powered system to review complex business workflows for security gaps[S5]. The tool combines Intuit’s business‑context data with OpenAI models accessed through Daybreak Red and Daybreak Blue[S5]. It is intended to help engineers identify and fix vulnerabilities that span multiple services and repositories[S5].",
+        "NightFalcon scans business rules, permissions and authentication checks across services, linking potential flaws to the specific workflows they affect[S5]. In Intuit’s internal use, 87 % of the findings were confirmed vulnerabilities that were subsequently fixed, while the remaining issues were judged benign[S5]. The system reports context, evidence and reproduction steps so engineers can understand and remediate each problem efficiently[S5].",
+        "As AI accelerates code production, security teams face more frequent changes that can unintentionally expose data or weaken access controls[S5]. Traditional manual reviews struggle to keep pace with the speed and breadth of modern micro‑service architectures[S5]."
+      ],
+      "card": {
+        "hook": "Intuit and OpenAI launched NightFalcon, an AI tool that finds security gaps[S5].",
+        "points": [
+          "Intuit says it helps engineers fix vulnerabilities that span many services and code repositories[S5].",
+          "Intuit reports that in internal tests, 87% of NightFalcon’s findings were real bugs fixed[S5]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will AI replace manual security reviews?",
+        "reel": 7,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Intuit and OpenAI launched NightFalcon, an AI tool that finds security gaps[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Security gaps? Guess the office printer finally got a hobby as a detective."
+            },
+            {
+              "who": "spark",
+              "text": "Intuit says it helps engineers fix vulnerabilities that span many services and code repositories[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "So now my code needs a shrink—apparently even functions get feelings.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Intuit reports that in internal tests, 87% of NightFalcon’s findings were real bugs fixed[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Real bugs? Maybe the printer’s new detective gig will finally catch them.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "light, relatable jokes that tie back make it mildly shareable"
+        },
+        "pain": "job",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "The stagnant revenue despite new model releases suggests OpenAI’s growth may rely more on subscription upgrades and ad sales than on fresh product hype, influencing investor confidence and pricing strategies for enterprise users[S1].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users",
+    "speaker": "Tibo Sottiaux",
+    "source": "S1"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-05T00:14:47+00:00",
+      "title": "OpenAI reports $50 billion revenue, new model rollout",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-04T16:00:11+00:00",
+      "title": "AI reveals old NSA weakness in elliptic curve cryptography",
+      "publisher": "an.dywa.ng (via Hacker News)",
+      "category": "tools"
+    },
+    {
+      "time": "2026-12-03T16:40:08+00:00",
+      "title": "Nvidia halts chips to Megaspeed",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-03T14:00:00+00:00",
+      "title": "NightFalcon automates security review of business workflows",
+      "publisher": "OpenAI",
+      "category": "products"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-05T00:14:47+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "publisher": "an.dywa.ng (via Hacker News)",
+      "published": "2026-12-04T16:00:11+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-03T16:40:08+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publisher": "OpenAI",
+      "published": "2026-12-03T14:00:00+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-05T00:42:51+00:00",
+  "verification": {
+    "checked": 63,
+    "ok": 30,
+    "repaired": 1,
+    "dropped": 32,
+    "unused": 41,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 755,
+  "reading_minutes": 4,
+  "edition": "short"
+}

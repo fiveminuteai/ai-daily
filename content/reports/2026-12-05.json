@@ -1,0 +1,1290 @@
+{
+  "checked": 63,
+  "ok": 30,
+  "repaired": 1,
+  "dropped": 32,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI reports $50 billion revenue as new models launch amid billing glitch",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "OpenAI’s annualized revenue hit about $50 billion by late November with flat quarterly growth, even as it rolled out GPT‑6.2 Astra and Sol on Nov 17, though a billing error limited immediate sales impact",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Nov' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "OpenAI’s revenue sits near $50 billion, new GPT‑6.2 models launched with a billing glitch, and ad sales hit a $3 billion one‑day run rate.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Claude still yields disallowed output when fed old jailbreak prompts, per a December 2026 security analysis.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "AI reproduced a 2015‑known ECC attack, exposing risk to 256‑bit curves used widely.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Nvidia halted AI chip shipments to Megaspeed in June 2025 over inspection refusal and smuggling worries.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "NightFalcon automatically finds and validates security gaps across multi‑service business workflows, fixing 87 % of identified issues.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI’s annualized revenue was about $50 billion by the end of November, according to sources cited by the Wall Street Journal.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The figure was essentially unchanged from two months earlier, indicating flat growth for the quarter.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "New versions of its flagship models were launched on November 17, but the revenue dip suggests they have not driven immediate sales.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The November 17 release included GPT‑6.2 Astra and Sol, but a billing error discounted usage for most users, as Tibo Sottiaux explained on X on November 25.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms the billing error and the November 25 statement, but does not explicitly state that Astra and Sol were part of the November 17 release."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI corrected the mistake and warned that users would reach their limits 40 % faster on Astra and 25 % faster on Sol, potentially prompting higher credit purchases or plan upgrades.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "CFO Sarah Friar highlighted an ad‑revenue surge, noting a one‑day $3 billion run rate on Cyber Monday, extrapolated from a single day’s sales and following a $2 billion milestone a month earlier.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'surge' is not in the source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "She cautioned that the figure may not reflect a steady rate, but it marks a new one‑day high for ad sales.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI’s revenue model blends subscription fees with advertising on its free and low‑tier plans, a mix that can smooth earnings when model uptake slows.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the blend of ads and subscription fees but does not state it smooths earnings when model uptake slows."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The company remains private, so detailed financials are unavailable until it chooses to go public again, a decision likely tied to presenting a stronger growth narrative.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Debt and data‑center commitments could affect future profitability, making the current revenue snapshot a key indicator for investors and users alike.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes debt and data‑center commitments but does not claim they will affect profitability or that current revenue is a key indicator."
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "OpenAI $50 billion revenue stalls as new AI models miss sales.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"about $50\"; keep \"about\"",
+        "every source hedges (\"OpenAI’s annualized revenue reportedly hovers at $50B\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "OpenAI reported about $50 billion annualized revenue, unchanged from two months earlier.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "A billing glitch means Astra users hit limits 40 % faster, likely pushing upgrades.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for OpenAI’s next earnings update to see if ad sales sustain growth.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "If you rely on OpenAI’s free tier, expect faster usage limits and consider budgeting for higher‑cost plans.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will OpenAI’s pricing changes affect your workflow?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI’s annualized revenue reportedly hovers at $50B\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] cover",
+      "text": "OpenAI $50 billion revenue stalls.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"about $50\"; keep \"about\"",
+        "every source hedges (\"OpenAI’s annualized revenue reportedly hovers at $50B\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI reports $50 billion revenue, new model rollout",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Anthropic's Claude chatbot continues to be susceptible to previously reported jailbreak prompts, according to a December 4, 2026 report.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The vulnerability was highlighted by David Kuszmar, a lead AI researcher at Gazzetta and an independent cybersecurity researcher.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Anthropic has not publicly responded to the findings as of the article date.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The report notes that the same jailbreak techniques that bypassed earlier versions of Claude remain effective, despite Anthropic's recent public offering in November.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Kuszmar demonstrated that the prompts can force Claude to produce disallowed content, showing that the model's safety filters have not been updated to block these patterns.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No sentence in the source describes Kuszmar demonstrating prompts forcing disallowed content or safety filters not being updated."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "No patch or mitigation has been announced by Anthropic, and the issue persists in the live deployment used by customers.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions unresponsiveness but does not state that no patch or mitigation was announced nor that the issue persists in live deployment."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Jailbreak exploits are crafted inputs that trick language models into ignoring their built‑in safety rules, a known risk for conversational AI.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source provides no definition of jailbreak exploits or their risk to conversational AI."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Anthropic launched Claude as a competitor to other chatbots, emphasizing safety, yet legacy exploits still work, indicating gaps in ongoing model hardening.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not discuss Claude's launch purpose, safety emphasis, or ongoing model hardening."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Understanding these weaknesses helps users assess the reliability of AI assistants in sensitive applications.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not address how understanding weaknesses aids user assessment of AI reliability."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Anthropic's Claude still falls for old jailbreak exploits, risking user data.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions Claude falling for old jailbreak exploits but does not mention any risk to user data."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Researchers showed the same jailbreak prompts still bypass Claude's safety filters.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "If you rely on Claude at work, it could reveal disallowed content unexpectedly.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention work use or unexpected disallowed content."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Anthropic has not announced a patch, so watch for future updates.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source provides no information about a patch announcement."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Stay cautious using Claude for sensitive tasks until Anthropic releases a fix.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should AI providers be forced to fix jailbreaks?",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Claude still vulnerable to jailbreaks.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Claude still vulnerable to known jailbreaks",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "A large language model reproduced a cryptographic attack that the NSA has reportedly known since 2015, showing the weakness applies to 256‑bit elliptic curve systems such as Curve25519.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The finding was posted on Hacker News on 04 December 2026 and references an NSA advisory about recent discoveries affecting some cryptographic systems.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The post argues that the AI‑generated proof makes the vulnerability effectively public, reducing any surveillance advantage the Five Eyes might have had.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The NSA’s advisory mentions elliptic curve cryptography (ECC) as the class of algorithms impacted, while RSA and post‑quantum lattice schemes remain unaffected.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The weakness targets 256‑bit curves, which have been the default in browsers like Chrome and Firefox, VPN tools such as WireGuard, and messaging apps including Signal and WhatsApp.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'VPN' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "NSA’s CNSA 1.0 list, released in 2015, still approves algorithms like P‑384 and modular‑exponentiation DH with 128‑bit security, but excludes the compromised 256‑bit curves.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The advisory recommends enabling post‑quantum cryptography where possible and otherwise using the strongest approved classical options.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Elliptic curve cryptography provides security by making certain mathematical problems hard to solve; the size of the curve (e.g., 256 bits) determines the difficulty level.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not discuss how curve size determines difficulty or describe ECC security mechanism."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "If an attack can solve these problems faster than expected, the encryption can be broken.",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The NSA’s earlier knowledge of such a weakness meant agencies could potentially decrypt traffic using these curves, but the AI‑driven rediscovery forces a shift to stronger curves or post‑quantum methods.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "NSA’s AI rediscovery threatens 256‑bit encryption.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "A large language model reproduced an NSA‑known attack on 256‑bit elliptic curves like Curve25519.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "That means browsers, VPNs and messaging apps you use could be vulnerable to decryption.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'VPNs' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for updates as agencies push post‑quantum crypto or stronger curves later this year.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not specify a timeline such as \"later this year\" for agency updates"
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Consider checking if your tools support post‑quantum or stronger curves and stay tuned for security updates.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will you switch to post‑quantum crypto soon?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "AI revives NSA’s 256‑bit crack.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "An AI just recreated an NSA‑known attack on 256‑bit curves like Curve25519.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "The NSA advisory says the flaw hits browsers such as Chrome and Firefox.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions browsers using Curve25519 but does not state that the NSA advisory says the flaw hits those browsers."
+      ]
+    },
+    {
+      "where": "card[2] duo line 7",
+      "text": "Now the AI proof makes the Curve25519 weakness public, ending NSA’s secret edge.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "AI reveals old NSA weakness in elliptic curve cryptography",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "In June 2025 Nvidia stopped sending AI chips to Malaysian data‑center operator Megaspeed after the company resisted inspection of its equipment, Nvidia CEO Jensen Huang told the Senate Banking Committee on 3 December 2026.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms the testimony but does not specify the date 3 December 2026."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The halt was linked to concerns that chips could be diverted to China.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Huang said the decision was made by Nvidia general counsel Tim Teter.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Huang explained that Megaspeed receives computers built with Nvidia chips that sometimes sit in boxes awaiting deployment.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "When Nvidia asked to examine those boxes, Megaspeed allegedly refused, prompting Teter to place the shipments on a no‑ship list.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Huang also disclosed a personal relationship with former Megaspeed executive Alice Huang, whom U.S. officials suspect of espionage for China.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The action reflects broader U.S. concerns about technology supply chains feeding China’s AI ambitions.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions chip‑smuggling concerns but does not describe broader U.S. worries about supply chains feeding China’s AI ambitions."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Nvidia, a leading supplier of GPUs for AI workloads, must comply with export controls overseen by the Department of Commerce.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that Nvidia must comply with export controls overseen by the Department of Commerce."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The Senate hearing highlighted the tension between commercial partnerships and national security oversight in the fast‑growing AI hardware market.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Nvidia halted chips to Megaspeed over inspection.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "In June 2025 Nvidia stopped sending AI chips to Megaspeed after it refused inspection.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "If your AI workloads rely on Nvidia hardware, shipments could be delayed by export checks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions export checks causing shipment delays"
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for further Senate hearings on AI supply‑chain rules.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports a past Senate hearing, not future hearings"
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "Stay aware of potential delays in AI hardware due to export controls.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should export checks slow AI progress?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Nvidia halts chips to Megaspeed over inspection.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia halts chips to Megaspeed",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Intuit and OpenAI announced NightFalcon on 3 December 2026 as an AI‑powered system to review complex business workflows for security gaps.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The tool combines Intuit’s business‑context data with OpenAI models accessed through Daybreak Red and Daybreak Blue.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It is intended to help engineers identify and fix vulnerabilities that span multiple services and repositories.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "NightFalcon scans business rules, permissions and authentication checks across services, linking potential flaws to the specific workflows they affect.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "In Intuit’s internal use, 87 % of the findings were confirmed vulnerabilities that were subsequently fixed, while the remaining issues were judged benign.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The system reports context, evidence and reproduction steps so engineers can understand and remediate each problem efficiently.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "As AI accelerates code production, security teams face more frequent changes that can unintentionally expose data or weaken access controls.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Traditional manual reviews struggle to keep pace with the speed and breadth of modern micro‑service architectures.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "NightFalcon aims to close this gap by automatically mapping security implications across the entire workflow, a need shared by many enterprises handling complex, multi‑service processes.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Intuit and OpenAI built NightFalcon, an AI‑powered security‑review system to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and reposi\""
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "OpenAI's NightFalcon patches 87% of workflow bugs instantly.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports 87% of findings were fixed but does not say they were patched instantly or refer to \"bugs\"; claim adds unsupported detail."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "NightFalcon scans rules, permissions and auth across services, linking flaws to specific workflows.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "In Intuit tests, 87% of findings were real vulnerabilities that were fixed, boosting engineers' security posture.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms 87% were fixed but does not mention boosting engineers' security posture."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "More enterprises may adopt NightFalcon to close security gaps in complex, multi‑service processes.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Claim is a forward‑looking prediction with no supporting evidence in the source."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Read about NightFalcon if you manage code security; it could change how bugs are discovered and fixed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will AI replace manual security reviews?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "OpenAI's NightFalcon fixes 87% bugs.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "Intuit and OpenAI launched NightFalcon, an AI tool that finds security gaps.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "Intuit says it helps engineers fix vulnerabilities that span many services and code repositories.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "Intuit reports that in internal tests, 87% of NightFalcon’s findings were real bugs fixed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "NightFalcon automates security review of business workflows",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "The stagnant revenue despite new model releases suggests OpenAI’s growth may rely more on subscription upgrades and ad sales than on fresh product hype, influencing investor confidence and pricing strategies for enterprise users",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The AI‑generated demonstration of a 256‑bit elliptic‑curve weakness, previously known to the NSA, makes the flaw public and may compel browsers, VPNs, and messaging apps to migrate to stronger curves or post‑quantum schemes, affecting everyday encryption security",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'VPNs' not in cited source"
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "The report notes that the same jailbreak techniques that bypassed earlier versions of Claude remain effective, despite Anthropic's Recent public offering in November.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the November IPO but does not state that the same jailbreak techniques remain effective despite it."
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "OpenAI's $50 billion revenue stalls as new models miss sales.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"about $50\"; keep \"about\"",
+        "every source hedges (\"OpenAI’s annualized revenue reportedly hovers at $50B\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "OpenAI’s annualized revenue reportedly hovers at about $50 billion, flat since two months ago.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Users may hit AI limits 40% faster on Astra and 25% faster on Sol, prompting higher credit purchases.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "OpenAI remains private, so detailed finances stay hidden until a possible future public filing.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Expect higher AI usage costs soon, so budget for extra credits if you rely on OpenAI tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will rising AI costs hurt your workflow?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI’s annualized revenue reportedly hovers at $50B\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "OpenAI's $50 billion revenue stalls.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"about $50\"; keep \"about\"",
+        "every source hedges (\"OpenAI’s annualized revenue reportedly hovers at $50B\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "NSA’s AI uncovers 256‑bit curve flaw.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions LLMs reproducing the flaw, not NSA's AI uncovering it."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "A large language model reproduced an NSA‑known attack on 256‑bit elliptic curves like Curve25519.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "The advisory says agencies should shift to stronger curves or post‑quantum methods.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "The vulnerability could let Five Eyes decrypt traffic that used those curves.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "If you rely on Curve25519, consider stronger curves or post‑quantum crypto as the NSA advises.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Will you switch to post‑quantum crypto?",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "AI uncovers NSA’s 256‑bit flaw.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Nvidia halts Megaspeed shipments over China concerns.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Nvidia placed Megaspeed shipments on a no‑ship list, citing diversion risk to China.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "If your AI workloads use Nvidia chips, those boxes may now sit idle instead of deploying.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The Senate hearing highlighted tension between partnerships and national‑security oversight.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Read the details on Nvidia's shipment halt and its security implications.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Should tech firms police their partners more?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Nvidia bans Megaspeed shipments over China risk.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "OpenAI's NightFalcon flags security gaps in business workflows, protecting data.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions NightFalcon detecting security gaps but does not state it protects data as the claim asserts."
+      ]
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "NightFalcon identified that 87% of findings were real vulnerabilities and were fixed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Engineers get clear evidence and steps, so they can remediate issues faster, lowering risk to your apps.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms engineers receive evidence and steps, but does not state this lowers risk to apps, so the claim is not fully supported."
+      ]
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "As code changes accelerate, firms may lean on AI reviews to keep up.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes faster code changes create challenges, but does not explicitly say firms are leaning on AI reviews to keep up."
+      ]
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Your company's software could become safer with AI‑driven reviews.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Will AI replace manual security checks?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "OpenAI's NightFalcon finds 87% real vulnerabilities.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source attributes the 87% figure to Intuit's report, not to OpenAI, and does not state that OpenAI's NightFalcon \"finds\" 87% real vulnerabilities."
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 24,
+  "cards_repaired": 1,
+  "cards_fallback": 3,
+  "unused": 41,
+  "date": "2026-12-05",
+  "slug": "2026-12-05-openai-reports-50-billion-revenue-as-new",
+  "model": "groq:openai/gpt-oss-120b"
+}

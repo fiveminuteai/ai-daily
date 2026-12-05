@@ -1,0 +1,98 @@
+=== STORY 1 (suggested section: products) ===
+
+[S1] TechCrunch — "OpenAI’s annualized revenue reportedly hovers at $50B" (05 December 2026)
+OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal.
+That figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the sources told the WSJ. (OpenAI did not immediately respond to our request for comment.)
+Interestingly, OpenAI also introduced new versions of its flagship models on November 17. The lack of an immediate bump in revenue could suggest the new models haven’t taken off as quickly as the AI lab hoped they would.
+Complicating matters, existing subscribers benefited from what OpenAI’s Tibo Sottiaux described on X as a billing issue with the models.
+“We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users,” he wrote on November 25 . He said that OpenAI had fixed the issue and told subscribers they would “reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol.”
+In other words, users may have to buy more credits or upgrade their subscription plans if they want to rely heavily on the new models. If users are thirsty enough for these models, that could help OpenAI boost revenue in the quarters to come.
+Meanwhile, OpenAI CFO Sarah Friar is talking up the company’s advertising business is going, which helps OpenAI generate revenues on its free and lowest-tier subscription plans.
+A clip from her talk at the Axios AI+Summit on December 3 went viral in which she extolled the company’s ad revenue on Cyber Monday.
+“On Cyber Monday — it is taking a one-day, so I don’t want to oversell it — but we annualized a $3 billion run rate, from less than a month when we hit $2 billion. Now, it will take a bit for that to become a steady run rate,” she said in the clip .
+Note that, even as she shared that statistic, she cautioned against reading too much into the $3 billion number. After all, it was extrapolated from a single day’s revenue, and on the biggest online shopping day of the year.
+Maybe a better way to interpret her remarks is that, apparently, OpenAI’s ad sales hit a new one-day high, just a month after of hitting another revenue milestone.
+The public won’t be able to assess OpenAI’s financial health firsthand until the company returns to the process of going public and shares its financials. It likely won’t do that until it’s got a good growth story to tell, especially given that its disclosures are expected to show a substantial amount of debt and financial commitments tied to data centers.
+In the meantime, OpenAI has more than $130 billion on 
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S2] IEEE Spectrum — "Anthropic’s Claude Still Falls for Old Jailbreak Exploits" (04 December 2026)
+Anthropic’s Claude Still Falls for Old Jailbreak Exploits
+
+The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot
+David Kuszmar is a lead AI researcher at media research lab Gazzetta and an independent cybersecurity researcher.
+In Times Square, Anthropic ads loomed large on the day of its initial public offering in November.
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: tools) ===
+
+[S3] an.dywa.ng (via Hacker News) — "Did AI rediscover a cryptographic attack NSA had known since 2015?" (04 December 2026)
+Did AI rediscover a cryptographic attack NSA had known since 2015?
+The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use” 1 , namely elliptic curve cryptography (ECC) 2 3 . This discovery is separate from the galactic quantum attack 4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA 5 .
+I suspect the Recent Discovery is not new, but a rediscovery. There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves 6 . This weakness can no longer be kept secret due to LLMs having demonstrated the ability to reproduce it, which makes the risk of continued public use of 256-bit curves outweigh its surveillance benefits to the agencies.
+Unfortunately, 256-bit curves, Curve25519 in particular, are/were the default in Chrome, Firefox, WireGuard, Signal, WhatsApp and everywhere for a long time. The implication of this theory is that Five Eyes could have the capability to perform targeted decryption on captured internet traffic 7 .
+Dropping P-256 in 2015
+It’s most interesting to look at what haven’t been affected by the Recent Discovery. The NSA advisory says:
+Enabling PQC settings where available; otherwise configure to the strongest approved classical options. See the Appendix for CNSA 1.0-approved algorithms. 8
+CNSA 1.0 was NSA’s list of algorithms approved for use on information up to TOP SECRET. Released in 2015, it’s ancient. Somehow the cryptographic bombshell didn’t hurt these algorithms, they are still fine in the interim, even if Chinese models find the same Recent Discovery in a few months.
+Here are the asymmetric algorithms in CNSA 1.0:
+Algorithm
+Minimum security level 9
+Elliptic Curve DSA
+192 bits (P-384)
+Elliptic Curve DH
+Modular exponentiation DH
+128 bits (3072-bit modulus)
+RSA
+Elliptic curves got singled out as needing 192 bits of security while modular exponentiation DH (which also relies on the hardness of discrete logarithm) and RSA got a pass with 128 bits. The previous version of the approved list, Suite B, had P-256 which “mysteriously vanished” 10 and RSA was added back by surprise. In 2017 NIST announced intentions 11 to standardise the 128-bit security level Curve25519 for US government use in alignment with commercial/open-source adoption. This did not materialise.
+If the NSA were informed of a surprise practical elliptic curve attack a few weeks ago, how could they be so sure this attack won’t be optimised (as new attacks tend to) to break 384-bit or b
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: products) ===
+
+[S4] TechCrunch — "Huang explains why Nvidia banned Megaspeed in June 2025" (03 December 2026)
+Huang explains why Nvidia banned Megaspeed in June 2025
+Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted Nvidia’s efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers on Thursday.
+Megaspeed is at the center of an investigation into whether CEO Jensen Huang had knowledge of chip diversion to China. Huang has admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S. officials believe is a Chinese spy.
+During a hearing held by the Senate Banking Committee, Huang pointed the finger at Nvidia’s general counsel, Tim Teter, as being responsible for making the decision. He could not say whether Nvidia alerted the Department of Commerce of its concerns regarding Megaspeed, but promised to investigate and let the Committee know when Nvidia did notify Commerce.
+“At some point … we got the impression [Megaspeed] did not want us to look at some of the boxes for whatever reason,” Huang said, explaining that Megaspeed receives computers made with Nvidia chips, which sometimes sit in boxes waiting to be deployed. “When Tim Teter learned about that, he put them on a no-ship list.”
+“I learned about that later,” Huang continued about Megaspeed’s changed status, saying he didn’t recall when he learned, but that Teter told him.
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Newsletters
+Subscribe for the industry’s biggest tech news
+Related
+AI Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate Rebecca Bellan 23 hours ago
+Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
+AI Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling Amanda Silberling 1 day ago
+Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
+AI Warren tears into Nvidia’s Huang over China chip sales and Trump ties Rebecca Bellan 1 day ago
+Warren tears into Nvidia’s Huang over China chip sales and Trump ties
+Latest in AI
+In Brief TSMC adds $100B to Arizona factory because everyone is thirsty for chips Kirsten Korosec 2 hours ago
+TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+AI OpenAI is restricting its independent evaluators, Apollo Research exec says Tim Fernholz 3 hours ago
+OpenAI is restricting its independent evaluators, Apollo Research exec says
+AI Jensen Huang’s testimony has made Nvidia’s mess a lot bigger Russell Brando
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: models) ===
+
+[S5] OpenAI — "Intuit and OpenAI build NightFalcon to secure complex workflows" (03 December 2026)
+Intuit and OpenAI build NightFalcon to secure complex workflows
+NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.
+As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.
+Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.
+In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.
+“Intuit and OpenAI built NightFalcon together to tackle a challenge many companies share: potential security gaps that span multiple services. We open-sourced it so other security teams can build on it and raise the bar for how complex workflows are reviewed.”
+Tracing vulnerabilities across complex workflows
+As AI enables teams to write and change code more quickly, security teams have more code to keep up with. Each change can affect who can access data or where business rules are enforced. A feature can pass its functional tests and still leave a security gap.
+Consider a reimbursement workflow in which one service records requests, another approves them and a third sends payments. If the system doesn’t check who is allowed to edit a request, one user could change another person’s approved amount from $50 to $500. If that change doesn’t trigger a new approval, the payment service could see the request as approved and pay the higher amount.
+Beyond approval failures like this one, NightFalcon looks for authorization gaps, excessive permissions, and missing authentication. It examines how these weaknesses affect the full business workflow, including who can take an action and which service should enforce each rule.
+Investigating those connections manually across pr
