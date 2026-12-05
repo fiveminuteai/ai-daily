@@ -7,8 +7,8 @@
  "this_week": {
   "reels": 10,
   "reach": 72.0,
-  "skip_rate": 51.5,
-  "avg_watch_s": 7.5,
+  "skip_rate": 51.1,
+  "avg_watch_s": 7.2,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 51.5,
+   "value": 51.1,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.5,
+   "value": 7.2,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false

@@ -1,20 +1,34 @@
 {
  "reels_counted": 76,
- "checked": "2026-12-05T18:01:53+00:00",
+ "checked": "2026-12-05T23:57:21+00:00",
  "lessons": [
   {
-   "lesson": "Use hook types that highlight the stakes of the story, as they show a strong positive effect on outcome.",
+   "lesson": "Avoid using a \"no duo\" pacing style, as it shows a strong negative effect on outcomes.",
    "evidence": [
-    "hook type = stakes: n 22, effect 0.5"
+    "pace = no duo: n 29, effect -0.77"
    ],
-   "added": "2026-11-29T18:00:41+00:00"
+   "added": "2026-12-05T23:57:21+00:00"
   },
   {
-   "lesson": "Avoid a brisk, duo‑style pacing; reels with no duo pacing have a large negative effect and should be minimized.",
+   "lesson": "Incorporate \"stakes\" hooks, which have a clearly positive impact on performance.",
    "evidence": [
-    "pace = no duo: n 26, effect -0.74"
+    "hook type = stakes: n 39, effect 0.57"
    ],
-   "added": "2026-11-29T18:00:41+00:00"
+   "added": "2026-12-05T23:57:21+00:00"
+  },
+  {
+   "lesson": "Do not rely on \"untagged\" hook types, since they are associated with a large negative effect.",
+   "evidence": [
+    "hook type = untagged: n 26, effect -0.51"
+   ],
+   "added": "2026-12-05T23:57:21+00:00"
+  },
+  {
+   "lesson": "Avoid framing content around \"untagged\" pain points, as they correlate with a substantial negative effect.",
+   "evidence": [
+    "pain = untagged: n 26, effect -0.51"
+   ],
+   "added": "2026-12-05T23:57:21+00:00"
   }
  ],
  "youtube": {
