@@ -174,7 +174,11 @@ def _save_item(root: Path, iid: str, **fields) -> None:
     path = queue_path(root, iid[:10])
     queue = json.loads(path.read_text(encoding="utf-8"))
     item = next(i for i in queue["items"] if i["id"] == iid)
-    item.update(decided_at=datetime.now(timezone.utc).isoformat(timespec="seconds"), **fields)
+    # 7 Dec 2026: once posted, decided_at is the posting time (the control app shows it); a later note such as a
+    # playlist retry must not move it
+    if item.get("status") != "posted" or not item.get("decided_at") or "status" in fields:
+        item["decided_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    item.update(fields)
     path.write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
     # 9 Nov 2026: a run uploaded a Short, then lost the record when its commit clashed with a push to the same
     # queue file, and the next run uploaded it again. Every change is also journalled, so the record step can

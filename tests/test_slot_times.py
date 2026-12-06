@@ -65,9 +65,50 @@ def test_clock_checkout_includes_the_queue():
 
 
 def test_late_post_does_not_count_as_its_slot_time():
+    """The platform's publish time decides, not decided_at: on 5 Dec a playlist retry rewrote decided_at two hours
+    after an on-time post. Both formats are real: Instagram's +0000 and YouTube's Z."""
     from fma.learn import posted_time
-    on_time = {"status": "posted", "scheduled_at": "2026-12-04T03:30:00+00:00", "decided_at": "2026-12-04T03:31:34+00:00"}
-    late = {"status": "posted", "scheduled_at": "2026-12-04T11:30:00+00:00", "decided_at": "2026-12-04T12:20:00+00:00"}
-    assert posted_time(on_time) == "09:00"
-    assert posted_time(late) is None
-    assert posted_time({"scheduled_at": "2026-12-04T11:30:00+00:00"}) == "17:00"
+    retried = {"status": "posted", "scheduled_at": "2026-12-05T03:30:00+00:00", "decided_at": "2026-12-05T05:31:23+00:00"}
+    assert posted_time(retried, "2026-12-05T03:31:30+0000") == "09:00"
+    assert posted_time(retried, "2026-12-05T03:31:40Z") == "09:00"
+    late = {"status": "posted", "scheduled_at": "2026-12-04T11:30:00+00:00"}
+    assert posted_time(late, "2026-12-04T12:19:00+0000") is None
+    assert posted_time(late) == "17:00"
+
+
+def test_a_note_after_posting_keeps_the_posting_time(tmp_path):
+    from fma import social_queue as sq
+    path = sq.queue_path(tmp_path, "2026-12-05")
+    path.parent.mkdir(parents=True)
+    path.write_text(json.dumps({"items": [{"id": "2026-12-05-reel-1", "status": "approved", "decided_at": None}]}))
+    item = lambda: json.loads(path.read_text(encoding="utf-8"))["items"][0]  # noqa: E731
+    sq._save_item(tmp_path, "2026-12-05-reel-1", status="posted")
+    assert item()["decided_at"]
+    q = json.loads(path.read_text(encoding="utf-8"))
+    q["items"][0]["decided_at"] = "2026-12-05T03:31:45+00:00"
+    path.write_text(json.dumps(q))
+    sq._save_item(tmp_path, "2026-12-05-reel-1", youtube_playlist=True)
+    assert item()["decided_at"] == "2026-12-05T03:31:45+00:00" and item()["youtube_playlist"] is True
+
+
+def test_an_early_trial_fires_though_its_queue_is_made_after_the_clock_planned(tmp_path):
+    """8 Dec 2026: Reel 1 tries 08:00 (02:30 UTC). Walk the chain of clock runs from the daily post."""
+    from datetime import timedelta
+    from fma.clock import MAX_SLEEP, QUEUE_HOP, awaiting_queue, events, plan, queue_events, schedule
+    sched = schedule({"daily": "05:45", "reels": ["09:00", "18:00"], "carousel": "11:00", "stats": "23:30"})
+    now, fired = datetime(2026, 12, 8, 0, 15, 20, tzinfo=timezone.utc), []
+    made = now.replace(minute=43)
+    for _ in range(10):
+        path = tmp_path / "data/social/2026-12-08.json"
+        if now >= made and not path.exists():
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({"items": [{"status": "approved", "scheduled_at": "2026-12-08T02:30:00+00:00"}]}))
+        ev = tuple(sorted(set(events(sched)) | set(queue_events(tmp_path, now))))
+        secs, wf = plan(now, QUEUE_HOP if awaiting_queue(tmp_path, now, sched) else MAX_SLEEP, ev)
+        now += timedelta(seconds=secs + 5)
+        if wf:
+            fired.append((now.strftime("%H:%M"), wf))
+            break
+    assert fired == [("02:30", "post-scheduled.yml")]
+    assert not awaiting_queue(tmp_path, now, sched)                        # queue is there: no more short hops
+    assert not awaiting_queue(tmp_path / "none", now.replace(hour=4), sched)   # past the first slot: never hops all day

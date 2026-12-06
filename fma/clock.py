@@ -125,6 +125,18 @@ def queue_events(root: Path, now: datetime) -> tuple[tuple[str, str], ...]:
     return tuple(sorted(out))
 
 
+QUEUE_HOP = timedelta(minutes=30)
+
+
+def awaiting_queue(root: Path, now: datetime, sched: dict) -> bool:
+    """7 Dec 2026: the run that starts the daily post then slept until the first usual slot (09:00), but the day's
+    queue, made half an hour later, may hold an 08:00 trial. So between the post's time and the first usual Reel,
+    while today's queue is missing, the clock takes short hops and looks again."""
+    local = now.astimezone(timezone(IST))
+    return (_mins(sched["daily"]) <= local.hour * 60 + local.minute < _mins(sched["reels"][0])
+            and not (root / "data" / "social" / f"{local:%Y-%m-%d}.json").exists())
+
+
 def plan(now: datetime, max_sleep: timedelta = MAX_SLEEP, ev: tuple[tuple[str, str], ...] = EVENTS) -> tuple[int, str]:
     """(seconds to sleep, workflow to start after the sleep or "" for a hop that only passes time)."""
     when, workflow = next_event(now, ev)
@@ -141,6 +153,7 @@ if __name__ == "__main__":
     if not (site.parents[1] / "data" / "social").is_dir():   # 4 Dec 2026: a sparse checkout left it out, trial missed
         print("clock: data/social is not checked out, so queued off-slot times are invisible", file=sys.stderr)
     ev = tuple(sorted(set(events(sched)) | set(queue_events(site.parents[1], now))))
-    seconds, workflow = plan(now, timedelta(minutes=int(test_hop)) if test_hop else MAX_SLEEP, ev)
+    longest = QUEUE_HOP if awaiting_queue(site.parents[1], now, sched) else MAX_SLEEP
+    seconds, workflow = plan(now, timedelta(minutes=int(test_hop)) if test_hop else longest, ev)
     print(f"sleep={seconds}\nworkflow={workflow}")
     sys.exit(0)

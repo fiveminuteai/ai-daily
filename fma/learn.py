@@ -72,14 +72,16 @@ def latest_numbers(root: Path) -> dict[str, dict]:
     return out
 
 
-def _features(item: dict, post: dict, date: str, players: dict) -> dict:
-    """What we decided for one Reel (shared by the Instagram and YouTube datasets)."""
+def _features(item: dict, post: dict, date: str, players: dict, out_at: str | None = None) -> dict:
+    """What we decided for one Reel (shared by the Instagram and YouTube datasets). `out_at` is when that platform
+    says it was published."""
+    time = posted_time(item, out_at)
     secs = post.get("sections") or []
     sec = secs[item["story"]] if isinstance(item.get("story"), int) and item["story"] < len(secs) else {}
     card = sec.get("card") or {}
     hook = re.sub(r"\[S\d+\]", "", item.get("hook") or card.get("hook") or "")
     return {"id": item["id"], "date": date, "slot": int(item["id"].rsplit("-", 1)[-1]),
-            "time": posted_time(item), "late": bool(item.get("scheduled_at")) and posted_time(item) is None,
+            "time": time, "late": bool(item.get("scheduled_at")) and time is None,
             "category": sec.get("category") or "unknown",
             "player": player_of(" ".join([sec.get("title") or "", hook]), players) or "other",
             "hook_number": bool(re.search(r"\d", hook)), "hook_words": len(hook.split()),
@@ -124,7 +126,7 @@ def youtube_dataset(root: Path) -> list[dict]:
             got = numbers.get(video_id(item.get("youtube_url") or ""))
             if item.get("platform") != "instagram_reel" or not got or got["age_h"] < MATURE_HOURS:
                 continue
-            rows.append({**_features(item, post, qpath.stem, players), "views": int(got.get("viewCount", 0)),
+            rows.append({**_features(item, post, qpath.stem, players, got["published"]), "views": int(got.get("viewCount", 0)),
                          "likes": int(got.get("likeCount", 0)), "age_h": got["age_h"]})
     for r, z in zip(rows, _z([math.log1p(r["views"]) for r in rows]) if rows else []):
         r["outcome"] = round(z, 3)
@@ -145,7 +147,7 @@ def dataset(root: Path) -> list[dict]:
             got = numbers.get(str(item.get("media_id")))
             if not got or got["age_h"] < MATURE_HOURS or got.get("reach") is None:
                 continue
-            rows.append({**_features(item, post, qpath.stem, players),
+            rows.append({**_features(item, post, qpath.stem, players, got["timestamp"]),
                 "reach": got["reach"], "watch_s": got.get("avg_watch_s"), "shares": got.get("shares") or 0,
                 "saved": got.get("saved") or 0, "comments": got.get("comments") or 0, "age_h": got["age_h"],
                 # 15 Nov 2026: the share that left in the first seconds (for fma/multiplier.py) and the test arm
@@ -198,14 +200,15 @@ def _ist_hhmm(iso: str | None) -> str | None:
 LATE_MIN = 30
 
 
-def posted_time(item: dict) -> str | None:
+def posted_time(item: dict, out_at: str | None = None) -> str | None:
     """The slot time (IST HH:MM) a Reel counts under, or None when it went out more than LATE_MIN minutes after it
     was scheduled (4 Dec 2026: the 17:00 trial posted ~17:50 when the clock missed it; that is not a 17:00 result).
-    decided_at is when the post went out; items without it keep their scheduled time."""
-    at, done = item.get("scheduled_at"), item.get("decided_at")
-    if at and done and item.get("status") == "posted":
+    `out_at` is the platform's own publish time. Never decided_at: a playlist retry two hours later rewrote it, and
+    an on-time Reel counted as late (5 Dec 2026). Without `out_at` the scheduled time stands."""
+    at = item.get("scheduled_at")
+    if at and out_at:
         try:
-            late = (datetime.fromisoformat(done) - datetime.fromisoformat(at)).total_seconds() / 60
+            late = (datetime.fromisoformat(out_at) - datetime.fromisoformat(at)).total_seconds() / 60
         except (TypeError, ValueError):
             late = 0
         if abs(late) > LATE_MIN:
