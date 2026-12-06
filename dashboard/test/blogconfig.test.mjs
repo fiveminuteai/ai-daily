@@ -84,11 +84,12 @@ test("a save changes exactly the requested values and nothing else in either fil
 
 test("schedule times are written in the form fma/clock.py reads", () => {
   const r = applyChanges(real, { "schedule.daily": "05:15", "schedule.reels": ["08:00", "12:30", "20:00"], "schedule.stats": "22:30" });
-  assert.deepEqual(changedLines(real.site, r.texts.site).map(([, b]) => b), ['  daily: "05:15"', '  reels: ["08:00", "12:30", "20:00"]', '  stats: "22:30"']);
+  // a comment after a value in the live file stays and is no concern of this test (it blocked deploys 2-6 Dec 2026)
+  assert.deepEqual(changedLines(real.site, r.texts.site).map(([, b]) => b.replace(/\s+#.*$/, "")), ['  daily: "05:15"', '  reels: ["08:00", "12:30", "20:00"]', '  stats: "22:30"']);
   assert.match(r.message, /reels 09:00,13:00,19:00 -> 08:00,12:30,20:00/);
   // fewer Reels is allowed; the clock and the queue use the new list from the next day
   const two = applyChanges(real, { "schedule.reels": ["10:00", "18:00"] });
-  assert.match(two.texts.site, /^ {2}reels: \["10:00", "18:00"\]$/m);
+  assert.match(two.texts.site, /^ {2}reels: \["10:00", "18:00"\](\s+#.*)?$/m);
   assert.equal(applyChanges(real, { "schedule.reels": ["09:00", "13:00", "19:00"] }).changes.length, 0);   // same list: no change
 });
 
