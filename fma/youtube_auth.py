@@ -11,7 +11,7 @@ on stdin: nothing is printed, written to disk, or put on a command line. Afterwa
 `--print` prints the refresh token instead of saving it (for another repository or Chakra's Credential Manager).
 
 Before running it, in Google Cloud Console (console.cloud.google.com), free:
-1. Create a project, enable "YouTube Data API v3".
+1. Create a project, enable "YouTube Data API v3" and "YouTube Analytics API".
 2. Google Auth Platform / OAuth consent screen: External, app name "Five Minute AI uploader", your Google account
    as a test user, then Publishing status "In production". In "Testing", Google expires refresh tokens after 7
    days. Unverified is fine for your own channel (you'll see an "unverified app" warning once; continue).
@@ -33,7 +33,9 @@ from pathlib import Path
 
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
-SCOPE = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
+# yt-analytics.readonly (7 Dec 2026): how long people stay and whether the Shorts feed shows us (fma/youtube.analytics)
+SCOPE = ("https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl "
+         "https://www.googleapis.com/auth/yt-analytics.readonly")
 REPO = "fiveminuteai/ai-daily"
 
 

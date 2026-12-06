@@ -48,3 +48,39 @@ Pavan: "build a strategy to push youtube views, they are dead. work on autopilot
 4. **Measure for 14 days** (from 23 Nov): views per Short, share of Shorts with zero views, subscribers. Baseline
    above. If the two-a-day Shorts still show "No views" after a week, the cross-post itself is the problem, and we
    test YouTube-first versions (different opening frame, no Instagram-only lines in the video).
+
+## 7 Dec 2026: YouTube gets its own loop (fma/youtube_loop.py)
+
+**Result of the 22 Nov plan:** it did not work. 54 Shorts, median 3 views, 8 at zero, 6 subscribers. Baseline for the
+new loop. For scale, vidIQ (July 2026; 367,243 channels that reached 10 Shorts in 90 days, so a flattering sample) has
+a median of 1,362 views for a channel's first Short. Ours are hardly shown at all.
+
+**Checked and ruled out:** the Shorts are public, crawlable, Shorts-eligible and open in 249 regions. No source found
+shows that API uploads are held back.
+
+**What the sources support** (official first):
+- YouTube's policy page (answer/1311392): templated, mass-produced AI video and readings of news feeds lose
+  monetisation; invented characters with their own narrative are allowed. It is a monetisation rule, not a reach rule.
+- A reach change favouring original over re-uploaded Shorts from 1 Oct 2026 is reported by several sites; we have not
+  read YouTube's own post.
+- OverseerOS (Oct 2026; 18,148 Shorts, 1,221 channels): 12-48 hours between Shorts goes with more views than under 3
+  hours. An association, not proof. Nothing reliable was found on length, or on news against how-to.
+
+**Our own 50 mature Shorts:** stories a viewer can use had a median of 10 views, company and court news 2. The words
+were chosen after seeing these numbers, so this is a guess to test, not a finding.
+
+**The formula:** one Short a day, its own video (headline on screen from the first frame, YouTube's handle, no "Pinned",
+which the API can't do), the most useful story. Tests, one at a time: topic (useful / strongest story), time (20:30 /
+07:45), title (cover / hook). Ten Shorts an arm at least, so a test takes three weeks or more.
+
+**If it stays stuck:** after 14 such Shorts with a median under 10 views the state says `stuck`. Then the trouble is the
+channel, and the next step is a question for Pavan (a fresh channel, or a human voice).
+
+**Waiting on Pavan:** one more sign-in, for YouTube Analytics (how long people watch, whether the Shorts feed shows us).
+Public view counts of 0-10 say very little; that would say why.
+
+## Instagram times (7 Dec 2026, 78 Reels)
+
+Against the same day's other Reels: 13:00 x1.22 (19 Reels), 19:00 x1.13 (14), 10:00 x1.24 (3), 09:00 x0.88 (17), 16:00
+x0.87 (13). Only 13:00 is anywhere near a clear result. Reels at 17:00-18:00 since 3 Dec: 13, 14, 17 and 117 views.
+Set to 10:00, 13:00, 16:00, 19:00; the hour-either-way trials go on.

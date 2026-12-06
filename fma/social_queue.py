@@ -49,6 +49,11 @@ def slot_utc(date: str, hhmm: str) -> str:
     return local.astimezone(timezone.utc).isoformat(timespec="seconds")
 
 
+def own_youtube(site: dict) -> bool:
+    growth = site.get("growth") or {}
+    return bool(growth.get("youtube", True) and growth.get("youtube_own"))
+
+
 def item_id(date: str, platform: str) -> str:
     return f"{date}-{platform}"
 
@@ -100,6 +105,12 @@ def build_queue(post: dict, site: dict, existing: dict | None = None) -> dict:
                                                   "media_id", "error", "attempts", "youtube_url", "youtube_error",
                                                   "youtube_tries") if k2 in prev})
         items.append(item)
+    # YouTube's own Short (7 Dec 2026, fma/youtube_loop.py): one a day, its own story, cut and time
+    if own_youtube(site):
+        from .youtube_loop import item as youtube_item
+        yt = old.get(f"{post['date']}-youtube") or youtube_item(post, card_stories(post, limit=len(slots)), site, config.ROOT)
+        if yt:
+            items.append(yt)
     # checks dated today (fma/checks.py, 20 Nov 2026): their own carousel, approved when the piece was
     from .checks import queue_items
     for item in queue_items(config.CONTENT_DIR, post["date"], site):
@@ -320,8 +331,6 @@ def mirror(root: Path, iid: str, site: dict, http) -> str:
     from .youtube import YouTubeError, configured, upload_short, wanted
     if not (site.get("growth") or {}).get("youtube", True) or not configured():
         return ""
-    if not wanted(iid, site.get("growth") or {}):
-        return ""
     path = queue_path(root, iid[:10])
     item = next(i for i in json.loads(path.read_text(encoding="utf-8"))["items"] if i["id"] == iid)
     if item.get("youtube_url"):
@@ -334,6 +343,8 @@ def mirror(root: Path, iid: str, site: dict, http) -> str:
             _save_item(root, iid, youtube_playlist="in playlist" in note, playlist_tries=item.get("playlist_tries", 0) + 1)
             return note
         return ""
+    if own_youtube(site) or not wanted(iid, site.get("growth") or {}):
+        return ""                  # 7 Dec 2026: YouTube has its own Short; only the playlist retry above still runs
     if item.get("youtube_tries", 0) >= MAX_ATTEMPTS:
         return ""
     try:
@@ -351,6 +362,53 @@ def mirror(root: Path, iid: str, site: dict, http) -> str:
     note = extras(http, url, topic, ask)
     _save_item(root, iid, youtube_playlist="in playlist" in note)
     return f"; YouTube Short: {url}" + note
+
+
+def youtube_due(root: Path, item: dict, site: dict, http, now: datetime) -> str:
+    """Upload the day's own YouTube Short when its time has come (7 Dec 2026). Returns a note for the log, with FAILED
+    in it when the upload failed. Its own cut is used when this deploy rendered it for the same story; after
+    WAIT_FOR_MEDIA without it, the same story's Reel goes instead."""
+    from .youtube import YouTubeError, configured, extras, upload_short
+    iid = item["id"]
+    if item["status"] == "posted":
+        if item.get("youtube_playlist") is False and item.get("playlist_tries", 0) < MAX_ATTEMPTS and configured():
+            topic, _ask = _story_of(root, iid[:10], item)
+            note = extras(http, item["youtube_url"], topic, "")
+            _save_item(root, iid, youtube_playlist="in playlist" in note, playlist_tries=item.get("playlist_tries", 0) + 1)
+            return f"{iid}{note}"
+        return ""
+    tries = item.get("attempts", 0)
+    if item["status"] not in ("approved", "failed") or tries >= MAX_ATTEMPTS or not own_youtube(site):
+        return ""
+    if datetime.fromisoformat(item["scheduled_at"]) > now:
+        return ""
+    if not configured():
+        _save_item(root, iid, status="approved", error="YouTube secrets are not set")
+        return f"{iid} waiting: YouTube secrets are not set"
+    try:
+        got = http.get(f"{site['base_url'].rstrip('/')}/share/{iid[:10]}/media.json")
+        man = got.json() if got.status_code == 200 else {}
+    except Exception:  # noqa: BLE001
+        man = {}
+    cut = man.get("youtube") or {}
+    own = bool(cut.get("file")) and cut.get("story") == item["story"]
+    reel_file = item["media"][1].split(f"/share/{iid[:10]}/", 1)[-1]
+    reel = any(r.get("file") == reel_file and r.get("story") == item["story"] for r in man.get("reels", []))
+    if not own and (early(root, iid, now) or not reel):
+        _save_item(root, iid, status="approved", error="media not ready: the Short is not on the site yet")
+        return f"{iid} waiting: the Short is not on the site yet"
+    try:
+        url = upload_short(http, item["media"][0 if own else 1], item.get("edited_text") or item["text"],
+                           item.get("cover") or item["hook"], site, iid[:10])
+    except YouTubeError as exc:
+        gone = "outcome unknown" in str(exc)          # it may already be there: never uploaded twice
+        _save_item(root, iid, status="failed", error=str(exc), attempts=MAX_ATTEMPTS if gone else tries + 1)
+        return f"{iid} FAILED (recorded): {exc}"
+    _save_item(root, iid, status="posted", posted_url=url, youtube_url=url, error=None, own_cut=own)
+    topic, ask = _story_of(root, iid[:10], item)
+    note = extras(http, url, topic, ask)
+    _save_item(root, iid, youtube_playlist="in playlist" in note)
+    return f"{iid} posted to YouTube: {url}{note}"
 
 
 def _story_of(root: Path, date: str, item: dict) -> tuple[str, str]:
@@ -380,6 +438,9 @@ def act(root: Path, iid: str, action: str, text: str | None, site: dict, http, t
     if platform == "linkedin":
         _save_item(root, iid, status="approved", edited_text=edited)
         return f"{iid} approved: copy the text and post it on LinkedIn by hand"
+    if platform == "youtube":            # the posting run uploads it at its time (youtube_due)
+        _save_item(root, iid, status="approved", edited_text=edited, error=None)
+        return f"{iid} approved, goes to YouTube at {plan.get('scheduled_at')} (UTC) or the next posting run"
     if platform not in ("instagram", "instagram_reel"):
         raise ValueError(f"posting to {platform} is not switched on")
     when = plan.get("scheduled_at")
@@ -398,6 +459,11 @@ def due(root: Path, site: dict, http, token: str | None, now: datetime | None = 
     out = []
     for path in sorted(queue_path(root, "x").parent.glob("*.json"))[-2:]:
         for item in json.loads(path.read_text(encoding="utf-8"))["items"]:
+            if item["platform"] == "youtube":
+                note = youtube_due(root, item, site, http, now)
+                if note:
+                    out.append(note)
+                continue
             if item["platform"] not in ("instagram", "instagram_reel"):
                 continue
             if item["platform"] == "instagram_reel" and item["status"] == "posted":

@@ -15,7 +15,7 @@ const Heart: React.FC<{fill: number}> = ({fill}) => (
   </svg>
 );
 
-export const CommentDrop: React.FC<{text: string; since: number; fps: number; until?: number}> = ({text, since, fps, until}) => {
+export const CommentDrop: React.FC<{text: string; since: number; fps: number; until?: number; handle?: string; pinned?: boolean}> = ({text, since, fps, until, handle = 'fiveminute_ai', pinned = true}) => {
   if (since < 0) return null;
   const drop = spring({frame: since * fps, fps, config: {damping: 11, stiffness: 170, mass: 0.9}});
   const out = until !== undefined && since > until ? Math.max(0, 1 - (since - until) / 0.3) : 1;
@@ -32,8 +32,8 @@ export const CommentDrop: React.FC<{text: string; since: number; fps: number; un
           display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Bricolage', fontWeight: 800, fontSize: 40, color: NIGHT}}>5</div>
         <div style={{flex: 1, minWidth: 0}}>
           <div style={{display: 'flex', alignItems: 'center', gap: 14, fontFamily: 'Inter', fontSize: 30}}>
-            <span style={{fontWeight: 800, color: NIGHT}}>fiveminute_ai</span>
-            <span style={{color: '#8A86A3', fontWeight: 600}}>Pinned</span>
+            <span style={{fontWeight: 800, color: NIGHT}}>{handle}</span>
+            {pinned && <span style={{color: '#8A86A3', fontWeight: 600}}>Pinned</span>}
           </div>
           <div style={{marginTop: 8, fontFamily: 'Inter', fontWeight: 700, fontSize: size, lineHeight: 1.18, color: NIGHT}}>{text}</div>
           <div style={{marginTop: 14, fontFamily: 'Inter', fontWeight: 700, fontSize: 28, color: '#8A86A3'}}>Reply</div>

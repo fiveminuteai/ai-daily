@@ -288,8 +288,48 @@ def social_media(folder: Path, post: dict, site: dict) -> dict:
         except Exception as exc:  # noqa: BLE001
             logging.getLogger(__name__).warning("story reel %d failed: %s", k + 1, exc)
             out["story_reels"].append({"file": None, "story": n, "error": str(exc)[:300]})
+    out["youtube"] = youtube_cut(post, site, stories, folder)
     write_manifest(folder, post, out)
     return out
+
+
+def youtube_cut(post: dict, site: dict, stories: list, folder: Path) -> dict | None:
+    """The day's YouTube Short as its own video (7 Dec 2026, fma/youtube_loop.py): the same checked duo, with the
+    headline on screen throughout and YouTube's name instead of Instagram's. It is for the story the queue already
+    holds. A failure only costs this cut: the story's Reel goes to YouTube instead."""
+    import json
+    from .social_queue import own_youtube, queue_path
+    if not own_youtube(site) or str(post["date"]) < "2026-12-07":
+        return None
+    try:
+        from .duo_desk import closing_order, pick_guest, script, stock_duo
+        from .duo_reel import duo_reel
+        from .voice import OUTRO
+        from .youtube_loop import item
+        path = queue_path(config.ROOT, post["date"])
+        queued = next((i for i in json.loads(path.read_text(encoding="utf-8"))["items"] if i["platform"] == "youtube"),
+                      None) if path.exists() else None
+        entry = queued or item(post, stories, site, config.ROOT)
+        if not entry or entry["status"] == "posted":
+            return None
+        n = entry["story"]
+        sec = post["sections"][n]
+        card = {**sec["card"], "platform": "youtube"}
+        card["duo"] = card.get("duo") or stock_duo(card, pick_guest(sec))
+        sec = {**sec, "card": card}
+        if not duo_ok(post, sec):
+            return None
+        for closing in closing_order(datetime.fromisoformat(str(post["date"])).toordinal()):
+            guest, lines = script(card, OUTRO, pick=closing)
+            try:
+                duo_reel(post, sec, n, site, folder / "youtube.mp4", lines, guest=guest, renderer="remotion")
+                return {"file": "youtube.mp4", "story": n, "duo": guest}
+            except ValueError as exc:
+                if "cap" not in str(exc):
+                    raise
+    except Exception as exc:  # noqa: BLE001
+        print(f"::warning::YouTube cut failed, the Reel will go instead: {str(exc)[:300]}")
+    return None
 
 
 def write_manifest(folder: Path, post: dict, out: dict) -> None:
@@ -331,7 +371,7 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "media.json").write_text(json.dumps({
         "date": post["date"], "slug": post.get("slug"), "voice": voice_on(), "slides": out.get("slides", []),
-        "reel": out.get("reel"), "reels": reels}, ensure_ascii=False, indent=1), encoding="utf-8")
+        "reel": out.get("reel"), "reels": reels, "youtube": out.get("youtube")}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def reel_cover(post: dict, sec: dict, out, guest: str, lines: list | None = None) -> None:

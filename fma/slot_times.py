@@ -30,7 +30,9 @@ def _hhmm(mins: int) -> str:
 def valid(times: list[str], site: dict) -> bool:
     from .clock import schedule
     sched = (site or {}).get("schedule") or {}
-    return list(schedule({**sched, "reels": list(times)})["reels"]) == list(times)
+    got = schedule({**sched, "reels": list(times)})
+    # 7 Dec 2026: never on the carousel's own time, or the two would go out together
+    return list(got["reels"]) == list(times) and sched.get("carousel") not in times
 
 
 def base_times(site: dict, learned: dict | None = None) -> list[str]:

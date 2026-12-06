@@ -744,7 +744,7 @@ async function renderHistory() {
 }
 
 // ---------- social ----------
-const PLAT = { instagram: "Instagram", x: "X", linkedin: "LinkedIn", instagram_reel: "Instagram Reel" };
+const PLAT = { instagram: "Instagram", x: "X", linkedin: "LinkedIn", instagram_reel: "Instagram Reel", youtube: "YouTube Short" };
 const HOW = { api: ["Auto-post", "free Instagram API"], paid: ["Paid API", "about $0.20 a post"], manual: ["Manual", "copy and post by hand"] };
 
 function itemStatus(i) {
@@ -936,7 +936,7 @@ function statusLine(i) {
     return `<p class="stline ok">${i.posted_url ? `<a href="${esc(safeUrl(i.posted_url))}" target="_blank" rel="noopener noreferrer">View on Instagram ${svg("ext")}</a>` : "Posted"}
       ${i.youtube_url ? `<a class="yt" href="${esc(safeUrl(i.youtube_url))}" target="_blank" rel="noopener noreferrer">YouTube Shorts ${svg("ext")}</a>` : ""}
       ${i.decided_at ? `<span>Posted ${esc(whenText(i.decided_at))} IST</span>` : ""}</p>
-      ${isReel(i) && !i.youtube_url && i.id >= "2026-11-09" ? `<p class="stline warnline">${svg("warn")}<span>Not on YouTube: ${esc(i.youtube_error || "no upload recorded")}</span></p>` : ""}`;
+      ${isReel(i) && !i.youtube_url && i.id >= "2026-11-09" && i.id < "2026-12-07" ? `<p class="stline warnline">${svg("warn")}<span>Not on YouTube: ${esc(i.youtube_error || "no upload recorded")}</span></p>` : ""}`;
   }
   if (st === "overdue") {
     return `<p class="stline bad">${svg("warn")}<span>Not posted: approved for ${esc(whenText(i.scheduled_at))} IST and still waiting${i.error ? ` (${esc(i.error)})` : ""}. The next posting run retries it.</span></p>`;
@@ -1768,7 +1768,7 @@ view.addEventListener("change", (e) => {
     : s.type === "times" ? el.value.split(/[\s,]+/).filter(Boolean) : el.value === "" ? NaN : Number(el.value);
   const back = (msg) => { toast(`<b>${esc(s.label)}</b> ${msg}`, "err"); el.value = fmtSetting(s, blogValue(s)); };
   if (s.type === "time" && !/^\d\d:\d\d$/.test(v)) return back("needs a time like 05:45.");
-  if (s.type === "times" && (!v.length || v.length > 3 || !v.every((t) => /^\d\d:\d\d$/.test(t)))) return back("needs 1 to 3 times like 09:00, 13:00, 19:00.");
+  if (s.type === "times" && (!v.length || v.length > 5 || !v.every((t) => /^\d\d:\d\d$/.test(t)))) return back("needs 1 to 5 times like 09:00, 13:00, 19:00.");
   if (typeof v === "number" && (!Number.isFinite(v) || v < s.min || v > s.max || (s.type === "int" && !Number.isInteger(v)))) {
     return back(`must be ${s.type === "int" ? "a whole number " : ""}between ${num(s.min)} and ${num(s.max)}.`);
   }

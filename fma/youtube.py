@@ -216,6 +216,33 @@ def extras(http, url: str, topic: str, question: str, env: dict | None = None) -
     return "; " + ", ".join(notes) if notes else ""
 
 
+ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
+
+
+def analytics(http, access: str, ids: list[str], start: str, end: str) -> dict:
+    """7 Dec 2026: what public view counts can't say. Per Short: engaged views and how much of it people watch; for
+    the channel: where views come from (SHORTS is the Shorts feed). Needs the yt-analytics.readonly sign-in; without
+    it, or on any failure, a status and nothing else. Never raises."""
+    ask = {"per_short": {"dimensions": "video", "filters": f"video=={','.join(ids[:200])}", "sort": "-views", "maxResults": "200",
+                         "metrics": "views,engagedViews,averageViewDuration,averageViewPercentage,shares,subscribersGained"},
+           "sources": {"dimensions": "insightTrafficSourceType", "metrics": "views", "sort": "-views"}}
+    out: dict = {"status": "ok"}
+    for name, params in ask.items():
+        try:
+            r = http.get(ANALYTICS, params={"ids": "channel==MINE", "startDate": start, "endDate": end, **params},
+                         headers={"Authorization": f"Bearer {access}"})
+            if r.status_code == 403:
+                return {"status": "needs sign-in", "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"}
+            if r.status_code != 200:
+                return {"status": "error", "error": f"{name}: HTTP {r.status_code}"}
+            d = r.json()
+            cols = [c["name"] for c in d.get("columnHeaders", [])]
+            out[name] = {row[0]: dict(zip(cols[1:], row[1:])) for row in d.get("rows") or []}
+        except Exception as exc:  # noqa: BLE001
+            return {"status": "error", "error": f"{name}: {type(exc).__name__}"}
+    return out
+
+
 def shorts_stats(http, urls: list[str], env: dict | None = None) -> dict:
     """Each Short's public numbers and the channel's subscribers (videos.list / channels.list, 1 unit each call)."""
     env = os.environ if env is None else env
@@ -234,7 +261,10 @@ def shorts_stats(http, urls: list[str], env: dict | None = None) -> dict:
     ch = _call(http, "get", "channels?part=statistics&mine=true", access).get("items", [{}])
     cst = (ch[0] if ch else {}).get("statistics", {})
     views = [s.get("viewCount", 0) for s in shorts.values()]
-    return {"status": "ok", "subscribers": int(cst.get("subscriberCount", 0) or 0),
+    from datetime import date, timedelta
+    end = date.today()
+    return {"status": "ok", "analytics": analytics(http, access, ids, str(end - timedelta(days=28)), str(end)),
+            "subscribers": int(cst.get("subscriberCount", 0) or 0),
             "channel_views": int(cst.get("viewCount", 0) or 0), "shorts": shorts,
             "summary": {"shorts": len(views), "zero_views": sum(1 for x in views if not x),
                         "median_views": sorted(views)[len(views) // 2] if views else 0}}

@@ -234,14 +234,14 @@ export function buildDay({ date, now = new Date(), runs = [], deploys = [], post
   // social
   // what can really post: the story Reels, or the carousel on days before Reels existed (X is off, LinkedIn by hand)
   const all = queue?.items || [];
-  const items = all.filter((i) => i.platform === "instagram_reel" || (i.platform === "instagram" && !all.some((r) => r.platform === "instagram_reel")));
+  const items = all.filter((i) => i.platform === "instagram_reel" || i.platform === "youtube" || (i.platform === "instagram" && !all.some((r) => r.platform === "instagram_reel")));
   // 11 Nov 2026 audit: an approved Reel 40 minutes past its slot never posted (9 Nov 19:30); it is overdue, a failure,
   // and failures are counted before anything still pending
   const overdue = (i) => i.status === "approved" && i.posting === "api" && i.scheduled_at &&
     now.getTime() > Date.parse(i.scheduled_at) + 40 * 60 * 1000;
   const statusOf = (i) => (past && i.status === "pending" ? "expired" : overdue(i) ? "overdue" : i.status);
   const count = (s) => items.filter((i) => statusOf(i) === s).length;
-  const noShort = date >= "2026-11-09"            // YouTube Shorts started on 9 Nov 2026
+  const noShort = date >= "2026-11-09" && !all.some((i) => i.platform === "youtube")   // since 7 Dec 2026 YouTube has its own item
     ? items.filter((i) => i.platform === "instagram_reel" && i.status === "posted" && !i.youtube_url).length : 0;
   const nothingPosted = past && items.length && !count("posted") && !count("skipped");
   stages.push(stage("social", !items.length ? (post ? "pending" : after(false)) :

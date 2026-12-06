@@ -55,7 +55,7 @@ export const SETTINGS = [
   S("schedule.daily", "site", block("schedule"), "daily", "time", "03:00", "07:00", "Daily post",
     "When the day's post is written. Kept before 07:30, when the laptop backup checks for a missing post.", "schedule"),
   S("schedule.reels", "site", block("schedule"), "reels", "times", null, null, "Reel times",
-    "1 to 3 times, like 09:00, 13:00, 19:00: the first at least 90 minutes after the post, 30 minutes apart, the last by 23:00. Applies from the next day's queue; Reels already queued keep their times.", "schedule"),
+    "1 to 5 times, like 09:00, 13:00, 19:00: the first at least 90 minutes after the post, 30 minutes apart, the last by 23:00. Applies from the next day's queue; Reels already queued keep their times.", "schedule"),
   S("schedule.stats", "site", block("schedule"), "stats", "time", "20:00", "23:45", "Stats and learning",
     "When the day's numbers are collected and the learning loop runs. After the last Reel.", "schedule"),
 
@@ -186,8 +186,8 @@ function check(s, v) {
     return;
   }
   if (s.type === "times") {
-    if (!Array.isArray(v) || v.length < 1 || v.length > 3 || !v.every((t) => typeof t === "string" && HHMM.test(t))) {
-      throw new ConfigError(`${s.label} must be 1 to 3 times like 09:00`);
+    if (!Array.isArray(v) || v.length < 1 || v.length > 5 || !v.every((t) => typeof t === "string" && HHMM.test(t))) {
+      throw new ConfigError(`${s.label} must be 1 to 5 times like 09:00`);
     }
     if (v.some((t, i) => i && mins(t) - mins(v[i - 1]) < 30)) throw new ConfigError(`${s.label} must be in order, at least 30 minutes apart`);
     if (mins(v.at(-1)) > mins("23:00")) throw new ConfigError(`${s.label}: the last one must be by 23:00`);

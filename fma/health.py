@@ -164,7 +164,8 @@ def check_queue(r: Report, queue: dict | None, now: datetime, media: dict | None
                 r.fail("queue", f"{iid}: marked posted but has no link")
             else:
                 r.ok("queue", f"{iid}: posted {it['posted_url']}")
-            if it.get("kind") == "reel" and not it.get("youtube_url"):
+            if it.get("kind") == "reel" and not it.get("youtube_url") and not any(
+                    x.get("platform") == "youtube" for x in queue.get("items", [])):   # 7 Dec: YouTube has its own item
                 r.warn("queue", f"{iid}: not on YouTube ({it.get('youtube_error') or 'no record'})")
         elif st == "failed":
             r.fail("queue", f"{iid}: failed: {it.get('error') or '?'}")

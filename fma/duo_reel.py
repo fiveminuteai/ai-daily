@@ -367,12 +367,14 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
                       "fig": fig, "figAt": round(figure_time(timed, fig), 3) if fig else None})
     card = section.get("card") or {}
     # The hook as text from the first frame, for viewers watching muted (pilot 14 Nov, every duo from 15 Nov 2026).
-    # It is the card's cover line, which both fact-checks have passed; a hand-set hook_card wins. Six words at most.
-    hook_text = card.get("hook_card") or (plain(card["cover"]) if card.get("cover") else "")
+    # It is the card's cover line, which both fact-checks have passed; a hand-set hook_card wins. 7 Dec 2026:
+    # with no cover, the checked hook itself, and up to 14 words (6 before). The fact-check drops a cover often, and 7 of
+    # the 8 strongest stories of 5-6 Dec would have opened without a word on what they were about.
+    hook_text = card.get("hook_card") or plain(card.get("cover") or card.get("hook") or "")
     pilot = ({"hookCard": hook_text.rstrip("."), "hookUntil": round(lines[0]["end"], 2),
               **({"hookHi": card["cover_hi"]} if card.get("cover_hi") and not card.get("hook_card") else {}),
               **({"badge": card["hook_badge"]} if card.get("hook_badge") else {})}
-             if hook_text and len(hook_text.split()) <= 6 and lines else {})
+             if hook_text and len(hook_text.split()) <= 14 and lines else {})
     # Kicks (15 Nov 2026): a short shake of the picture on the word that lands, so the Reel never sits still for long.
     # One on the first frame (the hook), one on the last word of every guest line (the punchline), none on the logo card.
     solo = pl["guest"] not in GUESTS          # Spark alone has no punchlines: the kick lands as each fact ends
@@ -380,6 +382,8 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
                      for ln in pl["lines"] if (solo or ln["who"] != "spark") and not ln["card"]]
     pilot["kicks"] = kicks
     pilot.update(reel_fx(card, lines))
+    if card.get("platform") == "youtube":     # YouTube's own cut (7 Dec 2026): its name, and the headline stays up
+        pilot.update(platform="youtube", headline=(plain(card.get("cover") or card.get("hook") or "")).rstrip("."))
     return {**pilot, "fps": FPS, "seconds": round(pl["seconds"], 3), "guest": pl["guest"], "source": publishers(post, section),
             "label": CAT_NAMES.get(section.get("category", ""), "").upper(), "site": "FIVE MINUTE AI", "lines": lines,
             "mouth": {w: [round(float(x), 3) for x in m] for w, m in pl["mouth"].items()},

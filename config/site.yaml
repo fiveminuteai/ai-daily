@@ -35,6 +35,7 @@ growth:
   trial_reels: "off"
   trial_slots: []
   youtube: true
+  youtube_own: true          # 7 Dec 2026: YouTube gets its own Short a day, not copies (fma/youtube_loop.py); false = copies again
   youtube_slots: [1, 2]      # 22 Nov 2026: two Shorts a day, not four (fma/youtube.wanted)
   time_trials: true          # 3 Dec 2026: about 1 slot-day in 3 tries an hour earlier or later; the loop learns (fma/slot_times.py)
   daily_carousel: true        # 9 Nov 2026, Pavan: carousels, posts and Reels every day (posts at schedule.carousel)
@@ -53,7 +54,7 @@ reel_fx: {impact: true, comment: true}
 # daily.yml, post-scheduled.yml and collect-stats.yml are fixed backups: a daily backup before `daily` skips itself.
 schedule:
   daily: "05:45"
-  reels: ["09:00", "18:00"]    # 3 Dec 2026, Pavan: "Yes, switch": 2 "what it means for you" Reels a day, not 4 headlines
+  reels: ["10:00", "13:00", "16:00", "19:00"]    # 7 Dec 2026, Pavan: 4 Reels a day again, at the hours that did best
   carousel: "11:00"
   stats: "23:30"
 

@@ -365,6 +365,11 @@ def update(root: Path, chain=None, now: datetime | None = None, lessons: bool = 
     (root / "data/learning/youtube.json").write_text(
         json.dumps({"updated": now.isoformat(timespec="seconds"), "shorts": yt_rows, "effects": yt_table},
                    ensure_ascii=False, indent=1), encoding="utf-8")
+    try:                                  # 7 Dec 2026: YouTube's own loop; it never stops this one
+        from .youtube_loop import update as youtube_loop_update
+        youtube_loop_update(root, now, allow_changes)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("youtube loop failed: %s", exc)
     path = root / "data/learned.json"
     old = _load(path) or {}
     learned = {**old, "reels_counted": len(rows), "checked": now.isoformat(timespec="seconds"),
@@ -373,7 +378,7 @@ def update(root: Path, chain=None, now: datetime | None = None, lessons: bool = 
                                          for e in yt_table if e["confident"]]}}
     last = old.get("bonus_changed")
     if allow_changes and (not last or now - datetime.fromisoformat(last) >= timedelta(days=7)):
-        bonus = category_bonus(table, old.get("category_bonus", {}), yt_table)
+        bonus = category_bonus(table, old.get("category_bonus", {}))   # 7 Dec 2026: YouTube learns on its own
         if bonus != old.get("category_bonus", {}):
             learned.update(category_bonus=bonus, bonus_changed=now.isoformat(timespec="seconds"))
     # 3 Dec 2026: each Reel slot's usual time moves to a nearby hour that confidently did better (fma/slot_times.py),

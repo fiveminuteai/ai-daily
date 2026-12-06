@@ -15,7 +15,7 @@ import { ConfigError, FILES, GROUPS, applyChanges, readSettings } from "./blogco
 
 const WORKFLOWS = { daily: "daily.yml", deploy: "deploy.yml", social: "publish-social.yml" };
 const DATE_RE = /^\d{4}-\d\d-\d\d$/;
-const ITEM_RE = /^\d{4}-\d\d-\d\d-(instagram|x|linkedin|reel-[1-9]\d?)$/;
+const ITEM_RE = /^\d{4}-\d\d-\d\d-(instagram|youtube|x|linkedin|reel-[1-9]\d?)$/;
 
 // desktop: {handle(key, body, query)} from desktop/local-api.mjs: mail, accounts, roadmap, credentials. Only the
 // desktop app passes it, and only with LOCAL_DEV (127.0.0.1); on Cloudflare every /api/local/* route is a 404.

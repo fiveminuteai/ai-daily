@@ -143,12 +143,16 @@ const Panel: React.FC<{text: string; p: number; fade: number; t: number}> = ({te
   );
 };
 
+// YouTube's own cut (7 Dec 2026): the channel's name there differs from Instagram's
+const HANDLE = {instagram: 'fiveminute_ai', youtube: 'five_minute_ai'};
+
 export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline, audio}) => {
   useFonts();
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
   const lines = timeline.lines;
+  const yt = timeline.platform === 'youtube';
   let i = 0;
   lines.forEach((ln, k) => { if (ln.start <= t) i = k; });
   const line = lines[i];
@@ -258,11 +262,13 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
         <div style={{position: 'absolute', left: 130, right: 150, top: 290,
           opacity: (1 - cp) * interpolate(t, [3.0, 3.5], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})
             * (ask ? interpolate(t, [ask.at, ask.at + 0.25], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1)}}>{/* 130: the punch-in zoom must not carry it past x 80 */}
+          {yt && timeline.headline ? <div style={{fontFamily: 'Bricolage', fontWeight: 800, fontSize: timeline.headline.length > 60 ? 38 : 46, lineHeight: 1.12,
+            color: YELLOW, position: 'absolute', bottom: 34, left: 0, right: 0}}>{timeline.headline}</div> :
           <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
             <span style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 32, letterSpacing: 1, color: YELLOW}}>{timeline.site}</span>
             <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 28, color: INK, border: `3px solid ${INK}cc`, borderRadius: 30, padding: '6px 24px'}}>{timeline.label}</span>
-          </div>
-          <div style={{marginTop: 26, height: 8, borderRadius: 4, background: `${INK}33`}}>
+          </div>}
+          <div style={{marginTop: yt ? 82 : 26, height: 8, borderRadius: 4, background: `${INK}33`}}>
             <div style={{height: 8, borderRadius: 4, background: INK, width: `${100 * Math.min(1, t / cardFrom)}%`}} />
           </div>
         </div>
@@ -298,7 +304,7 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
         <div style={{position: 'absolute', bottom: 330, width: '100%', textAlign: 'center', fontFamily: 'Inter', fontSize: 32,
           color: MUTED, opacity: onCard ? 0 : 1}}>Source: {timeline.source}</div>
         {onCard && <div style={{position: 'absolute', top: 1340, width: '100%', textAlign: 'center', fontFamily: 'Inter', fontWeight: 800,
-          fontSize: 42, color: INK, opacity: cp}}>Follow @fiveminute_ai</div>}
+          fontSize: 42, color: INK, opacity: cp}}>{yt ? `Subscribe @${HANDLE.youtube}` : `Follow @${HANDLE.instagram}`}</div>}
       </AbsoluteFill>
       {/* The hook as text from the first frame, for viewers watching muted (pilot 14 Nov, every duo from 15 Nov
           2026): seven words or fewer, inside Instagram's safe zone, gone after the first line. It is fully there
@@ -315,7 +321,7 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
             opacity: interpolate(t, [(timeline.hookUntil ?? 3.2), (timeline.hookUntil ?? 3.2) + 0.4], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>
             {timeline.badge && <span style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 34, letterSpacing: 2, color: NIGHT, background: '#FF845F',
               borderRadius: 26, padding: '8px 26px'}}>{timeline.badge}</span>}
-            <div style={{fontFamily: 'Bricolage', fontWeight: 800, fontSize: text.length > 30 ? 74 : text.length > 22 ? 84 : 92, lineHeight: 1.05, color: NIGHT, background: YELLOW, textAlign: 'center',
+            <div style={{fontFamily: 'Bricolage', fontWeight: 800, fontSize: text.length > 70 ? 52 : text.length > 45 ? 60 : text.length > 30 ? 74 : text.length > 22 ? 84 : 92, lineHeight: 1.05, color: NIGHT, background: YELLOW, textAlign: 'center',
               borderRadius: 30, padding: '18px 36px', boxShadow: '0 14px 34px rgba(0,0,0,0.35)'}}>
               {at < 0 ? text : <>{text.slice(0, at)}<span style={{color: '#C2260A'}}>{text.slice(at, at + hi.length)}</span>{text.slice(at + hi.length)}</>}
             </div>
@@ -323,7 +329,7 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
         );
       })()}
       {impactOn && <ImpactFrame text={panel!.text} since={impactSince} fps={fps} />}
-      {ask && t >= ask.at && !onCard && <CommentDrop text={ask.text} since={t - ask.at} fps={fps} until={cardFrom - ask.at - 0.3} />}
+      {ask && t >= ask.at && !onCard && <CommentDrop handle={yt ? HANDLE.youtube : HANDLE.instagram} pinned={!yt} text={ask.text} since={t - ask.at} fps={fps} until={cardFrom - ask.at - 0.3} />}
       {flash > 0 && <AbsoluteFill style={{background: '#fff', opacity: flash}} />}
     </AbsoluteFill>
   );
