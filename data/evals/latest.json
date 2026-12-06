@@ -1,11 +1,11 @@
 {
- "at": "2026-12-05T23:57:18+00:00",
+ "at": "2026-12-06T18:01:54+00:00",
  "ok": true,
  "suites": [
   {
    "suite": "facts-true",
-   "n": 1800,
-   "passed": 1793,
+   "n": 1856,
+   "passed": 1848,
    "rate": 0.996,
    "bar": 0.97,
    "ok": true,
@@ -16,13 +16,14 @@
     "2026-11-15: Experts argue relying on individual executives for safety is insufficient[S1]. -> hype word 'experts argue'",
     "2026-11-20: Anthropic’s founders left OpenAI to build a lab focused on safety, and they argue that lar -> name 'Capital' not in cited source",
     "2026-11-22: The new safeguards combine adversarial testing, specialized classifiers, and API‑level con -> name 'Disrupt' not in cited source",
-    "2026-11-22: The new safeguards combine adversarial testing, specialized classifiers, and API‑level con -> name 'Disrupt' not in cited source"
+    "2026-11-22: The new safeguards combine adversarial testing, specialized classifiers, and API‑level con -> name 'Disrupt' not in cited source",
+    "2026-12-06: The incident Highlights a four‑step attack chain involving URL fetching, egress allowlist  -> name 'Highlights' not in cited source"
    ]
   },
   {
    "suite": "facts-broken",
-   "n": 516,
-   "passed": 482,
+   "n": 534,
+   "passed": 499,
    "rate": 0.934,
    "bar": 0.9,
    "ok": true,
@@ -77,8 +78,8 @@
   },
   {
    "suite": "decency-clean",
-   "n": 276,
-   "passed": 276,
+   "n": 281,
+   "passed": 281,
    "rate": 1.0,
    "bar": 1.0,
    "ok": true,

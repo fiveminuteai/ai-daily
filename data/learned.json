@@ -1,38 +1,45 @@
 {
- "reels_counted": 76,
- "checked": "2026-12-05T23:57:21+00:00",
+ "reels_counted": 78,
+ "checked": "2026-12-06T18:01:57+00:00",
  "lessons": [
   {
-   "lesson": "Avoid using a \"no duo\" pacing style, as it shows a strong negative effect on outcomes.",
+   "lesson": "Use a brisk pacing style in the Reel to boost outcome.",
    "evidence": [
-    "pace = no duo: n 29, effect -0.77"
+    "pace = brisk: n 20, effect 0.46"
    ],
-   "added": "2026-12-05T23:57:21+00:00"
+   "added": "2026-12-06T18:01:57+00:00"
   },
   {
-   "lesson": "Incorporate \"stakes\" hooks, which have a clearly positive impact on performance.",
+   "lesson": "Avoid a \"no duo\" pacing style, as it strongly reduces outcome.",
    "evidence": [
-    "hook type = stakes: n 39, effect 0.57"
+    "pace = no duo: n 29, effect -0.78"
    ],
-   "added": "2026-12-05T23:57:21+00:00"
+   "added": "2026-12-06T18:01:57+00:00"
   },
   {
-   "lesson": "Do not rely on \"untagged\" hook types, since they are associated with a large negative effect.",
+   "lesson": "Incorporate a \"stakes\" hook type to increase outcome.",
    "evidence": [
-    "hook type = untagged: n 26, effect -0.51"
+    "hook type = stakes: n 41, effect 0.58"
    ],
-   "added": "2026-12-05T23:57:21+00:00"
+   "added": "2026-12-06T18:01:57+00:00"
   },
   {
-   "lesson": "Avoid framing content around \"untagged\" pain points, as they correlate with a substantial negative effect.",
+   "lesson": "Avoid using an untagged hook type, which lowers outcome.",
    "evidence": [
-    "pain = untagged: n 26, effect -0.51"
+    "hook type = untagged: n 26, effect -0.52"
    ],
-   "added": "2026-12-05T23:57:21+00:00"
+   "added": "2026-12-06T18:01:57+00:00"
+  },
+  {
+   "lesson": "Steer clear of content focused on untagged pain points, as they hurt outcome.",
+   "evidence": [
+    "pain = untagged: n 26, effect -0.52"
+   ],
+   "added": "2026-12-06T18:01:57+00:00"
   }
  ],
  "youtube": {
-  "shorts_counted": 48,
+  "shorts_counted": 50,
   "confident": []
  }
 }
