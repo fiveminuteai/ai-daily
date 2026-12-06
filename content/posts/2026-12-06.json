@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-06",
+  "slug": "2026-12-06-openai-and-anthropic-flag-long-standing-cryptography",
+  "headline": "OpenAI and Anthropic flag long‑standing cryptography flaws, urge post‑quantum shift",
+  "dek": "Researchers found weaknesses in the math behind current internet cryptography, prompting both firms to accelerate migration to post‑quantum algorithms and report the issue to US officials[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "models",
+    "products",
+    "tools",
+    "architecture",
+    "cryptography",
+    "post-quantum",
+    "openai"
+  ],
+  "what_happened": [
+    "OpenAI and Anthropic found long‑standing math flaws in internet cryptography and are fast‑tracking post‑quantum migration[S1].",
+    "Huang’s vague testimony on export controls led to more subpoenas and a scheduled Commerce Secretary appearance in December 2026[S4].",
+    "DoorDash confirmed a November 2026 breach that exposed user contact info after hackers used automated AI tools, but no passwords or banking data were taken[S7]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "OpenAI and Anthropic report cryptography weaknesses",
+      "category": "models",
+      "paragraphs": [
+        "OpenAI and Anthropic announced that researchers testing unreleased models discovered weaknesses in the mathematics underlying current internet cryptography[S1]. The companies said the flaws have existed for a long time and do not affect NIST post‑quantum standards[S1]. They reported the findings to the US government and are working with officials on responsible disclosure[S1].",
+        "The weaknesses are baked into the underlying math of existing cryptographic systems and are not an immediate public threat[S1]. Both firms support the NSA’s call to accelerate migration to post‑quantum cryptography, which uses different mathematical principles[S1]. OpenAI and Anthropic plan to move critical systems forward from several years out to the first half of 2027, with some migrations completing earlier[S1]. They have restricted access to the findings, tightened security around their most capable models, and are not publishing methods or exact timelines[S1].",
+        "The US government, via the NSA, has urged rapid adoption of these new standards to protect digital infrastructure[S1]."
+      ],
+      "card": {
+        "hook": "OpenAI and Anthropic found math flaws in internet cryptography, researchers say[S1].",
+        "points": [
+          "The companies said the flaws have existed long but don’t affect NIST post‑quantum standards[S1].",
+          "They reported the findings to the US government and are working on responsible disclosure[S1]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will you trust AI‑tested security?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "OpenAI and Anthropic found math flaws in internet cryptography, researchers say[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, so the internet's lock is just a paperweight."
+            },
+            {
+              "who": "spark",
+              "text": "The companies said the flaws have existed long but don’t affect NIST post‑quantum standards[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Kind of like my inbox—full of holes but still cramming junk in.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "They reported the findings to the US government and are working on responsible disclosure[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Responsible disclosure? My shelf's already packed with broken locks, so why add another?",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes are relatable, the final line circles back to the lock gag"
+        },
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 2,
+      "title": "Nvidia CEO’s testimony raises new questions",
+      "category": "products",
+      "paragraphs": [
+        "Lawmakers focused on how Blackwell GPUs were reaching China despite an export ban, and the hearings generated additional subpoenas and plans for further testimony in 2027[S4]. The testimony also drew political attention, with President Donald Trump publicly stating he saw “nothing criminal” after the hearings[S5].",
+        "When asked about the chain of custody for Nvidia GPUs, he described a “large and complex” supply chain that involves selling chips to computer makers who then sell to data centers and cloud providers[S4]. Trump later told reporters he believed the hearings revealed no criminal conduct, despite earlier remarks suggesting Republicans should feel comfortable questioning Huang[S5]. The Commerce Secretary Howard Lutnick is scheduled to testify on December 17, and Democrats plan to continue investigations through most of 2027[S4].",
+        "Nvidia’s Blackwell chips are subject to a U.S. export ban aimed at preventing advanced AI hardware from reaching China, a policy that has been in place for years[S4]. Corporate damage‑control theory stresses “containment” – isolating the problem to stop a scandal from expanding – a principle that analysts say Huang failed to apply during his testimony[S4]."
+      ],
+      "card": {
+        "hook": "Trump says Nvidia hearing shows nothing criminal[S5].",
+        "points": [
+          "Lawmakers say Blackwell GPUs are reaching China despite the export ban[S4].",
+          "Investigations may continue through most of 2027, keeping Nvidia in the spotlight[S4].",
+          "Commerce Secretary Howard Lutnick is slated to testify on December 17[S4]."
+        ],
+        "take": "Watch upcoming testimony for clues on chip supply and possible policy shifts affecting AI services[S4].",
+        "take_kind": "read",
+        "ask": "Do you trust the hearing's conclusions[S4][S5]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Political fallout from Nvidia’s Blackwell chip export issue could affect AI hardware availability.",
+        "pain": "power",
+        "hook_type": "conflict",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Lawmakers warned Blackwell GPUs are still reaching China despite the export ban[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Export bans work like invisible fences—nice idea"
+            },
+            {
+              "who": "spark",
+              "text": "President Trump said he saw nothing criminal after the hearings[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "So the hearings were a coffee break, like that goldfish",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "Funny enough for a quick laugh and a shareable line."
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "DoorDash breach shows AI tools can aid hackers",
+      "category": "products",
+      "paragraphs": [
+        "In November 2026 DoorDash disclosed a breach that exposed user contact details after attackers used automated AI tools to infiltrate its systems[S7]. The company said the breach was identified and contained quickly, and it notified affected users directly[S7]. No passwords or full banking data were taken, but names, emails, phone numbers and delivery addresses were accessed[S7].",
+        "The compromised data mainly consisted of contact information, though a small group of delivery drivers (Dashers) also had delivery counts, first‑delivery dates and some referral‑bonus details viewed[S7]. DoorDash reported that it responded immediately by patching the affected systems and engaged an independent cybersecurity firm and law enforcement to investigate further[S7]. The firm also said it is expanding its own AI‑driven vulnerability‑finding tools to improve future defenses, noting that AI now influences both attack methods and defensive strategies[S7].",
+        "Understanding that the breach did not involve financial credentials helps users gauge the immediate risk while remaining vigilant for phishing attempts[S7]."
+      ],
+      "card": {
+        "hook": "In November 2026 DoorDash disclosed a breach that exposed user contact details after attackers used automated AI tools to infiltrate its systems[S7].",
+        "points": [
+          "The company said the breach was identified and contained quickly, and it notified affected users directly[S7].",
+          "No passwords or full banking data were taken, but names, emails, phone numbers and delivery addresses were accessed[S7]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Do you think AI makes hacks scarier?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 4,
+      "title": "Mistral Vibe reveals EC2 metadata leak via SSRF",
+      "category": "tools",
+      "paragraphs": [
+        "Mistral Vibe, a coding agent for large codebases, reported a security incident on 5 December 2026 where its document‑preview service on EC2 exposed IAM role credentials through a server‑side request forgery attack[S8]. The red team identified that an attacker could retrieve credentials from the instance metadata service at 169.254.169.254 and use them externally[S8]. The incident Highlights a four‑step attack chain involving URL fetching, egress allowlist bypass, credential extraction, and external misuse[S8].",
+        "The preview fetcher renders thumbnails from any user‑supplied URL, creating an inherent SSRF surface[S8]. Because metadata traffic is link‑local, it bypasses egress firewalls, and DNS rebinding can redirect a domain to the metadata IP at fetch time, defeating static allowlists[S8]. If IMDSv1 remains enabled, a single unauthenticated GET request to /latest/meta-data/iam/security-credentials/<role‑name> returns the access key, secret key, and session token, which IMDSv2 enforcement would block[S8].",
+        "SSRF vulnerabilities arise when services fetch external URLs without strict validation, a common pattern in preview or thumbnail generators[S8]."
+      ],
+      "card": {
+        "hook": "AWS metadata leak lets attackers hijack cloud roles[S8].",
+        "points": [
+          "Mistral Vibe’s preview service let attackers fetch EC2 metadata and steal IAM role credentials[S8].",
+          "If you run code on EC2, your cloud credentials could be stolen without you seeing it[S8]."
+        ],
+        "take": "Enable IMDSv2 on all EC2 instances and audit metadata access logs now[S8].",
+        "take_kind": "do",
+        "ask": "Should cloud teams force IMDSv2 everywhere[S8]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Cloud developers must know a preview bug can expose their AWS credentials.",
+        "desk": {
+          "rubric": 7,
+          "chief": 5.0,
+          "why": "Technical cloud bug important to devs but less office chatter"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "AWS metadata leak via Mistral Vibe[S8].",
+        "cover_hi": "metadata leak"
+      }
+    },
+    {
+      "story": 5,
+      "title": "Qwen4 architecture enables million‑token context",
+      "category": "architecture",
+      "paragraphs": [
+        "The model is offered both as standard weights and as an FP8‑quantized variant for faster inference[S10]. It targets long‑horizon agentic applications such as work‑assistant tasks[S9].",
+        "It also adds n‑gram embeddings that improve quality without extra compute or accelerator memory overhead[S9]. An ultra‑sparse variant called Qwen4‑Max is being developed to further lower cost for agentic workloads, Building on the same design principles[S9].",
+        "Qwen4 extends these ideas with n‑gram embeddings, a technique that injects short‑range token patterns directly into the model, boosting quality without extra compute[S9][S10][S11]. This makes it suitable for applications that need to process very long documents or maintain state over extended interactions, a growing need in enterprise AI assistants[S9]."
+      ],
+      "card": {
+        "hook": "Qwen4 uses hybrid linear and sparse attention to enable a native one‑million token context window, improving efficiency for long‑sequence tasks[S9].",
+        "points": [
+          "The model is offered both as standard weights and as an FP8‑quantized variant for faster inference[S10].",
+          "An ultra‑sparse variant called Qwen4‑Max is being developed to further lower cost for agentic workloads, Building on the same design principles[S9]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will longer context change how you use AI assistants?",
+        "reel": 4,
+        "interest": 2,
+        "fallback": true,
+        "pain": "job",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    }
+  ],
+  "why_it_matters": [],
+  "quote": {
+    "text": "This is not a series of hearings you must endure and then hope it fades from public consciousness. It will not.",
+    "speaker": "Sen. Tim Scott",
+    "source": "S4"
+  },
+  "chart": null,
+  "diagram": {
+    "title": "Qwen4 architecture compared to standard transformer",
+    "source": "S9",
+    "steps": [
+      "Hybrid linear attention",
+      "Sparse attention",
+      "N‑gram embeddings"
+    ],
+    "kind": "flow"
+  },
+  "timeline": [
+    {
+      "time": "2026-12-05T09:00:00+00:00",
+      "title": "OpenAI and Anthropic report cryptography weaknesses",
+      "publisher": "OpenAI",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-04T18:52:15+00:00",
+      "title": "Nvidia CEO’s testimony raises new questions",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-04T13:57:34+00:00",
+      "title": "DoorDash breach shows AI tools can aid hackers",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-05T15:38:36+00:00",
+      "title": "Mistral Vibe reveals EC2 metadata leak via SSRF",
+      "publisher": "mistral.ai (via Hacker News)",
+      "category": "tools"
+    },
+    {
+      "time": "2026-12-03T02:46:44+00:00",
+      "title": "Qwen4 architecture enables million‑token context",
+      "publisher": "Hugging Face model cards",
+      "category": "architecture"
+    }
+  ],
+  "visuals": [
+    "timeline",
+    "diagram"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publisher": "OpenAI",
+      "published": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-04T18:52:15+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "publisher": "The Verge",
+      "published": "2026-12-04T18:45:03+00:00"
+    },
+    {
+      "id": "S7",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "publisher": "The Verge",
+      "published": "2026-12-04T13:57:34+00:00"
+    },
+    {
+      "id": "S8",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "publisher": "mistral.ai (via Hacker News)",
+      "published": "2026-12-05T15:38:36+00:00"
+    },
+    {
+      "id": "S9",
+      "title": "New on Hugging Face: Qwen/Qwen4-35B-A3B (image text to text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publisher": "Hugging Face model cards",
+      "published": "2026-12-03T02:45:46+00:00"
+    },
+    {
+      "id": "S10",
+      "title": "New on Hugging Face: Qwen/Qwen4-35B-A3B-FP8 (image text to text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "publisher": "Hugging Face model cards",
+      "published": "2026-12-03T02:46:44+00:00"
+    },
+    {
+      "id": "S11",
+      "title": "New on Hugging Face: black-forest-labs/flung-8b (text generation)",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "publisher": "Hugging Face model cards",
+      "published": "2026-12-04T09:17:50+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-06T00:43:44+00:00",
+  "verification": {
+    "checked": 74,
+    "ok": 42,
+    "repaired": 2,
+    "dropped": 30,
+    "unused": 36,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 931,
+  "reading_minutes": 5
+}

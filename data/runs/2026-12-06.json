@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-06",
+ "started_at": "2026-12-06T00:15:37+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 4.2,
+   "items": 482,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 11
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 0
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 13
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 7
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 2
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 9
+    },
+    "github": {
+     "status": "ok",
+     "items": 14
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.2,
+   "stories": 36,
+   "editor": true,
+   "top": [
+    {
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "score": 10.09,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "OpenAI",
+      "TechCrunch",
+      "The Verge",
+      "anthropic.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "score": 7.29,
+     "interest": 8.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "latinamericanpost.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "score": 7.03,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "DoorDash systems were hacked using ‘automated AI tools’",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "score": 6.02,
+     "interest": 9.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "score": 5.91,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/",
+     "score": 5.73,
+     "interest": 6.0,
+     "category": "tools",
+     "player": "challenger",
+     "outlets": [
+      "mistral.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "score": 5.27,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "score": 5.18,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "New on Hugging Face: Qwen/Qwen4-35B-A3B (image text to text)",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "score": 5.12,
+     "interest": 5.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "Hugging Face model cards"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+     "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+     "score": 4.99,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Anthropic is not living up to its ideals",
+     "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "score": 4.96,
+     "interest": 4.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "lesswrong.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "score": 4.88,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "score": 10.09,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "OpenAI",
+      "TechCrunch",
+      "The Verge",
+      "anthropic.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "score": 7.03,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "DoorDash systems were hacked using ‘automated AI tools’",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "score": 6.02,
+     "interest": 9.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/",
+     "score": 5.73,
+     "interest": 6.0,
+     "category": "tools",
+     "player": "challenger",
+     "outlets": [
+      "mistral.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "New on Hugging Face: Qwen/Qwen4-35B-A3B (image text to text)",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "score": 5.12,
+     "interest": 5.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "Hugging Face model cards"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.0,
+   "articles": 12,
+   "with_text": 12
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 7.0,
+   "word_count": 931,
+   "sources": 8
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.6,
+    "reel_desk": 661.7,
+    "layer1": 0.1,
+    "layer2": 839.3,
+    "gate": 1.8
+   },
+   "layer1": {
+    "checked": 107,
+    "ok": 87,
+    "repaired": 12,
+    "dropped": 8
+   },
+   "layer2": {
+    "checked": 74,
+    "ok": 42,
+    "repaired": 2,
+    "dropped": 30
+   },
+   "unused": 36,
+   "fails": [
+    "no 'why it matters'"
+   ],
+   "reel_desk": [
+    {
+     "story": "OpenAI and Anthropic report cryptography weaknesses",
+     "reel": 8,
+     "hook": "OpenAI and Anthropic found math flaws in internet cryptography, researchers say.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia CEO’s testimony raises new questions",
+     "reel": 7,
+     "hook": "Trump says Nvidia hearing shows nothing criminal.",
+     "chosen": true
+    },
+    {
+     "story": "DoorDash breach shows AI tools can aid hackers",
+     "reel": 6,
+     "hook": "In November 2026 DoorDash disclosed a breach that exposed user contact details after attackers used automated AI tools to infiltrate its systems.",
+     "chosen": true
+    },
+    {
+     "story": "Mistral Vibe reveals EC2 metadata leak via SSRF",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 5.0,
+     "why": "Technical cloud bug important to devs but less office chatter",
+     "hook": "AWS metadata leak lets attackers hijack cloud roles.",
+     "chosen": false
+    },
+    {
+     "story": "Qwen4 architecture enables million‑token context",
+     "reel": 4,
+     "hook": "Qwen4 uses hybrid linear and sparse attention to enable a native one‑million token context window, improving efficiency for long‑sequence tasks.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-06-openai-and-anthropic-flag-long-standing-cryptography",
+ "finished_at": "2026-12-06T00:43:52+00:00",
+ "seconds": 1694.9
+}

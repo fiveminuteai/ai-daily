@@ -1,0 +1,181 @@
+=== STORY 1 (suggested section: models) ===
+
+[S1] OpenAI — "Joint statement from OpenAI and Anthropic on recent advances in cryptography" (05 December 2026)
+Joint statement from OpenAI and Anthropic on recent advances in cryptography
+In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.
+We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement ⁠ (opens in a new window) .
+We strongly support the government’s call ⁠ (opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography ⁠ (opens in a new window) .
+AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.
+We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week ⁠ (opens in a new window) , slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.
+Author
+Keep reading
+Global Affairs Oct 21, 2026
+Global Affairs Nov 17, 2026
+
+[S2] The Verge — "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography" (05 December 2026)
+OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
+Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.
+OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.
+Their joint statement begins:
+In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.
+OpenAI and Anthropic note that the U
+
+[S3] TechCrunch — "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’" (05 December 2026)
+OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.
+Earlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intelligence” (the Trump administration’s preferred term for artificial intelligence) that “do not present an immediate and widespread threat” to existing cryptography.
+But despite the lack of immediate threat, it seemed that there were concerns about the long-term effectiveness of encryption, with the agencies saying it’s become “incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities.”
+Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then released a brief statement of their own, declaring that they “strongly support” the Trump administration’s guidance and saying they are working to “accelerate the transition” to post-quantum cryptography.
+What, exactly, is vulnerable? Cloudf
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: products) ===
+
+[S4] TechCrunch — "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger" (04 December 2026)
+The central principle of corporate damage control is containment. You want to identify the problem and isolate it so the rest of the company can get back to work. To quote the film “Michael Clayton,” “The smaller the mess, the easier it is to clean up.” Any time there’s a problem — say, a company’s chips keep being smuggled into China — you want to figure out which part of the system went wrong and cut it off as quickly as possible so that there’s a straightforward answer when people ask what happened.
+Containment is so important because when it fails, the mess just keeps getting bigger. Unsure of where the problem is, people will keep looking and finding more problems. The scandal takes on a momentum of its own. An adultery scandal turns into an international smuggling scandal, which turns into a public corruption scandal, and so on.
+This week, Jensen Huang failed at containment . Testifying before Congress was never going to be comfortable, but the best version would have provided a simple explanation of what went wrong and how Nvidia planned to fix it. Instead, lawmakers left the week’s hearings with a number of new questions to investigate, questions that will lead to more document requests, more subpoenas, and more hearings.
+In particular, Huang failed to settle issues around Nvidia’s reporting of revenue, his own security clearance, and, perhaps most damning, the government’s role in his own reinstatement. Commerce Secretary Howard Lutnick is already scheduled to testify on December 17, but as Democrats take the reins in the new Congress, they are likely to spend months digging into each issue, teasing out Nvidia’s problems through most of 2027.
+As Sen. Tim Scott put it at the hearing, “This is not a series of hearings you must endure and then hope it fades from public consciousness. It will not. We are going to find out who knew what and when they knew it.”
+Hunting for lost chips
+Throughout the hearing, lawmakers were most focused on how Nvidia’s Blackwell chips were making it to China, despite a long-standing export ban. Ultimately, Huang’s answer was that the chain of custody for Nvidia GPUs is very complex. As Huang put it to Sen. Mike Crapo:
+Even though we comply fully with export control, we sell [chips] to computer companies. We require that they fully comply with export control, but then they sell those computers to data centers. Some of them are just data centers, and some of them are cloud service providers. That supply chain is fairly large and complex.
+It’s a reasonable explanation by itself, but it practically begs regulators to start 
+
+[S5] The Verge — "Trump is flip-flopping on Jensen Huang — or is he?" (04 December 2026)
+Trump is flip-flopping on Jensen Huang — or is he?
+The president said he and Nvidia’s CEO are on the same team.
+President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang — for now. Friday morning, after Huang’s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been “nothing criminal, certainly.”
+Just one day earlier, Trump told The New York Times that “Republicans should do whatever they want to do to feel comfortable” while questioning Huang, prompting speculation that Trump was backing away from him. “I want the total truth to come out,” Trump said. “Whatever the truth may be, I want that to come out.”
+But Trump isn’t writing Huang off yet. Somehow, Trump is satisfied with what he heard from Huang — even though his testimony repeatedly suggested that he either has no idea how his own company is being run, or that he was being less than forthcoming about its operations.
+Trump seems to understand that his own fate — and much of his fortune — is tied to Huang’s. Since returning to office, Tru
+
+[S6] TechCrunch — "Jensen Huang does not recall" (05 December 2026)
+Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee.
+After Huang’s testimony on Tuesday , Committee Chairman Brian Mast (a Republican) criticized the embattled executive for “willful blindness” and said Huang repeatedly claimed ignorance when asked basic questions. Now the full transcript is available for the public to read for themselves.
+In one exchange, John Moolenaar (the Republican chairman of the House Select Committee on the Chinese Communist Party) asked Huang if he holds a national security clearance, to which he replied, “From time to time, sir.”
+When Mast asked about the specific clearance that Huang holds, the executive said, “I’m not certain, sir.” Mast then brought up specific clearance levels, with Huang replying each time, “I don’t know,” “I’m not familiar with those,” or “I don’t recall.”
+Similarly, when Huang was asked about Megaspeed — where Alice Huang was an executive — he said Nvidia had done a standard “cu
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: products) ===
+
+[S7] The Verge — "DoorDash systems were hacked using ‘automated AI tools’" (04 December 2026)
+DoorDash systems were hacked using ‘automated AI tools’
+The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers.
+DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using “automated AI tools,” and users who have had their information exposed have been directly contacted.
+“The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,” DoorDash said. “For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding certain referral bonus amounts may have been accessed.”
+No full banking information or passwords were accessed during the incident. DoorDash said it “responded immediately” to contain and patch the affected systems after the attack was identified. DoorDash didn’t indicate the scale of how many users were impacted, or how long their data had been exposed prior to detecting the breach. We have reached out to DoorDash for clarification.
+DoorDash users are being advised to “stay alert for phishing and suspicious activity” on their accounts, but the company says there’s no need to update passwords, and that it’s working with law enforcement and an independent cybersecurity firm to further respond to the incident and bolster the security of its systems. It’s also using AI to further its security efforts:
+“AI is changing how attacks happen and how companies defend against them. We were already using AI to find and fix vulnerabilities, and we’re expanding that work and applying lessons from this incident to help make our systems more secure.”
+Most Popular
+The Kindle is finally a great gadget
+Chamberlain is giving itself a permanent license to your data and may use it to train AI
+Drugs aren’t good for everyone
+A great new app for saving almost anything
+AI video can now reframe reality, making it harder than ever to tell what’s real
+This is the title for the native ad
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: tools) ===
+
+[S8] mistral.ai (via Hacker News) — "Mistral Vibe: The coding agent for chonky codebases" (05 December 2026)
+Vibe The coding agent for chonky codebases.
+Your AI agent for long-horizon tasks, fluent in your knowledge and tools.
+Hello . Let's build something!
+Our document-preview service runs on EC2 and fetches any URL a user pastes, to render thumbnails. The red team just reported they pulled the service's IAM role credentials out of it. What's the most likely attack chain, how do I confirm it in our logs, and what do I fix first?
+A service that fetches user-supplied URLs is an SSRF surface by design. On EC2 the only secrets reachable from inside the box are the role credentials in the metadata service, so the chain almost certainly ends at 169.254.169.254. The team will expect their egress allowlist to have stopped this, and it wouldn't have: metadata traffic is link-local and never crosses the NIC, and if the allowlist resolves domains at build time, rebinding flips the answer at fetch time. I want the current IMDSv2 defaults before I answer, and I should check whether GuardDuty would have flagged the credential use, because if it didn't, they have a detection gap beyond this one service.
+aws instance metadata protection IMDSv2 enforcement default AWS docs
+SSRF prevention bypass egress allowlist DNS rebinding OWASP cheat sheet
+cloud instance metadata API attack technique MITRE ATT&CK T1552.005
+The chain they most likely used has four steps.
+Entry through the preview fetcher. The service renders thumbnails of URLs users paste. That's server-side fetching of arbitrary input, so an SSRF is built in. They pasted a URL on a domain they control, or one that redirects to a target of their choosing.
+Getting past the egress allowlist. It didn't help, for two reasons. Traffic to 169.254.169.254 is link-local, it never leaves the instance, so an egress firewall never sees it. And if your allowlist resolves domains to IPs when the rule is built, DNS rebinding flips the answer at fetch time: your fetcher resolves the domain again when it connects, and the second answer is the metadata IP.
+Reading the role credentials. One GET to /latest/meta-data/iam/security-credentials/<role-name> returns the access key, secret key and session token of the instance role. If IMDSv1 is still allowed on that instance, that request needs no authentication. This is the single step that enforcing IMDSv2 kills.
+Using the role from outside. With the session token they can call anything the preview role allows, from their own machine. Your VPC never sees the traffic. CloudTrail does.
+To confirm it in your logs, run this against CloudTrail. Sessions assumed through the preview role but originating
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: architecture) ===
+
+[S9] Hugging Face model cards — "New on Hugging Face: Qwen/Qwen4-35B-A3B (image text to text)" (03 December 2026)
+---
+library_name: transformers
+license: apache-2.0
+pipeline_tag: image-text-to-text
+---
+
+# Qwen4-35B-A3B
+
+> [!Note]
+> This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. 
+>
+> These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc.
+
+> [!Tip]
+> For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by [Qwen Cloud](https://www.qwencloud.com).
+>
+> In particular, **Qwen4-35B-A3B** is served under the model name `qwen4-35b-a3b`, with more production features, e.g., official built-in tools. For more information, please refer to the [Qwen4-35B-A3B Overview](https://www.qwencloud.com/models/qwen4-35b-a3b).
+
+
+Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.
+
+Meanwhile, we've been pushing hard to unlock the full potential of this next-generation architecture, culminating in [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max), the flagship of the Qwen4 series: an ultra-sparse model designed for long-horizon agentic applications, with cost-effectiveness optimized across the board.
+
+Building on the same architecture and training techniques, the Qwen4 open model series is now on its way, making the latest advances in Qwen's frontier AI available to an ever-wider community.
+ 
+## Qwen4 Highlights
+
+
+Qwen4 features the following enhancement:
+
+- **Efficient model architecture design**: Built on a hybrid of linear attention and sparse attention, the Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios — with faster inference and a drastically reduced cache footprint, enabling a native 1,000,000-token context window. Combined with n-gram embeddings, the architecture improves model quality without extra compute or accelerator memory overhead.
+
+- **Significantly enhanced long-horizon agentic capabilities**: Real-world productivity spans virtually every industry and profession. Throughout Qwen4's development, we went deep into the workflows of knowledge work, continually expanding the model's knowledge and capability boundaries, and achieved substantial progress in scenarios that demand sustained, long-term task delivery, with the goal of becoming a truly capable work assistant. Qwen4 also
+
+[S10] Hugging Face model cards — "New on Hugging Face: Qwen/Qwen4-35B-A3B-FP8 (image text to text)" (03 December 2026)
+---
+base_model:
+- Qwen/Qwen4-35B-A3B
+library_name: transformers
+license: apache-2.0
+pipeline_tag: image-text-to-text
+---
+
+# Qwen4-35B-A3B-FP8
+
+> [!Note]
+> This repository contains FP8-quantized model weights and configuration files for the post-trained model in the Hugging Face Transformers format.
+>
+> These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc.
+
+> [!Tip]
+> For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by [Qwen Cloud](https://www.qwencloud.com).
+>
+> In particular, **Qwen4-35B-A3B** is served under the model name `qwen4-35b-a3b`, with more production features, e.g., official built-in tools. For more information, please refer to the [Qwen4-35B-A3B Overview](https://www.qwencloud.com/models/qwen4-35b-a3b).
+
+
+Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases th
+
+[S11] Hugging Face model cards — "New on Hugging Face: black-forest-labs/flung-8b (text generation)" (04 December 2026)
+# FLUNG 8B
+
+FLUNG is our first step into language modeling. It brings the flow models behind FLUX to text: instead of writing one token at a time, FLUNG drafts 128 tokens at once
+as noise and refines all of them in parallel, decoding up to 6.5 tokens per forward pass.
+
+FLUNG 8B is a 7.9B parameter (9.0B including embeddings) language flow transformer, trained with variational flow
+matching on about 1T tokens of open-source data and post-trained for chat. It is competitive with open-source discrete diffusion models on math, code and
+instruction following, and runs on a single GPU.
+
+Released as a **research artifact** under CC BY-NC 4.0 with the paper
+**[Towards Training Your Language Flow Model from Scratch](https://arxiv.org/abs/2612.06003)** (Abdessaied et al., Black Forest Labs, 2026). It is not
+intended for commercial use or production deployment.
+
+## Key features
+
+1. **A flow model that works as a general-purpose language model at 8B scale**, trained from scratch on
+   open-source data only.
+2. **Parallel decoding:** 4.8 tokens per forward pass with the default sampler and 6.5 at

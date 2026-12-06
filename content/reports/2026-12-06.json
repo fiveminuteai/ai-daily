@@ -1,0 +1,1377 @@
+{
+  "checked": 74,
+  "ok": 42,
+  "repaired": 2,
+  "dropped": 30,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI and Anthropic flag long‑standing cryptography flaws, urge post‑quantum shift",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "This is not a series of hearings you must endure and then hope it fades from public consciousness. It will not.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Researchers found weaknesses in the math behind current internet cryptography, prompting both firms to accelerate migration to post‑quantum algorithms and report the issue to US officials.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "OpenAI and Anthropic found long‑standing math flaws in internet cryptography and are fast‑tracking post‑quantum migration.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Huang’s vague testimony on export controls led to more subpoenas and a scheduled Commerce Secretary appearance in December 2026.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "DoorDash confirmed a November 2026 breach that exposed user contact info after hackers used automated AI tools, but no passwords or banking data were taken.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "A SSRF in Mistral Vibe's preview service let attackers steal EC2 role credentials via the metadata endpoint.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Qwen4 uses hybrid linear and sparse attention to enable a native one‑million token context window, improving efficiency for long‑sequence tasks.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI and Anthropic announced that researchers testing unreleased models discovered weaknesses in the mathematics underlying current internet cryptography.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The companies said the flaws have existed for a long time and do not affect NIST post‑quantum standards.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "They reported the findings to the US government and are working with officials on responsible disclosure.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The weaknesses are baked into the underlying math of existing cryptographic systems and are not an immediate public threat.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Both firms support the NSA’s call to accelerate migration to post‑quantum cryptography, which uses different mathematical principles.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI and Anthropic plan to move critical systems forward from several years out to the first half of 2027, with some migrations completing earlier.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "They have restricted access to the findings, tightened security around their most capable models, and are not publishing methods or exact timelines.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Current internet security relies on cryptographic algorithms that assume certain mathematical problems are hard to solve.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source sentence explicitly says current internet security relies on algorithms assuming hard mathematical problems."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The identified weaknesses show those assumptions can fail, prompting a shift to post‑quantum algorithms designed to resist attacks from quantum computers and advanced AI.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources note weaknesses in existing math but do not state that assumptions can fail or that the shift is to resist quantum computers and advanced AI."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The US government, via the NSA, has urged rapid adoption of these new standards to protect digital infrastructure.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "OpenAI finds internet cryptography weakness, risking your data.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the weakness is not an immediate threat, so claim of risking data is unsupported."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Researchers found flaws in math behind current internet encryption.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "That means your online passwords could become easier to crack as AI improves.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions passwords becoming easier to crack as AI improves."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for accelerated post‑quantum upgrades slated for early 2027.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Read about the upcoming crypto shift to protect your data.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will you trust AI‑tested security?",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "OpenAI flags internet crypto weakness.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "OpenAI and Anthropic found math flaws in internet cryptography, researchers say.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "The companies said the flaws have existed long but don’t affect NIST post‑quantum standards.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "They reported the findings to the US government and are working on responsible disclosure.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI and Anthropic report cryptography weaknesses",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Jensen Huang testified before the Senate Banking Committee and the House Foreign Affairs Committee in early December 2026, and his answers failed to provide a clear explanation of Nvidia’s export‑control issues.",
+      "sources": [
+        "S4",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"after Huang’s two‑day grilling before the Senate Banking Committee; closed door testimony with the House Foreign Affairs Committee; his answers left lawmakers with new questions, failing to provide a \""
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Lawmakers focused on how Blackwell GPUs were reaching China despite an export ban, and the hearings generated additional subpoenas and plans for further testimony in 2027.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The testimony also drew political attention, with President Donald Trump publicly stating he saw “nothing criminal” after the hearings.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "During the closed‑door hearing, Huang said “I do not recall” 138 times and “I don’t know” 122 times when asked about his security clearance and internal controls.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "When asked about the chain of custody for Nvidia GPUs, he described a “large and complex” supply chain that involves selling chips to computer makers who then sell to data centers and cloud providers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Trump later told reporters he believed the hearings revealed no criminal conduct, despite earlier remarks suggesting Republicans should feel comfortable questioning Huang.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The Commerce Secretary Howard Lutnick is scheduled to testify on December 17, and Democrats plan to continue investigations through most of 2027.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Nvidia’s Blackwell chips are subject to a U.S. export ban aimed at preventing advanced AI hardware from reaching China, a policy that has been in place for years.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Corporate damage‑control theory stresses “containment” – isolating the problem to stop a scandal from expanding – a principle that analysts say Huang failed to apply during his testimony.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The political stakes are high because Nvidia’s market value and the U.S. tech sector’s competitiveness are tied to how the company navigates these export restrictions.",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source links Nvidia’s market value or U.S. tech competitiveness to the political stakes of export restrictions."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Trump says Nvidia's ban isn’t criminal after hearing on Blackwell chips.",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says Trump found nothing criminal about the hearings, not specifically that the export ban itself isn’t criminal."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Huang answered “I do not recall” 138 times in the Senate hearing.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "If Nvidia chips slip to China, AI tools you use could face delays or higher costs.",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for Commerce Secretary Lutnick’s testimony on Dec 17 and possible 2027 subpoenas.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Your AI software may get pricier or slower if Nvidia’s chips keep getting blocked.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should Congress tighten AI export rules?",
+      "sources": [
+        "S4",
+        "S6",
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Trump says Nvidia export ban isn’t criminal.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Huang said “I do not recall” 138 times and “I don’t know”.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Lawmakers warned Blackwell GPUs are still reaching China despite the export ban.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 7",
+      "text": "President Trump said he saw nothing criminal after the hearings.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia CEO’s testimony raises new questions",
+      "sources": [
+        "S4",
+        "S6",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "In November 2026 DoorDash disclosed a breach that exposed user contact details after attackers used automated AI tools to infiltrate its systems.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The company said the breach was identified and contained quickly, and it notified affected users directly.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "No passwords or full banking data were taken, but names, emails, phone numbers and delivery addresses were accessed.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The compromised data mainly consisted of contact information, though a small group of delivery drivers (Dashers) also had delivery counts, first‑delivery dates and some referral‑bonus details viewed.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "DoorDash reported that it responded immediately by patching the affected systems and engaged an independent cybersecurity firm and law enforcement to investigate further.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The firm also said it is expanding its own AI‑driven vulnerability‑finding tools to improve future defenses, noting that AI now influences both attack methods and defensive strategies.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "AI‑assisted hacking is a growing concern as automated tools can scan for weaknesses faster than manual methods, making large platforms attractive targets.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source mentions AI tools used by hackers but does not discuss speed, growing concern, or platform attractiveness"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "DoorDash’s use of AI for security reflects a broader industry trend where companies deploy machine‑learning models to detect and remediate vulnerabilities in real time.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source only describes DoorDash's AI use, no mention of broader industry trend"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Understanding that the breach did not involve financial credentials helps users gauge the immediate risk while remaining vigilant for phishing attempts.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "DoorDash hack exposes millions of contacts instantly.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source does not provide numbers of contacts exposed nor claim instant exposure"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Hackers used automated AI tools to breach DoorDash, accessing names, emails, phones, addresses.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Your delivery info could be visible, so watch for unexpected phishing messages.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "DoorDash says it’s expanding AI defenses, but future attacks may keep evolving.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions expanding AI defenses but does not say future attacks will keep evolving."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Check your DoorDash account details and be cautious of phishing attempts using your contact info.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Do you think AI makes hacks scarier?",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "DoorDash AI hack exposes contacts.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "DoorDash breach shows AI tools can aid hackers",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Mistral Vibe, a coding agent for large codebases, reported a security incident on 5 December 2026 where its document‑preview service on EC2 exposed IAM role credentials through a server‑side request forgery attack.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The red team identified that an attacker could retrieve credentials from the instance metadata service at 169.254.169.254 and use them externally.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The incident highlights a four‑step attack chain involving URL fetching, egress allowlist bypass, credential extraction, and external misuse.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The preview fetcher renders thumbnails from any user‑supplied URL, creating an inherent SSRF surface.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Because metadata traffic is link‑local, it bypasses egress firewalls, and DNS rebinding can redirect a domain to the metadata IP at fetch time, defeating static allowlists.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "If IMDSv1 remains enabled, a single unauthenticated GET request to /latest/meta-data/iam/security-credentials/<role‑name> returns the access key, secret key, and session token, which IMDSv2 enforcement would block.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Attackers can then use these temporary credentials from outside the VPC, with activity visible only in CloudTrail logs.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Attackers' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Instance metadata services provide credentials to applications running on EC2, simplifying authentication but creating a high‑value target if exposed.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions credentials are in metadata but does not state that metadata services simplify authentication."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "SSRF vulnerabilities arise when services fetch external URLs without strict validation, a common pattern in preview or thumbnail generators.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AWS recommends enforcing IMDSv2, which requires session tokens and mitigates unauthenticated credential retrieval, and monitoring with GuardDuty and CloudTrail for anomalous metadata access.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes IMDSv2 enforcement and mentions GuardDuty, but does not contain an explicit AWS recommendation to enforce IMDSv2."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "AWS metadata leak lets attackers hijack cloud roles.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Mistral Vibe’s preview service let attackers fetch EC2 metadata and steal IAM role credentials.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "If you run code on EC2, your cloud credentials could be stolen without you seeing it.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for AWS’s push to enforce IMDSv2 and monitor GuardDuty alerts.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention an AWS push to enforce IMDSv2 nor a recommendation to monitor GuardDuty alerts as a specific watch."
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "Enable IMDSv2 on all EC2 instances and audit metadata access logs now.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should cloud teams force IMDSv2 everywhere?",
+      "sources": [
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "AWS metadata leak via Mistral Vibe.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Mistral Vibe reveals EC2 metadata leak via SSRF",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Qwen4-35B-A3B is a new model released on Hugging Face on 3 December 2026 that uses a hybrid linear‑and‑sparse attention design to support a 1,000,000‑token context window.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Qwen4-35-A3' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The model is offered both as standard weights and as an FP8‑quantized variant for faster inference.",
+      "sources": [
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It targets long‑horizon agentic applications such as work‑assistant tasks.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The architecture combines linear attention, which scales with sequence length, and sparse attention, which reduces the number of token‑to‑token operations, resulting in faster inference and a drastically reduced cache footprint.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It also adds n‑gram embeddings that improve quality without extra compute or accelerator memory overhead.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "An ultra‑sparse variant called Qwen4‑Max is being developed to further lower cost for agentic workloads, building on the same design principles.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The FP8‑quantized model reduces memory usage while preserving accuracy, and is compatible with libraries such as vLLM and SGLang.",
+      "sources": [
+        "S10"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms compatibility but does not mention reduced memory usage or preserved accuracy."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Traditional transformer models use full self‑attention over all tokens, which limits context length because memory grows quadratically.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Linear attention approximates this by projecting tokens, while sparse attention only attends to a subset, both helping to handle longer sequences.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources note hybrid linear and sparse attention but do not describe how linear projects tokens or sparse attends subsets."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Qwen4 extends these ideas with n‑gram embeddings, a technique that injects short‑range token patterns directly into the model, boosting quality without extra compute.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This makes it suitable for applications that need to process very long documents or maintain state over extended interactions, a growing need in enterprise AI assistants.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Qwen4 adds million-token context, boosting AI assistants for work tasks.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Qwen4‑35B supports a 1,000,000-token window using hybrid attention.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name '000-token' not in cited source"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Your AI work‑assistant can read whole reports without chopping, saving prompts.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions long context but does not state that prompts are saved or that reports are read without chopping"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for the upcoming Qwen4‑Max ultra-sparse version aiming lower costs.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes Qwen4‑Max as ultra‑sparse and cost‑effective but does not indicate it is upcoming"
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Longer AI context means smoother workflows and fewer prompts—keep an eye on Qwen4 updates.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Longer' not in cited source"
+      ]
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will longer context change how you use AI assistants?",
+      "sources": [
+        "S10",
+        "S9",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Qwen4 unlocks million-token AI.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Qwen4 architecture enables million‑token context",
+      "sources": [
+        "S10",
+        "S9",
+        "S11"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "The discovered flaws could undermine the security assumptions of everyday online services, so businesses may need to update encryption tools sooner than planned, while users benefit from stronger protection against future quantum or AI attacks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the weaknesses are not an immediate threat, contradicting claim they could undermine everyday services and force earlier updates."
+      ]
+    },
+    {
+      "where": "diagram",
+      "text": "Hybrid linear attention → Sparse attention → N‑gram embeddings",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "diagram",
+      "text": "standard-transformer side",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "baseline blocks not from the allowed list; drawn as a plain flow"
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "The architecture combines linear attention, which scales with sequence Length, and sparse attention, which reduces the Number of token‑to‑token operations, resulting in faster inference and a drastically reduced cache footprint.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions hybrid attention, faster inference, and reduced cache, but does not state that linear attention scales with sequence length or that sparse attention reduces token‑to‑token operations, so the explanatory details are unsupported."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Traditional transformer models use full self‑attention over all tokens, which limits Context Length because memory grows quadratically.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source material discusses traditional transformer self‑attention or its quadratic memory growth."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "If Nvidia chips slip to China, AI tools you use could Face delays or higher costs.",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source states that AI tools would face delays or higher costs if Nvidia chips slip to China."
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "OpenAI finds cryptography flaw, could affect internet security.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the weaknesses are not an immediate public threat, not that they could affect internet security."
+      ]
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "OpenAI and Anthropic discovered weaknesses in the math behind current internet cryptography.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "They say the flaw isn’t an immediate public threat but urge faster migration to post‑quantum encryption.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Migration to post‑quantum systems aims for the first half of 2027.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Read the report to see how upcoming encryption changes may impact your data security.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will you push your company to upgrade encryption?",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "OpenAI flags internet cryptography flaw.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Trump says Nvidia hearing shows nothing criminal.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Lawmakers say Blackwell GPUs are reaching China despite the export ban.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Investigations may continue through most of 2027, keeping Nvidia in the spotlight.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Commerce Secretary Howard Lutnick is slated to testify on December 17.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Watch upcoming testimony for clues on chip supply and possible policy shifts affecting AI services.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Do you trust the hearing's conclusions?",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Trump sees no crime in Nvidia hearing.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Trump sees no crime in Nvidia hearing.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "DoorDash hack exposed delivery drivers’ contact info.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions users generally, not specifically delivery drivers' contact info."
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "DoorDash disclosed a breach that revealed names, emails, phones and addresses.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "A small group of Dashers also had delivery counts and referral‑bonus details seen.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The company patched systems and hired an external firm to investigate.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Check your DoorDash messages for suspicious links and consider updating passwords.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Claim advises updating passwords, which source says is unnecessary."
+      ]
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "How safe do you feel using delivery apps?",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "DoorDash breach leaks contacts",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Qwen4 lets AI assistants handle huge documents without extra compute.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'huge' is not in the source"
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Qwen4 adds n‑gram embeddings that boost quality without extra compute or memory overhead.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "It targets long‑horizon agentic applications such as work‑assistant tasks.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "An ultra‑sparse variant called Qwen4‑Max is being developed to further lower cost for agentic workloads.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "Your AI tools may process longer texts more efficiently, saving resources.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Will longer AI context change your workflow?",
+      "sources": [
+        "S10",
+        "S9",
+        "S11"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Qwen4 boosts AI with n‑gram embeddings.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 22,
+  "cards_repaired": 1,
+  "cards_fallback": 3,
+  "unused": 36,
+  "date": "2026-12-06",
+  "slug": "2026-12-06-openai-and-anthropic-flag-long-standing-cryptography",
+  "model": "groq:openai/gpt-oss-120b"
+}
