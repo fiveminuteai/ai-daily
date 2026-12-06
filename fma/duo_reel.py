@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
 
-from . import doubt, rex, spark, timing, voice
+from . import doubt, hush, rex, spark, timing, voice
 from .carousel import CAT_NAMES, publishers
 from .music import BAR, BEAT, write_wav
 from .pulse_reel import (BG_TOP, INK, MUTED, SOURCE_Y, WASHES, YELLOW, _background, _bokeh, chunks, draw_caption,
@@ -54,13 +54,16 @@ def line_times(ln: dict, lead: float) -> list[tuple[str, float]]:
     return ln.get("words") or word_times(ln["text"], ln["said"], lead)
 
 
-def plan(script: list[tuple], guest: str, visemes: bool = False) -> dict:
+def plan(script: list[tuple], guest: str, visemes: bool = False, hushed: bool = False) -> dict:
     """Speak the script into one track per speaker (each mouth follows its own voice). A line is (who, text, *tags):
     "card" puts it on the closing logo card, "beat" holds a comic pause before it, "confetti" / "drop" / "sweat" are
     the visual gags (a burst, the burst falling flat, a nervous sweat drop on the speaker)."""
     voices = {"spark": SPARK_VOICE, **({guest: GUESTS[guest]["voice"]} if guest in GUESTS else {})}
     lead, t, lines, clips = 0.12, 0.0, [], []
-    for entry in script:
+    key = hush.key_line(script, figure) if hushed else None      # 7 Dec 2026: the line the music stops for
+    for n, entry in enumerate(script):
+        if n == key:
+            t += hush.PAUSE
         who, text, tags = entry[0], entry[1], set(entry[2:])
         assert tags <= FX, tags
         card = "card" in tags
@@ -86,7 +89,7 @@ def plan(script: list[tuple], guest: str, visemes: bool = False) -> dict:
     peak = max(float(np.abs(tr).max()) for tr in tracks.values()) or 1.0
     for w in tracks:
         tracks[w] = tracks[w] / peak * 0.9
-    out = {"lines": lines, "seconds": seconds, "lead": lead, "tracks": tracks, "guest": guest,
+    out = {"hush": hush.window(lines[key]) if key is not None else None, "lines": lines, "seconds": seconds, "lead": lead, "tracks": tracks, "guest": guest,
            "mouth": {w: voice.envelope(tr, FPS) for w, tr in tracks.items()}}
     if visemes:                          # real mouth shapes per line (fma/lipsync.py, Rhubarb); empty when not installed
         from .lipsync import visemes as shapes
@@ -382,6 +385,8 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
                      for ln in pl["lines"] if (solo or ln["who"] != "spark") and not ln["card"]]
     pilot["kicks"] = kicks
     pilot.update(reel_fx(card, lines))
+    if pl.get("hush"):
+        pilot["hush"] = [round(x, 3) for x in pl["hush"]]
     if card.get("platform") == "youtube":     # YouTube's own cut (7 Dec 2026): its name, and the headline stays up
         pilot.update(platform="youtube", headline=(plain(card.get("cover") or card.get("hook") or "")).rstrip("."))
     return {**pilot, "fps": FPS, "seconds": round(pl["seconds"], 3), "guest": pl["guest"], "source": publishers(post, section),
@@ -437,10 +442,11 @@ def remotion_render(post: dict, section: dict, pl: dict, audio: Path, out: Path)
 def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: list[tuple], guest: str = "doubt",
              renderer: str = "auto") -> Path:
     """renderer: "auto" (Remotion when installed, else Python), "remotion" (fail if it fails) or "python"."""
-    pl = plan(script, guest, visemes=renderer in ("auto", "remotion") and remotion_ready())
+    hushed = (section.get("card") or {}).get("arm") != hush.CONTROL
+    pl = plan(script, guest, visemes=renderer in ("auto", "remotion") and remotion_ready(), hushed=hushed)
     seconds = pl["seconds"]
     out.parent.mkdir(parents=True, exist_ok=True)
-    music, _ = write_wav(out.with_suffix(".m.wav"), bars=math.ceil(seconds / BAR) + 1, seed=7 + n)
+    music, _ = write_wav(out.with_suffix(".m.wav"), bars=math.ceil(seconds / BAR) + 1, seed=7 + n, varied=hushed)
     vo = voice.write_wav(out.with_suffix(".vo.wav"), sum(pl["tracks"].values()))
     pops = []
     for k, ln in enumerate(pl["lines"]):
@@ -451,7 +457,11 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
     cuts = [card["start"]] if card else []                    # a whoosh as the logo card comes in
     if card:
         pops.append(card["start"] + 1.0)                      # a pop as the slice completes
-    fx = voice.write_wav(out.with_suffix(".fx.wav"), gag_sounds(sfx_track(seconds, cuts, pops), pl))
+    track = gag_sounds(sfx_track(seconds, cuts, pops), pl)
+    if pl["hush"]:
+        hush.quiet(music, *pl["hush"])
+        track = hush.riser(track, voice.SR, pl["hush"][0])
+    fx = voice.write_wav(out.with_suffix(".fx.wav"), track)
     mix = ("[2:a]aresample=48000,asplit=2[v][vk];[1:a]aresample=48000,volume=0.42[m];[3:a]aresample=48000[fx];"
            "[m][vk]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
            "[md][v][fx]amix=inputs=3:weights=1 1.6 0.9:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]")

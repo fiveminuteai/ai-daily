@@ -147,6 +147,11 @@ work." Rules for this file:
 | 9 Nov | Hosting location doesn't change earnings; viewer location does (US pays most) | Reasoning, standard ad economics |
 | 10 Nov | VoiceStudio tested live (Docker): its default OmniVoice (voice cloning) is CC-BY-NC, so no commercial use; the one commercial-safe engine installed, KittenTTS (Apache-2.0), read 1.5-2x slower than Kokoro, misread "OpenAI", and has 8 stock voices with no blending. Kokoro stays; nothing adopted | Our test, licence data from the repo |
 | 10 Nov | Schema.org JSON-LD raised the AEO score: home 70 to 85, about 60 to 75, post 75 to 95 | ATLAS check, our site |
+| 7 Dec | One short silence under the key line helped recall in radio-ad experiments (up to about 3 s); silence throughout did not, and music that keeps changing hurt it. Built as one hush per Reel (fma/hush.py): riser, music out 2.5 s at most, picture dims, music back | Olsen 1995 and 2002, academic but radio ads; a good bet for Reels, not proof |
+| 7 Dec | Rising sounds grab attention (auditory looming); music with sung words makes speech harder to follow (ours has none) | Academic; carrying it over to editing is our inference |
+| 7 Dec | Lighting up the key words and dimming the rest holds viewers | Mostly vendor claims; no controlled Reels or Shorts data found |
+| 7 Dec | Our music looped the same four chords in every Reel. It now has three progressions in four keys | Our code |
+| 7 Dec | Posting hours against the same day's other Reels: 13:00 x1.22 (19 Reels) is the only near-clear one. Carousels reach 2-8 people | Our data, 78 Reels |
 
 ## Pre-mortem checklist (before shipping anything)
 

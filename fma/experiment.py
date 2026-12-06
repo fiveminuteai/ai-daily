@@ -12,12 +12,18 @@ An arm this code does not know, a missing slot or a date past `until` means no t
 """
 from __future__ import annotations
 
-ARMS = {"short-close"}       # each is honoured where the Reel is built (fma/duo_desk.script)
+ARMS = {"short-close", "old-sound"}       # each is honoured where the Reel is built (fma/duo_desk.script, fma/hush.py)
 
 
 def assign(post: dict, site: dict, slots: int) -> dict:
     exp = site.get("experiment") or {}
     arm, reel = exp.get("arm"), exp.get("reel")
+    if reel == "rotate":         # 7 Dec 2026: a different slot each day, so the test isn't also a test of that slot's hour
+        from datetime import date
+        try:
+            reel = date.fromisoformat(str(post["date"])).toordinal() % max(1, slots) + 1
+        except (KeyError, ValueError):
+            return post
     if arm not in ARMS or not isinstance(reel, int) or str(post.get("date", "")) > str(exp.get("until") or "9999"):
         return post
     from .story_reel import card_stories

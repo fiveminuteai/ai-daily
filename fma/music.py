@@ -20,6 +20,14 @@ BAR = 4 * BEAT
 # Fmaj7 - Em7 - Dm9 - Cmaj7 (a warm, hopeful loop), voiced around middle C
 CHORDS = [[53, 57, 60, 64], [52, 55, 59, 62], [50, 53, 57, 60, 64], [48, 52, 55, 59]]
 BASS = [41, 40, 38, 36]
+# 7 Dec 2026: every Reel ever made looped those four chords. Now a Reel moves through three progressions of four bars
+# (A B A C), in one of four keys picked by its seed. It changes rarely on purpose: music that keeps changing pulls
+# attention off the words.
+PROGRESSIONS = [(CHORDS, BASS),
+                ([[50, 53, 57, 60], [55, 59, 62, 65], [48, 52, 55, 59], [57, 60, 64, 67]], [38, 43, 36, 45]),    # Dm7 G7 Cmaj7 Am7
+                ([[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 65]], [45, 41, 36, 43])]    # Am7 Fmaj7 Cmaj7 G7
+FORM = (0, 1, 0, 2)
+KEYS = (0, 2, -2, 3)
 
 
 def _hz(m: float) -> float:
@@ -87,7 +95,7 @@ def _reverb_ir(seconds: float = 2.2, seed: int = 3) -> np.ndarray:
     return np.vstack([pre, ir]) / np.sqrt((ir ** 2).sum() / 2)
 
 
-def compose(bars: int = 8, seed: int = 7) -> tuple[np.ndarray, list[float]]:
+def compose(bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[np.ndarray, list[float]]:
     """Return (stereo float array, beat times in seconds). Bar 1 is an intro, the last bar an outro."""
     rng = np.random.default_rng(seed)
     seconds = bars * BAR + 1.5                       # room for the reverb tail
@@ -96,6 +104,10 @@ def compose(bars: int = 8, seed: int = 7) -> tuple[np.ndarray, list[float]]:
     for b in range(bars):
         t0 = b * BAR
         ch, bs = CHORDS[b % 4], BASS[b % 4]
+        if varied:
+            chords, basses = PROGRESSIONS[FORM[b // 4 % 4]]
+            up = KEYS[seed % 4]
+            ch, bs = [m + up for m in chords[b % 4]], basses[b % 4] + up
         intro, outro = b == 0, b == bars - 1
         full = not intro and not outro
 
@@ -204,8 +216,8 @@ def compose(bars: int = 8, seed: int = 7) -> tuple[np.ndarray, list[float]]:
     return mix.astype(np.float32), beats
 
 
-def write_wav(path: Path, bars: int = 8, seed: int = 7) -> tuple[Path, list[float]]:
-    audio, beats = compose(bars, seed=seed)
+def write_wav(path: Path, bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[Path, list[float]]:
+    audio, beats = compose(bars, seed=seed, varied=varied)
     data = (np.clip(audio, -1, 1) * 32767).astype(np.int16)
     path.parent.mkdir(parents=True, exist_ok=True)
     with wave.open(str(path), "wb") as w:

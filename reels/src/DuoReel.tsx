@@ -246,6 +246,9 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
   const impactOn = impactSince >= 0 && impactSince < IMPACT_S && !onCard && !hookOn && !askOn;
   const nI = Math.round(impactSince * fps);            // the impact shakes the picture as the hook's kick does
   const iKick = impactOn && nI < 7 ? (nI % 2 ? -1 : 1) * Math.pow(1 - nI / 7, 1.5) : 0;
+  // the hush (7 Dec 2026, fma/hush.py): while the music is out for the key line, everything but the caption dims
+  const hush = timeline.hush as [number, number] | undefined;
+  const dim = hush ? 0.5 * interpolate(t, [hush[0], hush[0] + 0.25, hush[1], hush[1] + 0.3], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
   const party = lines.find((ln) => ln.tags.includes('confetti'));
   const flopLine = party ? lines.find((ln) => ln.tags.includes('drop') && ln.start > party.start) : undefined;
   const slogan = lines.find((ln) => ln.card && ln.who !== 'spark');
@@ -278,6 +281,7 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
           <Panel text={panel.text} p={fx.impact ? 1 : (t - panelFrom) / 0.6} fade={fade} t={t} />}
         {order.map(char)}
         {party && t >= party.start && <Confetti since={t - party.start} flop={flopLine && t >= flopLine.start ? t - flopLine.start : null} />}
+        {dim > 0 && <AbsoluteFill style={{background: NIGHT, opacity: dim, transform: 'scale(1.2)'}} />}
         {/* the logo card */}
         {onCard && (
           <div style={{position: 'absolute', top: 330, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>

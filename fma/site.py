@@ -314,7 +314,7 @@ def youtube_cut(post: dict, site: dict, stories: list, folder: Path) -> dict | N
             return None
         n = entry["story"]
         sec = post["sections"][n]
-        card = {**sec["card"], "platform": "youtube"}
+        card = {**{k: v for k, v in sec["card"].items() if k != "arm"}, "platform": "youtube"}   # tests there are its own
         card["duo"] = card.get("duo") or stock_duo(card, pick_guest(sec))
         sec = {**sec, "card": card}
         if not duo_ok(post, sec):
