@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T00:03:19+00:00",
+ "updated": "2026-12-07T18:02:15+00:00",
  "window_days": 90,
  "judged_at_days": 11,
  "medians": {
   "duo": {
-   "n": 49,
+   "n": 51,
    "reach": 111,
    "watch_s": 6.3,
    "held": 0.429,
@@ -249,6 +249,27 @@
    "pain": "tools",
    "pace": "no duo",
    "hook_number": false,
+   "time": "09:00"
+  },
+  {
+   "id": "2026-12-05-reel-1",
+   "date": "2026-12-05",
+   "kind": "duo",
+   "hook": "An AI just recreated an NSA‑known attack on 256‑bit curves like Curve25519.",
+   "judged": "early",
+   "x": {
+    "reach": 1.27,
+    "watch_s": 1.41,
+    "held": 1.63,
+    "sent_saved": null
+   },
+   "overall": 1.43,
+   "category": "tools",
+   "player": "other",
+   "hook_type": "stakes",
+   "pain": "privacy",
+   "pace": "brisk",
+   "hook_number": true,
    "time": "09:00"
   },
   {
@@ -1405,6 +1426,27 @@
    "time": "18:00"
   },
   {
+   "id": "2026-12-05-reel-2",
+   "date": "2026-12-05",
+   "kind": "duo",
+   "hook": "Intuit and OpenAI launched NightFalcon, an AI tool that finds security gaps.",
+   "judged": "early",
+   "x": {
+    "reach": 0.15,
+    "watch_s": 0.9,
+    "held": 0.96,
+    "sent_saved": null
+   },
+   "overall": 0.51,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "job",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "18:00"
+  },
+  {
    "id": "2026-11-05-reel-1",
    "date": "2026-11-05",
    "kind": "plain",
@@ -1454,7 +1496,7 @@
    "judged": "early",
    "x": {
     "reach": 0.08,
-    "watch_s": 1.05,
+    "watch_s": 1.1,
     "held": 1.0,
     "sent_saved": null
    },
