@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-07",
+  "slug": "2026-12-07-apple-plans-to-let-siri-invoke-third",
+  "headline": "Apple may add AI agents to the App Store",
+  "dek": "Apple is exploring a marketplace where developers can bundle AI models with apps so Siri can call them, a move aimed at modernising its ecosystem while retaining the App Store revenue model[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "products",
+    "tools",
+    "impact",
+    "apple",
+    "ai",
+    "app-store",
+    "siri"
+  ],
+  "what_happened": [
+    "Apple may let third‑party AI agents be sold as apps that Siri can call, extending the App Store model[S1].",
+    "Attorney General Todd Blanche says there is no evidence Nvidia violated criminal law, despite ongoing investigations[S2].",
+    "The honeypot logged 426,832 requests from 11,312 IPs, revealing that most traffic was harmless inventory checks while a minority pursued secrets or exploits[S3]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "Apple may add AI agents to the App Store",
+      "category": "products",
+      "paragraphs": [
+        "Apple is reportedly planning to let third‑party AI agents appear as apps that Siri can invoke, according to Bloomberg reporter Mark Gurman[S1]. The idea would let developers package an AI model together with an app bundle, creating a new entry point for AI services on iOS devices[S1]. Gurman said the move reflects Apple’s attempt to modernise its software ecosystem while keeping the App Store model that has driven its revenue[S1].",
+        "He contrasted this with Apple’s current HomeView, which he called a mashup of iOS, tvOS and CarPlay that relies on a static grid of apps and widgets rather than proactive AI behavior[S1].",
+        "This strategy mirrors Apple’s historic reliance on the App Store to distribute software, now applied to the emerging AI market[S1]."
+      ],
+      "card": {
+        "hook": "Apple could add AI agents to App Store, changing Siri[S1].",
+        "points": [
+          "Apple may let third‑party AI agents appear as apps Siri can invoke[S1].",
+          "Siri could call these agents directly, expanding iPhone assistance options[S1].",
+          "Apple reportedly plans this new entry point for AI services on iOS[S1]."
+        ],
+        "take": "Read about Apple’s possible AI agent App Store shift[S1].",
+        "take_kind": "read",
+        "ask": null,
+        "interest": 3,
+        "reel": 6,
+        "angle": "Apple’s potential AI agent App Store could reshape how Siri works for iOS users.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Apple could add AI agents to App Store[S1].",
+        "cover_hi": "add AI agents",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Apple may let third‑party AI agents appear as apps Siri can invoke[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, now my assistant can summon strangers."
+            },
+            {
+              "who": "spark",
+              "kind": "comeback",
+              "text": "So now my phone hosts surprise guests"
+            },
+            {
+              "who": "guest",
+              "text": "Surprise guests who forget to mute themselves",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Developers could bundle AI models with apps, giving iPhone users new AI services[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, my phone now needs a therapist."
+            },
+            {
+              "who": "spark",
+              "text": "Gurman says Apple keeps its App Store model while trying to modernise software[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Same old gate just with louder strangers",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The deadpan quips land a couple of laughs and the final line circles back nicely."
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "Attorney General says Nvidia faces no criminal charges",
+      "category": "products",
+      "paragraphs": [
+        "U.S. Attorney General Todd Blanche said on 6 December 2026 that he has seen no evidence Nvidia broke any criminal law[S2]. He made the statement on Meet the Press and later on Face the Nation[S2]. Blanche noted the Justice Department is still investigating how Nvidia’s servers reach China, but he does not view the company as a criminal entity[S2].",
+        "Blanche reiterated his view after Nvidia CEO Jensen Huang testified before the House and Senate earlier that week[S2]. House committee chairs accused Huang of willful blindness to national‑security risks, while Senator Elizabeth Warren suggested he may have lied to Congress[S2]. Blanche, a former defense lawyer for Donald Trump, said his assessment is based on watching the hearings and that he does not believe Nvidia or Huang violated any laws[S2]. He also questioned rumors about Alice Huang, calling the claim that she is a spy unsubstantiated[S2].",
+        "The comments come amid heightened scrutiny of Nvidia’s role in supplying AI hardware to China, a concern for U.S. security agencies[S2]. While congressional leaders push for accountability, the Justice Department’s investigations remain ongoing and separate from criminal determinations[S2]. Blanche’s remarks aim to clarify that, as of now, no criminal case has been filed against Nvidia[S2]."
+      ],
+      "card": {
+        "hook": "Attorney General says no evidence Nvidia broke any criminal law[S2].",
+        "points": [
+          "The Justice Department still probes Nvidia's server shipments to China, yet sees no crime[S2].",
+          "Blanche says he does not believe Nvidia or its CEO broke any laws[S2]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Should the DOJ keep probing Nvidia?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Attorney General says no evidence Nvidia broke any criminal law[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, another snooze fest of paperwork."
+            },
+            {
+              "who": "spark",
+              "kind": "comeback",
+              "text": "Sounds like a courtroom nap time."
+            },
+            {
+              "who": "guest",
+              "text": "Yeah, a lullaby that never even finds a beat.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "The Justice Department still probes Nvidia's server shipments to China, yet sees no crime[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Awesome, a probe that’s as exciting as watching paint dry."
+            },
+            {
+              "who": "spark",
+              "text": "Blanche says he does not believe Nvidia or its CEO broke any laws[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "I’m just a box, and even I can tell we’re still hunting for something under the couch.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes are punchy enough for a quick laugh"
+        },
+        "pain": "job",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 3,
+      "title": "LLM honeypot reveals abuse patterns",
+      "category": "tools",
+      "paragraphs": [
+        "In late October 2026 a team deployed a decoy network of LiteLLM, Ollama and vLLM servers that appeared misconfigured for free inference[S3]. The effort was intended to feed fraud and abuse models with real‑world attack data[S3].",
+        "The first malicious request hit the network within five hours of launch, and within a week the decoys attracted between 700 and 1,000 unique IPs per day[S3]. The remaining traffic split into several abuse categories: 7.5 % sought secrets like.env or.git files from 1,362 IPs, 6.4 % attempted exploits against unrelated software, and 5.8 % tried to use the model without permission[S3].",
+        "LLM honeypots act like bait, mimicking vulnerable AI services to attract attackers and capture their methods[S3]. By aggregating this data, security teams can train detection systems to recognize similar abuse patterns in the wild[S3]. The approach builds on earlier observations of a “relay market” where stolen API keys are resold, highlighting the broader ecosystem of AI model abuse[S3]."
+      ],
+      "card": {
+        "hook": "In late October 2026 a team deployed a decoy network of LiteLLM, Ollama and vLLM servers that appeared misconfigured for free inference[S3].",
+        "points": [
+          "The effort was intended to feed fraud and abuse models with real‑world attack data[S3].",
+          "The first malicious request hit the network within five hours of launch, and within a week the decoys attracted between 700 and 1,000 unique IPs per day[S3]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Should AI providers share abuse data publicly?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "pain": "privacy",
+        "hook_type": "number",
+        "bonus": 0.0,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "In late October 2026 a team deployed a decoy network of LiteLLM, Ollama and vLLM servers that appeared misconfigured for free inference[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Noted. Filed under maybe."
+            },
+            {
+              "who": "spark",
+              "text": "The effort was intended to feed fraud and abuse models with real‑world attack data[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "So, the usual chaos. Lovely."
+            },
+            {
+              "who": "spark",
+              "text": "The first malicious request hit the network within five hours of launch, and within a week the decoys attracted between 700 and 1,000 unique IPs per day[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Fascinating. I'll pretend I understood that.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "stock": true,
+          "laughs": 0,
+          "laughs_why": "stock reactions (last resort)"
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "Tidal removes AI‑generated tracks",
+      "category": "impact",
+      "paragraphs": [
+        "Starting December 9, Tidal will delete every song it judges to be 100 percent AI‑generated, affecting an estimated 29 million tracks on the service[S4]. The removal will take a few weeks to complete and is intended to give listeners a catalog free of synthetic music[S4]. Tidal’s head of music, Robert Andersen, says the move creates a “safe haven” for users who want to avoid AI slop[S4].",
+        "Despite that volume, 96 percent of those AI tracks received no streams, indicating they were largely ignored by listeners[S4]. Spammers had previously used generative AI to impersonate famous artists such as Pink Floyd, prompting Tidal to reconsider its approach[S4]. The company had tried demonetising AI music earlier in the summer, but that did not stop the influx of low‑quality content[S4].",
+        "AI‑generated music has become common on major streaming platforms, often appearing without users’ intent, as illustrated by a YouTube Music algorithm that served a repetitive AI dance track[S4]. Users have complained about “AI slop” filling their feeds, and Tidal’s new policy responds to those complaints and to concerns about fake artist releases[S4]. By rejecting AI tracks at upload, Tidal hopes to attract listeners who prefer human‑created music and to differentiate its catalog from competitors[S4]."
+      ],
+      "card": {
+        "hook": "Tidal deletes 29 million AI tracks, cleaning your library[S4].",
+        "points": [
+          "Tidal will delete about 29 million AI‑generated songs starting Dec 9[S4].",
+          "Listeners will see fewer fake or low‑quality tracks in their playlists[S4].",
+          "The purge will finish over the next few weeks, watch for the updated catalog[S4]."
+        ],
+        "take": "If you want only human‑made music, stick with Tidal as it cleans out AI slop[S4].",
+        "take_kind": "read",
+        "ask": "Do you miss AI‑generated songs[S4]?",
+        "interest": 2,
+        "reel": 5,
+        "angle": "Tidal’s purge removes AI‑generated songs, protecting listeners from low‑quality tracks.",
+        "desk": {
+          "rubric": 6,
+          "chief": 4.0,
+          "why": "Tidal’s AI‑track purge is a niche, routine cleanup with limited broader impact"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Tidal wipes AI music catalog[S4].",
+        "cover_hi": "AI music"
+      }
+    },
+    {
+      "story": 5,
+      "title": "Public panic over AI‑related encryption claims",
+      "category": "impact",
+      "paragraphs": [
+        "In early December 2026, a wave of anxiety spread after vague online posts linked AI research to potential breaks in encryption schemes[S5]. Prominent technologists, including Elon Musk and Cloudflare CEO Matthew Prince, amplified the concern with speculative comments on social media[S5]. The confusion was sparked by Anthropic’s theoretical, impractical attack on lattice‑based post‑quantum cryptography and unrelated rumors about AI cracking 2048‑bit RSA[S5].",
+        "Anthropic disclosed a theoretical attack that would require unrealistic resources to compromise lattice‑based systems, yet the Cryptography Incident Review Group (CIRG) posted a “forthcoming statement” page that heightened fear before any details were released[S5]. Elon Musk later shared that he had “heard this from a few people” regarding a rumor that a frontier AI lab broke 2048‑bit RSA, though no evidence was provided that week[S5]. Cloudflare’s Matthew Prince issued warnings about findings that later proved unrelated to Anthropic’s work, illustrating how speculative posts can drive panic and misdirect attention from actual security priorities[S5].",
+        "The episode shows how unverified claims and delayed official communication can cause unnecessary public alarm, prompting governments to hasten adoption of post‑quantum standards despite the lack of an immediate threat[S5]."
+      ],
+      "card": {
+        "hook": "Elon Musk fuels AI encryption panic with 2048‑bit RSA rumor[S5].",
+        "points": [
+          "Anthropic disclosed a theoretical attack on lattice‑based post‑quantum cryptography requiring unrealistic resources[S5].",
+          "Musk and Cloudflare CEO Matthew Prince amplified the rumor, sparking public anxiety about data security[S5].",
+          "Governments may speed up post‑quantum standards despite no immediate threat, per the CIRG statement page[S5]."
+        ],
+        "take": "The hype shows how unverified AI claims can stir encryption fears, so stay aware of official updates[S5].",
+        "take_kind": "read",
+        "ask": "Do you think AI can really break encryption[S5]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Public anxiety spikes as AI rumors threaten encryption standards",
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "cover": "Musk fuels AI RSA panic[S5].",
+        "cover_hi": "RSA panic",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Elon Musk and Cloudflare CEO Matthew Prince amplified the fear on social media[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "So the panic just landed a sponsor— even a box like me could sell that."
+            },
+            {
+              "who": "spark",
+              "text": "The unverified AI encryption claim remains unproven, keeping the panic alive[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Unproven claims, like my rent receipts—always pending.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes are quick, relatable and box‑centric enough to earn a few laughs and a repeat line"
+        }
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "If approved, the App Store‑style AI agent marketplace could let users access more personalized, conversational features across many apps, while giving developers a new distribution channel without Apple rebuilding its core AI stack[S1].",
+      "speculative": true
+    },
+    {
+      "text": "Apple’s approach may influence how other platforms integrate third‑party AI, potentially shaping competition and pricing for AI services on mobile devices[S1].",
+      "speculative": true
+    }
+  ],
+  "quote": null,
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-06T19:11:59+00:00",
+      "title": "Apple may add AI agents to the App Store",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-06T20:29:22+00:00",
+      "title": "Attorney General says Nvidia faces no criminal charges",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-06T20:02:17+00:00",
+      "title": "LLM honeypot reveals abuse patterns",
+      "publisher": "vectoral.com (via Hacker News)",
+      "category": "tools"
+    },
+    {
+      "time": "2026-12-06T12:00:00+00:00",
+      "title": "Tidal removes AI‑generated tracks",
+      "publisher": "WIRED",
+      "category": "impact"
+    },
+    {
+      "time": "2026-12-05T13:00:00+00:00",
+      "title": "Public panic over AI‑related encryption claims",
+      "publisher": "WIRED",
+      "category": "impact"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publisher": "The Verge",
+      "published": "2026-12-06T19:11:59+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-06T20:29:22+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "publisher": "vectoral.com (via Hacker News)",
+      "published": "2026-12-06T20:02:17+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "publisher": "WIRED",
+      "published": "2026-12-06T12:00:00+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "publisher": "WIRED",
+      "published": "2026-12-05T13:00:00+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-07T00:51:55+00:00",
+  "verification": {
+    "checked": 82,
+    "ok": 54,
+    "repaired": 0,
+    "dropped": 28,
+    "unused": 28,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 1077,
+  "reading_minutes": 5
+}

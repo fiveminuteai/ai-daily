@@ -1,0 +1,1336 @@
+{
+  "checked": 82,
+  "ok": 54,
+  "repaired": 0,
+  "dropped": 28,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Apple plans to let Siri invoke third‑party AI agents via the App Store",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source only speculates about a possible App Store for AI agents and Siri hooking into them; it does not confirm Apple plans to let Siri invoke third‑party AI agents via the App Store.",
+        "model check: Source only speculates about a possible App Store for AI agents and Siri hooking into them; it does not confirm Apple plans to let Siri invoke third‑party AI agents via the App Store."
+      ]
+    },
+    {
+      "where": "dek",
+      "text": "Apple is exploring a marketplace where developers can bundle AI models with apps so Siri can call them, a move aimed at modernising its ecosystem while retaining the App Store revenue model.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Apple may let third‑party AI agents be sold as apps that Siri can call, extending the App Store model.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Attorney General Todd Blanche says there is no evidence Nvidia violated criminal law, despite ongoing investigations.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "The honeypot logged 426,832 requests from 11,312 IPs, revealing that most traffic was harmless inventory checks while a minority pursued secrets or exploits.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Tidal will scrub roughly 29 million AI‑generated songs, aiming to protect listeners from low‑quality synthetic music.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Vague posts linked AI to encryption threats, prompting premature panic and rushed policy shifts.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Vague' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Apple is reportedly planning to let third‑party AI agents appear as apps that Siri can invoke, according to Bloomberg reporter Mark Gurman.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The idea would let developers package an AI model together with an app bundle, creating a new entry point for AI services on iOS devices.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Gurman said the move reflects Apple’s attempt to modernise its software ecosystem while keeping the App Store model that has driven its revenue.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Gurman described the proposal as bundling an app with its own AI agent that Siri could hook into, effectively turning each app into a conversational assistant.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source does not state that this turns each app into a conversational assistant; that extra claim is not supported"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "He contrasted this with Apple’s current HomeView, which he called a mashup of iOS, tvOS and CarPlay that relies on a static grid of apps and widgets rather than proactive AI behavior.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The analyst warned that merely adding AI agents may not be enough for Apple to close the gap with rivals that already offer more integrated AI experiences.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the approach may not be enough to catch up but does not mention rivals with more integrated AI experiences."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "He labeled the approach a “legacy approach to software,” suggesting Apple is adapting old distribution methods rather than inventing a new paradigm.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "quotation not verbatim in source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Apple’s Siri has been evolving from a voice command tool toward a more agentic chatbot, but it still lacks deep integration with third‑party services.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says Apple is working to integrate Siri, not that Siri still lacks deep integration."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "An App Store‑style marketplace for AI agents would let developers ship updates to their models without Apple having to rebuild its core AI infrastructure.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source talks about Apple updating its own model, not developers shipping updates without Apple rebuilding core AI infrastructure."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "This strategy mirrors Apple’s historic reliance on the App Store to distribute software, now applied to the emerging AI market.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Apple adds AI agents to App Store, shaking iPhone assistants.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Apple could build an App Store for AI agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Apple may let third‑party AI agents appear as apps Siri can invoke.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Your favorite tools could become voice‑activated assistants on your iPhone.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch if Apple actually rolls out the marketplace.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Your iPhone apps might soon talk back, expanding what Siri can do.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will you let apps control your phone?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Apple could build an App Store for AI agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Apple may add AI agents to App Store.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Apple may let third‑party AI agents appear as apps Siri can invoke.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Developers could bundle AI models with apps, giving iPhone users new AI services.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 7",
+      "text": "Gurman says Apple keeps its App Store model while trying to modernise software.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Apple may add AI agents to the App Store",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "U.S. Attorney General Todd Blanche said on 6 December 2026 that he has seen no evidence Nvidia broke any criminal law.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "He made the statement on Meet the Press and later on Face the Nation.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Blanche noted the Justice Department is still investigating how Nvidia’s servers reach China, but he does not view the company as a criminal entity.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Blanche reiterated his view after Nvidia CEO Jensen Huang testified before the House and Senate earlier that week.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "House committee chairs accused Huang of willful blindness to national‑security risks, while Senator Elizabeth Warren suggested he may have lied to Congress.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Blanche, a former defense lawyer for Donald Trump, said his assessment is based on watching the hearings and that he does not believe Nvidia or Huang violated any laws.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "He also questioned rumors about Alice Huang, calling the claim that she is a spy unsubstantiated.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The comments come amid heightened scrutiny of Nvidia’s role in supplying AI hardware to China, a concern for U.S. security agencies.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "While congressional leaders push for accountability, the Justice Department’s investigations remain ongoing and separate from criminal determinations.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Blanche’s remarks aim to clarify that, as of now, no criminal case has been filed against Nvidia.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Todd Blanche says Nvidia faces no criminal charges.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions lack of evidence of crimes, not that Nvidia faces no criminal charges."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Attorney General Todd Blanche stated no evidence Nvidia broke criminal law on Dec 6, 2026.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "For tech workers, the probe stays civil, so no immediate legal fallout at your company.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention tech workers, civil probe, or immediate legal fallout."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for further DOJ investigations into Nvidia’s China server links later this year.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'DOJ' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Keep an eye on policy updates; they may affect AI hardware sourcing.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should the DOJ keep probing Nvidia?",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'DOJ' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Nvidia faces no criminal charges, says AG.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'AG' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Attorney General says no evidence Nvidia broke any criminal law.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "The Justice Department still probes Nvidia's server shipments to China, yet sees no crime.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 7",
+      "text": "Blanche says he does not believe Nvidia or its CEO broke any laws.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Attorney General says Nvidia faces no criminal charges",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "In late October 2026 a team deployed a decoy network of LiteLLM, Ollama and vLLM servers that appeared misconfigured for free inference.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Over the following four weeks the honeypot recorded 426,832 requests originating from 11,312 distinct IP addresses.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'IP' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The effort was intended to feed fraud and abuse models with real‑world attack data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The first malicious request hit the network within five hours of launch, and within a week the decoys attracted between 700 and 1,000 unique IPs per day.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Only about 6 % of the addresses ever asked a model to generate output, while roughly 75 % of traffic consisted of inventory actions such as model list queries, version checks and health probes.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '75%' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The remaining traffic split into several abuse categories: 7.5 % sought secrets like.env or.git files from 1,362 IPs, 6.4 % attempted exploits against unrelated software, and 5.8 % tried to use the model without permission.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Smaller fractions involved jailbreak attempts, probing internal MCP servers, and tampering with admin routes.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Smaller' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "LLM honeypots act like bait, mimicking vulnerable AI services to attract attackers and capture their methods.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "By aggregating this data, security teams can train detection systems to recognize similar abuse patterns in the wild.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The approach builds on earlier observations of a “relay market” where stolen API keys are resold, highlighting the broader ecosystem of AI model abuse.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "426,832 requests flooded a fake AI service, exposing real abuse.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms request count but does not state that it exposed real abuse."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "The honeypot logged 426,832 requests from 11,312 IPs in four weeks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "That shows attackers are probing AI tools you might use, risking data leaks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes probing but does not mention risk of data leaks, so claim not supported."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for new detection tools as security teams train on this data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention new detection tools or security teams training on the data."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Your AI apps could be targeted, so stay alert for unusual behavior and updates from providers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Should AI providers share abuse data publicly?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "426k fake AI requests expose abuse.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '426 thousand' not in cited source",
+        "name '426k' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "426,832 requests flooded a fake AI service, exposing real abuse.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "The honeypot logged 426,832 requests from 11,312 IPs in four weeks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "That shows attackers are probing AI tools you might use, risking data leaks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "LLM honeypot reveals abuse patterns",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Starting December 9, Tidal will delete every song it judges to be 100 percent AI‑generated, affecting an estimated 29 million tracks on the service.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The removal will take a few weeks to complete and is intended to give listeners a catalog free of synthetic music.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Tidal’s head of music, Robert Andersen, says the move creates a “safe haven” for users who want to avoid AI slop.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "In the three months before the policy change, about 43 percent of submitted tracks were flagged as wholly AI‑generated, roughly 85 000 AI songs per day.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '85' not in cited source",
+        "number '000' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Despite that volume, 96 percent of those AI tracks received no streams, indicating they were largely ignored by listeners.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Spammers had previously used generative AI to impersonate famous artists such as Pink Floyd, prompting Tidal to reconsider its approach.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The company had tried demonetising AI music earlier in the summer, but that did not stop the influx of low‑quality content.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AI‑generated music has become common on major streaming platforms, often appearing without users’ intent, as illustrated by a YouTube Music algorithm that served a repetitive AI dance track.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Users have complained about “AI slop” filling their feeds, and Tidal’s new policy responds to those complaints and to concerns about fake artist releases.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "By rejecting AI tracks at upload, Tidal hopes to attract listeners who prefer human‑created music and to differentiate its catalog from competitors.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Tidal deletes 29 million AI tracks, cleaning your library.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Tidal will delete about 29 million AI‑generated songs starting Dec 9.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Listeners will see fewer fake or low‑quality tracks in their playlists.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "The purge will finish over the next few weeks, watch for the updated catalog.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "If you want only human‑made music, stick with Tidal as it cleans out AI slop.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Do you miss AI‑generated songs?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Tidal wipes AI music catalog.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Tidal removes AI‑generated tracks",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "In early December 2026, a wave of anxiety spread after vague online posts linked AI research to potential breaks in encryption schemes.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Prominent technologists, including Elon Musk and Cloudflare CEO Matthew Prince, amplified the concern with speculative comments on social media.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The confusion was sparked by Anthropic’s theoretical, impractical attack on lattice‑based post‑quantum cryptography and unrelated rumors about AI cracking 2048‑bit RSA.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Anthropic disclosed a theoretical attack that would require unrealistic resources to compromise lattice‑based systems, yet the Cryptography Incident Review Group (CIRG) posted a “forthcoming statement” page that heightened fear before any details were released.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Elon Musk later shared that he had “heard this from a few people” regarding a rumor that a frontier AI lab broke 2048‑bit RSA, though no evidence was provided that week.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Cloudflare’s Matthew Prince issued warnings about findings that later proved unrelated to Anthropic’s work, illustrating how speculative posts can drive panic and misdirect attention from actual security priorities.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Post‑quantum cryptography aims to replace current algorithms with ones resistant to quantum computers, and lattice‑based schemes are a leading candidate.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"move to post‑quantum cryptographic algorithms Anthropic’s theoretical attack against lattice‑based systems used in post‑quantum cryptography\""
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "AI‑assisted analysis can help discover software vulnerabilities, but it does not automatically enable breaking well‑studied cryptographic primitives.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source suggests it could help break components, not that it does not automatically enable breaking"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The episode shows how unverified claims and delayed official communication can cause unnecessary public alarm, prompting governments to hasten adoption of post‑quantum standards despite the lack of an immediate threat.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Elon Musk warns AI could break 2048‑bit RSA, sparking panic.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source shows Musk mentioning rumors, not explicitly warning AI could break RSA"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Anthropic posted a theoretical lattice attack that needs unrealistic resources.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "If true, your encrypted data could be at risk, so watch security updates.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions risk to encryption but does not advise watching security updates, so claim adds unsupported recommendation."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Governments may speed up post‑quantum standards as the debate continues.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] take",
+      "text": "Stay alert for official security guidance and consider post‑quantum options.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will AI really break encryption soon?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Elon Musk warns AI breaks RSA.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source shows Musk sharing a rumor, not explicitly warning that AI breaks RSA."
+      ]
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "Elon Musk and Cloudflare CEO Matthew Prince amplified the fear on social media.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "Anthropic said its lattice‑based attack needs unrealistic resources, yet CIRG posted a warning page.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes the attack as theoretical and highly impractical but does not state Anthropic said it needs unrealistic resources; claim attributes a statement to Anthropic that is not in the source."
+      ]
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "The unverified AI encryption claim remains unproven, keeping the panic alive.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Public panic over AI‑related encryption claims",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "If approved, the App Store‑style AI agent marketplace could let users access more personalized, conversational features across many apps, while giving developers a new distribution channel without Apple rebuilding its core AI stack.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Apple’s approach may influence how other platforms integrate third‑party AI, potentially shaping competition and pricing for AI services on mobile devices.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Apple could add AI agents to App Store, changing Siri.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Apple may let third‑party AI agents appear as apps Siri can invoke.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Siri could call these agents directly, expanding iPhone assistance options.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Apple reportedly plans this new entry point for AI services on iOS.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Read about Apple’s possible AI agent App Store shift.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will this help your workflow?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Apple could build an App Store for AI agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Apple could add AI agents to App Store.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Todd Blanche says Nvidia faces no criminal case.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says no evidence of crimes, not that Nvidia faces no criminal case."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Attorney General Todd Blanche saw no evidence Nvidia broke criminal law.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "That means the current probe likely stays non‑criminal for AI hardware firms like yours.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not address whether the probe will stay non‑criminal for other AI hardware firms."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Watch for any DOJ updates on the China server investigation later this year.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'DOJ' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Read the AG’s statement to gauge any looming legal risk.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'AG' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Do you think this clears Nvidia’s reputation?",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Todd Blanche says Nvidia isn’t criminal.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "700 IPs hit a fake AI service within hours.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports 700‑1,000 IPs per day after a week, not 700 IPs within hours."
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The decoy LLM network attracted 700‑1,000 unique IPs daily within a week.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Attackers are probing open AI tools you might use.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Security teams can train detection systems using this data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Your AI integrations could be targeted by similar abuse patterns.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Have you seen weird AI requests?",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "700 IPs flood fake AI service.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Elon Musk fuels AI encryption panic with 2048‑bit RSA rumor.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Anthropic disclosed a theoretical attack on lattice‑based post‑quantum cryptography requiring unrealistic resources.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Musk and Cloudflare CEO Matthew Prince amplified the rumor, sparking public anxiety about data security.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Governments may speed up post‑quantum standards despite no immediate threat, per the CIRG statement page.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "The hype shows how unverified AI claims can stir encryption fears, so stay aware of official updates.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Do you think AI can really break encryption?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Musk fuels AI RSA panic.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "layer2_flagged": 16,
+  "cards_repaired": 2,
+  "cards_fallback": 2,
+  "unused": 28,
+  "headline_rescued": {
+    "was": "Apple plans to let Siri invoke third‑party AI agents via the App Store",
+    "problems": [
+      "model check: Source only speculates about a possible App Store for AI agents and Siri hooking into them; it does not confirm Apple plans to let Siri invoke third‑party AI agents via the App Store."
+    ]
+  },
+  "date": "2026-12-07",
+  "slug": "2026-12-07-apple-plans-to-let-siri-invoke-third",
+  "model": "groq:openai/gpt-oss-120b"
+}
