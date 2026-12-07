@@ -373,7 +373,10 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
     # It is the card's cover line, which both fact-checks have passed; a hand-set hook_card wins. 7 Dec 2026:
     # with no cover, the checked hook itself, and up to 14 words (6 before). The fact-check drops a cover often, and 7 of
     # the 8 strongest stories of 5-6 Dec would have opened without a word on what they were about.
-    hook_text = card.get("hook_card") or plain(card.get("cover") or card.get("hook") or "")
+    # A hook too long for the card (23 words on 7 Dec) gives way to the story's title, which is fact-checked too.
+    headline = next((h for h in (plain(card.get("cover") or ""), plain(card.get("hook") or ""), plain(section.get("title") or ""))
+                     if h and len(h.split()) <= 14), "")
+    hook_text = card.get("hook_card") or headline
     pilot = ({"hookCard": hook_text.rstrip("."), "hookUntil": round(lines[0]["end"], 2),
               **({"hookHi": card["cover_hi"]} if card.get("cover_hi") and not card.get("hook_card") else {}),
               **({"badge": card["hook_badge"]} if card.get("hook_badge") else {})}
@@ -388,7 +391,7 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
     if pl.get("hush"):
         pilot["hush"] = [round(x, 3) for x in pl["hush"]]
     if card.get("platform") == "youtube":     # YouTube's own cut (7 Dec 2026): its name, and the headline stays up
-        pilot.update(platform="youtube", headline=(plain(card.get("cover") or card.get("hook") or "")).rstrip("."))
+        pilot.update(platform="youtube", headline=headline.rstrip("."))
     return {**pilot, "fps": FPS, "seconds": round(pl["seconds"], 3), "guest": pl["guest"], "source": publishers(post, section),
             "label": CAT_NAMES.get(section.get("category", ""), "").upper(), "site": "FIVE MINUTE AI", "lines": lines,
             "mouth": {w: [round(float(x), 3) for x in m] for w, m in pl["mouth"].items()},

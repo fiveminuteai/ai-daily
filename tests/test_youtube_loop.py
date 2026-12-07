@@ -157,3 +157,13 @@ def test_every_reel_opens_with_a_headline_even_when_the_cover_was_dropped():
     assert got["hookCard"] == "Trump says Nvidia hearing shows nothing criminal" and "platform" not in got
     yt = timeline(post, {**sec, "card": {**sec["card"], "platform": "youtube"}}, pl)
     assert yt["platform"] == "youtube" and yt["headline"] == got["hookCard"]
+
+
+def test_a_hook_too_long_for_the_card_gives_way_to_the_story_title():
+    from fma import duo_reel
+    pl = {"lines": [{"who": "spark", "text": "A team set a trap.", "said": 2.0, "start": 0.0, "end": 2.0, "card": False, "tags": set()}],
+          "lead": 0.12, "guest": "doubt", "seconds": 2.0, "mouth": {}}
+    sec = {"title": "LLM honeypot reveals abuse patterns", "paragraphs": [], "card": {"hook": "word " * 23, "cover": None}}
+    assert duo_reel.timeline({"sources": []}, sec, pl)["hookCard"] == sec["title"]
+    sec["card"]["platform"] = "youtube"
+    assert duo_reel.timeline({"sources": []}, sec, pl)["headline"] == sec["title"]
