@@ -89,7 +89,7 @@ def test_remotion_timeline_and_fallback(monkeypatch, tmp_path):
     tl = duo_reel.timeline({"sources": []}, sec, pl)
     assert tl["hookCard"] == "Microsoft email went down" and "hookHi" not in tl
     sec["card"] = {"cover": "A cover line that simply goes on and on until it runs past fourteen words here[S1]."}
-    assert "hookCard" not in duo_reel.timeline({"sources": []}, sec, pl)
+    assert duo_reel.timeline({"sources": []}, sec, pl)["hookCard"].startswith("A cover line")   # 8 Dec 2026: long beats none
     # real word times, when the speech clock ran, move the kick to where the word is said
     pl["lines"][1]["words"] = [("Party!", 0.5)]
     assert duo_reel.timeline({"sources": []}, sec, pl)["kicks"][1] == 3.5

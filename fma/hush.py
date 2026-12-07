@@ -18,14 +18,14 @@ RISE = 1.2             # seconds the riser climbs, ending as the music stops
 CONTROL = "old-sound"  # the test arm without any of this
 
 
-def key_line(script: list[tuple], figure) -> int | None:
-    """The line that gets it: Spark's first line with a number after the opening, else Spark's last fact. Never the
-    opening, the closing question or the logo card. `figure` finds a line's number."""
+def key_line(script: list[tuple]) -> int | None:
+    """The line that gets it: Spark's last fact, the payoff (8 Dec 2026, fma/hook_loop.py; it was the first line with
+    a number). Never the opening, the closing question or the logo card."""
     story = [k for k, ln in enumerate(script) if "card" not in ln[2:]]
     facts = [k for k in story[1:-1] if script[k][0] == "spark"]
     if not facts:
         return None
-    return next((k for k in facts if figure(script[k][1])), facts[-1])
+    return facts[-1]
 
 
 def window(line: dict) -> tuple[float, float]:

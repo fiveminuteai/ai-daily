@@ -521,7 +521,7 @@ class Verifier:
                 ln = {**ln, "text": text}
             lines.append(ln)
         return prune({"guest": d["guest"], "lines": lines,
-                      **{k: d[k] for k in ("laughs", "laughs_why", "sensitive") if k in d}}, failed)
+                      **{k: d[k] for k in ("laughs", "laughs_why", "sensitive", "loop") if k in d}}, failed)
 
     def paragraph(self, text: str, where: str, story_ids: list[str] | None = None) -> str:
         """A paragraph's sentences, each checked; an uncited sentence is checked against the paragraph's citations,

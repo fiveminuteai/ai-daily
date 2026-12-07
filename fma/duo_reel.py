@@ -60,7 +60,7 @@ def plan(script: list[tuple], guest: str, visemes: bool = False, hushed: bool = 
     the visual gags (a burst, the burst falling flat, a nervous sweat drop on the speaker)."""
     voices = {"spark": SPARK_VOICE, **({guest: GUESTS[guest]["voice"]} if guest in GUESTS else {})}
     lead, t, lines, clips = 0.12, 0.0, [], []
-    key = hush.key_line(script, figure) if hushed else None      # 7 Dec 2026: the line the music stops for
+    key = hush.key_line(script) if hushed else None      # 7 Dec 2026: the line the music stops for
     for n, entry in enumerate(script):
         if n == key:
             t += hush.PAUSE
@@ -376,11 +376,14 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
     # A hook too long for the card (23 words on 7 Dec) gives way to the story's title, which is fact-checked too.
     headline = next((h for h in (plain(card.get("cover") or ""), plain(card.get("hook") or ""), plain(section.get("title") or ""))
                      if h and len(h.split()) <= 14), "")
+    if not headline:          # 8 Dec 2026: never none. All of them long: the shortest, in smaller type
+        headline = min((h for h in (plain(card.get("cover") or ""), plain(card.get("hook") or ""),
+                                    plain(section.get("title") or "")) if h), key=len, default="")
     hook_text = card.get("hook_card") or headline
     pilot = ({"hookCard": hook_text.rstrip("."), "hookUntil": round(lines[0]["end"], 2),
               **({"hookHi": card["cover_hi"]} if card.get("cover_hi") and not card.get("hook_card") else {}),
               **({"badge": card["hook_badge"]} if card.get("hook_badge") else {})}
-             if hook_text and len(hook_text.split()) <= 14 and lines else {})
+             if hook_text and lines else {})
     # Kicks (15 Nov 2026): a short shake of the picture on the word that lands, so the Reel never sits still for long.
     # One on the first frame (the hook), one on the last word of every guest line (the punchline), none on the logo card.
     solo = pl["guest"] not in GUESTS          # Spark alone has no punchlines: the kick lands as each fact ends

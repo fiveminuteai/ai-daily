@@ -236,6 +236,8 @@ def prune(duo: dict | None, bad) -> dict | None:
     if sum(1 for ln in lines if is_fact(ln)) < MIN_KEPT_FACTS or not any(ln.get("who") == "guest" for ln in lines):
         return None
     out = {**duo, "lines": lines}
+    if not lines or lines[0] != duo["lines"][0]:
+        out["lost_hook"] = True        # 8 Dec 2026: the opening went, so the Reel opens on the card's hook (script)
     # pruning only shortens, so the writer's minimum length (lines and words) is the one rule it may break
     left = [p for p in problems(out) if not re.fullmatch(r"\d+ (?:lines|words); write \d+ to \d+", p)]
     return None if left else out
@@ -421,9 +423,10 @@ FACTS_TASK = """TASK: write the story as 4 short lines for Spark, the presenter,
 
 RULES (check every line against each rule before you reply)
 1. Line 1 is the most surprising fact, at most 12 words: it is the hook and must land in the first 4 seconds.
-   Lines 2-4 add the next most interesting facts, one fact per line. If the story text says what changes for
+   Lines 2-4 add the next most interesting facts, one fact per line. Line 3 is the payoff: hold back for it the
+   reason behind line 1, or the fact a viewer would least expect. If the story text says what changes for
    people or who is affected, that is line 2: a viewer who stayed past the hook is asking "why should I care?".
-   The last line brings back a name or number from line 1, so the story ends where it began.
+   Line 4 is a spare, in case another line fails its check.
 2. Each line: 8 to 15 words (about 5 seconds spoken; a longer line holds one picture too long). Plain everyday
    words a 12-year-old understands. Short sentences.
 3. Only facts from the story text. Never add a number, name or date that is not there.
@@ -909,6 +912,8 @@ def top_up(chain, post: dict, slots: int, min_seconds: float = 300.0) -> dict:
     from .story_reel import card_stories
     for _n, sec in card_stories(post, limit=slots):
         card = sec.get("card") or {}
+        if not (card.get("ask") or "").strip():      # 8 Dec 2026: every Reel ends on a question (7 Dec's Reel 2 had none)
+            card["ask"] = "What do you make of this?" if is_sensitive(sec) else "Big deal, or not?"
         if card.get("duo"):
             continue
         duo = None
@@ -966,11 +971,22 @@ def write(chain, section: dict, card: dict, check=None, card_only: bool = False)
     if bad:
         log.warning("duo script for %r failed the final check: %s", section.get("title"), "; ".join(bad))
         return None
+    # 8 Dec 2026: the hook loop (fma/hook_loop.py) takes the banter's place: the comeback and topper held the second
+    # fact back to about 12 s, twice as long as the average viewer stays. The banter is only for a script the editor
+    # doesn't find funny enough without it.
+    done = punch_up(chain, duo, section)
+    if done:
+        from . import hook_loop
+        loop = hook_loop.write(chain, done)
+        return {**done, "loop": loop} if loop else done
     talk = None if duo.get("sensitive") else banter_step(chain, duo)
+    if not talk:
+        return None
     if talk and fits(talk, card):
         duo = talk
-    elif talk:
-        log.info("duo banter for %r would run too long; keeping the one-liners", section.get("title"))
+    else:
+        log.info("duo banter for %r would run too long", section.get("title"))
+        return None
     return punch_up(chain, duo, section)
 
 
@@ -1003,13 +1019,20 @@ def fits(duo: dict, card: dict) -> bool:
     return duo_seconds({**card, "duo": duo}, pick=longest) <= SAFE_SECONDS
 
 
-def script(card: dict, outro: str, pick: int = 0) -> tuple[str, list[tuple]]:
+def script(card: dict, outro: str, pick: int = 0, loop: bool = False) -> tuple[str, list[tuple]]:
     """The duo as duo_reel takes it: (guest, [(who, text, *tags)]), with the card's question, the outro and the
     sign-off added (pick chooses which one: see sign_off). Citations stay in the text; the Reel strips them for
     speech and captions."""
     duo = card["duo"]
     guest = duo["guest"]
-    lines = [(guest if ln["who"] == "guest" else "spark", ln["text"], *ln.get("fx", [])) for ln in duo["lines"]]
+    from .hook_loop import weave         # 8 Dec 2026: hook, rehook, rehook, question
+    lines = [(guest if ln["who"] == "guest" else "spark", ln["text"], *ln.get("fx", []))
+             for ln in (weave(duo) if loop else duo["lines"])]
+    hook = plain(card.get("hook") or "")
+    if loop and duo.get("lost_hook") and hook and len(hook.split()) <= HOOK_WORDS + 2:
+        # 7 Dec's Reel 1 opened "Musk and Prince amplified the fear" and never said what fear: the fact-check had cut
+        # its first line. The card's hook has passed both checks.
+        lines.insert(0, ("spark", card["hook"]))
     if not (card.get("ask") or "").strip():
         from .voice import OUTRO, OUTRO_NO_ASK
         outro = OUTRO_NO_ASK if outro == OUTRO else outro    # no question: nothing to "tell us in the comments"

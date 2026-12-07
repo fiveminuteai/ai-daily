@@ -1,16 +1,15 @@
 import numpy as np
 
 from fma import experiment, hush, music
-from fma.pulse_reel import figure
 
 SCRIPT = [("spark", "Google has news."), ("doubt", "Oh no."), ("spark", "It keeps your files."),
           ("spark", "It cut 40% of staff."), ("doubt", "Ouch."), ("spark", "Thoughts? Tell us 5 things."), ("spark", "Five Minute AI", "card")]
 
 
-def test_the_key_line_is_a_number_then_the_last_fact_never_the_ends():
-    assert hush.key_line(SCRIPT, figure) == 3
-    assert hush.key_line([ln for k, ln in enumerate(SCRIPT) if k != 3], figure) == 2
-    assert hush.key_line(SCRIPT[:1] + SCRIPT[-2:], figure) is None
+def test_the_key_line_is_the_payoff_never_the_ends():
+    assert hush.key_line(SCRIPT) == 3
+    assert hush.key_line([ln for k, ln in enumerate(SCRIPT) if k != 3]) == 2
+    assert hush.key_line(SCRIPT[:1] + SCRIPT[-2:]) is None
 
 
 def test_the_music_stops_for_the_window_only_and_never_over_three_seconds(tmp_path):

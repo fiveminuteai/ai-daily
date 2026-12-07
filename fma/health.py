@@ -130,8 +130,14 @@ def check_media(r: Report, media: dict | None, post: dict | None) -> None:
             for p in still_problems(reel["motion"], duo=bool(reel.get("duo"))):
                 # a duo that stands still is broken; a plain Reel is already a warning, and this says how still it is
                 (r.fail if reel.get("duo") else r.warn)("media", f"{name}: {p}")
+        if reel.get("headline") is False:     # 8 Dec 2026, Pavan: an automatic headline check (fma/headline.py)
+            r.fail("media", f"{name}: no headline on screen at the start")
+        elif reel.get("duo") and "headline" in reel and reel["headline"] is None:
+            r.warn("media", f"{name}: the headline could not be checked")
         if not reel.get("cover"):
             r.warn("media", f"{name}: no cover image")
+    if (media.get("youtube") or {}).get("headline") is False:
+        r.fail("media", "youtube.mp4: no headline on screen at the start")
     made = [x for x in media.get("reels", []) if x.get("file")]
     duos = [x for x in made if x.get("duo")]
     if made and len(duos) * 2 < len(made):

@@ -242,9 +242,10 @@ TASK: write the story as 4 short lines for Spark, the presenter, in the order a 
 
 RULES (check every line against each rule before you reply)
 1. Line 1 is the most surprising fact, at most 12 words: it is the hook and must land in the first 4 seconds.
-   Lines 2-4 add the next most interesting facts, one fact per line. If the story text says what changes for
+   Lines 2-4 add the next most interesting facts, one fact per line. Line 3 is the payoff: hold back for it the
+   reason behind line 1, or the fact a viewer would least expect. If the story text says what changes for
    people or who is affected, that is line 2: a viewer who stayed past the hook is asking "why should I care?".
-   The last line brings back a name or number from line 1, so the story ends where it began.
+   Line 4 is a spare, in case another line fails its check.
 2. Each line: 8 to 15 words (about 5 seconds spoken; a longer line holds one picture too long). Plain everyday
    words a 12-year-old understands. Short sentences.
 3. Only facts from the story text. Never add a number, name or date that is not there.

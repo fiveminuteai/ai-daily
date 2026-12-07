@@ -219,8 +219,9 @@ def social_media(folder: Path, post: dict, site: dict) -> dict:
                 from datetime import date as _date
                 day = _date.fromisoformat(str(post["date"])).toordinal()
                 from .duo_desk import closing_order
-                for pick in closing_order(day * 5 + k):    # a different closing each Reel; if it runs the Reel
-                    guest, lines = duo_script(sec["card"], OUTRO, pick=pick)   # over the cap, a shorter one
+                # a different closing each Reel; if it runs the Reel over the cap, a shorter one, then no hook loop
+                for loop, pick in [(lp, p) for lp in (True, False) for p in closing_order(day * 5 + k)]:
+                    guest, lines = duo_script(sec["card"], OUTRO, pick=pick, loop=loop)
                     try:
                         duo_reel(post, sec, n, site, path, lines, guest=guest)
                         break
@@ -231,7 +232,7 @@ def social_media(folder: Path, post: dict, site: dict) -> dict:
                     raise ValueError("over the length cap with every closing")
                 reel_cover(post, sec, path.with_suffix(".jpg"), guest=guest, lines=lines)
                 out["story_reels"].append({"file": f"reels/{k + 1:02d}.mp4", "hook": plain(sec["card"]["hook"]),
-                                           "duo": guest, "story": n})
+                                           "duo": guest, "story": n, "loop": loop})
                 continue
             except Exception as exc:  # noqa: BLE001
                 logging.getLogger(__name__).warning("duo reel %d failed, using the ordinary Reel: %s", k + 1, exc)
@@ -319,11 +320,12 @@ def youtube_cut(post: dict, site: dict, stories: list, folder: Path) -> dict | N
         sec = {**sec, "card": card}
         if not duo_ok(post, sec):
             return None
-        for closing in closing_order(datetime.fromisoformat(str(post["date"])).toordinal()):
-            guest, lines = script(card, OUTRO, pick=closing)
+        order = closing_order(datetime.fromisoformat(str(post["date"])).toordinal())
+        for loop, closing in [(lp, c) for lp in (True, False) for c in order]:
+            guest, lines = script(card, OUTRO, pick=closing, loop=loop)
             try:
                 duo_reel(post, sec, n, site, folder / "youtube.mp4", lines, guest=guest, renderer="remotion")
-                return {"file": "youtube.mp4", "story": n, "duo": guest}
+                return {"file": "youtube.mp4", "story": n, "duo": guest, "loop": loop}
             except ValueError as exc:
                 if "cap" not in str(exc):
                     raise
@@ -352,6 +354,9 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
                 r["audio"] = any(st.get("codec_type") == "audio" for st in probe.get("streams", []))
             except Exception:  # noqa: BLE001 - the health check reports a Reel it cannot measure
                 pass
+        if f and f.exists() and r.get("duo"):      # 8 Dec 2026: does it open with its headline? (read off the video)
+            from .headline import shown
+            r["headline"] = shown(f)
         r["cover"] = bool(f and f.with_suffix(".jpg").exists())
         if f and f.exists():          # 15 Nov 2026: how much the Reel moves, for the health check and the stats
             try:
@@ -362,6 +367,13 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
             except Exception:  # noqa: BLE001 - a measurement never costs the manifest
                 pass
         reels.append(r)
+    yt = out.get("youtube")
+    if yt and (folder / yt["file"]).exists():
+        from .headline import shown
+        yt["headline"] = shown(folder / yt["file"])
+    for r in [*reels, *([yt] if yt else [])]:
+        if r.get("headline") is False:
+            print(f"::error::{r['file']} has no headline on screen")
     from .voice import available as voice_on
     if not voice_on():
         print("::warning::Reels rendered WITHOUT a voice: Kokoro is missing in this build")

@@ -30,6 +30,8 @@ Adapted to a fact-checked news duo, keeping every fact checked and the answer de
 4. Doubt reacts; Spark delays again ("The real rule is stranger.").
 5. The answer: the most surprising true fact, last.
 
+**Automated 8 Dec 2026:** every Reel and Short (fma/hook_loop.py). Not yet measured.
+
 ## 4. Craft rules that worked or were verified this session
 - **Hook as text from the first frame** (muted viewers): big, 6 words or fewer, inside the safe zone, gone after line 1.
 - **Safe zone, 1080x1920:** keep everything between x 80-1000 and y 230-1440 (the interface covers the rest: caption

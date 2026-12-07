@@ -325,7 +325,7 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
             opacity: interpolate(t, [(timeline.hookUntil ?? 3.2), (timeline.hookUntil ?? 3.2) + 0.4], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>
             {timeline.badge && <span style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 34, letterSpacing: 2, color: NIGHT, background: '#FF845F',
               borderRadius: 26, padding: '8px 26px'}}>{timeline.badge}</span>}
-            <div style={{fontFamily: 'Bricolage', fontWeight: 800, fontSize: text.length > 70 ? 52 : text.length > 45 ? 60 : text.length > 30 ? 74 : text.length > 22 ? 84 : 92, lineHeight: 1.05, color: NIGHT, background: YELLOW, textAlign: 'center',
+            <div style={{fontFamily: 'Bricolage', fontWeight: 800, fontSize: text.length > 110 ? 42 : text.length > 70 ? 52 : text.length > 45 ? 60 : text.length > 30 ? 74 : text.length > 22 ? 84 : 92, lineHeight: 1.05, color: NIGHT, background: YELLOW, textAlign: 'center',
               borderRadius: 30, padding: '18px 36px', boxShadow: '0 14px 34px rgba(0,0,0,0.35)'}}>
               {at < 0 ? text : <>{text.slice(0, at)}<span style={{color: '#C2260A'}}>{text.slice(at, at + hi.length)}</span>{text.slice(at + hi.length)}</>}
             </div>
