@@ -1,14 +1,14 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "window": [
-  "2026-12-01",
-  "2026-12-07"
+  "2026-12-02",
+  "2026-12-08"
  ],
  "this_week": {
-  "reels": 16,
-  "reach": 103.0,
-  "skip_rate": 45.0,
-  "avg_watch_s": 7.2,
+  "reels": 17,
+  "reach": 103,
+  "skip_rate": 45.2,
+  "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 45.0,
+   "value": 45.2,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
-   "met": true
+   "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.2,
+   "value": 7.3,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -68,14 +68,28 @@
    "id": "17997044208106552",
    "day": "2026-12-07",
    "caption": "In late October 2026 a team deployed a decoy network of LiteLLM, Ollama and vLLM servers t",
-   "reach": 2,
-   "skip_rate": 33.3,
-   "avg_watch_s": 33.2,
-   "likes_per_1k": 0.0,
+   "reach": 5,
+   "skip_rate": 66.7,
+   "avg_watch_s": 19.4,
+   "likes_per_1k": 200.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
    "comments": 0,
    "ours": "2026-12-07-reel-4",
+   "youtube": null
+  },
+  {
+   "id": "18122934208786116",
+   "day": "2026-12-08",
+   "caption": "OpenAI says it had no duty to warn police about shooter.",
+   "reach": 23,
+   "skip_rate": 26.7,
+   "avg_watch_s": 12.2,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-08-reel-1",
    "youtube": null
   },
   {
@@ -91,20 +105,6 @@
    "comments": 0,
    "ours": "2026-12-03-reel-2",
    "youtube": "https://www.youtube.com/shorts/5odJv9qHghM"
-  },
-  {
-   "id": "18027366788712363",
-   "day": "2026-12-02",
-   "caption": "Google will turn Search into personal knowledge agent for you.",
-   "reach": 116,
-   "skip_rate": 34.2,
-   "avg_watch_s": 9.6,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-02-reel-4",
-   "youtube": null
   }
  ]
 }

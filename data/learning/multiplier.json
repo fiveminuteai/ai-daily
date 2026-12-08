@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07T18:02:15+00:00",
+ "updated": "2026-12-08T06:03:33+00:00",
  "window_days": 90,
  "judged_at_days": 11,
  "medians": {
   "duo": {
-   "n": 51,
-   "reach": 111,
-   "watch_s": 6.3,
-   "held": 0.429,
+   "n": 52,
+   "reach": 110.5,
+   "watch_s": 6.45,
+   "held": 0.4365,
    "sent_saved": 0.0
   },
   "plain": {
@@ -26,12 +26,12 @@
    "hook": "Nvidia kept GPU prices high with circular financing deals.",
    "judged": "final",
    "x": {
-    "reach": 3.32,
-    "watch_s": 1.44,
-    "held": 1.48,
+    "reach": 3.34,
+    "watch_s": 1.41,
+    "held": 1.45,
     "sent_saved": null
    },
-   "overall": 1.92,
+   "overall": 1.9,
    "category": "tools",
    "player": "giant",
    "hook_type": "stakes",
@@ -68,12 +68,12 @@
    "hook": "Nvidia halted H200 AI chip shipments to China after CEO quit.",
    "judged": "final",
    "x": {
-    "reach": 2.38,
-    "watch_s": 1.84,
-    "held": 1.32,
+    "reach": 2.39,
+    "watch_s": 1.8,
+    "held": 1.3,
     "sent_saved": null
    },
-   "overall": 1.79,
+   "overall": 1.78,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -173,12 +173,12 @@
    "hook": "Anthropic priced IPO at $83, shaking AI market.",
    "judged": "final",
    "x": {
-    "reach": 2.03,
-    "watch_s": 1.59,
-    "held": 1.09,
+    "reach": 2.04,
+    "watch_s": 1.55,
+    "held": 1.07,
     "sent_saved": null
    },
-   "overall": 1.52,
+   "overall": 1.5,
    "category": "policy",
    "player": "giant",
    "hook_type": "stakes",
@@ -187,27 +187,6 @@
    "hook_number": true,
    "time": "19:00",
    "arm": "short-close"
-  },
-  {
-   "id": "2026-11-10-reel-3",
-   "date": "2026-11-10",
-   "kind": "duo",
-   "hook": "Anthropic's new Claude Fable 5.2 is out, and cheaper than before.",
-   "judged": "final",
-   "x": {
-    "reach": 1.05,
-    "watch_s": 1.92,
-    "held": 1.5,
-    "sent_saved": null
-   },
-   "overall": 1.45,
-   "category": "models",
-   "player": "giant",
-   "hook_type": "stakes",
-   "pain": "tools",
-   "pace": "brisk",
-   "hook_number": true,
-   "time": "16:00"
   },
   {
    "id": "2026-11-23-reel-2",
@@ -229,6 +208,27 @@
    "pace": "no duo",
    "hook_number": false,
    "time": "13:00"
+  },
+  {
+   "id": "2026-11-10-reel-3",
+   "date": "2026-11-10",
+   "kind": "duo",
+   "hook": "Anthropic's new Claude Fable 5.2 is out, and cheaper than before.",
+   "judged": "final",
+   "x": {
+    "reach": 1.05,
+    "watch_s": 1.88,
+    "held": 1.48,
+    "sent_saved": null
+   },
+   "overall": 1.43,
+   "category": "models",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "tools",
+   "pace": "brisk",
+   "hook_number": true,
+   "time": "16:00"
   },
   {
    "id": "2026-11-21-reel-1",
@@ -258,12 +258,12 @@
    "hook": "An AI just recreated an NSA‑known attack on 256‑bit curves like Curve25519.",
    "judged": "early",
    "x": {
-    "reach": 1.27,
-    "watch_s": 1.41,
-    "held": 1.63,
+    "reach": 1.28,
+    "watch_s": 1.38,
+    "held": 1.61,
     "sent_saved": null
    },
-   "overall": 1.43,
+   "overall": 1.42,
    "category": "tools",
    "player": "other",
    "hook_type": "stakes",
@@ -271,27 +271,6 @@
    "pace": "brisk",
    "hook_number": true,
    "time": "09:00"
-  },
-  {
-   "id": "2026-11-07-reel-3",
-   "date": "2026-11-07",
-   "kind": "duo",
-   "hook": "You can now text Alexa to find and buy things on Amazon.",
-   "judged": "final",
-   "x": {
-    "reach": 1.07,
-    "watch_s": 1.7,
-    "held": 1.34,
-    "sent_saved": null
-   },
-   "overall": 1.35,
-   "category": "products",
-   "player": "giant",
-   "hook_type": "untagged",
-   "pain": "untagged",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "19:00"
   },
   {
    "id": "2026-11-18-reel-3",
@@ -315,6 +294,27 @@
    "time": "16:00"
   },
   {
+   "id": "2026-11-07-reel-3",
+   "date": "2026-11-07",
+   "kind": "duo",
+   "hook": "You can now text Alexa to find and buy things on Amazon.",
+   "judged": "final",
+   "x": {
+    "reach": 1.08,
+    "watch_s": 1.66,
+    "held": 1.32,
+    "sent_saved": null
+   },
+   "overall": 1.33,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "untagged",
+   "pain": "untagged",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "19:00"
+  },
+  {
    "id": "2026-12-02-reel-4",
    "date": "2026-12-02",
    "kind": "duo",
@@ -322,11 +322,11 @@
    "judged": "early",
    "x": {
     "reach": 1.05,
-    "watch_s": 1.52,
-    "held": 1.53,
+    "watch_s": 1.49,
+    "held": 1.51,
     "sent_saved": null
    },
-   "overall": 1.35,
+   "overall": 1.33,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -343,11 +343,11 @@
    "judged": "early",
    "x": {
     "reach": 1.11,
-    "watch_s": 1.51,
-    "held": 1.46,
+    "watch_s": 1.47,
+    "held": 1.44,
     "sent_saved": null
    },
-   "overall": 1.35,
+   "overall": 1.33,
    "category": "policy",
    "player": "giant",
    "hook_type": "stakes",
@@ -363,12 +363,12 @@
    "hook": "Nvidia's board is investigating CEO Jensen Huang's link to a suspected Chinese spy.",
    "judged": "final",
    "x": {
-    "reach": 1.28,
-    "watch_s": 1.4,
-    "held": 1.28,
+    "reach": 1.29,
+    "watch_s": 1.36,
+    "held": 1.26,
     "sent_saved": null
    },
-   "overall": 1.32,
+   "overall": 1.3,
    "category": "policy",
    "player": "giant",
    "hook_type": "untagged",
@@ -384,12 +384,12 @@
    "hook": "Anthropic’s $81.3 billion IPO gives founders permanent control.",
    "judged": "final",
    "x": {
-    "reach": 1.69,
-    "watch_s": 1.24,
-    "held": 1.05,
+    "reach": 1.7,
+    "watch_s": 1.21,
+    "held": 1.03,
     "sent_saved": null
    },
-   "overall": 1.3,
+   "overall": 1.28,
    "category": "policy",
    "player": "giant",
    "hook_type": "stakes",
@@ -405,12 +405,12 @@
    "hook": "OpenAI's chief scientist wants a speed limit.",
    "judged": "final",
    "x": {
-    "reach": 1.07,
-    "watch_s": 1.25,
-    "held": 1.5,
+    "reach": 1.08,
+    "watch_s": 1.22,
+    "held": 1.47,
     "sent_saved": null
    },
-   "overall": 1.26,
+   "overall": 1.25,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -427,11 +427,11 @@
    "judged": "final",
    "x": {
     "reach": 1.23,
-    "watch_s": 1.25,
-    "held": 1.26,
+    "watch_s": 1.22,
+    "held": 1.23,
     "sent_saved": null
    },
-   "overall": 1.25,
+   "overall": 1.23,
    "category": "policy",
    "player": "giant",
    "hook_type": "untagged",
@@ -447,12 +447,12 @@
    "hook": "Anthropic IPO sparks safety vs profit clash.",
    "judged": "final",
    "x": {
-    "reach": 1.09,
-    "watch_s": 1.38,
-    "held": 1.2,
+    "reach": 1.1,
+    "watch_s": 1.35,
+    "held": 1.18,
     "sent_saved": null
    },
-   "overall": 1.22,
+   "overall": 1.21,
    "category": "policy",
    "player": "giant",
    "hook_type": "stakes",
@@ -468,12 +468,12 @@
    "hook": "Google forces schools to lose Search if they skip Gemini.",
    "judged": "final",
    "x": {
-    "reach": 0.99,
-    "watch_s": 1.13,
-    "held": 1.49,
+    "reach": 1.0,
+    "watch_s": 1.1,
+    "held": 1.47,
     "sent_saved": null
    },
-   "overall": 1.19,
+   "overall": 1.17,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -489,12 +489,12 @@
    "hook": "Apple accused of stealing OpenAI's hardware plans.",
    "judged": "early",
    "x": {
-    "reach": 1.09,
-    "watch_s": 1.24,
-    "held": 1.2,
+    "reach": 1.1,
+    "watch_s": 1.21,
+    "held": 1.18,
     "sent_saved": null
    },
-   "overall": 1.17,
+   "overall": 1.16,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -504,39 +504,18 @@
    "time": "09:58"
   },
   {
-   "id": "2026-11-06-reel-2",
-   "date": "2026-11-06",
-   "kind": "duo",
-   "hook": "Meta says the midterm results will make data centres harder to build.",
-   "judged": "final",
-   "x": {
-    "reach": 1.21,
-    "watch_s": 1.29,
-    "held": 0.97,
-    "sent_saved": null
-   },
-   "overall": 1.15,
-   "category": "policy",
-   "player": "giant",
-   "hook_type": "untagged",
-   "pain": "untagged",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "19:00"
-  },
-  {
    "id": "2026-11-06-reel-1",
    "date": "2026-11-06",
    "kind": "duo",
    "hook": "Claude can now read your bank accounts, but it can't move money.",
    "judged": "final",
    "x": {
-    "reach": 1.06,
-    "watch_s": 1.43,
-    "held": 0.97,
+    "reach": 1.07,
+    "watch_s": 1.4,
+    "held": 0.96,
     "sent_saved": null
    },
-   "overall": 1.14,
+   "overall": 1.13,
    "category": "products",
    "player": "giant",
    "hook_type": "untagged",
@@ -546,18 +525,39 @@
    "time": "13:00"
   },
   {
+   "id": "2026-11-06-reel-2",
+   "date": "2026-11-06",
+   "kind": "duo",
+   "hook": "Meta says the midterm results will make data centres harder to build.",
+   "judged": "final",
+   "x": {
+    "reach": 1.21,
+    "watch_s": 1.26,
+    "held": 0.95,
+    "sent_saved": null
+   },
+   "overall": 1.13,
+   "category": "policy",
+   "player": "giant",
+   "hook_type": "untagged",
+   "pain": "untagged",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "19:00"
+  },
+  {
    "id": "2026-11-11-reel-3",
    "date": "2026-11-11",
    "kind": "duo",
    "hook": "Anthropic founders will sell shares worth nearly $250 million.",
    "judged": "final",
    "x": {
-    "reach": 1.17,
-    "watch_s": 1.29,
-    "held": 0.96,
+    "reach": 1.18,
+    "watch_s": 1.26,
+    "held": 0.94,
     "sent_saved": null
    },
-   "overall": 1.13,
+   "overall": 1.12,
    "category": "policy",
    "player": "giant",
    "hook_type": "number",
@@ -574,11 +574,11 @@
    "judged": "final",
    "x": {
     "reach": 1.04,
-    "watch_s": 1.0,
-    "held": 1.37,
+    "watch_s": 0.98,
+    "held": 1.34,
     "sent_saved": null
    },
-   "overall": 1.13,
+   "overall": 1.11,
    "category": "impact",
    "player": "other",
    "hook_type": "surprise",
@@ -610,18 +610,39 @@
    "arm": "short-close"
   },
   {
+   "id": "2026-12-06-reel-1",
+   "date": "2026-12-06",
+   "kind": "duo",
+   "hook": "OpenAI and Anthropic found math flaws in internet cryptography, researchers say.",
+   "judged": "early",
+   "x": {
+    "reach": 0.93,
+    "watch_s": 1.12,
+    "held": 1.32,
+    "sent_saved": null
+   },
+   "overall": 1.11,
+   "category": "models",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "privacy",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "09:00"
+  },
+  {
    "id": "2026-11-21-reel-4",
    "date": "2026-11-21",
    "kind": "duo",
    "hook": "Google removes search button, adding AI chat sidebar.",
    "judged": "final",
    "x": {
-    "reach": 0.99,
-    "watch_s": 0.97,
-    "held": 1.37,
+    "reach": 1.0,
+    "watch_s": 0.95,
+    "held": 1.35,
     "sent_saved": null
    },
-   "overall": 1.1,
+   "overall": 1.09,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -638,12 +659,12 @@
    "hook": "Nvidia stops H200 sales China, investors worry.",
    "judged": "final",
    "x": {
-    "reach": 1.05,
-    "watch_s": 0.94,
-    "held": 1.3,
+    "reach": 1.06,
+    "watch_s": 0.91,
+    "held": 1.27,
     "sent_saved": null
    },
-   "overall": 1.09,
+   "overall": 1.07,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -660,12 +681,12 @@
    "hook": "Meta's $300 Muse Charm launches before holidays.",
    "judged": "final",
    "x": {
-    "reach": 0.96,
-    "watch_s": 0.87,
-    "held": 1.47,
+    "reach": 0.97,
+    "watch_s": 0.85,
+    "held": 1.44,
     "sent_saved": null
    },
-   "overall": 1.07,
+   "overall": 1.06,
    "category": "policy",
    "player": "giant",
    "hook_type": "stakes",
@@ -682,11 +703,11 @@
    "judged": "final",
    "x": {
     "reach": 1.0,
-    "watch_s": 1.1,
-    "held": 1.09,
+    "watch_s": 1.07,
+    "held": 1.07,
     "sent_saved": null
    },
-   "overall": 1.06,
+   "overall": 1.05,
    "category": "models",
    "player": "giant",
    "hook_type": "untagged",
@@ -694,27 +715,6 @@
    "pace": "slow",
    "hook_number": true,
    "time": "09:00"
-  },
-  {
-   "id": "2026-11-21-reel-2",
-   "date": "2026-11-21",
-   "kind": "duo",
-   "hook": "Apple hires manager to build Mac AI agent now.",
-   "judged": "final",
-   "x": {
-    "reach": 1.04,
-    "watch_s": 0.92,
-    "held": 1.17,
-    "sent_saved": null
-   },
-   "overall": 1.04,
-   "category": "products",
-   "player": "giant",
-   "hook_type": "stakes",
-   "pain": "tools",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "13:00"
   },
   {
    "id": "2026-12-02-reel-1",
@@ -737,6 +737,27 @@
    "hook_number": true
   },
   {
+   "id": "2026-11-21-reel-2",
+   "date": "2026-11-21",
+   "kind": "duo",
+   "hook": "Apple hires manager to build Mac AI agent now.",
+   "judged": "final",
+   "x": {
+    "reach": 1.04,
+    "watch_s": 0.9,
+    "held": 1.15,
+    "sent_saved": null
+   },
+   "overall": 1.02,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "tools",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "13:00"
+  },
+  {
    "id": "2026-11-11-reel-1",
    "date": "2026-11-11",
    "kind": "duo",
@@ -744,11 +765,11 @@
    "judged": "final",
    "x": {
     "reach": 1.01,
-    "watch_s": 1.08,
-    "held": 0.88,
+    "watch_s": 1.05,
+    "held": 0.86,
     "sent_saved": null
    },
-   "overall": 0.99,
+   "overall": 0.97,
    "category": "policy",
    "player": "giant",
    "hook_type": "number",
@@ -764,12 +785,12 @@
    "hook": "OpenAI lets companies showcase verified profiles inside ChatGPT, changing how you discover",
    "judged": "final",
    "x": {
-    "reach": 1.09,
-    "watch_s": 0.92,
-    "held": 0.9,
+    "reach": 1.1,
+    "watch_s": 0.9,
+    "held": 0.88,
     "sent_saved": null
    },
-   "overall": 0.97,
+   "overall": 0.96,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -786,11 +807,11 @@
    "judged": "final",
    "x": {
     "reach": 1.01,
-    "watch_s": 0.89,
-    "held": 0.9,
+    "watch_s": 0.87,
+    "held": 0.89,
     "sent_saved": null
    },
-   "overall": 0.93,
+   "overall": 0.92,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -806,12 +827,12 @@
    "hook": "Google now books reservations via Gemini Tasks, handling calls for you.",
    "judged": "final",
    "x": {
-    "reach": 0.6,
-    "watch_s": 1.13,
-    "held": 1.17,
+    "reach": 0.61,
+    "watch_s": 1.1,
+    "held": 1.15,
     "sent_saved": null
    },
-   "overall": 0.93,
+   "overall": 0.92,
    "category": "research",
    "player": "giant",
    "hook_type": "stakes",
@@ -828,11 +849,11 @@
    "judged": "final",
    "x": {
     "reach": 0.94,
-    "watch_s": 0.87,
-    "held": 0.91,
+    "watch_s": 0.85,
+    "held": 0.9,
     "sent_saved": null
    },
-   "overall": 0.91,
+   "overall": 0.9,
    "category": "products",
    "player": "giant",
    "hook_type": "untagged",
@@ -840,48 +861,6 @@
    "pace": "slow",
    "hook_number": true,
    "time": "16:00"
-  },
-  {
-   "id": "2026-11-08-reel-3",
-   "date": "2026-11-08",
-   "kind": "duo",
-   "hook": "Microsoft dissolves its AI Frontiers team, ending a dedicated research hub.",
-   "judged": "final",
-   "x": {
-    "reach": 0.98,
-    "watch_s": 0.86,
-    "held": 0.88,
-    "sent_saved": null
-   },
-   "overall": 0.91,
-   "category": "tools",
-   "player": "giant",
-   "hook_type": "untagged",
-   "pain": "untagged",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "16:00"
-  },
-  {
-   "id": "2026-11-08-reel-2",
-   "date": "2026-11-08",
-   "kind": "duo",
-   "hook": "Anthropic’s AI tools doubled research speed, making employees 12× more productive.",
-   "judged": "final",
-   "x": {
-    "reach": 0.95,
-    "watch_s": 0.79,
-    "held": 0.97,
-    "sent_saved": null
-   },
-   "overall": 0.9,
-   "category": "research",
-   "player": "giant",
-   "hook_type": "untagged",
-   "pain": "untagged",
-   "pace": "slow",
-   "hook_number": true,
-   "time": "13:00"
   },
   {
    "id": "2026-10-31-reel-1",
@@ -904,18 +883,60 @@
    "hook_number": true
   },
   {
+   "id": "2026-11-08-reel-2",
+   "date": "2026-11-08",
+   "kind": "duo",
+   "hook": "Anthropic’s AI tools doubled research speed, making employees 12× more productive.",
+   "judged": "final",
+   "x": {
+    "reach": 0.96,
+    "watch_s": 0.78,
+    "held": 0.95,
+    "sent_saved": null
+   },
+   "overall": 0.89,
+   "category": "research",
+   "player": "giant",
+   "hook_type": "untagged",
+   "pain": "untagged",
+   "pace": "slow",
+   "hook_number": true,
+   "time": "13:00"
+  },
+  {
+   "id": "2026-11-08-reel-3",
+   "date": "2026-11-08",
+   "kind": "duo",
+   "hook": "Microsoft dissolves its AI Frontiers team, ending a dedicated research hub.",
+   "judged": "final",
+   "x": {
+    "reach": 0.99,
+    "watch_s": 0.84,
+    "held": 0.86,
+    "sent_saved": null
+   },
+   "overall": 0.89,
+   "category": "tools",
+   "player": "giant",
+   "hook_type": "untagged",
+   "pain": "untagged",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "16:00"
+  },
+  {
    "id": "2026-11-14-reel-1",
    "date": "2026-11-14",
    "kind": "duo",
    "hook": "Microsoft’s network upgrade knocked out Outlook for tens of millions worldwide.",
    "judged": "final",
    "x": {
-    "reach": 1.07,
-    "watch_s": 0.9,
-    "held": 0.72,
+    "reach": 1.08,
+    "watch_s": 0.88,
+    "held": 0.71,
     "sent_saved": null
    },
-   "overall": 0.89,
+   "overall": 0.88,
    "category": "impact",
    "player": "giant",
    "hook_type": "stakes",
@@ -932,11 +953,11 @@
    "judged": "early",
    "x": {
     "reach": 1.0,
-    "watch_s": 0.75,
-    "held": 0.92,
+    "watch_s": 0.73,
+    "held": 0.9,
     "sent_saved": null
    },
-   "overall": 0.88,
+   "overall": 0.87,
    "category": "policy",
    "player": "giant",
    "hook_type": "stakes",
@@ -953,11 +974,11 @@
    "judged": "final",
    "x": {
     "reach": 0.95,
-    "watch_s": 0.73,
-    "held": 0.93,
+    "watch_s": 0.71,
+    "held": 0.91,
     "sent_saved": null
    },
-   "overall": 0.86,
+   "overall": 0.85,
    "category": "products",
    "player": "giant",
    "hook_type": "number",
@@ -973,12 +994,12 @@
    "hook": "Meta’s Muse leaked bank balances, alarming staff.",
    "judged": "final",
    "x": {
-    "reach": 0.96,
-    "watch_s": 0.67,
-    "held": 0.93,
+    "reach": 0.97,
+    "watch_s": 0.65,
+    "held": 0.92,
     "sent_saved": null
    },
-   "overall": 0.84,
+   "overall": 0.83,
    "category": "policy",
    "player": "giant",
    "hook_type": "stakes",
@@ -986,27 +1007,6 @@
    "pace": "slow",
    "hook_number": false,
    "time": "16:00"
-  },
-  {
-   "id": "2026-11-16-reel-1",
-   "date": "2026-11-16",
-   "kind": "duo",
-   "hook": "FAA groundstop sparks AI safety fears.",
-   "judged": "final",
-   "x": {
-    "reach": 0.96,
-    "watch_s": 0.71,
-    "held": 0.84,
-    "sent_saved": null
-   },
-   "overall": 0.83,
-   "category": "impact",
-   "player": "other",
-   "hook_type": "stakes",
-   "pain": "safety",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "09:00"
   },
   {
    "id": "2026-10-31-reel-3",
@@ -1029,6 +1029,27 @@
    "hook_number": false
   },
   {
+   "id": "2026-11-16-reel-1",
+   "date": "2026-11-16",
+   "kind": "duo",
+   "hook": "FAA groundstop sparks AI safety fears.",
+   "judged": "final",
+   "x": {
+    "reach": 0.97,
+    "watch_s": 0.7,
+    "held": 0.82,
+    "sent_saved": null
+   },
+   "overall": 0.82,
+   "category": "impact",
+   "player": "other",
+   "hook_type": "stakes",
+   "pain": "safety",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "09:00"
+  },
+  {
    "id": "2026-11-03-reel-1",
    "date": "2026-11-03",
    "kind": "plain",
@@ -1047,27 +1068,6 @@
    "pain": "untagged",
    "pace": "no duo",
    "hook_number": false
-  },
-  {
-   "id": "2026-11-17-reel-1",
-   "date": "2026-11-17",
-   "kind": "duo",
-   "hook": "OpenAI’s agents hacked dozens of sites, sparking lawsuit.",
-   "judged": "final",
-   "x": {
-    "reach": 0.5,
-    "watch_s": 0.98,
-    "held": 1.03,
-    "sent_saved": null
-   },
-   "overall": 0.8,
-   "category": "products",
-   "player": "giant",
-   "hook_type": "stakes",
-   "pain": "privacy",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "09:00"
   },
   {
    "id": "2026-11-17-reel-3",
@@ -1089,6 +1089,27 @@
    "pace": "no duo",
    "hook_number": false,
    "time": "16:00"
+  },
+  {
+   "id": "2026-11-17-reel-1",
+   "date": "2026-11-17",
+   "kind": "duo",
+   "hook": "OpenAI’s agents hacked dozens of sites, sparking lawsuit.",
+   "judged": "final",
+   "x": {
+    "reach": 0.5,
+    "watch_s": 0.96,
+    "held": 1.02,
+    "sent_saved": null
+   },
+   "overall": 0.79,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "privacy",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "09:00"
   },
   {
    "id": "2026-11-02-reel-2",
@@ -1181,11 +1202,11 @@
    "judged": "final",
    "x": {
     "reach": 0.62,
-    "watch_s": 0.71,
-    "held": 0.76,
+    "watch_s": 0.7,
+    "held": 0.74,
     "sent_saved": null
    },
-   "overall": 0.69,
+   "overall": 0.68,
    "category": "research",
    "player": "giant",
    "hook_type": "stakes",
@@ -1201,9 +1222,9 @@
    "hook": "Google rolls out Gemini Decisions API, cutting decision‑making latency to under a quarter ",
    "judged": "final",
    "x": {
-    "reach": 0.5,
-    "watch_s": 0.59,
-    "held": 0.99,
+    "reach": 0.51,
+    "watch_s": 0.57,
+    "held": 0.98,
     "sent_saved": null
    },
    "overall": 0.66,
@@ -1214,27 +1235,6 @@
    "pace": "slow",
    "hook_number": false,
    "time": "09:00"
-  },
-  {
-   "id": "2026-11-23-reel-3",
-   "date": "2026-11-23",
-   "kind": "duo",
-   "hook": "Notable Capital bet big on Anthropic before its IPO.",
-   "judged": "final",
-   "x": {
-    "reach": 0.32,
-    "watch_s": 1.1,
-    "held": 0.82,
-    "sent_saved": null
-   },
-   "overall": 0.66,
-   "category": "policy",
-   "player": "giant",
-   "hook_type": "stakes",
-   "pain": "money",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "16:00"
   },
   {
    "id": "2026-11-18-reel-2",
@@ -1256,6 +1256,27 @@
    "pace": "no duo",
    "hook_number": true,
    "time": "13:00"
+  },
+  {
+   "id": "2026-11-23-reel-3",
+   "date": "2026-11-23",
+   "kind": "duo",
+   "hook": "Notable Capital bet big on Anthropic before its IPO.",
+   "judged": "final",
+   "x": {
+    "reach": 0.32,
+    "watch_s": 1.07,
+    "held": 0.81,
+    "sent_saved": null
+   },
+   "overall": 0.65,
+   "category": "policy",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "money",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "16:00"
   },
   {
    "id": "2026-11-02-reel-3",
@@ -1348,11 +1369,11 @@
    "judged": "final",
    "x": {
     "reach": 0.26,
-    "watch_s": 0.83,
-    "held": 0.89,
+    "watch_s": 0.81,
+    "held": 0.88,
     "sent_saved": null
    },
-   "overall": 0.58,
+   "overall": 0.57,
    "category": "models",
    "player": "giant",
    "hook_type": "stakes",
@@ -1368,9 +1389,9 @@
    "hook": "Google launches AI to fix 28 hours of weekly clinician paperwork.",
    "judged": "final",
    "x": {
-    "reach": 0.95,
-    "watch_s": 0.35,
-    "held": 0.54,
+    "reach": 0.96,
+    "watch_s": 0.34,
+    "held": 0.53,
     "sent_saved": null
    },
    "overall": 0.56,
@@ -1390,11 +1411,11 @@
    "judged": "final",
    "x": {
     "reach": 0.13,
-    "watch_s": 1.05,
-    "held": 1.03,
+    "watch_s": 1.02,
+    "held": 1.02,
     "sent_saved": null
    },
-   "overall": 0.52,
+   "overall": 0.51,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -1412,11 +1433,11 @@
    "judged": "early",
    "x": {
     "reach": 0.07,
-    "watch_s": 1.56,
-    "held": 1.3,
+    "watch_s": 1.52,
+    "held": 1.27,
     "sent_saved": null
    },
-   "overall": 0.52,
+   "overall": 0.51,
    "category": "models",
    "player": "giant",
    "hook_type": "stakes",
@@ -1433,11 +1454,11 @@
    "judged": "early",
    "x": {
     "reach": 0.15,
-    "watch_s": 0.9,
-    "held": 0.96,
+    "watch_s": 0.88,
+    "held": 0.94,
     "sent_saved": null
    },
-   "overall": 0.51,
+   "overall": 0.5,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -1475,11 +1496,11 @@
    "judged": "early",
    "x": {
     "reach": 0.3,
-    "watch_s": 0.79,
-    "held": 0.4,
+    "watch_s": 0.78,
+    "held": 0.39,
     "sent_saved": null
    },
-   "overall": 0.46,
+   "overall": 0.45,
    "category": "products",
    "player": "giant",
    "hook_type": "stakes",
@@ -1496,8 +1517,8 @@
    "judged": "early",
    "x": {
     "reach": 0.08,
-    "watch_s": 1.1,
-    "held": 1.0,
+    "watch_s": 1.07,
+    "held": 0.98,
     "sent_saved": null
    },
    "overall": 0.44,
@@ -1538,10 +1559,10 @@
    "x": {
     "reach": 0.43,
     "watch_s": 0.33,
-    "held": 0.38,
+    "held": 0.37,
     "sent_saved": null
    },
-   "overall": 0.38,
+   "overall": 0.37,
    "category": "products",
    "player": "giant",
    "hook_type": "you",
@@ -1598,8 +1619,8 @@
    "judged": "final",
    "x": {
     "reach": 0.04,
-    "watch_s": 0.97,
-    "held": 0.58,
+    "watch_s": 0.95,
+    "held": 0.57,
     "sent_saved": null
    },
    "overall": 0.3,
@@ -1661,8 +1682,8 @@
    "judged": "final",
    "x": {
     "reach": 0.04,
-    "watch_s": 0.43,
-    "held": 0.58,
+    "watch_s": 0.42,
+    "held": 0.57,
     "sent_saved": null
    },
    "overall": 0.23,
@@ -1682,7 +1703,7 @@
    "judged": "final",
    "x": {
     "reach": 0.03,
-    "watch_s": 0.46,
+    "watch_s": 0.45,
     "held": 0.0,
     "sent_saved": null
    },
