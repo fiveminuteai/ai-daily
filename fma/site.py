@@ -362,6 +362,8 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
         if f and f.exists() and r.get("duo"):      # 8 Dec 2026: does it open with its headline? (read off the video)
             from .headline import shown
             r["headline"] = shown(f)
+            from .sound import gap      # 9 Dec 2026: does the music ever stop midway?
+            r["music_gap"] = gap(f)
         r["cover"] = bool(f and f.with_suffix(".jpg").exists())
         if f and f.exists():          # 15 Nov 2026: how much the Reel moves, for the health check and the stats
             try:
@@ -376,6 +378,8 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
     if yt and (folder / yt["file"]).exists():
         from .headline import shown
         yt["headline"] = shown(folder / yt["file"])
+        from .sound import gap
+        yt["music_gap"] = gap(folder / yt["file"])
     for r in [*reels, *([yt] if yt else [])]:
         if r.get("headline") is False:
             print(f"::error::{r['file']} has no headline on screen")

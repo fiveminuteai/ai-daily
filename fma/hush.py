@@ -1,4 +1,7 @@
-"""The hush (7 Dec 2026, from a Reel Pavan shared): on a Reel's one key line the music rises, stops, and the voice is
+"""SWITCHED OFF on 9 Dec 2026 (ON = False): Pavan heard it as a fault, "it suddenly went silent in the background". It
+stays off unless Pavan asks for it back. The varied music that came with it stays.
+
+The hush (7 Dec 2026, from a Reel Pavan shared): on a Reel's one key line the music rises, stops, and the voice is
 alone; the picture dims round the caption. Then the music comes back.
 
 Why one, and short: in radio-ad experiments, silence under the key message made it better remembered, up to about 3
@@ -12,6 +15,7 @@ from pathlib import Path
 
 import numpy as np
 
+ON = False
 PAUSE = 0.3            # a breath before the key line, with nothing playing
 LONGEST = 2.5          # seconds of no music, the breath included
 RISE = 1.2             # seconds the riser climbs, ending as the music stops

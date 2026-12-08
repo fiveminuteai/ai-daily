@@ -456,11 +456,12 @@ def remotion_render(post: dict, section: dict, pl: dict, audio: Path, out: Path)
 def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: list[tuple], guest: str = "doubt",
              renderer: str = "auto") -> Path:
     """renderer: "auto" (Remotion when installed, else Python), "remotion" (fail if it fails) or "python"."""
-    hushed = (section.get("card") or {}).get("arm") != hush.CONTROL
+    varied = (section.get("card") or {}).get("arm") != hush.CONTROL
+    hushed = hush.ON and varied
     pl = plan(script, guest, visemes=renderer in ("auto", "remotion") and remotion_ready(), hushed=hushed)
     seconds = pl["seconds"]
     out.parent.mkdir(parents=True, exist_ok=True)
-    music, _ = write_wav(out.with_suffix(".m.wav"), bars=math.ceil(seconds / BAR) + 1, seed=7 + n, varied=hushed)
+    music, _ = write_wav(out.with_suffix(".m.wav"), bars=math.ceil(seconds / BAR) + 1, seed=7 + n, varied=varied)
     vo = voice.write_wav(out.with_suffix(".vo.wav"), sum(pl["tracks"].values()))
     pops = []
     for k, ln in enumerate(pl["lines"]):

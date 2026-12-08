@@ -34,6 +34,7 @@ GRACE = timedelta(minutes=40)        # a post-scheduled run may start up to ~30 
 REEL_SECONDS = (25.0, 45.5)
 MIN_STORIES = 5
 MIN_WORDS = 880
+MUSIC_GAP = 1.0                      # seconds without music inside a Reel (fma/sound.py)
 
 
 class Report:
@@ -136,10 +137,14 @@ def check_media(r: Report, media: dict | None, post: dict | None) -> None:
             r.warn("media", f"{name}: the headline could not be checked")
         if reel.get("duo") and reel.get("loop") is False:      # 8 Dec 2026, Pavan: every Reel gets the pattern
             r.fail("media", f"{name}: no hook, rehook, question pattern (fma/hook_loop.py)")
+        if (reel.get("music_gap") or 0) > MUSIC_GAP:        # 9 Dec 2026, Pavan: it "suddenly went silent"
+            r.fail("media", f"{name}: the music stops for {reel['music_gap']} s")
         if not reel.get("cover"):
             r.warn("media", f"{name}: no cover image")
     if (media.get("youtube") or {}).get("headline") is False:
         r.fail("media", "youtube.mp4: no headline on screen at the start")
+    if ((media.get("youtube") or {}).get("music_gap") or 0) > MUSIC_GAP:
+        r.fail("media", f"youtube.mp4: the music stops for {media['youtube']['music_gap']} s")
     if (media.get("youtube") or {}).get("loop") is False:
         r.fail("media", "youtube.mp4: no hook, rehook, question pattern")
     made = [x for x in media.get("reels", []) if x.get("file")]

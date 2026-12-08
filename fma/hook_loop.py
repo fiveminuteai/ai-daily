@@ -6,7 +6,7 @@ jokes: the second fact came at about 12 s, and the average viewer is gone in 6.
     guest  a joke, then the question the viewer is asking       <- opens the loop
     Spark  a short tease, then the second fact                  <- rehook 1
     guest  a joke
-    Spark  a short tease, then the payoff, the fact held back   <- rehook 2 (the music stops here: fma/hush.py)
+    Spark  a short tease, then the payoff, the fact held back   <- rehook 2 (the music stopped here until 9 Dec)
     guest  the punchline
     Spark  the question to the viewer
 

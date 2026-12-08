@@ -50,3 +50,27 @@ def test_the_control_rotates_through_the_slots():
         assert len(got) == 1
         seen |= set(got)
     assert seen == {0, 1, 2, 3}
+
+
+def test_the_hush_is_off():
+    """9 Dec 2026, Pavan: "it suddenly went silent in the background"."""
+    from pathlib import Path
+    assert hush.ON is False
+    assert "hushed = hush.ON and varied" in Path("fma/duo_reel.py").read_text(encoding="utf-8")
+
+
+def test_a_music_gap_is_measured_and_fails_the_health_check(tmp_path):
+    import shutil
+    import pytest
+    from fma import health, sound
+    if not shutil.which("ffmpeg"):
+        pytest.skip("no ffmpeg")
+    path, _ = music.write_wav(tmp_path / "m.wav", bars=8, varied=True)
+    assert sound.gap(path) <= sound.MOST
+    hush.quiet(path, 9.0, 11.5)
+    assert sound.gap(path) > sound.MOST
+    for secs, want in ((2.25, 2), (0.25, 0), (None, 0)):
+        r = health.Report("2026-12-09")
+        health.check_media(r, {"date": "2026-12-09", "reels": [{"file": "reels/01.mp4", "duo": "doubt", "seconds": 40, "music_gap": secs}],
+                               "youtube": {"file": "youtube.mp4", "music_gap": secs}}, None)
+        assert sum("music stops" in x["msg"] for x in r.items) == want
