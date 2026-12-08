@@ -62,3 +62,22 @@ the score separates real hooks from bad ones (AUC 0.83) but barely separates a c
   Reels sit on each side, the effect is over twice its error, and the newest third of Reels agrees.
 - Nothing that posts depends on a person writing it by hand once the test is over: today's D script is hand-written
   (a test); automating it is a pipeline step (Pavan's rule of 12 Nov: no Claude dependency).
+
+## What the big AI pages do (9 Dec 2026)
+
+Their latest 40 posts each, read through Meta's official business lookup: evolving.ai (5.0M), chatgptricks (2.8M),
+airesearches (1.4M), therundownai (684K), theaifield (630K), rowancheung (533K).
+
+- **Captions:** median 79-128 words of told story. Five of six use no hashtags. A "?" is in 3-88% of captions.
+- **Pace:** five post 2.6 to 5 a day, mostly carousels; rowancheung posts 0.8 a day, nearly all Reels. Our 4 Reels and a
+  carousel is in range.
+- **What wins:** something you can see happen (an AI voice breaking down, a robot lamp, AI films) and drama with a known
+  name (Jensen Huang). **What loses:** warnings with no event ("slipping beyond control"), model launches.
+- **Where:** most of their posts run from 18:30 to 03:30 India time (US day). Ours run 09:00-20:00. Not changed: our own
+  evening Reels have not done better, and the posting-time trials already test this.
+- **What we don't copy:** most of their winning Reels are other people's clips. Instagram keeps mostly-reposted accounts out
+  of recommendations (30 Apr 2026, press reports), and it isn't ours to use.
+- Limits: big pages get reach from size; theneurondaily (29K) posts daily and gets almost no likes. This is a pattern, not proof.
+
+Changed: captions (`social.reel_caption`) and the Reel desk's high and low lists (`reel_desk.PRODUCER_RULES`).
+Judge on comments, shares and saves per Reel after 14 days; before: 0 comments, 1 share, 2 saves in 91 Reels.

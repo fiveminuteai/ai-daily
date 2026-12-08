@@ -58,11 +58,15 @@ def send_line(section: dict) -> str:
     return SEND_LINES[zlib.crc32(plain(section.get("card", {}).get("hook", "")).encode()) % len(SEND_LINES)]
 
 
-def reel_caption(section: dict, site: dict) -> str:
-    """Caption for one story's Reel, from its fact-checked card only."""
+def reel_caption(section: dict, site: dict, tags: bool = False) -> str:
+    """Caption for one story's Reel, from its fact-checked card only.
+    9 Dec 2026, Pavan: copy what the top AI pages do. Six of them (0.5 to 5 million followers, 40 posts each): a short
+    told story, not bullets; most add no hashtags; several end on a question. Our send line had got 1 share in 91
+    Reels, so the one ask is now the question the Reel's voice also asks. A practical story still asks for a save.
+    `tags` keeps the hashtags, for YouTube."""
     card = section["card"]
     domain = re.sub(r"^https?://|/$", "", site["base_url"])
-    lines = "\n".join(f"• {plain(p)}" for p in card["points"])
+    lines = "\n\n".join(plain(p) for p in card["points"])
     take = ""
     if card.get("take"):
         take = f"\n\n{'Do this' if card.get('take_kind') == 'do' else 'Our read'}: {plain(card['take'])}"
@@ -72,9 +76,10 @@ def reel_caption(section: dict, site: dict) -> str:
     # the full story lives is stated as a fact, not as something to do.
     from .audience import cta_for
     from .duo_desk import is_sensitive
-    ask = cta_for(card, is_sensitive(section))
+    question = plain(card.get("ask") or "").strip()
+    ask = question if question and card.get("take_kind") != "do" else cta_for(card, is_sensitive(section))
     return (f"{plain(card['hook'])}\n\n{lines}{take}\n\n{ask}\n\n"
-            f"Every claim sourced at {domain}\n\n{reel_hashtags(section)}")
+            f"Every claim sourced at {domain}" + (f"\n\n{reel_hashtags(section)}" if tags else ""))
 
 
 def share_texts(post: dict, site: dict) -> dict[str, str]:

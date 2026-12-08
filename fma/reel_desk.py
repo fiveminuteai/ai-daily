@@ -43,7 +43,11 @@ STEP 1. Score the story honestly with this rubric. Be harsh: most stories are no
 - number 0-1: one striking, concrete number in the text
 - relatable 0-2: it could touch the viewer's own work, phone, money or safety
 Low by nature: gadget previews and hobby builds, developer-tool repositories, model cards, routine rebrands and
-renamings, opinion pieces with no event, papers with no plain-language result.
+renamings, opinion pieces with no event, papers with no plain-language result, companies agreeing on a standard, and
+general warnings about AI ("could slip beyond control") where nothing has happened yet.
+High by nature (our own best Reels, and the most-watched posts of the biggest AI pages, Dec 2026): a power fight with a
+known name in it (a CEO ousted, caught out or back), what something costs or who gets the money, an AI doing something
+strange or funny that you can picture, and something the viewer can try today.
 
 STEP 2. Write the Reel script as a story a friend would tell, not a headline:
 - angle: one sentence, why a viewer should care (for the editor, not shown)

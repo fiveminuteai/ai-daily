@@ -93,7 +93,7 @@ def item(post: dict, stories: list[tuple[int, dict]], site: dict, root: Path) ->
     return {"id": f"{day}-youtube", "platform": "youtube", "kind": "short", "posting": "api",
             "note": "The day's YouTube Short: its own story, cut and time (fma/youtube_loop.py)",
             "story": n, "hook": sec["card"]["hook"], "cover": title(sec["card"], chosen["title"]),
-            "text": reel_caption(sec, site), "edited_text": None,
+            "text": reel_caption(sec, site, tags=True), "edited_text": None,
             "status": "approved" if site.get("auto_post_reels") else "pending", "decided_at": None, "posted_url": None,
             "media": [f"{share}youtube.mp4", f"{share}reels/{k + 1:02d}.mp4"],
             "scheduled_at": slot_utc(day, chosen["time"]), "choices": chosen, "test": test}

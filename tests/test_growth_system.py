@@ -20,10 +20,15 @@ def test_at_most_five_hashtags_naming_the_story_players():
     assert len(tags) == 5
 
 
-def test_every_reel_caption_asks_for_a_send():
+def test_a_reel_caption_is_a_told_story_with_one_question():
+    """9 Dec 2026: as the top AI pages write them."""
     cap = social.reel_caption(section(), SITE)
-    assert any(line in cap for line in social.SEND_LINES)
-    assert cap.count("#") <= 5
+    assert "•" not in cap and "#" not in cap and "Send this" not in cap and cap.count("?") == 1 and "Worth it?" in cap
+    assert "#openai" in social.reel_caption(section(), SITE, tags=True)                # YouTube keeps them
+    bare = section()
+    bare["card"]["ask"] = None
+    from fma import audience
+    assert any(c in social.reel_caption(bare, SITE) for c in audience.CTA_SEND)         # never without an ask
 
 
 # ---- Instagram extras
