@@ -233,7 +233,7 @@ def check_instagram(r: Report, http, queue: dict | None, token: str) -> None:
     """Read-only Graph API calls: each posted item's media id still resolves, and the token's expiry."""
     base = "https://graph.facebook.com/v26.0"
     for it in (queue or {}).get("items", []):
-        if it.get("status") == "posted" and it.get("media_id") and it.get("platform", "").startswith("instagram"):
+        if it.get("status") == "posted" and not it.get("taken_down") and it.get("media_id") and it.get("platform", "").startswith("instagram"):
             try:
                 resp = http.get(f"{base}/{it['media_id']}", params={"fields": "id,permalink", "access_token": token},
                                 timeout=30)
