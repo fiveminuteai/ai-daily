@@ -1051,6 +1051,26 @@ def script(card: dict, outro: str, pick: int = 0, loop: bool = False) -> tuple[s
     return guest, lines
 
 
+def takes(card: dict, outro: str, order: list[int]):
+    """(guest, lines, pattern) for each way to tell this story, best first; the caller takes the first that fits the
+    length cap. 8 Dec 2026, Pavan: every Reel gets the hook, rehook, rehook, question pattern, so a long story is cut
+    (hook_loop.shorten) before the pattern is dropped. `pattern` says whether it is really in."""
+    from .hook_loop import CUTS, shorten, woven
+    seen = []
+    for cut in range(CUTS + 1):
+        duo = shorten(card["duo"], cut)
+        if duo in seen:
+            continue
+        seen.append(duo)
+        pattern = woven(duo)
+        if not pattern and cut:
+            continue
+        for pick in order:
+            yield *script({**card, "duo": duo}, outro, pick=pick, loop=True), pattern
+    for pick in order:
+        yield *script(card, outro, pick=pick), False
+
+
 def solo_script(card: dict, outro: str):
     """Spark reports the card alone, for a story with no duo (15 Nov 2026: the still card Reel used for these was
     38-54% still frames, and still Reels are the ones viewers leave). Every line is one of the card's own checked

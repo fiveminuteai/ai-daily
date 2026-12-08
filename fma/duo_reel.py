@@ -16,6 +16,7 @@ from __future__ import annotations
 import math
 import os
 import subprocess
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -54,6 +55,12 @@ def line_times(ln: dict, lead: float) -> list[tuple[str, float]]:
     return ln.get("words") or word_times(ln["text"], ln["said"], lead)
 
 
+@lru_cache(maxsize=128)
+def _say(say, text: str, who: str):
+    """A line already spoken for a longer cut of the same Reel isn't spoken again."""
+    return say(text, voice=who)
+
+
 def plan(script: list[tuple], guest: str, visemes: bool = False, hushed: bool = False) -> dict:
     """Speak the script into one track per speaker (each mouth follows its own voice). A line is (who, text, *tags):
     "card" puts it on the closing logo card, "beat" holds a comic pause before it, "confetti" / "drop" / "sweat" are
@@ -69,19 +76,20 @@ def plan(script: list[tuple], guest: str, visemes: bool = False, hushed: bool = 
         card = "card" in tags
         if "beat" in tags:
             t += BEAT_PAUSE
-        s = voice.say(plain(text), voice=voices[who])
+        s = _say(voice.say, plain(text), voices[who])
         dur = len(s) / voice.SR
         gap = GAP.get(who, GUEST_GAP)
         lines.append({"who": who, "text": text, "start": t, "said": dur, "end": t + lead + dur + gap, "card": card,
                       "tags": tags})
-        heard = timing.word_times(s, voice.SR, text)       # 15 Nov 2026: when each word is really said, or None
-        if heard:
-            lines[-1]["words"] = [(w, lead + at) for w, at in heard]
         clips.append((who, t + lead, s))
         t = lines[-1]["end"]
     seconds = t + 1.4
     if seconds > MAX_SECONDS:            # 5 Nov 2026, Pavan: 40-45 s at most; cut lines, never speed the voice up
         raise ValueError(f"duo script runs {seconds:.1f} s, over the {MAX_SECONDS} s cap: cut a beat")
+    for ln, (_who, _at, s) in zip(lines, clips):           # after the cap: a long story is tried in several cuts
+        heard = timing.word_times(s, voice.SR, ln["text"])  # 15 Nov 2026: when each word is really said, or None
+        if heard:
+            ln["words"] = [(w, lead + at) for w, at in heard]
     tracks = {w: np.zeros(int((seconds + 1) * voice.SR), np.float32) for w in voices}
     for who, at, s in clips:
         i = int(at * voice.SR)

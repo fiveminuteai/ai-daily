@@ -213,15 +213,14 @@ def social_media(folder: Path, post: dict, site: dict) -> dict:
                 sec = {**sec, "card": {**card, "duo": made}}
         if duo_ok(post, sec):      # the duo Reel (5 Nov 2026); on any failure the story gets its ordinary Reel
             try:
-                from .duo_desk import script as duo_script
+                from .duo_desk import takes
                 from .duo_reel import duo_reel
                 from .voice import OUTRO
                 from datetime import date as _date
                 day = _date.fromisoformat(str(post["date"])).toordinal()
                 from .duo_desk import closing_order
-                # a different closing each Reel; if it runs the Reel over the cap, a shorter one, then no hook loop
-                for loop, pick in [(lp, p) for lp in (True, False) for p in closing_order(day * 5 + k)]:
-                    guest, lines = duo_script(sec["card"], OUTRO, pick=pick, loop=loop)
+                # a different closing each Reel; over the cap, a shorter closing, then a shorter script (takes)
+                for guest, lines, loop in takes(sec["card"], OUTRO, closing_order(day * 5 + k)):
                     try:
                         duo_reel(post, sec, n, site, path, lines, guest=guest)
                         break
@@ -243,15 +242,22 @@ def social_media(folder: Path, post: dict, site: dict) -> dict:
                     made = stock_duo(sec["card"], pick_guest(sec))
                     if made:
                         try:
-                            from .duo_desk import script as duo_script
+                            from .duo_desk import closing_order, takes
                             from .duo_reel import duo_reel
                             from .voice import OUTRO
                             ssec = {**sec, "card": {**sec["card"], "duo": made}}
-                            guest, lines = duo_script(ssec["card"], OUTRO, pick=0)
-                            duo_reel(post, ssec, n, site, path, lines, guest=guest)
+                            for guest, lines, loop in takes(ssec["card"], OUTRO, closing_order(0)):
+                                try:
+                                    duo_reel(post, ssec, n, site, path, lines, guest=guest)
+                                    break
+                                except ValueError as exc3:
+                                    if "cap" not in str(exc3):
+                                        raise
+                            else:
+                                raise ValueError("over the length cap with every cut")
                             reel_cover(post, ssec, path.with_suffix(".jpg"), guest=guest, lines=lines)
                             out["story_reels"].append({"file": f"reels/{k + 1:02d}.mp4", "hook": plain(sec["card"]["hook"]),
-                                                       "duo": guest, "story": n, "stock": True})
+                                                       "duo": guest, "story": n, "stock": True, "loop": loop})
                             continue
                         except Exception as exc2:  # noqa: BLE001
                             why += f"; stock duo failed too: {exc2}"[:200]
@@ -303,7 +309,7 @@ def youtube_cut(post: dict, site: dict, stories: list, folder: Path) -> dict | N
     if not own_youtube(site) or str(post["date"]) < "2026-12-07":
         return None
     try:
-        from .duo_desk import closing_order, pick_guest, script, stock_duo
+        from .duo_desk import closing_order, pick_guest, stock_duo, takes
         from .duo_reel import duo_reel
         from .voice import OUTRO
         from .youtube_loop import item
@@ -321,8 +327,7 @@ def youtube_cut(post: dict, site: dict, stories: list, folder: Path) -> dict | N
         if not duo_ok(post, sec):
             return None
         order = closing_order(datetime.fromisoformat(str(post["date"])).toordinal())
-        for loop, closing in [(lp, c) for lp in (True, False) for c in order]:
-            guest, lines = script(card, OUTRO, pick=closing, loop=loop)
+        for guest, lines, loop in takes(card, OUTRO, order):
             try:
                 duo_reel(post, sec, n, site, folder / "youtube.mp4", lines, guest=guest, renderer="remotion")
                 return {"file": "youtube.mp4", "story": n, "duo": guest, "loop": loop}

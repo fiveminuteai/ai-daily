@@ -88,3 +88,45 @@ def test_a_script_that_lost_its_opening_starts_on_the_hook():
     assert cut["lost_hook"] and "lost_hook" not in duo_desk.prune(d, {d["lines"][4]["text"]})
     _, lines = duo_desk.script({"hook": "Acme's robots walk out[S1].", "ask": "Fair?", "duo": cut}, "", loop=True)
     assert lines[0] == ("spark", "Acme's robots walk out[S1].") and lines[1][1].startswith("Acme's robot quit")
+
+
+def test_a_long_story_is_cut_before_it_loses_the_pattern():
+    """8 Dec 2026: 7 Dec's fourth Reel ran over the cap and went out in the old format."""
+    d = duo()
+    d["lines"][4:4] = [{"who": "spark", "text": "Shops in many towns are very cross about it[S1]."}, {"who": "guest", "text": "Who isn't."}]
+    card = {"ask": "Fair?", "duo": d}
+    told = list(duo_desk.takes(card, "Tell us.", [0]))
+    size = [sum(len(x[1].split()) for x in lines) for _, lines, _ in told]
+    assert [p for *_, p in told] == [True] * (len(told) - 1) + [False]      # the old format is the last resort
+    assert min(size[:-1]) < size[-1] and size[0] > size[1] > size[2] > size[3]    # and the cuts are shorter than it
+    checked = {ln["text"] for ln in d["lines"]}
+    for _, lines, pattern in told[:-1]:
+        said = [x[1] for x in lines]
+        assert said[0] == d["lines"][0]["text"] and d["lines"][-2]["text"] in said and "Bold." in said
+        assert "?" in said[1] and lines[1][0] == "doubt"
+        assert all(t in checked for t in said if "[S" in t)                  # only whole, checked lines
+        from fma.hush import key_line
+        assert "40%" in said[key_line(lines)]
+
+
+def test_a_fact_the_next_line_leans_on_is_never_cut():
+    d = duo()
+    d["lines"][4]["text"] = "They want it back[S1]."
+    assert any("every shop" in ln["text"].lower() for ln in hook_loop.shorten(d, 5)["lines"])
+
+
+def test_a_comeback_before_the_second_fact_makes_way_for_the_question():
+    d = duo()
+    d["lines"].insert(2, {"who": "spark", "kind": "comeback", "text": "You have a job?"})
+    assert hook_loop.woven(d) and "You have a job?" not in [ln["text"] for ln in hook_loop.weave(d)]
+
+
+def test_the_health_check_fails_a_reel_without_the_pattern():
+    from fma import health
+    def fails(loop):  # noqa: E306
+        r = health.Report("2026-12-08")
+        media = {"date": "2026-12-08", "reels": [{"file": "reels/01.mp4", "duo": "doubt", "loop": loop, "seconds": 40}],
+                 "youtube": {"file": "youtube.mp4", "loop": loop}}
+        health.check_media(r, media, None)
+        return [x for x in map(str, r.items) if "pattern" in x]
+    assert len(fails(False)) == 2 and not fails(True)

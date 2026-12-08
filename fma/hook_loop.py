@@ -24,6 +24,8 @@ BANK = [  # (the guest's question, Spark's first tease, Spark's second tease)
     ("Go on, what's the rest?", "Wait for this part.", "Eyes open for the last bit."),
     ("And then what?", "Glad you asked.", "One last thing, and then you can sigh."),
 ]
+SHORT = ("And then?", "Wait for it.", "Last part.")    # for a Reel that is over the length cap
+CUTS = 5                               # how far shorten() can go
 GENTLE = "And what happens now?"       # a private-life story: no teasing, only the question
 MAX_WORDS = {"question": 8, "tease1": 7, "tease2": 8}
 # the words a written question or tease may use besides the story's own: none of them can claim anything
@@ -84,21 +86,84 @@ def write(chain, duo: dict) -> dict | None:
     return next(({k: str(o[k]).strip() for k in MAX_WORDS} for o in options or [] if ok(o, duo)), None)
 
 
+def _beats(lines: list[dict]) -> list[list[dict]]:
+    """The lines grouped as a fact and everything that answers it."""
+    from .duo_desk import is_fact
+    beats: list[list[dict]] = []
+    for ln in lines:
+        if is_fact(ln) or not beats:
+            beats.append([])
+        beats[-1].append(ln)
+    return beats
+
+
+# a line that opens like this leans on the one before it, so that one can't be taken out
+LEANS = re.compile(r"(it|its|it's|they|their|them|he|she|his|her|this|that|these|those|but|so|and|also|still|then|now|instead|"
+                   r"both|however|meanwhile|because|the \w+ (also|then))\b", re.I)
+
+
+def shorten(duo: dict, cut: int) -> dict:
+    """The duo cut to make room for the pattern (8 Dec 2026, Pavan: "fix the long reels so all 4 get the pattern"; a
+    long story used to lose the pattern instead). Each step goes further than the last, and the hook, the payoff and
+    the punchline always stay. Lines are only taken out whole, never rewritten, so every fact is still the checked one.
+        1  Spark's comebacks go, a fourth fact and its joke go, and the question and teases are the shortest ones
+        2  + the middle fact's joke goes
+        3  + the guest's first line is only the question
+        4  the middle fact goes instead, if the payoff doesn't lean on it (one rehook instead of two; both jokes stay)
+        5  4, with the guest's first line only the question"""
+    from .duo_desk import is_fact
+    if not cut:
+        return duo
+    beats = [[dict(ln) for ln in b] for b in _beats(duo["lines"])]
+    plain = lambda b: re.sub(r"\[S\d+\]", "", b[0]["text"]).strip()  # noqa: E731
+
+    def drop_middle(down_to: int) -> None:
+        while len(beats) > down_to:
+            free = [k for k in range(1, len(beats) - 1) if not LEANS.match(plain(beats[k + 1]))]
+            if not free:
+                return
+            del beats[max(free, key=lambda k: sum(len(ln["text"]) for ln in beats[k]))]
+
+    for b in beats:                    # a fact, then one answer
+        said = [ln for ln in b if ln.get("who") == "guest"]
+        b[:] = [ln for ln in b if is_fact(ln)] + said[:1]
+    drop_middle(3)
+    if cut >= 4:
+        drop_middle(2)
+    if cut >= 2:
+        for b in beats[1:-1]:
+            b[:] = [ln for ln in b if is_fact(ln)]
+    out = {**duo, "lines": [ln for b in beats for ln in b], "loop": dict(zip(MAX_WORDS, SHORT))}
+    if cut in (3, 5):
+        out["only_question"] = True
+    return out
+
+
+def woven(duo: dict) -> bool:
+    """Whether the pattern is really in: weave() can find nothing to hang it on."""
+    return len(duo["lines"]) >= 2 and weave(duo) != [dict(ln) for ln in duo["lines"]]
+
+
 def weave(duo: dict) -> list[dict]:
     """The duo's lines with the loop in them. The checked lines and the jokes are untouched and in order."""
     from .duo_desk import is_fact
     lines = [dict(ln) for ln in duo["lines"]]
+    second = [k for k, ln in enumerate(lines) if is_fact(ln)][1:2]
+    if second and lines[second[0] - 1].get("kind") == "comeback":
+        del lines[second[0] - 1]       # the question takes this comeback's place
     facts = [k for k, ln in enumerate(lines) if is_fact(ln)]
     if len(facts) < 2 or lines[facts[1] - 1].get("who") != "guest":
         return lines
     loop = duo.get("loop")
-    if not ok(loop, duo):
+    if loop != dict(zip(MAX_WORDS, SHORT)) and not ok(loop, duo):
         pick = int(hashlib.md5(lines[0]["text"].encode("utf-8")).hexdigest(), 16) % len(BANK)
         loop = dict(zip(MAX_WORDS, BANK[pick]))
     gentle = bool(duo.get("sensitive"))
     joke = lines[facts[1] - 1]
     said = joke["text"].strip()
-    if not said.endswith("?"):
+    if duo.get("only_question"):
+        joke["text"] = GENTLE if gentle else loop["question"]
+    elif not said.endswith("?"):
         joke["text"] = said + ("" if said[-1:] in ".!…" else ".") + " " + (GENTLE if gentle else loop["question"])
     if not gentle:
         tease = lambda key: {"who": "spark", "kind": "comeback", "text": loop[key]}  # noqa: E731
