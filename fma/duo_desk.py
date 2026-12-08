@@ -136,6 +136,24 @@ def joke_problems(text: str, sensitive: bool = False) -> list[str]:
     return out
 
 
+# 8 Dec 2026: a Reel and a Short joked about a school-shooting lawsuit ("surprise fireworks"). The word list above
+# catches bad words, not a bad joke, and every Reel is a comedy duo, so a story about people killed, abused or badly
+# hurt gets no Reel at all (story_reel.card_stories). It stays in the post, told straight.
+GRAVE_STORY = re.compile(
+    r"\b(shooter\w*|gunm[ae]n|(school|mass|fatal|deadly) (shooting|attack)s?|shootings?|massacres?|murder\w*|homicides?|killed|"
+    r"killings?|suicid\w*|self-harm\w*|overdos\w*|died|dies|deaths?|fatal\w*|rape[ds]?|rapists?|sexual\w*|molest\w*|"
+    r"child (porn\w*|(sexual )?abuse)|csam|deepfake nudes?|terroris\w*|genocide|stabb\w*|kidnap\w*|traffick\w*|"
+    r"domestic violence|funerals?|grieving|bereaved)\b", re.I)
+
+
+def is_grave(section: dict) -> bool:
+    """A story no one should joke about. The whole story counts: a card can leave the worst part out."""
+    card = section.get("card") or {}
+    return bool(GRAVE_STORY.search(" ".join([
+        section.get("title", ""), *section.get("paragraphs", []), *[str(card.get(k) or "") for k in ("hook", "cover", "take", "ask")],
+        *(card.get("points") or []), *[ln.get("text", "") for ln in (card.get("duo") or {}).get("lines", [])]])))
+
+
 def is_sensitive(section: dict) -> bool:
     """A story about someone's private life, a crime or harm to people: one mention anywhere in the title, the
     story or its card is enough (9 Nov 2026: the affair story said "affair" once, and a two-mention rule missed it)."""
@@ -937,6 +955,9 @@ def top_up(chain, post: dict, slots: int, min_seconds: float = 300.0) -> dict:
 def write(chain, section: dict, card: dict, check=None, card_only: bool = False) -> dict | None:
     """The duo script for one story, or None: facts, then jokes, then assembly; the whole script must pass
     problems() and the comedy editor's bar (punch_up). With `check`, Spark's facts are fact-checked first."""
+    if is_grave(section):
+        log.warning("no duo for %r: people were killed, abused or badly hurt", section.get("title"))
+        return None
     guest = pick_guest(section)
     story = " ".join(section.get("paragraphs", []))
     lines = card_facts(card) if card_only else         (prechecked(facts_step(chain, section), check, story) or prechecked(card_facts(card), check, story))

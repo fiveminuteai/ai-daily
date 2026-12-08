@@ -68,7 +68,12 @@ def ok(loop, duo: dict) -> bool:
             return False
         if re.search(r"(?<=[a-z,;] )(?!I\b|I')[A-Z]", t) or _words(t) - PLAIN - story:
             return False
-    return loop["question"].strip().endswith("?")
+    # 8 Dec 2026: Reel 4 said "He warned" / "He warned unchecked AI...": a written tease only repeated the fact's first
+    # words. A tease is a whole sentence of plain words, and a question really asks.
+    if any(_words(loop[k]) - PLAIN or loop[k].strip()[-1] not in ".!" for k in ("tease1", "tease2")):
+        return False
+    return loop["question"].strip().endswith("?") and bool(re.search(r"\b(what|what's|why|how|who|who's|when|where|which)\b",
+                                                                     loop["question"], re.I))
 
 
 def write(chain, duo: dict) -> dict | None:

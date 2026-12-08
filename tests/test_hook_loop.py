@@ -130,3 +130,24 @@ def test_the_health_check_fails_a_reel_without_the_pattern():
         health.check_media(r, media, None)
         return [x for x in map(str, r.items) if "pattern" in x]
     assert len(fails(False)) == 2 and not fails(True)
+
+
+def test_a_tease_never_just_starts_the_fact():
+    """8 Dec 2026, Reel 4: "He warned" / "He warned unchecked AI could become smarter"."""
+    d = duo()
+    d["lines"][2]["text"] = "The robot warned every shop[S1]."
+    good = {"question": "So what did the robot do?", "tease1": "Wait for this part.", "tease2": "And here's the rest."}
+    assert hook_loop.ok(good, d)
+    for bad in ({"tease1": "The robot warned"}, {"tease2": "Wait for this"}, {"question": "Could warned every shop?"}):
+        assert not hook_loop.ok({**good, **bad}, d), bad
+
+
+def test_a_grave_story_gets_no_reel():
+    """8 Dec 2026: a duo joked about a school shooting."""
+    from fma.story_reel import card_stories
+    sec = lambda t, p="It did[S1].": {"title": t, "paragraphs": [p], "card": {"hook": t, "points": ["a[S1]."], "reel": 9}}  # noqa: E731
+    secs = [sec("OpenAI argues no duty to warn in school shooting lawsuits"), sec("A chatbot is sued", "A teenager died by suicide[S1]."),
+            sec("OpenAI ships a new model")]
+    assert [n for n, _ in card_stories({"date": "2026-12-09", "sections": secs})] == [2]
+    assert [n for n, _ in card_stories({"date": "2026-12-08", "sections": secs})] == [0, 1, 2]     # posted days don't change
+    assert duo_desk.write(None, secs[0], secs[0]["card"]) is None

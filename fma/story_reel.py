@@ -210,9 +210,12 @@ def card_stories(post: dict, limit: int = 3) -> list[tuple[int, dict]]:
     reel_score are chosen (earlier days keep the first ones, so their Reels never change); always in post order.
     When the Reel desk scored the cards (from 3 Nov), only stories at REEL_BAR or above get a Reel, strongest first;
     the best one still goes out on a weak day so the account never goes silent."""
+    from .duo_desk import is_grave
     from .reel_desk import REEL_BAR
 
     carded = [(n, s) for n, s in enumerate(post.get("sections", [])) if (s.get("card") or {}).get("hook")]
+    if str(post.get("date", "9999")) >= "2026-12-09":      # earlier days keep the Reels they posted
+        carded = [ns for ns in carded if not is_grave(ns[1])]
     if str(post.get("date", "9999")) < VARIETY_FROM:
         return carded[:limit]
     scored = [(n, s) for n, s in carded if isinstance(s["card"].get("reel"), int)]
