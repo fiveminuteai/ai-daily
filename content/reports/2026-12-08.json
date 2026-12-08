@@ -1,0 +1,1425 @@
+{
+  "checked": 85,
+  "ok": 47,
+  "repaired": 4,
+  "dropped": 34,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Nvidia’s hidden pact lets Chinese labs keep networking tech",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "ChatGPT refused to engage with her prompts more than 1,800 times",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "A 2020 non‑public deal between Nvidia and Chinese regulators kept Mellanox networking equipment in China, allowing labs like DeepSeek to train large models with slower H800 GPUs using high‑speed InfiniBand links despite U.S. export bans.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source only says the tech wouldn't be moved to the US, not that it was kept in China as the claim asserts"
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Nvidia’s 2020 non‑public deal kept Mellanox networking tech in China, enabling DeepSeek to train V3 with slower H800 GPUs.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state the technology was kept in China, only that it wouldn't be transferred to the United States"
+      ]
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "OpenAI seeks dismissal of lawsuits, claiming no legal duty to warn police about shooter’s ChatGPT use.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Nvidia, Microsoft, OpenAI and Notion pledge to create and adopt standards that let AI agents share skills and plugins across platforms.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "OpenAI’s chief scientist urges a shared metric to curb an emerging AI arms race.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "California's Assure Act would require independent safety auditors at top AI firms and let the state halt risky model development.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "In 2020 Nvidia agreed to a non‑public provision with Chinese regulators that barred moving Mellanox’s critical networking technology to the United States.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The clause was required for Chinese antitrust approval of Nvidia’s $6.9 billion acquisition of Mellanox Technologies.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The agreement later allowed Chinese AI labs such as DeepSeek to train large models using Nvidia H800 chips and Mellanox InfiniBand hardware despite U.S. export restrictions.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "DeepSeek’s V3 model, released in 2024, was built on Nvidia H800 accelerators, an export‑approved version of the H100 with slower communication links.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "To offset the reduced GPU‑to‑GPU bandwidth, DeepSeek equipped each node with eight 400 Gbps InfiniBand CX7 NICs, leveraging the unrestricted Mellanox technology retained in China.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Gbps' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The H800 chips themselves had been restricted from export in 2023, but the networking equipment remained accessible because the 2020 deal prevented Mellanox’s core tech from being onshored to the U.S..",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Jensen Huang described the arrangement to U.S. lawmakers as “non‑public” rather than secret, and he reiterated that the U.S. should have “first and most” access to Nvidia’s AI chips.",
+      "sources": [
+        "S2",
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Mellanox supplies high‑speed InfiniBand networking that connects GPU servers, a key component for training large language models.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "U.S. export controls aim to limit advanced AI hardware sales to China, but the 2020 agreement created a loophole by keeping the networking gear in China.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the deal prevented moving tech to the US, not that it kept the gear in China; the claim misstates the location."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "This allowed Chinese labs to continue scaling models without the latest H100 GPUs, using slower H800 chips supplemented by powerful InfiniBand links.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The situation highlights gaps in the U.S. chip‑export regime that persist despite recent tightening of rules.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Nvidia’s secret pact lets Chinese labs keep AI chips.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "In 2020 Nvidia signed a non‑public deal barring Mellanox tech from leaving China.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the deal barred moving tech to the U.S., not barring it from leaving China as the claim asserts."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "That lets Chinese AI services run on Nvidia H800 chips, so new AI tools could appear from China.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms Chinese AI services run on H800 chips, but provides no evidence that new AI tools will appear; that part is speculative and unsupported."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for tighter export rules announced later this year.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions future tighter export rules being announced later this year."
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Your AI apps could face new competition from Chinese services built on Nvidia hardware, so stay alert to emerging tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will hidden deals change AI competition?",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Nvidia’s secret China pact.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"It wasn’t a secret — it’s a non‑public agreement, said in TechCrunch describing Nvidia’s hidden deal with Beijing regulators.\""
+      ]
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Nvidia let Chinese labs keep key networking gear despite U.S. export bans.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Chinese AI labs can still train big models using Nvidia chips and InfiniBand.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "In 2020 Nvidia signed a non‑public deal that barred moving Mellanox tech to the U.S..",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia’s hidden pact lets Chinese labs keep networking tech",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "OpenAI asked federal courts to dismiss lawsuits linked to the February 10, 2026 Tumbler Ridge school shooting, saying it had no legal duty to alert police about the shooter’s ChatGPT interactions.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not specify the year 2026 for the February 10 shooting, so the claim’s date is unsupported."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The company filed motions weeks ago and the filings were unredacted after Judge Jacqueline Corley allowed limited public access.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The lawsuits claim OpenAI was negligent and aided the shooter.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The shooter, Jesse Van Rootselaar, used ChatGPT before killing eight people and injuring dozens, then committing suicide on February 10, 2026.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms the killings and date but does not explicitly link the shooter’s use of ChatGPT in the same sentence, and the year 2026 is not stated."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "OpenAI flagged and banned the account in June 2025 after violent scenarios were described, but staff chose not to notify law enforcement.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The company says ChatGPT refused to engage with her prompts over 1,800 times and suggested professional help more than 500 times.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "These cases raise a broader legal question about whether chatbot makers owe a “special duty to warn,” similar to psychotherapists, for users who make serious threats.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "quotation not verbatim in source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "OpenAI’s defense separates the chatbot’s behavior from legal responsibility, arguing it cannot be held liable for user actions.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The outcome could affect how AI providers handle risky content and police notifications in the future.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention future impact on AI providers handling risky content or police notifications."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "OpenAI faces lawsuits after a school shooting killed eight people.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "OpenAI was sued for not warning police despite ChatGPT chats before the Feb 10, 2026 shooting.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Feb' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "For you, this could mean AI tools you use might not alert authorities even if you discuss violence.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports OpenAI chose not to alert police, but does not state that AI tools generally might not alert authorities for users."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for a court ruling that may set new duty‑to‑warn rules for chatbots.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source evidence of a court ruling that may set new duty‑to‑warn rules; only ongoing lawsuits and a judge ruling on sealings."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Read the upcoming court decision to see how AI safety responsibilities might change.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should AI be required to call the police?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "OpenAI sued over school shooting duty‑to‑warn.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "OpenAI says it had no duty to warn police about shooter.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "The lawsuits claim OpenAI was negligent after it flagged the shooter but didn’t call police.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "ChatGPT refused the shooter’s prompts over 1,800 times and suggested help over 500 times.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI argues no duty to warn in school shooting lawsuits",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "On 7 December 2026 Nvidia, Microsoft, OpenAI and Notion announced a joint effort to link AI agents across platforms.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The partnership will adopt existing “Interoperable Context” standards and create new ones where gaps exist.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The goal is to let agents share skills, plugins and instructions without re‑training for each user.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The initiative cites current standards such as the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins as starting points.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Companies commit to expanding support for these standards and to co‑develop additional specifications as AI technology evolves.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "By enabling agents to exchange context, users can switch between providers while keeping their customized tools and data intact.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "AI agents today operate in isolated ecosystems, requiring separate setups for each service.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source does not explicitly state agents operate in isolated ecosystems requiring separate setups"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Interoperability would reduce friction for individuals and businesses adopting new agents, offering more choice without duplicated effort.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The collaboration reflects broader industry interest in standardising how agents communicate and reuse knowledge.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source mentions the companies’ initiative but does not describe broader industry interest in standardising agent communication"
+      ]
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Microsoft links AI agents, cutting setup hassle.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source notes Microsoft backing an initiative to connect agents but does not state it cuts setup hassle"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Nvidia, Microsoft, OpenAI and Notion announced a joint effort to link AI agents across platforms.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "You can switch between providers while keeping your customized tools and data intact.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention switching providers or preserving tools/data"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Standards will expand as AI technology evolves, so new specifications are coming.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "Read how interoperable agents could simplify your workflow.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will you switch AI providers?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Microsoft joins Nvidia, OpenAI for AI agent linkup.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Nvidia, Microsoft, OpenAI and Notion are linking AI agents across platforms.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "It will let agents share skills, plugins and instructions without re‑training.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Users can switch providers while keeping their custom tools and data intact.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions no re‑training but does not explicitly state that users keep their custom tools and data intact."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia, Microsoft and OpenAI push interoperable AI agents",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Jakub Pachocki, OpenAI’s chief scientist, said on Tuesday that he fears an AI arms race could emerge if companies keep racing without coordination.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "He warned that unchecked development might produce systems that are generally smarter than people and beyond human control.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Pachocki urged the industry to adopt shared metrics and agreements to slow progress and avoid disaster.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Pachocki suggested using perplexity, a proprietary measure labs use to track model performance, as a common yardstick instead of standard benchmarks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "He noted that recent breakthroughs in mathematics indicate a broader trend of rapid leaps in AI capabilities, potentially occurring within months.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "He also highlighted progress in recursive self‑improvement, where AI helps build more advanced AI, as a factor that could accelerate deep‑learning advances.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Leading figures such as OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, DeepMind co‑founder Demis Hassabis, and Elon Musk have publicly called for a slowdown, but translating concern into coordinated action remains difficult.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The AI safety community has long warned that rapid, uncoordinated advances could outpace regulatory and societal safeguards.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source warns about outpacing control, but does not mention regulatory or societal safeguards explicitly"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "This summer, both OpenAI and Anthropic published blog posts emphasizing the same risk, reflecting growing industry awareness.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Pachocki’s call for a shared metric aims to create a transparent baseline that all labs can compare, making it easier to enforce voluntary or regulatory limits on development speed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source mentions a shared metric for comparison but does not state it will make enforcing voluntary or regulatory limits easier"
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "OpenAI chief warns AI arms race threatens jobs.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source statement shows OpenAI chief warning that an AI arms race threatens jobs; source only mentions chief scientist concerns and no mention of jobs."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "OpenAI’s chief scientist says an AI arms race could start soon.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source quotes chief scientist expressing concern about an arms race but does not say it could start soon."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "If unchecked, AI could outpace human control, affecting your work.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source links unchecked AI to loss of control but does not state it will affect your work."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for industry metrics proposals later this year.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source discusses perplexity metric proposal but gives no timeline such as \"later this year.\""
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "Read the call for shared metrics to gauge AI speed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"He thinks measurement like perplexity could help establish common point of comparison.\""
+      ]
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should AI labs agree on a slowdown?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "OpenAI chief warns AI arms race.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "OpenAI’s chief scientist says an AI arms race could emerge without coordination.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "He warned unchecked AI could become smarter than people and slip beyond control.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "He noted recent math breakthroughs could cause rapid AI leaps within months.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI chief scientist warns of AI arms race",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The California Assembly introduced the Assure Act, a bill that would require major AI developers such as OpenAI and Anthropic to host independent safety auditors who examine how advanced models are built and tested.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The legislation also gives the state the authority to pause model development or deployment if safety concerns arise.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The bill is sponsored by Attorney General Rob Bonta and a coalition of AI‑safety nonprofits.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The proposal expands existing state AI rules to cover smaller companies and a broader range of models, increasing the frequency of required safety reports.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "A separate measure, the Keeping Human Control of AI Act, would let the Governor's Office of Emergency Services set limits on computing resources for frontier‑model research and require a minimum share of compute to be devoted to risk mitigation.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Both bills aim to create guardrails as model capabilities grow, with the Assure Act also mandating third‑party auditors to review safety practices at the listed firms.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "California has already pursued several AI‑related regulations, including a kill‑switch provision for frontier models, bans on AI‑driven employee termination, protections for actors' digital likenesses, and limits on teen access to chatbots.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "These efforts reflect a broader state strategy to manage emerging risks from increasingly capable AI systems.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The new bills would add oversight mechanisms to ensure that safety considerations keep pace with technical advances.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "OpenAI must host third‑party auditors, California says.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes a proposal, not a mandatory requirement; claim states a definitive obligation."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "The Assure Act forces OpenAI and Anthropic to let independent auditors inspect model safety.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "If auditors find risks, the state can pause development, protecting users from unsafe AI.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the state can pause development, but does not link this power to auditors finding risks, so the conditional claim is not supported."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for the bill’s vote later this year and possible new compliance rules.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source provides no information about a vote later this year or upcoming compliance rules, so the claim is unsupported."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Stay aware that future AI tools may include safety checks before release.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Stay' not in cited source"
+      ]
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will auditor oversight make AI safer for you?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"California bill would place third-party safety auditors in m\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[4] cover",
+      "text": "OpenAI faces California auditor mandate.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"California bill would place third-party safety auditors in m\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "California bill would add third‑party auditors to AI firms",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Chinese AI firms can continue scaling models without the latest U.S. GPUs, potentially narrowing the performance gap and affecting global competition in AI services.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The loophole highlights weaknesses in U.S. export controls, prompting calls for tighter regulations to prevent advanced AI hardware from being repurposed abroad.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes weaknesses but provides no evidence of calls for tighter regulations."
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Nvidia’s hidden pact lets Chinese labs train models despite export limits.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "In 2020 Nvidia agreed to a non‑public provision barring Mellanox tech from moving to the U.S.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "That deal lets Chinese AI labs keep using Nvidia H800 chips and InfiniBand networking despite U.S. export restrictions.",
+      "sources": [
+        "S2",
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "The situation highlights gaps in the U.S. chip‑export regime that persist despite recent rule tightening.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes gaps in the export regime but does not mention recent rule tightening, so the claim’s justification is unsupported."
+      ]
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Your AI tools may rely on hardware built through hidden export deals, shaping global competition.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Should export rules be stricter?",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Nvidia’s hidden pact fuels Chinese AI labs.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "OpenAI refused to alert police after 1,800 violent prompts, judge sees filings.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"more than 1,800\"; keep \"more than\""
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "OpenAI flagged and banned the account in June 2025 after violent scenarios.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "ChatGPT refused to engage over 1,800 times and suggested professional help more than 500 times.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Judge Jacqueline Corley allowed limited public access to the filings.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "AI tools may not notify authorities even when users describe violence.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Should AI be required to report violent chats?",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "OpenAI refused police alerts after 1,800 violent prompts.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"more than 1,800\"; keep \"more than\""
+      ]
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Nvidia, Microsoft, OpenAI link AI agents, reducing friction for users.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "On 7 December 2026 the four companies announced a joint effort to connect AI agents across platforms.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The shared standards let agents keep your plugins and instructions without re‑training, so your tools stay intact.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Companies say they will keep expanding support and co‑develop new specifications as AI technology evolves.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Watch for broader AI tool compatibility that could simplify your workflow.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will this make your AI setup easier?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Nvidia, Microsoft, OpenAI unite agents.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "OpenAI chief scientist warns AI arms race threatens control.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Jakub Pachocki says unchecked AI could become smarter than people.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "He proposes using perplexity as a common metric to track progress.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Sam Altman, Demis Hassabis and Elon Musk also call for a slowdown.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Read the full interview for metric details.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Should AI labs coordinate their progress?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "OpenAI chief scientist warns AI arms race.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "OpenAI and Anthropic must host third‑party safety auditors, California says.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the bill proposes auditors, not that California says they must host them."
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "The Assure Act would require independent auditors to review how advanced models are built and tested.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "If auditors spot issues, the state could pause model development or deployment.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source gives the state pause power but does not tie it to auditors spotting issues as the claim asserts."
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Watch for the bill’s progress as California expands AI oversight rules.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "AI tools you use may face new safety checks under California law.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Will this make AI safer for you?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"California bill would place third-party safety auditors in m\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "OpenAI, Anthropic face new California auditor rule.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"California bill would place third-party safety auditors in m\"); say it is a plan or a report"
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 28,
+  "cards_repaired": 3,
+  "cards_fallback": 2,
+  "unused": 25,
+  "date": "2026-12-08",
+  "slug": "2026-12-08-nvidia-s-hidden-pact-lets-chinese-labs",
+  "model": "groq:openai/gpt-oss-120b"
+}

@@ -1,0 +1,76 @@
+=== STORY 1 (suggested section: policy) ===
+
+[S1] TechCrunch — "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up" (07 December 2026)
+While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.”
+Now, that nonpublic agreement is attracting new scrutiny because of its connection to possible export-control violations by the U.S. chip designer.
+In 2019, Nvidia wanted to buy Mellanox, an Israeli firm that built ultrafast networking equipment to connect GPU servers under a standard called InfiniBand. After integrating the gear into Nvidia products for years, the company moved to acquire Mellanox in a $6.9 billion deal.
+Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several nonpublic provisions designed to ensure that Chinese companies could still access the tech; one notably said that Mellanox’s critical technology wouldn’t be moved to the United States, where U.S. regulators might be able to prevent the export of its networking tech abroad.
+That agreement mattered, at least to DeepSeek, a Chinese AI lab working to build a rival to ChatGPT in 2024. When their V3 model dropped, it was a major moment in the evolution of open weight models, with Andrej Karpathy calling it a “frontier-grade LLM trained on a joke of a budget.”
+The capabilities created by the lab at a training cost of just under $6 million required them to get creative when using hardware seen as outmoded by American labs, which at the time were mainly using H100 accelerators. DeepSeek was using Nvidia H800 chips to train its model, an export-approved version of the H100 chips with slower communication links. Even those less-capable chips had been restricted from export to China in 2023.
+In a report outlining how it built DeepSeek V3, researchers described how they configured the InfiniBand network systems to make up for shortcomings in GPU-to-GPU bandwidth in the H800 chips. “To compensate, each node is equipped with eight 400G InfiniBand (IB) CX7 NICs, enhancing scale-out capabilities to mitigate the bandwidth deficit,” they wrote .
+In other words, the unrestricted Mellanox technology appeared to allow Chinese labs to get around restrictions on Nvidia’s chip sales. CBS News first reported the connection between the Mellanox deal and DeepSeek’s use of the InfiniBand networking technology. Nvidia has not responded to a request for comment from TechCrunch.
+It’s clear that there were other, arguably bigger holes in the U.S. chip-export regime. Until last month, Chinese labs were able to access the most advanced U.S. chips remotely, in data centers built around Sout
+
+[S2] Engadget — "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on" (07 December 2026)
+NVIDIA’s agreement with a Chinese regulator reportedly ran deeper than Huang’s testimony let on
+Huang repeatedly told Congress the US should have “first and most” access to NVIDIA’s AI chips.
+New reporting from CBS News on the details of NVIDIA's 2020 agreement to purchase an Israeli networking company show Jensen Huang did not share the full situation during his US Senate testimony last week. More broadly, a promise made to continue supplying China with GPUs seems to run contrary with his repeated preference that the US should receive "first and most" access to the company's chips. Huang was briefly questioned about NVIDIA's acquisition of Mellanox Technologies by Senator Jim Banks. Referring to earlier House testimony by NVIDIA General Counsel Tim Teter, Banks asked Huang about a "secret agreement" the company made with the Chinese government to "not onshore critical [Mellanox] technology to the United States," as a condition of its deal to buy the networking firm.
+"It wasn't a secret. It was a non-public agreement," Huang told Banks. "When we purchased Mellanox, we wanted to keep 
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: products) ===
+
+[S3] TechCrunch — "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations" (07 December 2026)
+OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing that it had no legal duty to alert law enforcement to shooter Jesse Van Rootselaar’s interactions with ChatGPT or her criminal acts, according to newly unredacted court filings made public on Monday.
+OpenAI initially filed its motions to dismiss weeks ago. The unredacted filings come days after U.S. District Judge Jacqueline Corley ruled that the portions of the lawsuits that include Van Rootselaar’s ChatGPT logs can be made public, with limited redactions for tactical advice and mentions of living people.
+The Tumbler Ridge litigation is one of several lawsuits filed against OpenAI after ChatGPT users went on to harm themselves or others. At the heart of these cases is a broader legal question facing OpenAI and the AI industry as to whether chatbot makers have a duty of care to their users and those who might be harmed by them. OpenAI is arguing that it cannot be held legally responsible for the actions of its users.
+On February 10, Van Rootselaar killed eight people and injured dozens more before committing suicide. OpenAI faces numerous lawsuits from victims of the shooting, as well as victims’ family members, who accuse the company not only of negligence but also of aiding and abetting the shooter.
+In a motion to dismiss, OpenAI denied that, as the maker of ChatGPT, it has the same “special duty to warn as a psychotherapist whose patient makes a serious threat against a readily identifiable person.” Notably, OpenAI’s legal defense isn’t necessarily a denial of the chatbot’s underlying conduct.
+OpenAI flagged and banned Van Rootselaar’s ChatGPT account in June 2025 after she described multiple scenarios involving gun violence, The Wall Street Journal reported at the time . Company staff debated alerting the police but decided against it.
+Mother Jones subsequently reported that ChatGPT had provided Van Rootselaar with advice on how to avoid being flagged by OpenAI’s moderation systems and how to build 3D-printed weapons .
+On Monday, OpenAI offered a more detailed defense of ChatGPT’s behavior, accusing the plaintiffs of “selectively quot[ing] and characteriz[ing] certain of Van Rootselaar’s interactions with ChatGPT.” The company said ChatGPT refused to engage with her prompts more than 1,800 times and recommended more than 500 times that she seek professional help.
+OpenAI also disputed allegations that ChatGPT updates in the fall of 2025 “made it easier for Van Rootselaar to get the violent content she wanted.” Instead, the company said that after r
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: products) ===
+
+[S4] The Verge — "Nvidia, Microsoft, and OpenAI team up to connect AI agents" (07 December 2026)
+Nvidia, Microsoft, and OpenAI team up to connect AI agents
+Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary.
+OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies commit to adopting new and existing “Interoperable Context” standards that will allow them to share skills, plugins, and instructions between different AI agents:
+Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don’t, we will develop them together as AI evolves.
+The group argues that making an agent’s skills and knowledge interoperable gives users more choice, while letting individuals and businesses adopt new AI agents without having to re-teach them. Though the companies acknowledge existing interoperability efforts, like the Model Context Protocol , AGENTS.md , Agent Skills , and Agent Plugins , they say these initiatives “are just the start.”
+Most Popular
+Trump reportedly used TikTok settlement to fund DC arch and ballroom projects
+Apple could build an App Store for AI agents
+Welcome to the age of AI paranoia
+The PlayStation 5 is back in stock
+This is the title for the native ad
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: impact) ===
+
+[S5] MIT Technology Review — "OpenAI’s chief scientist: “We must establish a stopping point”" (07 December 2026)
+Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before .
+“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.
+Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster.
+I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks.
+Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.
+“Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning.
+The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman , Anthropic CEO Dario Amodei , Google DeepMind chairman and cofounder Demis Hassabis —even Elon Musk, CEO of SpaceXAI —have each made public statements that highlight the risks of faster development and support a slowdown. But it’s hard to translate that into action.
+“I do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,” Pachocki said. “The challenge, from the perspective of any sin
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: policy) ===
+
+[S6] Engadget — "California bill would place third-party safety auditors in major AI companies" (07 December 2026)
+California bill would place third-party safety auditors in major AI companies
+The Assure Act would also expand the state’s AI regulations to cover more companies and model development.
+California is considering legislation that would allow the state additional oversight powers for AI companies. The Assure Act proposes having third-party auditors placed at major businesses such as OpenAI and Anthropic to review the safety practices surrounding the creation of advanced AI models. It would also grant the California government the option to pause the development or use of those models and would broaden the state's existing AI regulations to apply to smaller companies and models. California Attorney General Rob Bonta and a group of nonprofits focused on AI safety are sponsoring the bill, according to The Wall Street Journal .
+"I believe we're at a moment where the models are becoming more and more capable, and it means that the risks of these models causing harm to our communities is also increasing," bill author and chair of the Assembly's Privacy and Consumer Protection Committee Rebecca Bauer-Kahan. "It is a moment for the state to step up and really put guardrails into place." The full Assure Act has yet to be published, but Bauer-Kahan has a rundown of the key provisions of the proposal on her site.
+California's state senate will also consider another potential measure to give the government more control over AI development. Senator Josh Becker introduced the Keeping Human Control of AI Act, also with AG Bonta's backing. The proposed law would allow the California Governor's Office of Emergency Services to intervene in AI companies' development of frontier models. It would authorize the office to set limits on the computing resources given to frontier model development and research and to delay internal deployments of those models for use in AI automation. Finally, the measure would require AI companies to devote a minimum share of their compute resources toward risk mitigation efforts.
+The California government has had multiple different measures emerge around AI regulation and use. The state's leaders have proposed rules including a kill switch for frontier models , prohibiting use of AI to fire workers , protections for actors' digital likenesses and restricting teen access to AI chatbots . If passed, the Assure Act would further increase the frequency of safety reports for AI development.

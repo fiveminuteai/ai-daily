@@ -1,0 +1,417 @@
+{
+ "date": "2026-12-08",
+ "started_at": "2026-12-08T00:15:34+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 8.2,
+   "items": 654,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 11
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 13
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 1
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 6
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 4
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 1
+    },
+    "github": {
+     "status": "ok",
+     "items": 14
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.0,
+   "stories": 215,
+   "editor": true,
+   "top": [
+    {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "score": 8.33,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "score": 7.32,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "score": 6.77,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "score": 6.12,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "MIT Technology Review"
+     ],
+     "picked": true
+    },
+    {
+     "title": "California bill would place third-party safety auditors in major AI companies",
+     "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+     "score": 5.59,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "score": 5.26,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "",
+     "outlets": [
+      "MIT Technology Review"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Brazil Bets on Building Its Own AI Capabilities",
+     "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+     "score": 4.92,
+     "interest": 7.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Instinct and DoorDash team up for agent-led deliveries",
+     "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+     "score": 4.68,
+     "interest": 6.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Cohere updates its open source transcription model, launches a nano version",
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "score": 4.48,
+     "interest": 5.0,
+     "category": "models",
+     "player": "challenger",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+     "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+     "score": 4.46,
+     "interest": 6.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "NVIDIA blog"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "score": 4.45,
+     "interest": 4.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Suno wants to redefine what counts as AI-generated music with new label",
+     "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+     "score": 4.0,
+     "interest": 5.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "score": 8.33,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "score": 7.32,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "score": 6.77,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "score": 6.12,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "MIT Technology Review"
+     ],
+     "picked": true
+    },
+    {
+     "title": "California bill would place third-party safety auditors in major AI companies",
+     "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+     "score": 5.59,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 0.7,
+   "articles": 10,
+   "with_text": 9
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 5.9,
+   "word_count": 1003,
+   "sources": 6
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.5,
+    "reel_desk": 962.7,
+    "layer1": 0.1,
+    "layer2": 989.2,
+    "gate": 0.8
+   },
+   "layer1": {
+    "checked": 110,
+    "ok": 95,
+    "repaired": 9,
+    "dropped": 6
+   },
+   "layer2": {
+    "checked": 85,
+    "ok": 47,
+    "repaired": 4,
+    "dropped": 34
+   },
+   "unused": 25,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "Nvidia’s hidden pact lets Chinese labs keep networking tech",
+     "reel": 7,
+     "hook": "Nvidia’s hidden pact lets Chinese labs train models despite export limits.",
+     "chosen": true
+    },
+    {
+     "story": "OpenAI argues no duty to warn in school shooting lawsuits",
+     "reel": 9,
+     "hook": "OpenAI says it had no duty to warn police about shooter.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia, Microsoft and OpenAI push interoperable AI agents",
+     "reel": 6,
+     "hook": "Nvidia, Microsoft, OpenAI link AI agents, reducing friction for users.",
+     "chosen": true
+    },
+    {
+     "story": "OpenAI chief scientist warns of AI arms race",
+     "reel": 6,
+     "hook": "OpenAI chief scientist warns AI arms race threatens control.",
+     "chosen": false
+    },
+    {
+     "story": "California bill would add third‑party auditors to AI firms",
+     "reel": 6,
+     "hook": "California's Assure Act would require independent safety auditors at top AI firms and let the state halt risky model development.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-08-nvidia-s-hidden-pact-lets-chinese-labs",
+ "finished_at": "2026-12-08T00:51:22+00:00",
+ "seconds": 2148.1
+}
