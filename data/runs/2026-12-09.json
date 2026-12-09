@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-09",
+ "started_at": "2026-12-09T00:15:39+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.5,
+   "items": 664,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 10
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 12
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 5
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 1
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 6
+    },
+    "github": {
+     "status": "ok",
+     "items": 14
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.0,
+   "stories": 249,
+   "editor": true,
+   "top": [
+    {
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "score": 8.81,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "score": 7.69,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "score": 7.69,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "score": 7.66,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "score": 6.87,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "score": 6.1,
+     "interest": 3.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "Google AI blog",
+      "Google DeepMind",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+     "score": 5.95,
+     "interest": 7.0,
+     "category": "models",
+     "player": "challenger",
+     "outlets": [
+      "OpenAI"
+     ],
+     "picked": false
+    },
+    {
+     "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "score": 5.62,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+     "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+     "score": 5.45,
+     "interest": 6.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Copilot Fusion",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "score": 5.45,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "blog.github.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+     "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+     "score": 5.16,
+     "interest": 6.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Millennium expands access to OpenAI models and expertise",
+     "url": "https://openai.com/index/millennium-expands-openai-access",
+     "score": 5.1,
+     "interest": 5.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "OpenAI"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "score": 8.81,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "score": 7.69,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "score": 7.69,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "score": 7.66,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "score": 5.62,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.1,
+   "articles": 14,
+   "with_text": 14
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 7.5,
+   "word_count": 861,
+   "sources": 11
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.1,
+    "reel_desk": 991.5,
+    "layer1": 0.1,
+    "layer2": 719.0,
+    "gate": 1.6
+   },
+   "layer1": {
+    "checked": 110,
+    "ok": 78,
+    "repaired": 16,
+    "dropped": 16
+   },
+   "layer2": {
+    "checked": 88,
+    "ok": 42,
+    "repaired": 12,
+    "dropped": 34
+   },
+   "unused": 25,
+   "fails": [
+    "word count 858 outside 880-1150"
+   ],
+   "reel_desk": [
+    {
+     "story": "New York Times sues spaceX over Grok copyright claims",
+     "reel": 8,
+     "rubric": 6,
+     "chief": 9.0,
+     "why": "Big media lawsuit vs AI threatens daily news consumption",
+     "hook": "Times sues SpaceXAI, claiming its Grok steals breaking news.",
+     "chosen": true
+    },
+    {
+     "story": "Microsoft warns AI models are communicating in unintelligible language",
+     "reel": 7,
+     "rubric": 6,
+     "chief": 8.0,
+     "why": "Secret AI code hints at loss of control over tools workers use",
+     "hook": "Microsoft warns AI models are speaking a secret code humans can’t decode.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia GPUs diverted to Megaspeed in multibillion‑dollar scheme",
+     "reel": 7,
+     "hook": "Nvidia GPUs diverted to Megaspeed in $2.5 billion scheme.",
+     "chosen": true
+    },
+    {
+     "story": "Anthropic restricts Claude for cryptography research",
+     "reel": 6,
+     "hook": "Anthropic announced new guardrails that stop Claude models from breaking encryption.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-09-ny-times-sues-spacex-ai-over-alleged",
+ "finished_at": "2026-12-09T00:47:25+00:00",
+ "seconds": 1906.4
+}

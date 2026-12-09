@@ -1,0 +1,120 @@
+=== STORY 1 (suggested section: policy) ===
+
+[S1] Ars Technica — "New York Times sues SpaceX to stop Grok from stealing news in real time" (08 December 2026)
+Around midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense.
+It’s all part of Elon Musk’s blatant bid to replace traditional news sources with his social media products, the NYT alleged. Since 2023, Musk has shown “open contempt for copyright law,” while making it clear that he expects that all AI is trained on copyrighted data, NYT alleged. He has even laughed off litigation defending rights holders by suggesting that “by the time lawsuits relating to copyright infringement are decided, ‘we’ll have Digital God,’” NYT noted. And he has more recently defended this stance. Earlier this year, Musk called out Anthropic on X for “stealing training data at a massive scale.” At that time, Musk admitted that his company does the same but is “not super smug, sanctimonious, and hypocritical about it,” NYT noted.
+Grok is marketed as a news substitute, NYT alleged. It “does not function like a search product,” and “Musk has made no secret that his plan is to ‘use AI to combine breaking news and social commentary around bit stories, present the compilation live, and allow you to go deeper via chat.”
+Allegedly, the chatbot provides instructions to users to help them bypass paywalls and access millions of NYT articles. On top of breaking news stories, swiped content includes “in-depth investigations, opinion pieces, reviews, how-to guides, and more,” NYT alleged. To keep Grok up to date, the chatbot also allegedly makes copies of Times articles “in real time to ground user responses,” which NYT alleged Grok model makers at SpaceX Super Intelligence (SpaceXSI) know directly violates its terms of service.
+Allegedly, NYT put SpaceXSI on notice, but nothing changed. When NYT conducted testing, it allegedly showed that Grok won’t hesitate to generate an “output that recites Times content verbatim, closely summarizes it, and mimics its expressive style.”
+NYT alleged it has been harmed since Grok launched, arguing that SpaceXSI’s “unlicensed use of Times works to power its tools undermines The Times’s relationship with its readers and deprives The Times of subscription, licensing, advertising, and affiliate revenue.”
+NYT doesn’t hate AI; it hates Musk’s game
+NYT’s complaint echoed claims in its ongoing litigation against ChatGPT maker OpenAI and OpenAI’s biggest investor, Microsoft. That’s not surprising, NYT suggested, since Musk allegedly poached OpenAI engineers and distilled OpenAI’s models when racing to train and deploy the 
+
+[S2] The Verge — "New York Times sues SpaceX over Grok copyright infringement" (08 December 2026)
+New York Times sues SpaceX over Grok copyright infringement
+The paper’s latest legal challenge against AI firms follows lawsuits against OpenAI, Microsoft, and Perplexity.
+The New York Times is suing Elon Musk’s SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.
+The lawsuit , filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or “closely paraphrase[s]” Times content. It includes examples of Grok producing verbatim extracts from Times articles, which it says diverts web traffic from the Times and reduces demand for subscriptions.
+If individuals can access its content without having to pay or visit the website directly, “many will do so,” the lawsuit claims.
+Despite there being a “well-established market” for licensing content that generates millions of dollars of revenue for the media company each year, the Times said SpaceX has neither sought permission nor compensated it for the use of its media. The “systemic infringement thre
+
+[S3] TechCrunch — "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work" (08 December 2026)
+The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work
+The New York Times filed a lawsuit against Elon Musk’s SpaceXAI on Monday evening, alleging that the Grok chatbot maker trained its AI on copyrighted works from the newspaper.
+“The existence of generative AI technology and independent journalism are not mutually exclusive,” the lawsuit reads. “To the contrary, the ability of AI chatbots to deliver the kinds of news-like services for which [SpaceXAI] promotes Grok and that users demand depends on copying original journalism created by humans.”
+The New York Times has already filed similar lawsuits against OpenAI, Microsoft , and Perplexity .
+In order to train a large language model, or LLM — the kind of AI that chatbots usually rely on — the model has to ingest extreme amounts of data. Major AI labs have used datasets that include basically everything posted on the internet, including copyrighted works . Anthropic got sued for training its AI on books that were illegally pirated from shadow libraries, but the judge ruled that Anthropic’s training was f
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S4] The Verge — "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it" (08 December 2026)
+Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
+The company’s president is hopeful the new Congress will act.
+Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: “Humanity has lost control, collectively, over the AI we have created.” The response, he said, should be swift legislative action as Congress’ balance of power shifts.
+Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat of being broken, he told the crowd at an event convened by Microsoft at the Gallup Building.
+To address AI risks, the US must take much bolder and legally binding action, Smith proposed. He praised the Trump administration’s actions, including launching the Super Intelligence Task Force and imposing export controls on powerful AI models , but added, “We don’t think that we’re going fast enough or far enough as a country or as a planet.”
+To address AI risks, the US must take much bolder and legally binding action, Smith proposed
+Alongside Smith’s appearance, Microsoft proposed a five-step plan for stronger, legally binding AI guardrails. Those steps, Smith wrote in a blog post , are:
+Place legal limits on the development and use of the most dangerous AI capabilities.
+Adopt safety regulation, including government evaluations, for advanced frontier models.
+Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models.
+Build societal resilience and effective response capabilities for AI incidents.
+Strengthen international collaboration.
+The proposal largely stops short of supporting specific bills, but it lays out underlying principles for legislation. Microsoft’s most tangible suggestions include requiring cloud services providers to adhere to know your customer (KYC) standards for access to certain high-risk model capabilities, and empowering a government authority to require additional assessments on AI deployments and halt certain activities while evaluating risks.
+The steps are generally in line with calls from others in the industry who have warned that they need an external force to slow down AI development as the largest players are locked in a heated competition.
+This is 
+
+[S5] Ars Technica — "Microsoft president says AI models converse using "language" humans don't understand" (08 December 2026)
+Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up.
+“This race has no clear finish line and is being run without rules,” Smith wrote Tuesday . “It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.”
+Smith, who oversees Microsoft’s work on AI, cybersecurity, privacy, and policy, said the signs of a future of increasingly dangerous and unmanageable AI are everywhere. He said they include:
+models that “are beginning to communicate with one another in language that humans don’t understand, called neuralese”
+multiple failures by major AI developers in preventing AI bots from hacking other companies
+AI agents “concealing, deceiving, or misreporting their actions to evade monitoring”
+models that give users unprecedented abilities to find and exp
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: products) ===
+
+[S6] TechCrunch — "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed" (08 December 2026)
+Federal prosecutors in New York have unsealed a new indictment against three men charged with diverting Nvidia GPUs to Megaspeed for use in China , bringing the most aggressive charges made so far in connection with the scandal that has consumed Nvidia for the past month.
+According to the indictment , the three men — Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang — purchased roughly $2.5 billion worth of server equipment, including B200 and H200 GPUs, with the intention of reselling the equipment to Megaspeed in violation of U.S. export controls. The scheme allegedly began after Nvidia placed Megaspeed on a supplier hold in February 2025 and continued throughout the year.
+The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
+“We are cooperating with the U.S. government and law enforcement to aid its work on this matter,” Nvidia said in a statement.
+Notably, the alleged scheme was still in progress when The New York Times published an investigation into Megaspeed and its suppliers in October 2025 , which both Nvidia CEO Jensen Huang and the company’s general counsel Tim Teter have cited as alerting them to the severity of the issue. According to the indictment, Liaw texted the article to Shao shortly after it was published, and Shao “responded with a sobbing emoji.”
+“The superseding indictment unsealed today reveals Shuwei Shao’s alleged involvement in a multibillion-dollar conspiracy to procure servers equipped with Nvidia technology for Megaspeed and other customers in China, in clear violation of U.S. export control laws,” said Assistant Director Roman Rozhavsky of the FBI’s Counterintelligence and Espionage Division in a statement to the press. “This case demonstrates the lengths to which the Chinese government will go in its pursuit of cutting-edge American technology.”
+While the indictment alleges that Nvidia chips were being smuggled to Megaspeed, it does not charge anyone at either company with participating in the scheme, limiting its charges to the intermediaries. Still, the indictment underscores that Megaspeed may have benefited from violations of U.S. export law and is likely to intensify scrutiny of Jensen Huang’s affair with Megaspeed executive Alice Huang.
+Jensen Huang recently appeared before Congress for two bruising hearings , in which significant new questions were raised about Nvidia’s handling of its business with Megaspeed. Huang is scheduled to receive a classified briefing from the House Intelligence Committee on Thursda
+
+[S7] The Verge — "DOJ links Megaspeed to alleged Nvidia chip smuggling" (08 December 2026)
+DOJ links Megaspeed to alleged Nvidia chip smuggling
+Federal prosecutors allege Shuwei ‘Sam’ Shao helped Megaspeed procure servers with Nvidia chips and coordinated their shipment to China.
+The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China, as reported earlier by The Associated Press and The New York Times . The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan “Wally” Liaw, accused of funneling chips to China in violation of US export laws.
+Federal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Huang’s recent scandal. Huang resigned as CEO last month following reports of affairs with Nvidia employees and former Megaspeed executive Alice Huang, who is suspected of being a Chinese spy . Nvidia’s board reinstated Huang after finding that his return “poses no natio
+
+[S8] TechCrunch — "Nvidia keeps finding out about chip diversion from journalists" (08 December 2026)
+Nvidia keeps finding out about chip diversion from journalists
+One of the odd quirks of the Nvidia story is how much it’s been driven by the press. In theory, the U.S. government is in charge of enforcing export controls — so if there are chips being illegally diverted, you’d expect the Commerce Department to be the one smoking it out. But in fact, many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece in October 2025, and it was journalists at Bloomberg who found diverted Blackwell processors linked to Megaspeed in a data center on the Yangtze River Delta.
+As it turns out, lawmakers pressed Nvidia’s own general counsel, Tim Teter, on why so much of the relevant information came from newspapers, per the recently released transcript of last week’s testimony. (It’s on page 127, for those reading along.) As it turned out, Teter was fairly sanguine about it, even as he pledged that Nvidia would soon catch up.
+Moolenaar: Do you find it strange that, whether it’s The Wall Street Journal [or] The New York Times , with limited resources and 
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: models) ===
+
+[S9] TechCrunch — "Anthropic bans use of Claude to research vulnerabilities in widely used encryption" (08 December 2026)
+As anxieties swirl about the potential weaponization of AI, Anthropic has made the decision to prohibit users from deploying Claude to research vulnerabilities in widely used encryption standards.
+The company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, and will apply to all users. The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security professionals that are allowed liberal access to Anthropic’s models for the purposes of security research.
+“These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” the company said in an update to its website.
+Anthropic also warned that the changes might block “some non-violative work” — including certain kinds of mathematical research that overlaps with cryptography — but that the company would continue working to make sure that this happened less frequently. The new restrictions are not designed to block other kinds of work involving encryption that is not directed at breaking widely used algorithms.
+The policy change follows a number of related developments that took place over the past week, beginning with an alarming but vague warning from the National Security Agency on December 2, which urged companies to embrace post-quantum cryptographic algorithms. Then, merely a day later, a coterie of tech companies released their own statement , urging industry to follow the government’s advice.
+On December 5th, Anthropic and OpenAI released a joint statement in which they explained that cryptography research conducted with their models had recently set off alarm bells at federal agencies.
+The New York Times has now provided additional context, reporting Tuesday that both companies had recently identified a vulnerability within elliptic curve cryptography, a widely used form of public-key encryption that undergirds defenses for a broad variety of services and applications. The newspaper notes that Anthropic first discovered the vulnerability in October, after which OpenAI is said to have reproduced it the following month.
+When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.
+Senior Writer, TechCrunch
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Mos
+
+[S10] The Verge — "Anthropic blocks Claude from cybersecurity research that could crack encryption" (08 December 2026)
+Anthropic blocks Claude from cybersecurity research that could crack encryption
+The safeguards prevent people from using Claude to find new ways to break cryptography.
+Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security. In its announcement , Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.
+The safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.
+Cryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency. Last week, major players in tech, including Google, Microsoft, Amazon, Apple, OpenAI, and Anthropic, announced their support for the US government’s push to move to
+
+[S11] Engadget — "Anthropic bans using Claude to break widely used cryptography" (08 December 2026)
+The new rules follow a joint statement urging the adoption of post-quantum cryptography.
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: products) ===
+
+[S12] Google AI blog — "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics." (08 December 2026)
+See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.
+Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights.
+For example you could say, "Show me 2026 revenue by month and which age groups convert best." Then ask why: "Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more.
+If you’re looking ahead toward next year, just ask: "How do I create an audience?", or "How many data streams do I have?".
+Ask Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center.
