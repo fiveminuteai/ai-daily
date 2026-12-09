@@ -147,9 +147,9 @@
    "cover": "Times sues SpaceXAI over news theft[S1][S2][S3].",
    "text": "Times sues SpaceXAI, claiming its Grok steals breaking news.\n\nThe lawsuit says Grok copies Times articles verbatim on X.\n\nIf you read news on X, you might see AI-written copies instead of the original Times piece.\n\nOur read: Watch for AI-generated news on your feed and how it could affect the quality of reporting you rely on.\n\nShould AI be allowed to republish news without permission?\n\nEvery claim sourced at fiveminuteai.net\n\n#ai #ainews #xai",
    "edited_text": null,
-   "status": "approved",
-   "decided_at": null,
-   "posted_url": null,
+   "status": "posted",
+   "decided_at": "2026-12-09T15:00:51+00:00",
+   "posted_url": "https://www.youtube.com/shorts/BvW2PKJ3t_I",
    "media": [
     "https://fiveminuteai.net/share/2026-12-09/youtube.mp4",
     "https://fiveminuteai.net/share/2026-12-09/reels/01.mp4"
@@ -160,7 +160,11 @@
     "time": "20:30",
     "title": "cover"
    },
-   "test": "topic"
+   "test": "topic",
+   "youtube_url": "https://www.youtube.com/shorts/BvW2PKJ3t_I",
+   "error": null,
+   "own_cut": true,
+   "youtube_playlist": true
   }
  ]
 }
