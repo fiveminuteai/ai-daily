@@ -1,38 +1,38 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "window": [
-  "2026-12-02",
-  "2026-12-08"
+  "2026-12-03",
+  "2026-12-09"
  ],
  "this_week": {
-  "reels": 20,
-  "reach": 103.5,
-  "skip_rate": 46.8,
+  "reels": 16,
+  "reach": 68.0,
+  "skip_rate": 44.8,
   "avg_watch_s": 7.2,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0,
-  "follows_per_week": 1
+  "follows_per_week": 0
  },
  "last_week": {
-  "reels": 0,
-  "reach": null,
-  "skip_rate": null,
-  "avg_watch_s": null,
-  "likes_per_1k": null,
-  "sends_per_1k": null,
-  "saves_per_1k": null,
+  "reels": 4,
+  "reach": 113.5,
+  "skip_rate": 54.5,
+  "avg_watch_s": 7.0,
+  "likes_per_1k": 0.0,
+  "sends_per_1k": 0.0,
+  "saves_per_1k": 0.0,
   "comments": 0
  },
  "followers": 14,
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 46.8,
+   "value": 44.8,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
-   "met": false
+   "met": true
   },
   {
    "metric": "avg_watch_s",
@@ -57,7 +57,7 @@
   },
   {
    "metric": "follows_per_week",
-   "value": 1,
+   "value": 0,
    "target": "at least 15",
    "what": "new followers a week",
    "met": false
@@ -84,7 +84,7 @@
    "caption": "OpenAI says it had no duty to warn police about shooter.",
    "reach": 109,
    "skip_rate": 34.6,
-   "avg_watch_s": 10.6,
+   "avg_watch_s": 11.2,
    "likes_per_1k": 9.2,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
