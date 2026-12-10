@@ -1,38 +1,38 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "window": [
-  "2026-12-03",
-  "2026-12-09"
+  "2026-12-04",
+  "2026-12-10"
  ],
  "this_week": {
-  "reels": 20,
-  "reach": 25.5,
-  "skip_rate": 44.8,
+  "reels": 19,
+  "reach": 103,
+  "skip_rate": 45.2,
   "avg_watch_s": 7.2,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0,
-  "follows_per_week": 0
+  "follows_per_week": 1
  },
  "last_week": {
-  "reels": 4,
-  "reach": 113.5,
-  "skip_rate": 54.5,
+  "reels": 6,
+  "reach": 72.5,
+  "skip_rate": 54.6,
   "avg_watch_s": 7.0,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0
  },
- "followers": 14,
+ "followers": 15,
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 44.8,
+   "value": 45.2,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
-   "met": true
+   "met": false
   },
   {
    "metric": "avg_watch_s",
@@ -57,7 +57,7 @@
   },
   {
    "metric": "follows_per_week",
-   "value": 0,
+   "value": 1,
    "target": "at least 15",
    "what": "new followers a week",
    "met": false
@@ -79,6 +79,20 @@
    "youtube": null
   },
   {
+   "id": "18110767988348188",
+   "day": "2026-12-09",
+   "caption": "Microsoft warns AI models are speaking a secret code humans can’t decode.",
+   "reach": 13,
+   "skip_rate": 61.5,
+   "avg_watch_s": 12.2,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-09-reel-2",
+   "youtube": null
+  },
+  {
    "id": "18122934208786116",
    "day": "2026-12-08",
    "caption": "OpenAI says it had no duty to warn police about shooter.",
@@ -91,20 +105,6 @@
    "comments": 0,
    "ours": "2026-12-08-reel-1",
    "youtube": null
-  },
-  {
-   "id": "18135405980494397",
-   "day": "2026-12-03",
-   "caption": "OpenAI's GPT-6.2 breaches UK test in five hours.",
-   "reach": 8,
-   "skip_rate": 44.4,
-   "avg_watch_s": 9.8,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-03-reel-2",
-   "youtube": "https://www.youtube.com/shorts/5odJv9qHghM"
   }
  ]
 }
