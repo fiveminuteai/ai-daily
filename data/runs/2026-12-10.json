@@ -1,0 +1,429 @@
+{
+ "date": "2026-12-10",
+ "started_at": "2026-12-10T00:15:47+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.1,
+   "items": 666,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 11
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 12
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 6
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 5
+    },
+    "github": {
+     "status": "ok",
+     "items": 16
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.3,
+   "stories": 247,
+   "editor": true,
+   "top": [
+    {
+     "title": "Try your Google AI Ultra plan in eligible coding agents",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "score": 7.78,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog",
+      "blog.google (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "score": 7.74,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "score": 7.69,
+     "interest": 7.0,
+     "category": "products",
+     "player": "rivalry",
+     "outlets": [
+      "OpenAI",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "score": 7.59,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "score": 7.56,
+     "interest": 8.0,
+     "category": "models",
+     "player": "rivalry",
+     "outlets": [
+      "aisi.gov.uk (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+     "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+     "score": 7.14,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+     "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+     "score": 6.55,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "score": 6.16,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+     "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+     "score": 6.08,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+     "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+     "score": 5.86,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "How much water and electricity does AI use?",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+     "score": 5.82,
+     "interest": 5.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "OpenAI",
+      "openai.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+     "score": 5.55,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Try your Google AI Ultra plan in eligible coding agents",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "score": 7.78,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog",
+      "blog.google (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "score": 7.74,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "score": 7.59,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "score": 7.56,
+     "interest": 8.0,
+     "category": "models",
+     "player": "rivalry",
+     "outlets": [
+      "aisi.gov.uk (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+     "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+     "score": 4.97,
+     "interest": 6.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.3,
+   "articles": 10,
+   "with_text": 10
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 6.8,
+   "word_count": 1094,
+   "sources": 8
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.9,
+    "reel_desk": 782.4,
+    "layer1": 0.1,
+    "layer2": 689.9,
+    "gate": 169.3
+   },
+   "layer1": {
+    "checked": 102,
+    "ok": 76,
+    "repaired": 7,
+    "dropped": 19
+   },
+   "layer2": {
+    "checked": 83,
+    "ok": 53,
+    "repaired": 3,
+    "dropped": 27
+   },
+   "unused": 20,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "Google AI Ultra pilots Gemini 4 in coding agents",
+     "reel": 8,
+     "hook": "The pilot runs until 9 January 2027 and provides a separate monthly allowance that does not affect existing Google Antigravity limits.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia cuts CEO salary to $1",
+     "reel": 8,
+     "hook": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export‑control probes.",
+     "chosen": true
+    },
+    {
+     "story": "Google adds cute AI assistants called minis to Gemini",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 6.0,
+     "why": "Google's Gemini Minis add visual AI assistants, useful but less headline‑grabbing",
+     "hook": "Google adds cute AI Minis to handle your work tasks.",
+     "chosen": false
+    },
+    {
+     "story": "Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges",
+     "reel": 7,
+     "rubric": 7,
+     "chief": 7.0,
+     "why": "Open‑weight Claude matches top closed model in security tests, notable AI breakthrough",
+     "hook": "Anthropic's Claude Mythos 5 matches Moonshot's Kimi K3.1 Pro in tough cyber ranges.",
+     "chosen": true
+    },
+    {
+     "story": "Amazon Transcribe adds synchronous API",
+     "reel": 7,
+     "hook": "Amazon adds synchronous API, delivering transcripts in seconds for your apps.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-10-google-launches-gemini-4-pilot-in-third",
+ "finished_at": "2026-12-10T00:46:22+00:00",
+ "seconds": 1835.0
+}

@@ -1,0 +1,1233 @@
+{
+  "checked": 83,
+  "ok": 53,
+  "repaired": 3,
+  "dropped": 27,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Google launches Gemini 4 pilot in third‑party coding agents",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "We believe potential fines and penalties are reasonably possible",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "quotation not verbatim in source"
+      ]
+    },
+    {
+      "where": "dek",
+      "text": "Google AI Ultra subscribers can now use Gemini 4 models in selected coding agents, extending AI assistance beyond Google’s own tools while Nvidia slashes its CEO’s salary to $1 amid legal scrutiny.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'slashes' is not in the source"
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Google AI Ultra users can try Gemini 4 models in seven coding agents from 9 Dec 2026 to 9 Jan 2027 with a dedicated monthly allowance.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export‑control probes.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Google rolled out Gemini Minis, colorful AI subagents that can handle personal or team tasks within Workspace, on 9 December 2026.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Kimi K3.1 Pro, released Oct 2026, matches Claude Mythos 5 on three hardened cyber ranges.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Oct' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Amazon launched a synchronous Transcribe API on 20 Nov 2026, delivering full transcripts in seconds for files up to one hour.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Nov' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google launched a pilot on 9 December 2026 that lets Google AI Ultra subscribers access Gemini 4 models inside selected third‑party coding agents such as Amp, OpenCode and Pi.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The pilot runs until 9 January 2027 and provides a separate monthly allowance that does not affect existing Google Antigravity limits.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Users activate the feature by linking their personal Ultra plan in the agent’s settings.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The pilot supports four Gemini models: Gemini 4 Neon for deep reasoning, Gemini 4 Carbon for the most demanding projects, Gemini 4 Hydrogen for fast interactive coding, and Gemini 3.5 Flash‑Lite for low‑latency tasks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Each model is tailored to a stage of an agentic workflow, from code generation to debugging and research assistance.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "If the monthly third‑party allowance is exhausted, users can attach a Gemini API key to continue using the models and claim the subscription’s API credits.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google AI Ultra is a subscription that already offers high weekly limits within Google Antigravity, the Gemini app, and Google AI Studio.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The new pilot extends the plan’s reach to external development environments, allowing developers to experiment with the latest Gemini 4 capabilities without consuming their primary Antigravity quota.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "This approach mirrors earlier efforts to embed AI models in IDEs, aiming to streamline coding workflows across tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'IDEs' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Google lets Ultra users code with Gemini 4 models now.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Try your Google AI Ultra plan in eligible coding agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "The pilot, running Dec 9‑Jan 9, adds Gemini 4 to Amp, OpenCode, Pi.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "You can try advanced AI coding without draining your main Antigravity quota.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for the Jan 9 deadline to keep the free allowance.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Try the Ultra pilot now to boost your coding productivity before the Jan 9 cutoff.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will AI coding assistants replace junior devs?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Try your Google AI Ultra plan in eligible coding agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Google adds Gemini 4 to coding agents",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Try your Google AI Ultra plan in eligible coding agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Google AI Ultra pilots Gemini 4 in coding agents",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Nvidia filed an 8‑K on 9 December 2026 stating that chief executive Jensen Huang’s annual base salary will be reduced to $1 through the end of fiscal year 2028.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The filing also notes that Huang will not take part in any cash incentive plan or receive new equity awards during the fiscal‑2028 compensation process expected in March 2027.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The compensation change follows Huang’s brief removal as CEO and his reinstatement as president and CEO, a decision agreed to by the compensation committee and Huang himself.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Four other C‑suite executives each received $15 million in stock, while CFO Colette Kress, who served as interim CEO, got a $250 000 cash stipend and an additional $20 million in stock grants.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '250' not in cited source",
+        "number '000' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Nvidia also warned investors that the company could face significant fines and penalties related to export‑control investigations, noting that such penalties are “reasonably possible”.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Executive pay cuts of this magnitude are rare for a public‑company CEO, especially at a firm valued at over $1 trillion.",
+      "sources": [
+        "S3",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '1 trillion' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The move occurs amid multiple investigations by the SEC, Justice Department and state authorities into export‑control compliance and personal conduct issues involving Huang.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Department' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "By tying compensation to ongoing legal risk, Nvidia signals heightened board scrutiny while still rewarding other senior leaders with equity awards.",
+      "sources": [
+        "S3",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources show equity awards but do not state that tying compensation to legal risk signals heightened board scrutiny; the claim adds interpretation not present in the sources."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Nvidia slashes Jensen Huang’s salary to $1, sparking board scrutiny.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'slashes' is not in the source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "His base pay drops to $1 through FY2028 and he loses bonuses and equity.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'FY2028' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Investors may see higher risk, affecting stock you own or future AI product pricing.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Board will review compensation in March 2027 amid export‑control probes.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Watch Nvidia’s stock and board moves as legal risks mount.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will you trust a CEO paid $1?",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Nvidia cuts CEO pay to $1.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia cuts CEO salary to $1",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google introduced a new variant of Gemini subagents called Minis on 9 December 2026.",
+      "sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Minis appear as colorful, blob‑like avatars that can be assigned personal or team roles within Google Workspace.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "They run under a user’s existing credentials and can access only the data the user permits, allowing delegation of tasks across connected tools.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Personal Minis act as extensions of an individual’s Gemini agent, receiving a dedicated email address and a Google Drive account so users can collaborate with them like a human teammate, according to senior director Jamie de Guerre.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Team Minis have a separate Workspace account and can be tagged in Google Chat to draft checklists or handle cross‑system handoffs.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The Gemini agent itself can draw on a user’s email, documents, and calendar, and supports multimodel orchestration, letting users pick or auto‑select the best model for each step of a job.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The move follows Meta’s summer launch of Muse avatars and OpenAI’s Dots, both designed to make faceless AI feel more approachable by giving it a cute visual identity.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google’s Gemini agent, first unveiled in October, has been expanded to work across Google apps and third‑party services like Slack, deepening its integration into enterprise workflows.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Google adds cute AI Minis to handle your work tasks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Google launched Gemini Minis, colorful avatars that act as personal or team agents in Workspace.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "They can draft checklists, manage handoffs, and access only data you permit, easing daily workflows.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for broader Slack integration as Google expands Mini capabilities later this year.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "Your daily Google tasks could soon be delegated to a friendly AI buddy—try assigning a Mini to your inbox.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Would you let an AI handle your emails?",
+      "sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Google rolls out cute Gemini Minis.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Google's Gemini now has cute, blob‑like AI assistants called Minis.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "They can be assigned personal or team roles in Google Workspace, handling tasks.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Jamie de Guerre says personal Minis Get an email and Drive to collaborate like teammates.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google adds cute AI assistants called minis to Gemini",
+      "sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Moonshot AI released Kimi K3.1 Pro in October 2026 with open weights made available in November 2026.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AISI tested it on three new cyber ranges and found its performance comparable to Anthropic's Claude Mythos 5, the closed‑weight frontier model from June 2026.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Neither model succeeded on the hardest range, but Kimi did not refuse any task and required no jailbreak.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The new ranges—Doing Life, Doing Life Advanced, and a third unnamed range—include real‑time endpoint antivirus, disabled weak login methods, and cryptographically signed network traffic to raise the difficulty for AI models.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes these measures for Doing Life (and its advanced version) but gives no evidence that the third unnamed range includes them."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "In spring 2026, Claude Mythos Preview and GPT‑5.5 showed large jumps on long‑horizon offensive tasks, but Kimi K3.1 Pro now reaches a similar level on these hardened environments.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The gap between open‑weight and closed‑weight models, previously estimated at 4–7 months in July 2026, appears to have held, though open models are gaining capability faster.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Kimi K3.1 Pro completed all tasks without needing any safety overrides or modifications, unlike some earlier open models.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms no overrides needed, but does not mention earlier open models for comparison."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Open‑weight models are those whose weights can be downloaded, run, and altered by anyone, offering benefits such as private hosting and collaborative research.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "However, once released, their safeguards cannot be recalled, meaning they may be used without the protections that closed‑weight developers can enforce.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AISI's cyber ranges simulate realistic corporate networks with strong security controls, providing a benchmark for measuring how close open models are to the closed‑weight frontier.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Anthropic's Claude Mythos 5 matches Moonshot's Kimi K3.1 Pro in tough cyber ranges.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "AISI found Kimi K3.1 Pro comparable to Claude Mythos 5 on three new security‑focused cyber ranges.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "For AI users, open‑weight models can now handle corporate‑grade security tasks without needing jailbreaks.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch if open models keep closing the gap, as the 4–7‑month lead still holds.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Open‑weight AI is catching up, so expect more secure, self‑hosted options soon.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will you trust open‑weight AI for your work?",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Claude Mythos 5 matches Moonshot Kimi Pro.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Moonshot Kimi K3.1 Pro matches Anthropic's Claude Mythos 5 on cyber tests.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "AISI says Kimi completed every task without safety overrides, unlike earlier open models.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention earlier open models or safety overrides, so the comparative claim is unsupported."
+      ]
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Kimi never refused a task and needed no jailbreak on the hardest range.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "On November 20, 2026 Amazon introduced a new synchronous API called TranscribeAudio for its Transcribe service.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The API lets developers send a complete audio file in a single request and receive the full transcript in the response within seconds.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It fills the gap between the existing batch and streaming options for interactive applications that already have the whole file.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The synchronous API accepts audio files up to one hour long and returns the transcript in a single HTTP response, eliminating the need to start a job, poll for status, or maintain a persistent connection.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'HTTP' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "It uses the same transcription engine as the batch service, so all existing Transcribe features such as speaker identification and custom vocabularies remain available.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Typical use cases include voice assistants that need immediate text for a recorded user turn, agent‑assist tools that transcribe call segments on demand, and media or productivity apps that need quick clip transcription.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The API can be called directly from client code, simplifying integration for developers who previously had to choose between batch (for long or bulk files) and streaming (for live audio).",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes simplification but does not state the API can be called directly from client code; the claim adds unsupported detail."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Amazon Transcribe previously offered two modes: batch transcription for high‑throughput jobs uploaded to S3, and streaming transcription for live audio via a persistent connection.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Both required either waiting for job completion or handling partial results, which limited their suitability for real‑time interactive scenarios where the audio file is already recorded.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The new synchronous endpoint provides an immediate response path, aligning with common patterns in voicemail, support‑call, video‑clip, and voice‑note workflows where users expect instant feedback.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This addition broadens the service’s applicability without changing the underlying model or accuracy guarantees.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Amazon now transcribes hour‑long clips instantly.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says up to 1 hour and response within seconds; claim says \"instantly,\" which overstates the speed."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "The new TranscribeAudio API returns full transcripts in seconds for files up to one hour.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "You can call it directly from your app, no job polling needed.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for pricing updates as Amazon rolls it out later this year.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention pricing updates or a later‑year rollout."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Integrate instant transcription into your tools without extra infrastructure, speeding up workflows.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will this change how you build voice features?",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Amazon adds instant hour‑long transcription API.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Amazon Transcribe adds synchronous API",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Developers can tap Gemini 4’s reasoning and coding capabilities inside familiar IDEs without draining their main Antigravity quota, potentially accelerating software projects and reducing costs for teams using third‑party tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'IDEs' not in cited source"
+      ]
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Nvidia’s reduction of Jensen Huang’s salary to $1, coupled with warnings of possible export‑control fines, highlights heightened board oversight and may affect shareholder confidence and future financing for the trillion‑dollar chipmaker.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "Watch for broader Slack integration As Google expands Mini capabilities later this year.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions current Slack integration but does not state a future expansion later this year, so the claim about later‑year rollout is unsupported."
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Google adds Gemini 4 to coding agents, expanding Ultra users' tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Try your Google AI Ultra plan in eligible coding agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "The pilot, running Dec 9‑Jan 9, lets Ultra subscribers use four Gemini models in Amp, OpenCode and Pi.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "It gives a separate monthly allowance so your main Antigravity quota stays untouched.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "If you run out, you can attach a Gemini API key to keep using the models.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Note the pilot ends Jan 9, so plan your usage before the allowance expires.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will you try Gemini 4 in your code editor?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Try your Google AI Ultra plan in eligible coding agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Google pilots Gemini 4 in coding agents.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Try your Google AI Ultra plan in eligible coding agents\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Nvidia cuts Jensen Huang’s salary to $1, sparking board concern.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms salary cut but does not mention any board concern."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "His base pay drops to $1 through fiscal‑2028 and he loses bonuses and equity.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Investors may see stock volatility as the company faces possible export‑control fines.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes possible export‑control fines but does not say investors will see stock volatility."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Watch the March 2027 compensation review for any further board actions.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions a March 2027 compensation review but does not link it to further board actions."
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "If you own Nvidia stock, monitor upcoming filings for signs of financial impact.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Should CEOs be paid $1 in crises?",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Nvidia cuts CEO salary to $1",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Amazon adds synchronous API, delivering transcripts in seconds for your apps.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "On Nov 20, 2026 Amazon launched TranscribeAudio, returning full transcripts in seconds.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Nov' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Now voice assistants and support tools can get instant text without waiting for batch jobs.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Watch for apps that start using this immediate endpoint in voicemail and video‑clip workflows.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "If you build AI‑powered tools, you can now add instant transcription without redesigning pipelines.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Claim that pipelines need no redesign is not mentioned in the source."
+      ]
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Will instant transcripts change your workflow?",
+      "sources": [
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Amazon launches instant TranscribeAudio API.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 8,
+  "cards_repaired": 1,
+  "cards_fallback": 2,
+  "unused": 20,
+  "date": "2026-12-10",
+  "slug": "2026-12-10-google-launches-gemini-4-pilot-in-third",
+  "model": "groq:openai/gpt-oss-120b"
+}
