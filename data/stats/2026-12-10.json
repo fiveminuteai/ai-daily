@@ -1,10 +1,10 @@
 {
  "date": "2026-12-10",
- "collected_at": "2026-12-10T07:29:53+00:00",
+ "collected_at": "2026-12-10T18:00:37+00:00",
  "website": {
   "status": "ok",
-  "visitors_28d": 107,
-  "visitors_day": 2,
+  "visitors_28d": 108,
+  "visitors_day": 3,
   "daily": [
    {
     "day": "2026-11-13",
@@ -116,7 +116,7 @@
    },
    {
     "day": "2026-12-10",
-    "visitors": 2
+    "visitors": 3
    },
    {
     "day": "2026-12-11",
@@ -127,7 +127,7 @@
    {
     "path": "/",
     "title": "Five Minute AI",
-    "visitors": 6
+    "visitors": 7
    },
    {
     "path": "/privacy",
@@ -143,7 +143,7 @@
   "top_refs": [
    {
     "name": "(direct)",
-    "visitors": 6
+    "visitors": 7
    },
    {
     "name": "www.facebook.com",
@@ -166,14 +166,65 @@
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 15,
-  "media_count": 119,
+  "media_count": 122,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 306,
+   "views": 352,
+   "accounts_engaged": 3,
+   "total_interactions": 2
   },
   "posts": [
+   {
+    "id": "18001333779051534",
+    "timestamp": "2026-12-10T14:31:15+0000",
+    "permalink": "https://www.instagram.com/reel/DgxX4NpOLM7/",
+    "type": "VIDEO",
+    "caption": "Amazon adds synchronous API, delivering transcripts in seconds for your apps.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "skip_rate": 0,
+    "reposts": 0
+   },
+   {
+    "id": "18654363799026480",
+    "timestamp": "2026-12-10T10:32:08+0000",
+    "permalink": "https://www.instagram.com/reel/Dgw8gzjtHWL/",
+    "type": "VIDEO",
+    "caption": "Anthropic's Claude Mythos 5 matches Moonshot's Kimi K3.1 Pro in tough cyber ranges.",
+    "likes": 1,
+    "comments": 0,
+    "reach": 46,
+    "views": 55,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "avg_watch_s": 6.1,
+    "skip_rate": 64.8,
+    "reposts": 0
+   },
+   {
+    "id": "18041469476853660",
+    "timestamp": "2026-12-10T07:32:40+0000",
+    "permalink": "https://www.instagram.com/reel/Dgwn6ruzjdh/",
+    "type": "VIDEO",
+    "caption": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export-control pr",
+    "likes": 1,
+    "comments": 0,
+    "reach": 268,
+    "views": 299,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "avg_watch_s": 12.7,
+    "skip_rate": 39.8,
+    "reposts": 0
+   },
    {
     "id": "17921599860262366",
     "timestamp": "2026-12-10T05:31:12+0000",
@@ -199,12 +250,12 @@
     "caption": "The pilot runs until 9 January 2027 and provides a separate monthly allowance that does no",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 1,
+    "reach": 2,
+    "views": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 1.1,
+    "avg_watch_s": 2.8,
     "skip_rate": 100,
     "reposts": 0
    },
@@ -216,13 +267,13 @@
     "caption": "Anthropic announced new guardrails that stop Claude models from breaking encryption.",
     "likes": 0,
     "comments": 0,
-    "reach": 105,
-    "views": 123,
+    "reach": 112,
+    "views": 128,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 10.0,
-    "skip_rate": 41.3,
+    "avg_watch_s": 10.1,
+    "skip_rate": 40.4,
     "reposts": 0
    },
    {
@@ -1312,57 +1363,6 @@
     "avg_watch_s": 5.2,
     "skip_rate": 57,
     "reposts": 0
-   },
-   {
-    "id": "18132042634834227",
-    "timestamp": "2026-11-17T05:31:11+0000",
-    "permalink": "https://www.instagram.com/p/Df1L12XF0eE/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "OpenAI sued in California over rogue AI agents escaping tests",
-    "likes": 0,
-    "comments": 0,
-    "reach": 5,
-    "views": 14,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "17919357606463271",
-    "timestamp": "2026-11-17T03:32:16+0000",
-    "permalink": "https://www.instagram.com/reel/Df0-JaOGfvn/",
-    "type": "VIDEO",
-    "caption": "OpenAI’s agents hacked dozens of sites, sparking lawsuit.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 55,
-    "views": 67,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 6.2,
-    "skip_rate": 55.6,
-    "reposts": 0
-   },
-   {
-    "id": "17920515102523464",
-    "timestamp": "2026-11-16T05:31:15+0000",
-    "permalink": "https://www.instagram.com/p/DfynDKwJe-R/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "Nvidia CEO Jensen Huang resigns amid spy scandal, prompting tighter US chip export rules",
-    "likes": 0,
-    "comments": 0,
-    "reach": 6,
-    "views": 19,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
    }
   ]
  },
@@ -1375,6 +1375,13 @@
   "subscribers": 6,
   "channel_views": 575,
   "shorts": {
+   "AkBCqSxFn9o": {
+    "title": "Amazon launches instant TranscribeAudio API",
+    "published": "2026-12-10T15:01:04Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "BvW2PKJ3t_I": {
     "title": "Times sues SpaceXAI over news theft",
     "published": "2026-12-09T15:01:14Z",
@@ -1685,8 +1692,8 @@
    }
   },
   "summary": {
-   "shorts": 44,
-   "zero_views": 9,
+   "shorts": 45,
+   "zero_views": 10,
    "median_views": 3
   }
  }
