@@ -79,7 +79,20 @@ def match(script: list[str], heard_words: list[tuple[str, float]], said: float,
     return [float(t) for t in out]
 
 
-def word_times(samples: np.ndarray, sr: int, text: str, listen=None) -> list[tuple[str, float]] | None:
+def listen(samples: np.ndarray, sr: int) -> list[tuple[str, float]] | None:
+    """What the speech model hears, or None when it isn't there or fails (the caller then checks nothing)."""
+    global _failed
+    if not available():
+        return None
+    try:
+        return heard(samples, sr)
+    except Exception as exc:  # noqa: BLE001 - an extra: without it lines are unchecked and captions use the guess
+        _failed = True
+        log.warning("speech model is off for this run: %s", str(exc)[:200])
+        return None
+
+
+def word_times(samples: np.ndarray, sr: int, text: str, listen=None, got=None) -> list[tuple[str, float]] | None:
     """(word, seconds from the start of the clip) for each word of `text`, or None to keep the letter-share guess.
     `listen` replaces the speech model in tests."""
     global _failed
@@ -88,10 +101,10 @@ def word_times(samples: np.ndarray, sr: int, text: str, listen=None) -> list[tup
     said = len(samples) / sr
     base = guessed(text, said, 0.0)
     words = [w for w, _ in base]
-    if not words or (listen is None and not available()):
+    if not words or (got is None and listen is None and not available()):
         return None
     try:
-        got = (listen or heard)(samples, sr)
+        got = got if got is not None else (listen or heard)(samples, sr)
     except Exception as exc:  # noqa: BLE001 - the clock is an extra; without it captions use the guess
         _failed = True
         log.warning("word timing is off for this run, captions use the letter-share guess: %s", str(exc)[:200])

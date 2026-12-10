@@ -46,6 +46,19 @@ def _bgm_check(r, name: str, reel: dict) -> None:
                         f"{q['worst10']} dB worst tenth; need 26 and 20)")
 
 
+def _voice_check(r, name: str, reel: dict) -> None:
+    """10 Dec 2026, Pavan: "voices are expression less... unnecessary pauses... few words pronounced wrong". A line
+    that still fails after its second take fails the Reel (fma/readback.py); names and numbers the speech model
+    can't confirm are listed. Reels rendered before the check have no record and are not checked."""
+    q = reel.get("voice")
+    if not q:
+        return
+    for b in q.get("bad") or []:
+        r.fail("media", f"{name}: line {b['line']} \"{b['text']}\": {'; '.join(b['fails'])}")
+    if q.get("unverified"):
+        r.add("WARN", "media", f"{name}: names and numbers to hear by ear: {', '.join(q['unverified'][:12])}")
+
+
 class Report:
     def __init__(self, date: str):
         self.date, self.items = date, []
@@ -149,6 +162,7 @@ def check_media(r: Report, media: dict | None, post: dict | None) -> None:
         if (reel.get("music_gap") or 0) > MUSIC_GAP:        # 9 Dec 2026, Pavan: it "suddenly went silent"
             r.fail("media", f"{name}: the music stops for {reel['music_gap']} s")
         _bgm_check(r, name, reel)
+        _voice_check(r, name, reel)
         if not reel.get("cover"):
             r.warn("media", f"{name}: no cover image")
     if (media.get("youtube") or {}).get("headline") is False:
@@ -157,6 +171,7 @@ def check_media(r: Report, media: dict | None, post: dict | None) -> None:
         r.fail("media", f"youtube.mp4: the music stops for {media['youtube']['music_gap']} s")
     if media.get("youtube"):
         _bgm_check(r, "youtube.mp4", media["youtube"])
+        _voice_check(r, "youtube.mp4", media["youtube"])
     if (media.get("youtube") or {}).get("loop") is False:
         r.fail("media", "youtube.mp4: no hook, rehook, question pattern")
     made = [x for x in media.get("reels", []) if x.get("file")]

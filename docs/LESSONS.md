@@ -162,6 +162,7 @@ work." Rules for this file:
 | 7 Dec | Posting hours against the same day's other Reels: 13:00 x1.22 (19 Reels) is the only near-clear one. Carousels reach 2-8 people | Our data, 78 Reels |
 | 8 Dec | Our Reels stop at under 40 people (26 of 87) or at about 90-150 (41); only 4 passed 150, and those were watched 9.6 s against 6.3 s. No cause proven, but watch time is what to raise | Our data, 87 Reels |
 | 10 Dec | Music under the voices is now measured, not guessed: Pavan heard the music drown the characters on the faceless page, and ours used the same compressor with no number behind it. Pass = voice 26 dB over music (median), 20 dB at the worst tenth; a Reel that fails is FAIL in the health check | fma/bgm.py, same measure as youtube-stories |
+| 10 Dec | Voices are listened back to, every line, every Reel (Pavan: "expression less, no continuity, unnecessary pauses, words pronounced wrong change the meaning"). A speech model checks each plain word was said; names and numbers it can't confirm are listed for a human ear, never passed silently; a pause over 0.4 s inside a line or a flat read (pitch spread under 2 semitones) fails. A failing line gets one more take; still failing = FAIL in the health check. Scripts: each line must follow from the one before and build to a payoff; a disconnected script scores at most 5 with the comedy editor and drops to the plain Reel | fma/readback.py, duo_desk rules; peer mandate from the faceless page session |
 
 ## Pre-mortem checklist (before shipping anything)
 

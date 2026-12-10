@@ -291,7 +291,10 @@ THE RULES (all of them matter)
    "kind": "comeback", no citation) and the guest tops it. End on a guest punchline that calls back an earlier joke.
    The guest calls itself a box or a fossil at most once.
    Do NOT write the closing question or a sign-off: they are added for you.
-6. READ IT ALOUD: each guest joke must make sense on its own and follow from the line before it. If a friend
+6. CONTINUITY (Pavan, 10 Dec 2026: "there is no continuity"): every line answers or builds on the line just
+   before it, and the lines build to one payoff at the end. No line could be moved elsewhere without breaking the
+   talk. A weak or disconnected line is rewritten, never padded around.
+   READ IT ALOUD: each guest joke must make sense on its own and follow from the line before it. If a friend
    would not smile, or would say "what?", rewrite it. Comparisons must point the right way ("I've seen glaciers
    move faster", never "slower").
 7. TONE: HEALTHY COMEDY (Pavan, 9 Nov 2026): kind and clean, the kind a family watches together. Never sexual or suggestive, never violent, never mean or insulting, no swearing, no drink or drugs. Never joke about anyone's private life (affairs, dating, marriage, family), illness, death, crime victims, religion, nationality or any group of people. Tease the situation: the company, the product, the memo, the meeting, the tech, or the guest itself. Tease the situation, never punch down at people, groups, accents or victims. If the story is about harm
@@ -1137,6 +1140,9 @@ YOUR JOB
    Real lines for scale, scored 4 (they react, but nobody laughs or would repeat them): "So the model does the work,
    huh?" / "Improving that fast? Even I can't keep up." / "Printer jams. Thrilling." / "Still no hands, same old
    box." A line that only restates the fact with a question mark, or a joke that needs explaining, is a 4.
+   CONTINUITY (Pavan, 10 Dec 2026): a script whose lines don't each follow from the one before, or that doesn't
+   build to a payoff, scores at most 5, however good its single jokes. Example of a break, scored 4: Spark "It
+   handles the heavy lifting for you." / guest "It knows my taste?" (nobody said taste).
 
 Reply as {{"guest_lines": ["...", "..."], "comebacks": ["..."], "score": 7, "why": "one sentence"}}
 ("comebacks" has one entry per comeback line, in order; leave it [] if there are none.)"""

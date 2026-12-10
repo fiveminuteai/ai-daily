@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
 
-from . import doubt, hush, rex, spark, timing, voice
+from . import doubt, hush, readback, rex, spark, timing, voice
 from .carousel import CAT_NAMES, publishers
 from .music import BAR, BEAT, write_wav
 from .pulse_reel import (BG_TOP, INK, MUTED, SOURCE_Y, WASHES, YELLOW, _background, _bokeh, chunks, draw_caption,
@@ -56,9 +56,10 @@ def line_times(ln: dict, lead: float) -> list[tuple[str, float]]:
 
 
 @lru_cache(maxsize=128)
-def _say(say, text: str, who: str):
-    """A line already spoken for a longer cut of the same Reel isn't spoken again."""
-    return say(text, voice=who)
+def _say(say, text: str, who: str, listen=None):
+    """A line already spoken for a longer cut of the same Reel isn't spoken again. Each line is listened back to and
+    checked (fma/readback.py, 10 Dec 2026): wrong words, long pauses, a flat read get one more take."""
+    return readback.take(say, text, who, listen)
 
 
 def plan(script: list[tuple], guest: str, visemes: bool = False, hushed: bool = False) -> dict:
@@ -76,18 +77,18 @@ def plan(script: list[tuple], guest: str, visemes: bool = False, hushed: bool = 
         card = "card" in tags
         if "beat" in tags:
             t += BEAT_PAUSE
-        s = _say(voice.say, plain(text), voices[who])
+        s, got, chk = _say(voice.say, plain(text), voices[who], timing.listen)
         dur = len(s) / voice.SR
         gap = GAP.get(who, GUEST_GAP)
         lines.append({"who": who, "text": text, "start": t, "said": dur, "end": t + lead + dur + gap, "card": card,
-                      "tags": tags})
+                      "tags": tags, "got": got, "check": chk})
         clips.append((who, t + lead, s))
         t = lines[-1]["end"]
     seconds = t + 1.4
     if seconds > MAX_SECONDS:            # 5 Nov 2026, Pavan: 40-45 s at most; cut lines, never speed the voice up
         raise ValueError(f"duo script runs {seconds:.1f} s, over the {MAX_SECONDS} s cap: cut a beat")
     for ln, (_who, _at, s) in zip(lines, clips):           # after the cap: a long story is tried in several cuts
-        heard = timing.word_times(s, voice.SR, ln["text"])  # 15 Nov 2026: when each word is really said, or None
+        heard = timing.word_times(s, voice.SR, ln["text"], got=ln.pop("got"))  # 15 Nov 2026: real word times
         if heard:
             ln["words"] = [(w, lead + at) for w, at in heard]
     tracks = {w: np.zeros(int((seconds + 1) * voice.SR), np.float32) for w in voices}
@@ -97,7 +98,7 @@ def plan(script: list[tuple], guest: str, visemes: bool = False, hushed: bool = 
     peak = max(float(np.abs(tr).max()) for tr in tracks.values()) or 1.0
     for w in tracks:
         tracks[w] = tracks[w] / peak * 0.9
-    out = {"hush": hush.window(lines[key]) if key is not None else None, "lines": lines, "seconds": seconds, "lead": lead, "tracks": tracks, "guest": guest,
+    out = {"readback": [ln.pop("check") for ln in lines], "hush": hush.window(lines[key]) if key is not None else None, "lines": lines, "seconds": seconds, "lead": lead, "tracks": tracks, "guest": guest,
            "mouth": {w: voice.envelope(tr, FPS) for w, tr in tracks.items()}}
     if visemes:                          # real mouth shapes per line (fma/lipsync.py, Rhubarb); empty when not installed
         from .lipsync import visemes as shapes
@@ -480,6 +481,7 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
     from . import bgm      # 10 Dec 2026, Pavan: "bgm is dominating character voices"
     bgm.duck(music, vo, 1.6, bgm.record_for(out))
     mix = bgm.mix_filter()
+    readback.write(readback.record_for(out), pl["readback"])   # 10 Dec 2026: every line listened back to
     if renderer in ("auto", "remotion") and remotion_ready():
         # Remotion draws over the finished soundtrack (6 Nov 2026: about 6x faster than the Python drawing, and
         # smoother); any failure falls back to the Python drawing below

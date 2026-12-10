@@ -432,6 +432,9 @@ YOUR JOB
    Real lines for scale, scored 4 (they react, but nobody laughs or would repeat them): "So the model does the work,
    huh?" / "Improving that fast? Even I can't keep up." / "Printer jams. Thrilling." / "Still no hands, same old
    box." A line that only restates the fact with a question mark, or a joke that needs explaining, is a 4.
+   CONTINUITY (Pavan, 10 Dec 2026): a script whose lines don't each follow from the one before, or that doesn't
+   build to a payoff, scores at most 5, however good its single jokes. Example of a break, scored 4: Spark "It
+   handles the heavy lifting for you." / guest "It knows my taste?" (nobody said taste).
 
 Reply as {"guest_lines": ["...", "..."], "comebacks": ["..."], "score": 7, "why": "one sentence"}
 ("comebacks" has one entry per comeback line, in order; leave it [] if there are none.)

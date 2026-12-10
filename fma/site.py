@@ -353,6 +353,13 @@ def _bgm(video: Path | None, r: dict) -> None:
         except ValueError:
             pass
         rec.unlink(missing_ok=True)
+    rec = video.with_suffix(".voice.json")          # 10 Dec 2026: every line listened back to (fma/readback.py)
+    if rec.exists():
+        try:
+            r["voice"] = json.loads(rec.read_text(encoding="utf-8"))
+        except ValueError:
+            pass
+        rec.unlink(missing_ok=True)
 
 
 def write_manifest(folder: Path, post: dict, out: dict) -> None:
