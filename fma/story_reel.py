@@ -509,11 +509,10 @@ def story_reel(post: dict, section: dict, n: int, site: dict, out: Path, style: 
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav)]
     if plan:
         vo = voice.write_wav(out.with_suffix(".vo.wav"), plan["track"])
-        # the music drops to about a quarter while the voice speaks (sidechain), then both are loudness-normalised
-        cmd += ["-i", str(vo), "-filter_complex",
-                "[2:a]aresample=48000,asplit=2[v][vk];[1:a]aresample=48000,volume=0.55[m];"
-                "[m][vk]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
-                "[md][v]amix=inputs=2:weights=1 1.6:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]",
+        # 10 Dec 2026, Pavan: "bgm is dominating character voices": the music is ducked and measured in fma/bgm.py
+        from . import bgm
+        bgm.duck(wav, vo, 1.6, bgm.record_for(out))
+        cmd += ["-i", str(vo), "-filter_complex", bgm.mix_filter(fx=False),
                 "-map", "0:v", "-map", "[a]"]
     else:
         cmd += ["-af", "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000"]

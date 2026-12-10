@@ -339,6 +339,22 @@ def youtube_cut(post: dict, site: dict, stories: list, folder: Path) -> dict | N
     return None
 
 
+def _bgm(video: Path | None, r: dict) -> None:
+    """10 Dec 2026: the music-under-voices numbers fma/bgm.py wrote at render time. The music's own gap is measured
+    on its stem there, since a deep duck under a long line reads as a stop on the finished file."""
+    import json
+    if not video:
+        return
+    rec = video.with_suffix(".bgm.json")
+    if rec.exists():
+        try:
+            r["bgm"] = json.loads(rec.read_text(encoding="utf-8"))
+            r["music_gap"] = r["bgm"].get("music_gap", r.get("music_gap"))
+        except ValueError:
+            pass
+        rec.unlink(missing_ok=True)
+
+
 def write_manifest(folder: Path, post: dict, out: dict) -> None:
     """share/<date>/media.json: what this deploy rendered, for the daily health check (fma/health.py, 11 Nov 2026:
     a plain Reel used to look exactly like a duo one to every check). Each Reel's length and whether it has sound
@@ -364,6 +380,7 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
             r["headline"] = shown(f)
             from .sound import gap      # 9 Dec 2026: does the music ever stop midway?
             r["music_gap"] = gap(f)
+        _bgm(f, r)
         r["cover"] = bool(f and f.with_suffix(".jpg").exists())
         if f and f.exists():          # 15 Nov 2026: how much the Reel moves, for the health check and the stats
             try:
@@ -380,6 +397,7 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
         yt["headline"] = shown(folder / yt["file"])
         from .sound import gap
         yt["music_gap"] = gap(folder / yt["file"])
+        _bgm(folder / yt["file"], yt)
     for r in [*reels, *([yt] if yt else [])]:
         if r.get("headline") is False:
             print(f"::error::{r['file']} has no headline on screen")

@@ -161,6 +161,7 @@ work." Rules for this file:
 | 7 Dec | Our music looped the same four chords in every Reel. It now has three progressions in four keys | Our code |
 | 7 Dec | Posting hours against the same day's other Reels: 13:00 x1.22 (19 Reels) is the only near-clear one. Carousels reach 2-8 people | Our data, 78 Reels |
 | 8 Dec | Our Reels stop at under 40 people (26 of 87) or at about 90-150 (41); only 4 passed 150, and those were watched 9.6 s against 6.3 s. No cause proven, but watch time is what to raise | Our data, 87 Reels |
+| 10 Dec | Music under the voices is now measured, not guessed: Pavan heard the music drown the characters on the faceless page, and ours used the same compressor with no number behind it. Pass = voice 26 dB over music (median), 20 dB at the worst tenth; a Reel that fails is FAIL in the health check | fma/bgm.py, same measure as youtube-stories |
 
 ## Pre-mortem checklist (before shipping anything)
 

@@ -520,12 +520,11 @@ def pulse_reel(post: dict, section: dict, n: int, site: dict, out: Path, who: st
             pops.append(sum(plan["lens"][:k]) + at - 0.25)
     pops.append(sum(plan["lens"]) + plan["outro_at"] + 1.6)          # the follow tap
     fx = voice.write_wav(out.with_suffix(".fx.wav"), sfx_track(seconds, cuts, pops))
+    from . import bgm      # 10 Dec 2026, Pavan: "bgm is dominating character voices"
+    bgm.duck(music, vo, 1.6, bgm.record_for(out))
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-i", str(music), "-i", str(vo), "-i", str(fx), "-filter_complex",
-           "[2:a]aresample=48000,asplit=2[v][vk];[1:a]aresample=48000,volume=0.5[m];[3:a]aresample=48000[fx];"
-           "[m][vk]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
-           "[md][v][fx]amix=inputs=3:weights=1 1.6 0.9:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]",
+           "-i", str(music), "-i", str(vo), "-i", str(fx), "-filter_complex", bgm.mix_filter(),
            "-map", "0:v", "-map", "[a]",
            "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-maxrate", "20M", "-bufsize", "40M",
            "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",

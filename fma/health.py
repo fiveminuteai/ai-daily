@@ -37,6 +37,15 @@ MIN_WORDS = 880
 MUSIC_GAP = 1.0                      # seconds without music inside a Reel (fma/sound.py)
 
 
+def _bgm_check(r, name: str, reel: dict) -> None:
+    """10 Dec 2026, Pavan: "bgm is dominating character voices". A voiced Reel whose music is not far enough under
+    the voices fails (fma/bgm.py); one rendered without the measure (from before 10 Dec) is not checked."""
+    q = reel.get("bgm")
+    if q and q.get("median") is not None and not q.get("ok"):
+        r.fail("media", f"{name}: the music is too loud under the voices ({q['median']} dB median, "
+                        f"{q['worst10']} dB worst tenth; need 26 and 20)")
+
+
 class Report:
     def __init__(self, date: str):
         self.date, self.items = date, []
@@ -139,12 +148,15 @@ def check_media(r: Report, media: dict | None, post: dict | None) -> None:
             r.fail("media", f"{name}: no hook, rehook, question pattern (fma/hook_loop.py)")
         if (reel.get("music_gap") or 0) > MUSIC_GAP:        # 9 Dec 2026, Pavan: it "suddenly went silent"
             r.fail("media", f"{name}: the music stops for {reel['music_gap']} s")
+        _bgm_check(r, name, reel)
         if not reel.get("cover"):
             r.warn("media", f"{name}: no cover image")
     if (media.get("youtube") or {}).get("headline") is False:
         r.fail("media", "youtube.mp4: no headline on screen at the start")
     if ((media.get("youtube") or {}).get("music_gap") or 0) > MUSIC_GAP:
         r.fail("media", f"youtube.mp4: the music stops for {media['youtube']['music_gap']} s")
+    if media.get("youtube"):
+        _bgm_check(r, "youtube.mp4", media["youtube"])
     if (media.get("youtube") or {}).get("loop") is False:
         r.fail("media", "youtube.mp4: no hook, rehook, question pattern")
     made = [x for x in media.get("reels", []) if x.get("file")]
