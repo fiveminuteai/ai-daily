@@ -147,9 +147,9 @@
    "cover": "Amazon launches instant TranscribeAudio API[S8].",
    "text": "Amazon adds synchronous API, delivering transcripts in seconds for your apps.\n\nNow voice assistants and support tools can get instant text without waiting for batch jobs.\n\nWatch for apps that start using this immediate endpoint in voicemail and video-clip workflows.\n\nWill instant transcripts change your workflow?\n\nEvery claim sourced at fiveminuteai.net\n\n#ai #ainews #amazon",
    "edited_text": null,
-   "status": "approved",
-   "decided_at": null,
-   "posted_url": null,
+   "status": "posted",
+   "decided_at": "2026-12-10T15:00:43+00:00",
+   "posted_url": "https://www.youtube.com/shorts/AkBCqSxFn9o",
    "media": [
     "https://fiveminuteai.net/share/2026-12-10/youtube.mp4",
     "https://fiveminuteai.net/share/2026-12-10/reels/04.mp4"
@@ -160,7 +160,11 @@
     "time": "20:30",
     "title": "cover"
    },
-   "test": "topic"
+   "test": "topic",
+   "youtube_url": "https://www.youtube.com/shorts/AkBCqSxFn9o",
+   "error": null,
+   "own_cut": true,
+   "youtube_playlist": true
   }
  ]
 }
