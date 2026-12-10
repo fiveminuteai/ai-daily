@@ -15,13 +15,25 @@ def tone(hz, seconds, sr=SR):
     return (0.3 * (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph))).astype(np.float32)
 
 
-def test_a_misheard_plain_word_is_wrong_but_a_name_or_number_is_only_unverified():
-    w = readback.words("Meta's gadget costs $299 and saves time[S4].", ["Metas", "gadget", "cost", "too", "and",
+def test_a_misheard_plain_word_is_wrong_but_a_name_number_or_near_miss_is_only_unverified():
+    w = readback.words("Great. So I have to explain why I can't find my keys.",
+                       "Great, so I have to explain where I can't find my keys.".split())
+    assert w["wrong"] == ["why"]                       # caught on a real line, 10 Dec: the meaning changed
+    w = readback.words("Meta's gadget costs $299 and saves time[S4].", ["Metas", "gadget", "cost", "$299", "and",
                                                                       "saves", "time"])
-    assert w["wrong"] == ["costs"]
-    assert "$299" in w["unverified"]
-    w = readback.words("It runs on Nvidia chips.", ["It", "runs", "on", "and", "video", "chips"])
-    assert w["wrong"] == [] and w["unverified"] == ["Nvidia"]
+    assert w["wrong"] == [] and w["unverified"] == ["costs"]
+    w = readback.words("Moonshot Kimi matches it on cyber tests.", ["Moonshot", "Kimmy", "matches", "it", "on",
+                                                                    "Cybertests"])
+    assert w == {"wrong": [], "unverified": ["Kimi"]}
+
+
+def test_the_speech_models_own_spellings_are_not_wrong_words():
+    """False alarms seen on the first real run (10 Dec): digits for number words, split or joined words."""
+    for text, heard in [("Five Minute AI.", ["5", "-Minute", "AI"]),
+                        ("The monthly third-party allowance.", ["The", "monthly", "third", "-party", "allowance."]),
+                        ("This immediate endpoint in video-clip tools.", ["This", "immediate", "end", "point", "in",
+                                                                         "video", "clip", "tools."])]:
+        assert readback.words(text, heard) == {"wrong": [], "unverified": []}, text
 
 
 def test_a_long_pause_inside_a_line_is_found_but_not_the_silence_around_it():

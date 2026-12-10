@@ -28,38 +28,49 @@ NUM = re.compile(r"\d")
 SMALL = {"a", "an", "the", "of", "to", "in", "on", "at", "and", "or", "is", "it", "s", "i", "im"}
 
 
+NUMBERS = {w: str(k) for k, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve".split())}
+
+
 def _norm(w: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", w.lower())
+    n = re.sub(r"[^a-z0-9]", "", w.lower())
+    return NUMBERS.get(n, n)          # the model writes "Five Minute AI" as "5 Minute AI"
 
 
 def _words(text: str) -> list[tuple[str, str]]:
-    """(as written, normalised) for each word of a line, citation marks gone."""
+    """(as written, normalised) for each word of a line, citation marks gone; "third-party" is two words, as the
+    speech model writes it."""
     text = re.sub(r"\[S\d+\]", "", text)
-    return [(w.strip(".-'’"), _norm(w)) for w in re.findall(r"[\w$%'’.-]+", text) if _norm(w)]
+    return [(w.strip(".'’"), _norm(w)) for w in re.findall(r"[\w$%'’.]+", text) if _norm(w)]
 
 
-def _spelling(a: str, b: str) -> bool:
-    """The same word spelt another way ("cancelled" / "canceled", "colour" / "color"): same first and last letter
-    and nearly the same letters. "costs" / "cost" is not: the ending carries meaning."""
-    return a[0] == b[0] and a[-1] == b[-1] and difflib.SequenceMatcher(None, a, b).ratio() >= 0.8
+def _close(a: str, b: str) -> float:
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+CLOSE = 0.6     # a heard word this close to the script word may be the model's spelling ("Kimi" / "Kimmy",
+                # "assistants" / "assistance"): a human checks it. Further off ("why" / "where") is a wrong word.
 
 
 def words(text: str, heard: list[str]) -> dict:
-    """Which script words the model did not hear. Names (capitalised mid-line, or a word with a capital inside) and
-    numbers are only unverified; any other word it missed is wrong."""
+    """Which script words the model did not hear as written. A word it heard as a clearly different word, or not at
+    all, is wrong. A near miss, a name or a number is only unverified: listed for a human ear, never passed silently.
+    Words split or joined differently ("endpoint" / "end point", "cyber tests" / "Cybertests") are the same."""
     script = _words(text)
-    got = [_norm(w) for w in heard if _norm(w)]
+    got = [_norm(w) for w in re.findall(r"[\w$%'’.]+", " ".join(heard)) if _norm(w)]
     a = [n for _, n in script]
-    seen = [False] * len(a)
-    for blk in difflib.SequenceMatcher(None, a, got, autojunk=False).get_matching_blocks():
-        for k in range(blk.size):
-            seen[blk.a + k] = True
     wrong, unsure = [], []
-    for i, ((w, n), ok) in enumerate(zip(script, seen)):
-        if ok or n in SMALL or any(_spelling(n, g) for g in got):
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, got, autojunk=False).get_opcodes():
+        if op in ("equal", "insert") or "".join(a[i1:i2]) == "".join(got[j1:j2]):
             continue
-        name = (i > 0 and w[:1].isupper()) or bool(re.search(r"[a-z][A-Z]", w)) or w.isupper()
-        (unsure if name or NUM.search(w) or "$" in w else wrong).append(w)
+        for i in range(i1, i2):
+            w, n = script[i]
+            if n in SMALL:
+                continue
+            near = max((_close(n, g) for g in got[j1:j2]), default=0.0)
+            joined = any(n in g and len(g) > len(n) for g in got[j1:j2])
+            name = (i > 0 and w[:1].isupper()) or bool(re.search(r"[a-z][A-Z]", w)) or w.isupper()
+            ok_ish = name or NUM.search(w) or "$" in w or near >= CLOSE or joined
+            (unsure if ok_ish else wrong).append(w)
     return {"wrong": wrong, "unverified": unsure}
 
 
@@ -120,7 +131,7 @@ def check(s: np.ndarray, sr: int, text: str, heard: list[str] | None) -> dict:
         fails.append(f"a {p:.2f} s pause")
     if e is not None and e < FLAT:
         fails.append(f"flat read ({e} semitones)")
-    return {"text": text, **w, "pause": round(p, 2), "spread": e, "fails": fails}
+    return {"text": text, "heard": " ".join(heard or [])[:120], **w, "pause": round(p, 2), "spread": e, "fails": fails}
 
 
 def better(a: dict, b: dict) -> bool:
@@ -131,7 +142,7 @@ def better(a: dict, b: dict) -> bool:
 
 def summary(lines: list[dict]) -> dict:
     """The Reel's record: ok only when every line passes."""
-    bad = [{"line": i + 1, "text": c["text"][:60], "fails": c["fails"]} for i, c in enumerate(lines) if c["fails"]]
+    bad = [{"line": i + 1, "text": c["text"][:60], "heard": c.get("heard", "")[:80], "fails": c["fails"]} for i, c in enumerate(lines) if c["fails"]]
     unsure = sorted({w for c in lines for w in c["unverified"]})
     spreads = [c["spread"] for c in lines if c["spread"] is not None]
     return {"ok": not bad, "lines": len(lines), "bad": bad, "unverified": unsure,
