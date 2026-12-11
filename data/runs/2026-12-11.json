@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-11",
+ "started_at": "2026-12-11T00:15:37+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.9,
+   "items": 658,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 10
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 10
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 7
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 2
+    },
+    "github": {
+     "status": "ok",
+     "items": 11
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.2,
+   "stories": 251,
+   "editor": true,
+   "top": [
+    {
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "score": 7.84,
+     "interest": 8.0,
+     "category": "products",
+     "player": "rivalry",
+     "outlets": [
+      "OpenAI",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "score": 7.62,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+     "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+     "score": 6.89,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+     "score": 6.79,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Search Live adds new visual responses for your voice conversations.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+     "score": 6.52,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning",
+      "Google AI blog"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+     "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+     "score": 6.35,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning",
+      "Engadget",
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+     "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+     "score": 6.29,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "score": 6.25,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "score": 6.23,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+     "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+     "score": 6.18,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+     "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+     "score": 5.97,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+     "score": 5.58,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "score": 7.84,
+     "interest": 8.0,
+     "category": "products",
+     "player": "rivalry",
+     "outlets": [
+      "OpenAI",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "score": 7.62,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+     "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+     "score": 6.89,
+     "interest": 9.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "score": 6.25,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+     "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+     "score": 6.18,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.7,
+   "articles": 10,
+   "with_text": 10
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 9.0,
+   "word_count": 669,
+   "sources": 6
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.1,
+    "reel_desk": 903.1,
+    "layer1": 0.1,
+    "layer2": 718.6,
+    "gate": 150.3
+   },
+   "layer1": {
+    "checked": 101,
+    "ok": 88,
+    "repaired": 6,
+    "dropped": 7
+   },
+   "layer2": {
+    "checked": 79,
+    "ok": 48,
+    "repaired": 2,
+    "dropped": 29
+   },
+   "unused": 23,
+   "fails": [
+    "word count 669 outside 880-1150",
+    "no 'why it matters'"
+   ],
+   "reel_desk": [
+    {
+     "story": "OpenAI adds early‑intervention safeguards to ChatGPT",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 6.0,
+     "why": "relevant safety tweak but not dramatic enough for office buzz",
+     "hook": "OpenAI now halts violent chats, protecting users.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia just issued a slew of new warnings about problems with its business",
+     "reel": 7,
+     "hook": "Nvidia expands risk factors to eleven, warning of business troubles.",
+     "chosen": true
+    },
+    {
+     "story": "Apple adds third‑party AI chatbots to HomeView",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 4.0,
+     "why": "feature update is useful but routine for most users",
+     "hook": "Apple adds ChatGPT to HomeView, unlocking voice control.",
+     "chosen": false
+    },
+    {
+     "story": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+     "reel": 7,
+     "hook": "Jensen Huang angered House intel panel in four‑hour hearing.",
+     "chosen": true
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-11-openai-adds-early-intervention-safeguards-to-chatgpt",
+ "finished_at": "2026-12-11T00:48:25+00:00",
+ "seconds": 1968.0
+}
