@@ -1,22 +1,217 @@
 {
  "date": "2026-12-11",
- "collected_at": "2026-12-11T09:04:52+00:00",
+ "collected_at": "2026-12-11T18:00:36+00:00",
  "website": {
-  "status": "error",
-  "error": "HTTP 404"
+  "status": "ok",
+  "visitors_28d": 100,
+  "visitors_day": 1,
+  "daily": [
+   {
+    "day": "2026-11-14",
+    "visitors": 2
+   },
+   {
+    "day": "2026-11-15",
+    "visitors": 8
+   },
+   {
+    "day": "2026-11-16",
+    "visitors": 5
+   },
+   {
+    "day": "2026-11-17",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-18",
+    "visitors": 11
+   },
+   {
+    "day": "2026-11-19",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-20",
+    "visitors": 6
+   },
+   {
+    "day": "2026-11-21",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-22",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-23",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-24",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-25",
+    "visitors": 2
+   },
+   {
+    "day": "2026-11-26",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-27",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-28",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-29",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-30",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-01",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-02",
+    "visitors": 4
+   },
+   {
+    "day": "2026-12-03",
+    "visitors": 17
+   },
+   {
+    "day": "2026-12-04",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-05",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-06",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-07",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-08",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-09",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-10",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-11",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-12",
+    "visitors": 0
+   }
+  ],
+  "top_paths": [
+   {
+    "path": "/",
+    "title": "Five Minute AI",
+    "visitors": 7
+   },
+   {
+    "path": "/privacy",
+    "title": "Privacy policy · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/posts/2026-12-03-openai-adds-proactive-dots-assistants-to-chatgpt",
+    "title": "OpenAI adds proactive “dots” assistants to ChatGPT Plus · Five Minute AI",
+    "visitors": 1
+   }
+  ],
+  "top_refs": [
+   {
+    "name": "(direct)",
+    "visitors": 6
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
+   },
+   {
+    "name": "teams.public.onecdn.static.microsoft",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net",
+    "visitors": 1
+   }
+  ],
+  "reads_7d": {
+   "post_views": 1,
+   "read_30s": 0,
+   "read_half": 0,
+   "read_end": 0,
+   "read_end_rate": 0.0
+  }
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 15,
-  "media_count": 125,
+  "media_count": 127,
   "day": {
-   "reach": 35,
-   "views": 37,
+   "reach": 100,
+   "views": 136,
    "accounts_engaged": 0,
    "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18105856544642379",
+    "timestamp": "2026-12-11T13:31:27+0000",
+    "permalink": "https://www.instagram.com/reel/Dgz11kJqtLu/",
+    "type": "VIDEO",
+    "caption": "Apple adds ChatGPT to HomeView, unlocking voice control.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 9,
+    "views": 13,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 3.8,
+    "skip_rate": 54.5,
+    "reposts": 0
+   },
+   {
+    "id": "18393247858228828",
+    "timestamp": "2026-12-11T10:31:23+0000",
+    "permalink": "https://www.instagram.com/reel/DgzhOLOtju4/",
+    "type": "VIDEO",
+    "caption": "OpenAI now halts violent chats, protecting users.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 27,
+    "views": 28,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 3.5,
+    "skip_rate": 66.7,
+    "reposts": 0
+   },
    {
     "id": "18066991463558073",
     "timestamp": "2026-12-11T07:32:01+0000",
@@ -25,13 +220,13 @@
     "caption": "Jensen Huang angered House intel panel in four-hour hearing.",
     "likes": 0,
     "comments": 0,
-    "reach": 36,
-    "views": 47,
+    "reach": 64,
+    "views": 71,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 7.7,
-    "skip_rate": 37,
+    "avg_watch_s": 6.7,
+    "skip_rate": 49.2,
     "reposts": 0
    },
    {
@@ -42,8 +237,8 @@
     "caption": "OpenAI adds early-intervention safeguards to ChatGPT to curb violent content",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 2,
+    "reach": 2,
+    "views": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -59,13 +254,13 @@
     "caption": "Nvidia expands risk factors to eleven, warning of business troubles.",
     "likes": 2,
     "comments": 0,
-    "reach": 134,
-    "views": 144,
+    "reach": 138,
+    "views": 148,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "avg_watch_s": 7.8,
-    "skip_rate": 42.5,
+    "avg_watch_s": 7.7,
+    "skip_rate": 43.1,
     "reposts": 0
    },
    {
@@ -76,13 +271,13 @@
     "caption": "Amazon adds synchronous API, delivering transcripts in seconds for your apps.",
     "likes": 0,
     "comments": 0,
-    "reach": 6,
-    "views": 6,
+    "reach": 8,
+    "views": 8,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 6.1,
-    "skip_rate": 50,
+    "avg_watch_s": 4.9,
+    "skip_rate": 62.5,
     "reposts": 0
    },
    {
@@ -110,13 +305,13 @@
     "caption": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export-control pr",
     "likes": 2,
     "comments": 0,
-    "reach": 690,
-    "views": 743,
+    "reach": 695,
+    "views": 751,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
     "avg_watch_s": 12.2,
-    "skip_rate": 43.6,
+    "skip_rate": 43.8,
     "reposts": 0
    },
    {
@@ -127,8 +322,8 @@
     "caption": "Google launches Gemini 4 pilot in third-party coding agents",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 6,
+    "reach": 2,
+    "views": 11,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -212,8 +407,8 @@
     "caption": "New York Times sues spaceX over Grok copyright claims",
     "likes": 0,
     "comments": 0,
-    "reach": 3,
-    "views": 8,
+    "reach": 4,
+    "views": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -586,8 +781,8 @@
     "caption": "OpenAI adds proactive “dots” assistants to ChatGPT Plus",
     "likes": 0,
     "comments": 0,
-    "reach": 3,
-    "views": 8,
+    "reach": 4,
+    "views": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1172,40 +1367,6 @@
     "avg_watch_s": 5.0,
     "skip_rate": 75,
     "reposts": 0
-   },
-   {
-    "id": "17981224569153463",
-    "timestamp": "2026-11-18T05:31:19+0000",
-    "permalink": "https://www.instagram.com/p/Df3wo_HIA1L/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "Google expands Gemini Tasks to more users",
-    "likes": 0,
-    "comments": 0,
-    "reach": 4,
-    "views": 13,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "17915476950484102",
-    "timestamp": "2026-11-18T03:32:13+0000",
-    "permalink": "https://www.instagram.com/reel/Df3i-HugluF/",
-    "type": "VIDEO",
-    "caption": "Google opens Gemini Tasks, enabling calls, bookings and purchases for hundreds of millions",
-    "likes": 0,
-    "comments": 0,
-    "reach": 84,
-    "views": 87,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 5.3,
-    "skip_rate": 57.1,
-    "reposts": 0
    }
   ]
  },
@@ -1216,8 +1377,15 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 6,
-  "channel_views": 577,
+  "channel_views": 579,
   "shorts": {
+   "-V9SxSqVMoc": {
+    "title": "Nvidia lists eleven risk factors",
+    "published": "2026-12-11T15:01:01Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "AkBCqSxFn9o": {
     "title": "Amazon launches instant TranscribeAudio API",
     "published": "2026-12-10T15:01:04Z",
@@ -1319,7 +1487,7 @@
    "eUeDcPmhACI": {
     "title": "Wells Fargo says using AI agents is your risk",
     "published": "2026-11-23T07:31:53Z",
-    "viewCount": 5,
+    "viewCount": 6,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1535,8 +1703,8 @@
    }
   },
   "summary": {
-   "shorts": 45,
-   "zero_views": 10,
+   "shorts": 46,
+   "zero_views": 11,
    "median_views": 3
   }
  }
