@@ -226,7 +226,10 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
 
   // the number panel: the figure Spark is saying rises in as it is said, and switches off when Spark moves on to a
   // line without one (an old number under a new fact misleads); while the guest reacts it stays up
-  let panel: {text: string; at: number} | null = lines[0].fig ? {text: lines[0].fig, at: -9} : null;
+  // 11 Dec 2026, Pavan: the money number "is not coming at right timing". The hook's number waited for the hook card
+  // to clear, so "$1" hit a second or more after it was said. Now it lands on the word, like every other number.
+  const at0 = lines[0].fig ? lines[0].start + (lines[0].figAt ?? 0) - 0.25 : 0;
+  let panel: {text: string; at: number} | null = lines[0].fig && t >= at0 ? {text: lines[0].fig, at: at0} : null;
   let off: number | null = null;
   for (let k = 0; k <= i; k++) {
     const ln = lines[k];
@@ -242,8 +245,8 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
   const hookOff = timeline.hookCard ? (timeline.hookUntil ?? 3.2) + 0.4 : -1;
   const hookOn = t < hookOff;
   const panelFrom = panel ? Math.max(panel.at, hookOff) : 0;     // when the panel really appears
-  const impactSince = fx.impact && panel ? t - panelFrom : -1;
-  const impactOn = impactSince >= 0 && impactSince < IMPACT_S && !onCard && !hookOn && !askOn;
+  const impactSince = fx.impact && panel ? t - panel.at : -1;   // the hit lands as the number is said, hook or not
+  const impactOn = impactSince >= 0 && impactSince < IMPACT_S && !onCard && !askOn;
   const nI = Math.round(impactSince * fps);            // the impact shakes the picture as the hook's kick does
   const iKick = impactOn && nI < 7 ? (nI % 2 ? -1 : 1) * Math.pow(1 - nI / 7, 1.5) : 0;
   // the hush (7 Dec 2026, fma/hush.py): while the music is out for the key line, everything but the caption dims

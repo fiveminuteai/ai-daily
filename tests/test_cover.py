@@ -51,3 +51,15 @@ def test_reel_uses_the_cover_when_it_is_on_the_site_else_the_frame():
         instagram.publish_reel(http, "ig", "tok", "https://x.net/r/01.mp4", "Caption #ai", sleep=lambda s: None,
                                cover="https://x.net/r/01.jpg")
         assert want in http.sent and ({"cover_url", "thumb_offset"} - {want}).isdisjoint(http.sent)
+
+
+def test_a_long_hook_gives_way_to_a_short_title_on_the_cover():
+    """11 Dec 2026, Pavan: covers "out of boundaries or too long". A 26-word hook ran over the brand line."""
+    hook = ("The pilot runs until 9 January 2027 and provides a separate monthly allowance that does not affect "
+            "existing Google Antigravity limits[S1].")
+    assert cover.headline({"hook": hook}, "Google pilots a separate Antigravity allowance") == \
+        ("Google pilots a separate Antigravity allowance", "")
+    long_title = "Nvidia reduces Jensen Huang's salary to $1 and suspends his bonuses amid export-control probes"
+    assert cover.headline({"hook": hook}, long_title)[0] == long_title          # none short: the shortest
+    assert cover.headline({"cover": "Huang now earns $1[S1].", "cover_hi": "$1", "hook": hook}, long_title) == \
+        ("Huang now earns $1", "$1")

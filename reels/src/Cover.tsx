@@ -8,9 +8,30 @@ import {Doubt, Rex, Spark} from './Characters';
 
 export type CoverProps = {title: string; hi: string; bubble: string | null; guest: string; label: string};
 
+const BOX_W = 940;
+const BOX_H = 520;
+
+const linesAt = (title: string, size: number): number => {
+  const per = Math.floor(BOX_W / (0.5 * size));
+  let lines = 1, used = 0;
+  for (const w of title.split(/\s+/)) {
+    const need = used ? used + 1 + w.length : w.length;
+    if (need > per && used) { lines += 1; used = w.length; } else { used = need; }
+  }
+  return lines;
+};
+
+export const fitSize = (title: string): number => {
+  for (const size of [160, 144, 132, 120, 112, 104, 96, 88, 80, 72, 64, 58, 52]) {
+    if (linesAt(title, size) * size * 1.16 <= BOX_H && linesAt(title, size) <= 5) return size;
+  }
+  return 48;
+};
+
 const Headline: React.FC<{title: string; hi: string}> = ({title, hi}) => {
-  const n = title.length;
-  const size = n <= 18 ? 160 : n <= 38 ? 132 : n <= 52 ? 112 : 96;
+  // 11 Dec 2026, Pavan: covers "out of boundaries or too long". The size is the largest that fits the headline box
+  // (940 x BOX_H): a line holds about 940 / (0.5 x size) characters, words never split, and the lines must fit.
+  const size = fitSize(title);
   const at = hi ? title.toLowerCase().indexOf(hi.toLowerCase()) : -1;
   const parts = at < 0 ? [{s: title, on: false}] : [{s: title.slice(0, at), on: false}, {s: title.slice(at, at + hi.length), on: true},
     {s: title.slice(at + hi.length), on: false}];
@@ -39,7 +60,7 @@ export const Cover: React.FC<CoverProps> = ({title, hi, bubble, guest, label}) =
         <span style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 34, letterSpacing: 1, color: YELLOW}}>FIVE MINUTE AI</span>
         {label && <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, color: INK, border: `3px solid ${INK}cc`, borderRadius: 30, padding: '6px 24px'}}>{label}</span>}
       </div>
-      <div style={{position: 'absolute', left: 70, right: 70, top: 390, height: 520, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+      <div style={{position: 'absolute', left: 70, right: 70, top: 390, height: BOX_H, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>
         <Headline title={title} hi={hi} />
       </div>
       {solo ? (

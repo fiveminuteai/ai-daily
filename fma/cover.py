@@ -15,11 +15,21 @@ from .social import plain
 BUBBLE_MAX = 42          # characters: a bubble longer than this covers the cast
 
 
-def headline(card: dict) -> tuple[str, str]:
-    """The cover headline and the words to light up: the card's cover line, or its hook when it has none."""
-    title = plain(card.get("cover") or card.get("hook") or "").strip().rstrip(".")
-    hi = (card.get("cover_hi") or "").strip() if card.get("cover") else ""
-    return title, hi if hi and hi.lower() in title.lower() else ""
+COVER_WORDS = 9         # 11 Dec 2026, Pavan: covers "out of boundaries or too long" on the grid (a 26-word hook ran
+                        # over the brand line and under the bubble). The Reel desk asks for 3 to 6 words.
+
+
+def headline(card: dict, title: str = "") -> tuple[str, str]:
+    """The cover headline and the words to light up: the card's cover line, else the story's title, else its hook,
+    whichever is first short enough (all three are fact-checked); when none is, the shortest."""
+    hi = (card.get("cover_hi") or "").strip()
+    cands = [(plain(t or "").strip().rstrip("."), lit) for t, lit in
+             ((card.get("cover"), hi), (title, ""), (card.get("hook"), ""))]
+    cands = [(t, lit) for t, lit in cands if t]
+    if not cands:
+        return "", ""
+    head, lit = next(((t, lit) for t, lit in cands if len(t.split()) <= COVER_WORDS), min(cands, key=lambda c: len(c[0])))
+    return head, lit if lit and lit.lower() in head.lower() else ""
 
 
 def bubble(card: dict) -> str | None:
@@ -36,7 +46,7 @@ def bubble(card: dict) -> str | None:
 def props(post: dict, sec: dict, guest: str) -> dict:
     from .duo_reel import CAT_NAMES
     card = sec.get("card") or {}
-    title, hi = headline(card)
+    title, hi = headline(card, sec.get("title") or "")
     return {"title": title, "hi": hi, "bubble": None if guest == "solo" else bubble(card), "guest": guest,
             "label": CAT_NAMES.get(sec.get("category", ""), "").upper()}
 
