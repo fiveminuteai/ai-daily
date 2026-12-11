@@ -1,8 +1,8 @@
 // The Reel's cover (8 Nov 2026, Pavan: "an attractive thumbnail with a catchy heading pulls more people"). One still
 // per Reel: a big headline with one key phrase lit up, the cast, and the guest's best line in a bubble. Instagram's
 // profile grid crops the 9:16 cover to the middle 3:4 (y 240-1680), so everything that matters sits inside that band.
-import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import React, {useLayoutEffect, useRef, useState} from 'react';
+import {AbsoluteFill, continueRender, delayRender} from 'remotion';
 import {Background, INK, MUTED, NIGHT, YELLOW, useFonts} from './DuoReel';
 import {Doubt, Rex, Spark} from './Characters';
 
@@ -31,12 +31,31 @@ export const fitSize = (title: string): number => {
 const Headline: React.FC<{title: string; hi: string}> = ({title, hi}) => {
   // 11 Dec 2026, Pavan: covers "out of boundaries or too long". The size is the largest that fits the headline box
   // (940 x BOX_H): a line holds about 940 / (0.5 x size) characters, words never split, and the lines must fit.
-  const size = fitSize(title);
+  // The estimate is only the start: once the fonts are in, the real text is measured and shrunk until it fits (11 Dec:
+  // an estimate alone set "Jensen Huang angered House intel panel" too big and it was clipped).
+  const ref = useRef<HTMLDivElement>(null);
+  const [size, setSize] = useState(() => fitSize(title));
+  const [handle] = useState(() => delayRender('fit the headline'));
+  useLayoutEffect(() => {
+    let done = false;
+    const go = () => {
+      const el = ref.current;
+      if (!el) { continueRender(handle); return; }
+      // check() is true while no Bricolage face is added yet, so wait for a loaded face by name
+      const ready = Array.from((document as any).fonts as Iterable<FontFace>).some((f) => f.family.replace(/["']/g, '') === 'Bricolage' && f.status === 'loaded');
+      if (!ready) { setTimeout(go, 50); return; }
+      let s = fitSize(title);
+      el.style.fontSize = `${s}px`;
+      while (s > 40 && (el.scrollHeight > BOX_H || el.scrollWidth > BOX_W + 60)) { s -= 4; el.style.fontSize = `${s}px`; }
+      if (!done) { done = true; setSize(s); continueRender(handle); }
+    };
+    go();
+  }, [title, handle]);
   const at = hi ? title.toLowerCase().indexOf(hi.toLowerCase()) : -1;
   const parts = at < 0 ? [{s: title, on: false}] : [{s: title.slice(0, at), on: false}, {s: title.slice(at, at + hi.length), on: true},
     {s: title.slice(at + hi.length), on: false}];
   return (
-    <div style={{fontFamily: 'Bricolage', fontWeight: 800, fontSize: size, lineHeight: 1.16, color: INK, letterSpacing: -2,
+    <div ref={ref} style={{width: BOX_W, minWidth: BOX_W, flex: '0 0 auto', fontFamily: 'Bricolage', fontWeight: 800, fontSize: size, lineHeight: 1.16, color: INK, letterSpacing: -2,
       textAlign: 'center', textShadow: '0 8px 30px rgba(0,0,0,0.45)'}}>
       {parts.map((p, k) => p.on
         ? <span key={k} style={{background: YELLOW, color: NIGHT, padding: '0 16px', borderRadius: 18, display: 'inline',
