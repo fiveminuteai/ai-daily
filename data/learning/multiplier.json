@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T18:01:34+00:00",
+ "updated": "2026-12-12T09:20:17+00:00",
  "window_days": 90,
  "judged_at_days": 11,
  "medians": {
   "duo": {
-   "n": 65,
+   "n": 67,
    "reach": 107,
    "watch_s": 6.8,
    "held": 0.444,
@@ -19,6 +19,27 @@
   }
  },
  "reels": [
+  {
+   "id": "2026-12-10-reel-2",
+   "date": "2026-12-10",
+   "kind": "duo",
+   "hook": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export‑control pr",
+   "judged": "early",
+   "x": {
+    "reach": 6.5,
+    "watch_s": 1.78,
+    "held": 1.27,
+    "sent_saved": null
+   },
+   "overall": 2.45,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "money",
+   "pace": "slow",
+   "hook_number": true,
+   "time": "13:00"
+  },
   {
    "id": "2026-11-15-reel-3",
    "date": "2026-11-15",
@@ -615,9 +636,9 @@
    "hook": "Attorney General says no evidence Nvidia broke any criminal law.",
    "judged": "early",
    "x": {
-    "reach": 0.97,
+    "reach": 0.98,
     "watch_s": 1.18,
-    "held": 1.23,
+    "held": 1.22,
     "sent_saved": null
    },
    "overall": 1.12,
@@ -1988,6 +2009,27 @@
    "pace": "brisk",
    "hook_number": true,
    "time": "16:00"
+  },
+  {
+   "id": "2026-12-10-reel-1",
+   "date": "2026-12-10",
+   "kind": "duo",
+   "hook": "The pilot runs until 9 January 2027 and provides a separate monthly allowance that does no",
+   "judged": "early",
+   "x": {
+    "reach": 0.04,
+    "watch_s": 0.25,
+    "held": 0.0,
+    "sent_saved": null
+   },
+   "overall": 0.09,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "job",
+   "pace": "slow",
+   "hook_number": true,
+   "time": "09:00"
   }
  ],
  "judged": 70,

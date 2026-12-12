@@ -1,14 +1,14 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "window": [
-  "2026-12-05",
-  "2026-12-11"
+  "2026-12-06",
+  "2026-12-12"
  ],
  "this_week": {
   "reels": 24,
-  "reach": 78.5,
-  "skip_rate": 51.9,
-  "avg_watch_s": 7.2,
+  "reach": 97.0,
+  "skip_rate": 48.3,
+  "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -16,7 +16,7 @@
   "follows_per_week": 1
  },
  "last_week": {
-  "reels": 8,
+  "reels": 10,
   "reach": 72.5,
   "skip_rate": 52.8,
   "avg_watch_s": 7.3,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 51.9,
+   "value": 48.3,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.2,
+   "value": 7.3,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -82,9 +82,9 @@
    "id": "18041469476853660",
    "day": "2026-12-10",
    "caption": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export-control pr",
-   "reach": 695,
+   "reach": 696,
    "skip_rate": 43.8,
-   "avg_watch_s": 12.2,
+   "avg_watch_s": 12.1,
    "likes_per_1k": 2.9,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
