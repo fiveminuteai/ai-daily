@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-12",
+  "slug": "2026-12-12-openai-launches-gpt-6-3-astra-with",
+  "headline": "OpenAI launches GPT‑6.3 Astra with native video, audio and motion perception",
+  "dek": "OpenAI announced GPT‑6.3 Astra on 11 december 2026 as its new flagship model for professional work[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "models",
+    "products",
+    "research",
+    "openai",
+    "multimodal"
+  ],
+  "what_happened": [
+    "gpt‑6.3 Astra outperforms rivals on terminal‑bench 4.1 while costing only one‑tenth as much per task[S1].",
+    "OpenAI’s GPT‑6.3 Astra can now understand video and audio together, improving speed, cost, and performance on multimodal tasks[S2].",
+    "Nvidia will own AI cloud systems and require user disclosures to stop chip diversion[S4]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "OpenAI launches GPT‑6.3 Astra",
+      "category": "models",
+      "paragraphs": [
+        "OpenAI announced GPT‑6.3 Astra on 11 december 2026 as its new flagship model for professional work[S1]. The model is described as smarter, faster, and a better collaborator than previous versions[S1]. OpenAI says it will be available to ChatGPT plus, Pro, and Business users with a three‑fold usage increase over GPT‑6.2 Astra[S1].",
+        "On the terminal‑bench 4.1 benchmark GPT‑6.3 Astra scored higher than Gemini 4 Neon and Claude Fable 5.2 while costing only one‑tenth of Fable per task[S1].",
+        "Previous OpenAI models required separate processing for text and visual or audio inputs, limiting end‑to‑end workflows[S1]. The speed increase of 25% for standard and fast API modes also makes the model the fastest frontier offering from OpenAI to date[S1]."
+      ],
+      "card": {
+        "hook": "OpenAI boosts work with GPT‑6.3 Astra, delivering faster AI for you[S1].",
+        "points": [
+          "OpenAI launched GPT‑6.3 Astra with three‑fold usage increase and 25% faster API[S1].",
+          "It means cheaper, quicker AI help for coding, design, and data work you do daily[S1]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will faster AI change how you work[S1]?",
+        "interest": 4,
+        "reel": 8,
+        "angle": "A new OpenAI model promises dramatically faster and cheaper AI for everyday professional tasks.",
+        "desk": {
+          "rubric": 7,
+          "chief": 8.0,
+          "why": "Fast, cheaper AI hits daily work directly"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "OpenAI launches GPT‑6.3 Astra[S1].",
+        "cover_hi": "GPT‑6.3 Astra",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "OpenAI boosts work with GPT‑6.3 Astra, delivering faster AI for you[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, faster AI—just what my coffee needed."
+            },
+            {
+              "who": "spark",
+              "text": "OpenAI launched GPT‑6.3 Astra with three‑fold usage increase and 25% faster API[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Another upgrade, because my patience was already outdated.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "It means cheaper, quicker AI help for coding, design, and data work you do daily[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, my inbox just got a promotion",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "solid jokes with a running coffee theme, likely to get a couple of laughs"
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "OpenAI adds native video and audio to GPT‑6.3 Astra",
+      "category": "models",
+      "paragraphs": [
+        "OpenAI released GPT‑6.3 Astra, its newest flagship model that can perceive video and audio directly instead of converting them to images or text transcripts[S2]. The announcement was made by OpenAI staff including vice‑president of research Mia Glaese and technical member Thibault Sottiaux[S2].",
+        "GPT‑6.3 Astra processes audio and video together, allowing it to detect changes in a speaker’s tone and align sounds with visual actions, as shown in a demo reconstructing a tennis rally from player movement and racket sounds[S2]. The model uses fewer tokens by handling video frames as a batch rather than individually, making analysis faster and cheaper[S2]. In benchmark tests on Terminal‑Bench 4.1, GPT‑6.3 Astra outperformed Gemini 4 Neon and Claude Fable 5.2 on multi‑step agentic tasks, and it showed stronger performance in coding, 3D modeling, and engineering domains[S2]. Its alignment scores are comparable to the earlier GPT‑6.2 Astra, while its cybersecurity risk remains “high” for biological and chemical capabilities[S2].",
+        "Previous OpenAI models processed media by first converting video into still frames and audio into text, which limited the amount of contextual information they could use[S2]. By handling both modalities natively, GPT‑6.3 Astra can capture temporal dynamics and sound‑action relationships, a step toward more integrated multimodal AI systems[S2]. This capability aligns with industry concerns about AI’s impact on cryptography and the push toward post‑quantum security standards[S2]."
+      ],
+      "card": {
+        "hook": "OpenAI adds native video and audio to GPT‑6.3 Astra, cutting analysis time[S2].",
+        "points": [
+          "GPT‑6.3 Astra now understands video and audio directly, no frame‑by‑frame conversion[S2].",
+          "Watch for OpenAI’s risk rating, still listed as high for bio‑chemical threats[S2]."
+        ],
+        "take": "Your AI apps could process video chats and podcasts more efficiently, but stay aware of safety warnings[S2].",
+        "take_kind": "read",
+        "ask": "Will faster AI video be worth the risk[S2]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "OpenAI's new model could speed up AI video work for professionals",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "OpenAI adds native video AI[S2].",
+        "cover_hi": "native video AI",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "OpenAI adds native video and audio to GPT‑6.3 Astra, cutting analysis time[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, my endless meetings finally get a little visual pizzazz."
+            },
+            {
+              "who": "spark",
+              "text": "GPT‑6.3 Astra now understands video and audio directly, no frame‑by‑frame conversion[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, maybe now the printer will finally understand why I scream at it.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Watch for OpenAI’s risk rating, still listed as high for bio‑chemical threats[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now the printer can add some bio‑chemical drama to its usual paper jams.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes build on each other and end with a payoff that’s easy to quote."
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "Nvidia keeps ownership of AI cloud systems",
+      "category": "products",
+      "paragraphs": [
+        "Nvidia announced a new compliance model for its AI infrastructure on 10 December 2026, after a closed‑door hearing before the US House Intelligence Committee[S3][S4]. The model requires Nvidia to retain ownership of complete computer systems it ships to regional cloud providers[S3][S4]. Cloud providers must disclose every end user and obtain US Commerce Department licenses where required[S4].",
+        "Under the plan, Nvidia will supply whole systems rather than individual chips, limiting resale of hardware that could be diverted to unauthorized parties[S4]. The company will maintain visibility into the location and usage of each system through physical inspections and tracking software[S3][S4]. Access to the newest Vera Rubin chip will be granted only to providers that comply with the end‑to‑end compliance framework[S3][S4].",
+        "Chip smuggling has become a national‑security concern after investigations linked Nvidia’s Megaspeed chips to an alleged diversion scheme to China[S3]. By keeping ownership of the hardware, Nvidia aims to prevent similar diversions and give the US government better oversight of AI compute resources[S3][S4]. The policy follows Jensen Huang’s recent testimony and personal accountability statements regarding security lapses[S3]."
+      ],
+      "card": {
+        "hook": "Nvidia retains ownership of AI clouds to stop chip smuggling[S3].",
+        "points": [
+          "On Dec 10, 2026 Nvidia announced it will keep full systems, not just chips, for cloud providers[S3].",
+          "If your company uses A cloud AI service, Nvidia will track the hardware you run on[S4].",
+          "Watch for US Commerce Department license requirements on end users as the compliance rollout continues[S4]."
+        ],
+        "take": "Your AI workloads may face extra paperwork and tracking, so plan for possible delays[S4].",
+        "take_kind": "read",
+        "ask": "Should hardware tracking be mandatory for AI clouds[S3][S4]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Nvidia’s new policy could add compliance steps for anyone using AI cloud services.",
+        "desk": {
+          "rubric": 7,
+          "chief": 6.0,
+          "why": "Compliance twist affects many cloud users but less buzz"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Nvidia keeps AI cloud ownership[S3].",
+        "cover_hi": "",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Nvidia announced it will keep ownership of every AI system shipped[S3][S4]."
+            },
+            {
+              "who": "guest",
+              "text": "So every robot now has a landlord"
+            },
+            {
+              "who": "spark",
+              "text": "Nvidia says this stops chips from being smuggled to China, a national‑security worry[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, thrilling security drama for the office printer.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Nvidia will track each system with inspections and software, and require user disclosures[S3][S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, my computer just got a nosy roommate.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes build on each other and end with a payoff that circles back to the first joke"
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "Google adds visual answers to voice search",
+      "category": "products",
+      "paragraphs": [
+        "Google announced that its Search Live feature now shows visual responses while users talk to the assistant, using the Gemini 4 Live model[S5][S6]. The update is available globally in the Google app on Android and iOS and can be turned on with a tap of the Live icon[S5][S6]. The change was posted on 10 December 2026 on the Google AI blog[S5].",
+        "When a user asks a question, on‑screen text and images appear in real time, alongside web links for deeper reading[S5][S6]. The visuals can include step‑by‑step instructions, product comparisons, or lists of nearby stores, helping users keep the conversation flowing without interruption[S5][S6]. The Gemini 4 Live model generates these glanceable answers, and the feature works with video enabled for richer content[S5][S6]. The blog notes that the update is live worldwide and can be tried immediately[S5].",
+        "Search Live was designed to let people converse with Google using voice, but many tasks benefit from visual cues such as recipes or repair steps[S5][S6]. Adding on‑screen graphics bridges that gap, letting users reference detailed information without pausing the dialogue[S5][S6]."
+      ],
+      "card": {
+        "hook": "Google adds visual answers to voice search, keeping you moving[S5].",
+        "points": [
+          "Search Live now shows on‑screen text and images while you talk, using Gemini 4 Live model[S5].",
+          "You can see recipes, repair steps or store lists instantly, no need to pause the chat[S5].",
+          "Try it now in the Google app; the feature is live worldwide today[S5]."
+        ],
+        "take": "Turn on Live in the Google app to get glanceable info while you speak, saving time on tasks[S5].",
+        "take_kind": "do",
+        "ask": "Will visual answers change how you search[S5][S6]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Visual answers let voice searches stay fluid, saving time for busy professionals.",
+        "desk": {
+          "rubric": 6,
+          "chief": 7.0,
+          "why": "Visual answers improve voice search, clear user benefit"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Google adds visual answers to voice search[S5].",
+        "cover_hi": "visual answers",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google announced visual answers appear while you talk to its assistant[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now I can finally stare at myself and act like I’m on a news segment."
+            },
+            {
+              "who": "spark",
+              "text": "Google says the feature works worldwide in its Android and iOS apps[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Nice, so even a box like me stuck in the kitchen gets a passport.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "On‑screen text and images appear instantly, adding step‑by‑step guides[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Instant guides? My coffee break just became a step‑by‑step lesson in staring at my own screen.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes flow from each fact and end with a callback, likely to get a few laughs from a scrolling viewer."
+        }
+      }
+    },
+    {
+      "story": 5,
+      "title": "Microsoft presents seven oral papers at NeurIPS 2026",
+      "category": "research",
+      "paragraphs": [
+        "Each December, the NeurIPS conference gathers the machine‑learning community to share emerging ideas[S7]. On 11 December 2026, Microsoft Research announced that seven of its papers were selected for oral presentation at that year’s event[S7]. The selected work spans frontier AI capabilities, foundational research, efficiency and real‑world impact[S7].",
+        "Microsoft’s AI research touches businesses, governments and communities worldwide, and the company reports activity across nearly every AI domain[S7]. At NeurIPS 2026, researchers and collaborators presented findings that push the limits of model capability while also reducing compute costs[S7]."
+      ],
+      "card": {
+        "hook": "Microsoft lands seven oral papers at NeurIPS, showcasing AI impact[S7].",
+        "points": [
+          "Seven Microsoft papers were selected for oral presentation at NeurIPS 2026[S7].",
+          "The work spans frontier AI capabilities, efficiency and real‑world impact[S7]."
+        ],
+        "take": "Read Microsoft’s latest research to stay informed on emerging AI trends[S7].",
+        "take_kind": "read",
+        "ask": "Which AI breakthrough excites you most[S7]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Microsoft’s seven oral papers at NeurIPS highlight AI research that touches businesses, governments and communities.",
+        "pain": "keepup",
+        "hook_type": "stakes",
+        "cover": "Microsoft lands seven oral papers at NeurIPS[S7].",
+        "cover_hi": "seven oral papers",
+        "repaired": true
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Businesses can integrate richer media inputs—like live video and sound—into AI workflows without costly preprocessing, enabling more efficient coding, design and scientific analysis[S1][S2].",
+      "speculative": true
+    },
+    {
+      "text": "Direct perception of motion and audio may improve user experiences in applications such as virtual assistants, education and entertainment, reducing latency and increasing realism[S2].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "That makes video faster and less expensive to analyze",
+    "speaker": "Mia Glaese",
+    "source": "S2"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-11T19:00:00+00:00",
+      "title": "OpenAI launches GPT‑6.3 Astra",
+      "publisher": "OpenAI",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-11T19:00:00+00:00",
+      "title": "OpenAI adds native video and audio to GPT‑6.3 Astra",
+      "publisher": "The Verge",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-10T21:28:16+00:00",
+      "title": "Nvidia keeps ownership of AI cloud systems",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-10T17:00:00+00:00",
+      "title": "Google adds visual answers to voice search",
+      "publisher": "Google AI blog",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-11T02:00:19+00:00",
+      "title": "Microsoft presents seven oral papers at NeurIPS 2026",
+      "publisher": "Microsoft Research",
+      "category": "research"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publisher": "OpenAI",
+      "published": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "publisher": "The Verge",
+      "published": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "publisher": "The Verge",
+      "published": "2026-12-10T21:28:16+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-10T21:20:03+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "publisher": "Google AI blog",
+      "published": "2026-12-10T17:00:00+00:00"
+    },
+    {
+      "id": "S6",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "publisher": "AWS Machine Learning",
+      "published": "2026-12-10T21:29:28+00:00"
+    },
+    {
+      "id": "S7",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "publisher": "Microsoft Research",
+      "published": "2026-12-11T02:00:19+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-12T00:48:12+00:00",
+  "verification": {
+    "checked": 93,
+    "ok": 63,
+    "repaired": 10,
+    "dropped": 20,
+    "unused": 19,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 989,
+  "reading_minutes": 5
+}

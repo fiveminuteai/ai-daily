@@ -1,0 +1,120 @@
+=== STORY 1 (suggested section: models) ===
+
+[S1] OpenAI — "Introducing GPT‑6.3 Astra" (11 December 2026)
+GPT-6.3 Astra
+Expanding what you can build with AI.
+We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+Vals Index v2.3 Professional work
+71.7% $15.94
+68.6% $24.93
+70.4% $17.93
+69.8% $7.36
+AA Intelligence Index v5.0.2 General capabilities
+64.0 $6.13
+59.1 $10.04
+64.8 $26.54
+61.5 $6.44
+Terminal-Bench 4.1 Agentic coding
+67.3% $4.40
+65.8% $14.30
+65.8% $49.98
+61.2% $5.82
+FrontierCode-AA 2.0 Agentic coding
+48.4% $7.78
+46.9% $13.46
+48.8% $43.37
+44.4% $8.65
+Vals Code Migration v1.1 Agentic coding
+89.6% $46.77
+80.5% $72.30
+85.8% $68.68
+75.8% $18.09
+Terminal-Bench-Science 0.1 Scientific research
+78.9% $10.28
+63.3% $23.21
+74.6% —
+70.5% —
+Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks
+17.5% $13.22
+4.2% $17.93
+7.2% $39.84
+5.8% $7.57
+Julius DeepFinance Deal analysis
+64.7% $5.99
+54.8% $8.63
+62.0% $37.77
+—
+Data Science (internal) Business data analysis
+51.0% $13.83
+38.9% $15.74
+43.5% $42.31
+45.7% $5.24
+At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.
+We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.
+GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.
+And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.
+Software and hardware engineering
+Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.
+GPT‑6.3 Astra 
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S2] The Verge — "OpenAI says GPT-6.3 Astra now natively understands video and audio" (11 December 2026)
+OpenAI says GPT-6.3 Astra now natively understands video and audio
+OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.
+OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.
+The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits.
+The model is better at creating and editing videos as well, and uses fewer tokens by processing video frames together rather than individually. “That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing.
+The model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-step tasks. It’s also better at communicating more clearly and “better gets what you mean,” according to OpenAI.
+There’s a new “persistent” mode in the AI coding app Codex and the Responses API as well, which enables GPT-6.3 Astra to work on a specific task for longer. “It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said. “It challenges its assumptions more, and it proves on its initial results by doing a lot of experimentation itself.”
+The launch of GPT-6.3 Astra comes as concerns grow about AI’s impact on cryptography — the backbone of internet security . OpenAI and Anthropic said their unreleased models found weaknesses in cryptography , and are backing a push to post-quantum standards . Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework , and remains “high” risk for biological and chemical capabilities.
+Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff memb
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: products) ===
+
+[S3] The Verge — "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling" (10 December 2026)
+Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
+Nvidia will also limit access to its new Vera Rubin chips.
+Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg .
+“Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,” Huang’s prepared remarks say. The new framework will give Nvidia “visibility into where every system is and who is using it,” according to Huang, and will also include physical equipment inspections.
+Huang resigned from his role at Nvidia last month following reports of affairs with two employees and former Megaspeed executive Alice Huang, who is accused of being a Chinese spy. Weeks after his return , federal prosecutors announced that they tied Megaspeed to an alleged scheme that involved funneling Nvidia’s AI chips to China.
+“Recent reporting appears to confirm that, regrettably, NVIDIA chips have been diverted to China. The supply chain for chips and computers is vast and complex,” Huang’s remarks say. “That complexity explains how diversion happens. It does not excuse it. Diversion jeopardizes our national security and puts America’s most advanced technology in the hands of those who would use it against us.”
+This marks the third congressional hearing for Huang, who recently faced questions from skeptical lawmakers about his affairs and chip-smuggling concerns. Huang’s prepared remarks add that Nvidia is working with the US government and will only offer “regional cloud providers” access to its newest Vera Rubin chip under its new framework.
+You can read Huang’s prepared remarks in full below:
+Chairman Crawford, Vice Chairman Kelly, Ranking Member Himes, and members of the Committee, thank you for the opportunity to be here today and to answer your questions. I want to begin by taking responsibility. My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices. I did not protect them the way the leader of a company like NVIDIA must. I have seen no evidence that they were compromised, but that is not the standard. The standard is that it should never have been a question. I should have been more careful. I’m sorry. In t
+
+[S4] TechCrunch — "Here is Jensen Huang’s plan to stop Nvidia chip diversion" (10 December 2026)
+In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security.
+In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers.
+Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end users to Nvidia. Before providing access to those users, the cloud providers will have to obtain licensing from the U.S. Department of Commerce in cases when it’s required.
+Huang says these changes will “[give Nvidia] visibility into where every system is and who is using it.” Nvidia will also conduct physical inspections of these computers to verify that its cloud customers are complying with its security standards.
+As Nvidia previously stated , the company will 
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: products) ===
+
+[S5] Google AI blog — "Search Live adds new visual responses for your voice conversations." (10 December 2026)
+Search Live adds new visual responses for your voice conversations.
+Search Live is great for asking questions and talking through ideas out loud — but sometimes, it’s helpful to see information visually as well. Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice conversation.
+Maybe you need help building a gingerbread house, or want a local shop to mend your suede jacket. Just tap the Live icon in the Google app (available on Android and iOS ), enable video, and ask your question.
+While you talk with Search, you’ll see key details appear in real-time on your screen, along with web links to go deeper. The on-screen text and visuals are tailored to your question, letting you quickly reference things like step-by-step instructions, comparisons, or a list of local stores — all without interrupting your conversation.
+This update is now available globally, so you can try it out today. 1
+
+[S6] AWS Machine Learning — "Build conversational voice agents on WebRTC with Amazon IVS" (10 December 2026)
+Build conversational voice agents on WebRTC with Amazon IVS
+Users judge a conversational voice agent in the first few seconds. If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is. WebRTC supports real-time communication over the internet, which makes it a natural fit for voice agents. However, running WebRTC reliably for users around the world is a major infrastructure project.
+Amazon Interactive Video Service (Amazon IVS) Real-Time Streaming manages that WebRTC infrastructure for you and delivers audio with latency as low as 80 milliseconds. With the recently released Amazon IVS Broadcast SDK for Linux, your server-side voice agent can join the same WebRTC session as your users.
+In this post, you build a conversational voice agent with Amazon Nova 2.5 Sonic and connect it to a web application using Amazon IVS. The sample has two parts: a web application and a Go service. The Go service bridges Amazon IVS and Nova 2.5 Sonic. It receives the user’s spoken audio, streams it to Nova 2.5 Sonic, and publishes the agent’s sp
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: research) ===
+
+[S7] Microsoft Research — "Research Shaping the Future of AI: Microsoft at NeurIPS 2026" (11 December 2026)
+Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .

@@ -1,0 +1,1222 @@
+{
+  "checked": 93,
+  "ok": 63,
+  "repaired": 10,
+  "dropped": 20,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI launches GPT‑6.3 Astra with native video, audio and motion perception",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "That makes video faster and less expensive to analyze",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "OpenAI introduced GPT‑6.3 Astra, a faster, multimodal model that can directly process video, audio, motion and sound, outperforming rivals on benchmarks while costing a fraction of the price.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions multimodal perception but does not state the model is faster or that it costs a fraction of the price, so the claim is not fully supported."
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "gpt‑6.3 astra outperforms rivals on terminal‑bench 4.1 while costing only one‑tenth as much per task.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "OpenAI’s GPT‑6.3 Astra can now understand video and audio together, improving speed, cost, and performance on multimodal tasks.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Nvidia will own AI cloud systems and require user disclosures to stop chip diversion.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Google Search Live now shows real‑time visual answers alongside voice replies, using Gemini 4 Live, globally on Android and iOS.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Microsoft secured seven oral presentations at NeurIPS 2026, covering capability, efficiency and impact research.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI announced gpt‑6.3 astra on 11 december 2026 as its new flagship model for professional work.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The model is described as smarter, faster, and a better collaborator than previous versions.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI says it will be available to chatgpt plus, pro, and business users with a three‑fold usage increase over gpt‑6.2 astra.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "On the terminal‑bench 4.1 benchmark gpt‑6.3 astra scored higher than gemini 4 neon and claude fable 5.2 while costing only one‑tenth of fable per task.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Across several indexes the model posted the highest percentages and the lowest dollar cost per task, for example 71.7% at $15.94 on the vals index v2.3 and 67.3% at $4.40 on terminal‑bench 4.1 agentic coding.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Early testers noted the model can perceive motion and sound directly, improving its ability to understand speech, audio, and action beyond transcripts or still frames.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes the capability but does not attribute the observation to early testers."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Previous OpenAI models required separate processing for text and visual or audio inputs, limiting end‑to‑end workflows.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "By adding direct motion and sound perception, gpt‑6.3 astra aims to close that gap for coding, visual design, and scientific tasks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The speed increase of 25% for standard and fast API modes also makes the model the fastest frontier offering from OpenAI to date.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "OpenAI boosts work with GPT‑6.3 Astra, delivering faster AI for you.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "OpenAI launched GPT‑6.3 Astra with three‑fold usage increase and 25% faster API.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "It means cheaper, quicker AI help for coding, design, and data work you do daily.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for rollout to ChatGPT Plus and Business users later this month.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says rollout is happening now, not \"later this month\" as claimed."
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Expect quicker, cheaper AI assistance in your projects if you’re on ChatGPT Plus or a business plan.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions faster speeds but does not state that AI assistance becomes cheaper for Plus or Business users."
+      ]
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will faster AI change how you work?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "OpenAI launches GPT‑6.3 Astra.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "OpenAI boosts work with GPT‑6.3 Astra, delivering faster AI for you.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "OpenAI launched GPT‑6.3 Astra with three‑fold usage increase and 25% faster API.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "It means cheaper, quicker AI help for coding, design, and data work you do daily.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI launches GPT‑6.3 Astra",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "OpenAI released GPT‑6.3 Astra, its newest flagship model that can perceive video and audio directly instead of converting them to images or text transcripts.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The rollout was announced on 11 December 2026 and highlighted a new “persistent” mode that lets the model stay on a task for up to 24 hours.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the model often works over 24 hours, not \"up to 24 hours\" as the claim states; the duration is inconsistent."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The announcement was made by OpenAI staff including vice‑president of research Mia Glaese and technical member Thibault Sottiaux.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "GPT‑6.3 Astra processes audio and video together, allowing it to detect changes in a speaker’s tone and align sounds with visual actions, as shown in a demo reconstructing a tennis rally from player movement and racket sounds.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The model uses fewer tokens by handling video frames as a batch rather than individually, making analysis faster and cheaper.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "In benchmark tests on Terminal‑Bench 4.1, GPT‑6.3 Astra outperformed Gemini 4 Neon and Claude Fable 5.2 on multi‑step agentic tasks, and it showed stronger performance in coding, 3D modeling, and engineering domains.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Its alignment scores are comparable to the earlier GPT‑6.2 Astra, while its cybersecurity risk remains “high” for biological and chemical capabilities.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Previous OpenAI models processed media by first converting video into still frames and audio into text, which limited the amount of contextual information they could use.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "By handling both modalities natively, GPT‑6.3 Astra can capture temporal dynamics and sound‑action relationships, a step toward more integrated multimodal AI systems.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "This capability aligns with industry concerns about AI’s impact on cryptography and the push toward post‑quantum security standards.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "OpenAI adds 24‑hour video AI to GPT‑6.3.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"over 24\"; keep \"over\""
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "GPT‑6.3 Astra now processes video and audio directly, with a persistent mode lasting up to 24 hours.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "You can drop raw meeting recordings into the model and get instant insights without separate transcription.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Benchmarks show it beats rivals, but its cybersecurity risk remains high, so watch for safety updates.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Read the OpenAI announcement to see how native video AI could reshape your workflow.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will this change how you work with media?",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "OpenAI adds 24‑hour video AI to GPT‑6.3.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"over 24\"; keep \"over\""
+      ]
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "OpenAI’s new GPT‑6.3 Astra can see video and hear audio together.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Mia Glaese said the model stays on a task for up to 24 hours.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source attributes the 24‑hour persistent capability to Thibault Sottiaux, not to Mia Glaese."
+      ]
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Thibault Sottiaux showed it can match racket sounds to player movements in a tennis rally.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source describes the model’s tennis‑rally reconstruction, but does not say Thibault Sottiaux showed it."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI adds native video and audio to GPT‑6.3 Astra",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Nvidia announced a new compliance model for its AI infrastructure on 10 December 2026, after a closed‑door hearing before the US House Intelligence Committee.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The model requires Nvidia to retain ownership of complete computer systems it ships to regional cloud providers.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Cloud providers must disclose every end user and obtain US Commerce Department licenses where required.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Under the plan, Nvidia will supply whole systems rather than individual chips, limiting resale of hardware that could be diverted to unauthorized parties.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The company will maintain visibility into the location and usage of each system through physical inspections and tracking software.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Access to the newest Vera Rubin chip will be granted only to providers that comply with the end‑to‑end compliance framework.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Chip smuggling has become a national‑security concern after investigations linked Nvidia’s Megaspeed chips to an alleged diversion scheme to China.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "By keeping ownership of the hardware, Nvidia aims to prevent similar diversions and give the US government better oversight of AI compute resources.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The policy follows Jensen Huang’s recent testimony and personal accountability statements regarding security lapses.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Nvidia retains ownership of AI clouds to stop chip smuggling.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "On Dec 10, 2026 Nvidia announced it will keep full systems, not just chips, for cloud providers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "If your company uses a cloud AI service, Nvidia will track the hardware you run on.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for US Commerce Department license requirements on end users as the compliance rollout continues.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "Your AI workloads may face extra paperwork and tracking, so plan for possible delays.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Should hardware tracking be mandatory for AI clouds?",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Nvidia keeps AI cloud ownership.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Nvidia announced it will keep ownership of every AI system shipped.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "Nvidia says this stops chips from being smuggled to China, a national‑security worry.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Nvidia will track each system with inspections and software, and require user disclosures.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia keeps ownership of AI cloud systems",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google announced that its Search Live feature now shows visual responses while users talk to the assistant, using the Gemini 4 Live model.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The update is available globally in the Google app on Android and iOS and can be turned on with a tap of the Live icon.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The change was posted on 10 December 2026 on the Google AI blog.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "When a user asks a question, on‑screen text and images appear in real time, alongside web links for deeper reading.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The visuals can include step‑by‑step instructions, product comparisons, or lists of nearby stores, helping users keep the conversation flowing without interruption.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The Gemini 4 Live model generates these glanceable answers, and the feature works with video enabled for richer content.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The blog notes that the update is live worldwide and can be tried immediately.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Search Live was designed to let people converse with Google using voice, but many tasks benefit from visual cues such as recipes or repair steps.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Adding on‑screen graphics bridges that gap, letting users reference detailed information without pausing the dialogue.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "This approach follows a broader trend of multimodal AI that combines speech and visual output to improve usability.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention a broader multimodal AI trend; it only describes this specific feature."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Google adds visual answers to voice search, keeping you moving.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Search Live now shows on‑screen text and images while you talk, using Gemini 4 Live model.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "You can see recipes, repair steps or store lists instantly, no need to pause the chat.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Try it now in the Google app; the feature is live worldwide today.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Turn on Live in the Google app to get glanceable info while you speak, saving time on tasks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will visual answers change how you search?",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Google adds visual answers to voice search.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Google announced visual answers appear while you talk to its assistant.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "Google says the feature works worldwide in its Android and iOS apps.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "On‑screen text and images appear instantly, adding step‑by‑step guides.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google adds visual answers to voice search",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Each December, the NeurIPS conference gathers the machine‑learning community to share emerging ideas.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "On 11 December 2026, Microsoft Research announced that seven of its papers were selected for oral presentation at that year’s event.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The selected work spans frontier AI capabilities, foundational research, efficiency and real‑world impact.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Microsoft’s AI research touches businesses, governments and communities worldwide, and the company reports activity across nearly every AI domain.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "At NeurIPS 2026, researchers and collaborators presented findings that push the limits of model capability while also reducing compute costs.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The oral papers were chosen from a broader set of submissions, highlighting work that can move from lab to billions of users.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state the papers were chosen from a broader set of submissions or that they highlight work moving from lab to billions of users."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "NeurIPS is a premier annual conference where academics and industry share cutting‑edge machine‑learning research.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "hype word 'cutting-edge'"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Microsoft uses the venue to showcase work that aligns with its broader mission of delivering AI that benefits society at scale.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention Microsoft using the venue to showcase work aligning with a mission of delivering AI that benefits society at scale."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "By securing oral slots, the company signals confidence that its research is both novel and applicable to real‑world problems.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not indicate that securing oral slots signals confidence about novelty or real‑world applicability."
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Microsoft secures seven oral papers at NeurIPS.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Seven Microsoft papers earned oral slots at NeurIPS 2026.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "That could bring new AI features to your work tools sooner.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention bringing new AI features to work tools sooner."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for rollout updates as research moves toward products.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention rollout updates or research moving toward products."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Expect Microsoft‑backed AI improvements to reach your apps faster, so stay tuned for new features.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that Microsoft‑backed AI improvements will reach apps faster."
+      ]
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Which AI upgrade are you most excited for?",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Microsoft lands seven oral papers.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Microsoft presents seven oral papers at NeurIPS 2026",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Businesses can integrate richer media inputs—like live video and sound—into AI workflows without costly preprocessing, enabling more efficient coding, design and scientific analysis.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The lower per‑task cost and 25% speed boost make advanced AI capabilities affordable for smaller firms, potentially widening access to high‑performance generative tools.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms lower cost and 25% speed boost, but does not state that this makes AI affordable for smaller firms; the affordability claim is unsupported."
+      ]
+    },
+    {
+      "where": "why_it_matters[2]",
+      "text": "Direct perception of motion and audio may improve user experiences in applications such as virtual assistants, education and entertainment, reducing latency and increasing realism.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "Across several indexes the model posted the highest percentages and the lowest dollar cost per task, for example 71.7% at $15.94 on the vals Index v2.3 and 67.3% at $4.40 on terminal‑bench 4.1 Agentic coding.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"71.7% $15.94 (Vals Index v2.3) and 67.3% $4.40 (Terminal‑Bench 4.1 Agentic coding) achieves the highest scores and the lowest cost per task across key benchmarks.\""
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "By adding direct motion and sound perception, GPT‑6.3 Astra aims to close that gap for coding, visual design, and scientific tasks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that adding direct perception is intended to close a gap for those tasks; the claim adds intent not present in the source."
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "OpenAI adds native video and audio to GPT‑6.3 Astra, cutting analysis time.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "GPT‑6.3 Astra now understands video and audio directly, no frame‑by‑frame conversion.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "It can analyze meeting recordings faster and cheaper, so AI tools may give quicker insights.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions faster, cheaper video analysis but does not specifically reference meeting recordings."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Watch for OpenAI’s risk rating, still listed as high for bio‑chemical threats.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Your AI apps could process video chats and podcasts more efficiently, but stay aware of safety warnings.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Will faster AI video be worth the risk?",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "OpenAI adds native video AI.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Microsoft lands seven oral papers at NeurIPS, showcasing AI impact.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Seven Microsoft papers were selected for oral presentation at NeurIPS 2026.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "The work spans frontier AI capabilities, efficiency and real‑world impact.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Researchers presented findings that push model limits while reducing compute costs.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that researchers pushed model limits or reduced compute costs; it only mentions frontier capabilities and efficiency."
+      ]
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "Read Microsoft’s latest research to stay informed on emerging AI trends.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Which AI breakthrough excites you most?",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Microsoft lands seven oral papers at NeurIPS.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 17,
+  "cards_repaired": 2,
+  "unused": 19,
+  "date": "2026-12-12",
+  "slug": "2026-12-12-openai-launches-gpt-6-3-astra-with",
+  "model": "groq:openai/gpt-oss-120b"
+}

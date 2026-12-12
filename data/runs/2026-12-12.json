@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-12",
+ "started_at": "2026-12-12T00:15:37+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 4.9,
+   "items": 653,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 4
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 7
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 4
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 7
+    },
+    "github": {
+     "status": "ok",
+     "items": 13
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.0,
+   "stories": 246,
+   "editor": true,
+   "top": [
+    {
+     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+     "score": 7.56,
+     "interest": 8.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "impidev.substack.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "score": 7.42,
+     "interest": 9.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "OpenAI"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "score": 7.38,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "score": 7.38,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Search Live adds new visual responses for your voice conversations.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+     "score": 6.8,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning",
+      "Google AI blog"
+     ],
+     "picked": true
+    },
+    {
+     "title": "DeepSeek weighs $250B IPO, filing by February",
+     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+     "score": 6.77,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "challenger",
+     "outlets": [
+      "reuters.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "score": 6.73,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "artificialanalysis.ai (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "New updates to SynthID Detector",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "score": 6.57,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "score": 6.47,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+     "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+     "score": 6.29,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning",
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Jensen Huang had another bad day in Congress",
+     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+     "score": 6.12,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "score": 5.86,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "score": 7.42,
+     "interest": 9.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "OpenAI"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "score": 7.38,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "score": 7.38,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Search Live adds new visual responses for your voice conversations.",
+     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+     "score": 6.8,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning",
+      "Google AI blog"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+     "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+     "score": 4.65,
+     "interest": 5.0,
+     "category": "research",
+     "player": "giant",
+     "outlets": [
+      "Microsoft Research"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.8,
+   "articles": 8,
+   "with_text": 8
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 8.2,
+   "word_count": 989,
+   "sources": 7
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.7,
+    "reel_desk": 1021.7,
+    "layer1": 0.1,
+    "layer2": 747.4,
+    "gate": 152.6
+   },
+   "layer1": {
+    "checked": 110,
+    "ok": 95,
+    "repaired": 12,
+    "dropped": 3
+   },
+   "layer2": {
+    "checked": 93,
+    "ok": 63,
+    "repaired": 10,
+    "dropped": 20
+   },
+   "unused": 19,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "OpenAI launches GPT‑6.3 Astra",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 8.0,
+     "why": "Fast, cheaper AI hits daily work directly",
+     "hook": "OpenAI boosts work with GPT‑6.3 Astra, delivering faster AI for you.",
+     "chosen": true
+    },
+    {
+     "story": "OpenAI adds native video and audio to GPT‑6.3 Astra",
+     "reel": 6,
+     "hook": "OpenAI adds native video and audio to GPT‑6.3 Astra, cutting analysis time.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia keeps ownership of AI cloud systems",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 6.0,
+     "why": "Compliance twist affects many cloud users but less buzz",
+     "hook": "Nvidia retains ownership of AI clouds to stop chip smuggling.",
+     "chosen": true
+    },
+    {
+     "story": "Google adds visual answers to voice search",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 7.0,
+     "why": "Visual answers improve voice search, clear user benefit",
+     "hook": "Google adds visual answers to voice search, keeping you moving.",
+     "chosen": false
+    },
+    {
+     "story": "Microsoft presents seven oral papers at NeurIPS 2026",
+     "reel": 6,
+     "hook": "Microsoft lands seven oral papers at NeurIPS, showcasing AI impact.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-12-openai-launches-gpt-6-3-astra-with",
+ "finished_at": "2026-12-12T00:50:53+00:00",
+ "seconds": 2116.5
+}
