@@ -1,22 +1,226 @@
 {
  "date": "2026-12-12",
- "collected_at": "2026-12-12T09:19:15+00:00",
+ "collected_at": "2026-12-12T18:00:50+00:00",
  "website": {
-  "status": "error",
-  "error": "HTTP 404"
+  "status": "ok",
+  "visitors_28d": 100,
+  "visitors_day": 5,
+  "daily": [
+   {
+    "day": "2026-11-15",
+    "visitors": 5
+   },
+   {
+    "day": "2026-11-16",
+    "visitors": 5
+   },
+   {
+    "day": "2026-11-17",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-18",
+    "visitors": 11
+   },
+   {
+    "day": "2026-11-19",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-20",
+    "visitors": 6
+   },
+   {
+    "day": "2026-11-21",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-22",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-23",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-24",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-25",
+    "visitors": 2
+   },
+   {
+    "day": "2026-11-26",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-27",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-28",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-29",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-30",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-01",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-02",
+    "visitors": 4
+   },
+   {
+    "day": "2026-12-03",
+    "visitors": 17
+   },
+   {
+    "day": "2026-12-04",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-05",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-06",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-07",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-08",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-09",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-10",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-11",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-12",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-13",
+    "visitors": 0
+   }
+  ],
+  "top_paths": [
+   {
+    "path": "/",
+    "title": "Five Minute AI",
+    "visitors": 10
+   },
+   {
+    "path": "/posts/2026-12-06-openai-and-anthropic-flag-long-standing-cryptography/verification",
+    "title": "Verification log · 6 Dec 2026 · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/privacy",
+    "title": "Privacy policy · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/posts/2026-12-03-openai-adds-proactive-dots-assistants-to-chatgpt",
+    "title": "OpenAI adds proactive “dots” assistants to ChatGPT Plus · Five Minute AI",
+    "visitors": 1
+   }
+  ],
+  "top_refs": [
+   {
+    "name": "(direct)",
+    "visitors": 9
+   },
+   {
+    "name": "Google",
+    "visitors": 1
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
+   },
+   {
+    "name": "teams.public.onecdn.static.microsoft",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net",
+    "visitors": 1
+   }
+  ],
+  "reads_7d": {
+   "post_views": 2,
+   "read_30s": 0,
+   "read_half": 0,
+   "read_end": 0,
+   "read_end_rate": 0.0
+  }
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 15,
-  "media_count": 130,
+  "media_count": 132,
   "day": {
-   "reach": 19,
-   "views": 26,
+   "reach": 158,
+   "views": 186,
    "accounts_engaged": 0,
    "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18142878202727184",
+    "timestamp": "2026-12-12T13:31:33+0000",
+    "permalink": "https://www.instagram.com/reel/Dg2am7eAuJt/",
+    "type": "VIDEO",
+    "caption": "Google adds visual answers to voice search, keeping you moving.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 4,
+    "views": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 3.2,
+    "skip_rate": 50,
+    "reposts": 0
+   },
+   {
+    "id": "18047621621836180",
+    "timestamp": "2026-12-12T11:31:12+0000",
+    "permalink": "https://www.instagram.com/reel/Dg2M3W4A-pj/",
+    "type": "VIDEO",
+    "caption": "Nvidia retains ownership of AI clouds to stop chip smuggling.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 103,
+    "views": 106,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 7.7,
+    "skip_rate": 47.1,
+    "reposts": 0
+   },
    {
     "id": "18143298004653322",
     "timestamp": "2026-12-12T07:31:14+0000",
@@ -25,13 +229,13 @@
     "caption": "OpenAI adds native video and audio to GPT-6.3 Astra, cutting analysis time.",
     "likes": 0,
     "comments": 0,
-    "reach": 13,
-    "views": 17,
+    "reach": 39,
+    "views": 43,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 8.0,
-    "skip_rate": 47.1,
+    "avg_watch_s": 6.8,
+    "skip_rate": 59.5,
     "reposts": 0
    },
    {
@@ -42,8 +246,8 @@
     "caption": "OpenAI launches GPT-6.3 Astra with native video, audio and motion perception",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 2,
+    "reach": 3,
+    "views": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -59,12 +263,12 @@
     "caption": "OpenAI boosts work with GPT-6.3 Astra, delivering faster AI for you.",
     "likes": 0,
     "comments": 0,
-    "reach": 21,
-    "views": 22,
+    "reach": 31,
+    "views": 32,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 5.4,
+    "avg_watch_s": 4.5,
     "skip_rate": 60,
     "reposts": 0
    },
@@ -93,13 +297,13 @@
     "caption": "OpenAI now halts violent chats, protecting users.",
     "likes": 0,
     "comments": 0,
-    "reach": 33,
-    "views": 37,
+    "reach": 34,
+    "views": 38,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 4.7,
-    "skip_rate": 66.7,
+    "avg_watch_s": 4.6,
+    "skip_rate": 67.6,
     "reposts": 0
    },
    {
@@ -229,12 +433,12 @@
     "caption": "The pilot runs until 9 January 2027 and provides a separate monthly allowance that does no",
     "likes": 0,
     "comments": 0,
-    "reach": 4,
-    "views": 6,
+    "reach": 5,
+    "views": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 1.7,
+    "avg_watch_s": 1.5,
     "skip_rate": 100,
     "reposts": 0
    },
@@ -246,13 +450,13 @@
     "caption": "Anthropic announced new guardrails that stop Claude models from breaking encryption.",
     "likes": 0,
     "comments": 0,
-    "reach": 112,
-    "views": 128,
+    "reach": 113,
+    "views": 129,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 10.3,
-    "skip_rate": 40.4,
+    "avg_watch_s": 10.2,
+    "skip_rate": 40.9,
     "reposts": 0
    },
    {
@@ -1172,40 +1376,6 @@
     "avg_watch_s": 7.1,
     "skip_rate": 35.9,
     "reposts": 0
-   },
-   {
-    "id": "18290409238290353",
-    "timestamp": "2026-11-19T05:31:19+0000",
-    "permalink": "https://www.instagram.com/p/Df6Vbx-muhQ/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "Gemini 4 Neon offers fast, multi-step AI assistance",
-    "likes": 0,
-    "comments": 0,
-    "reach": 3,
-    "views": 9,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "18080062715732720",
-    "timestamp": "2026-11-19T03:31:15+0000",
-    "permalink": "https://www.instagram.com/reel/Df6HppRgZnt/",
-    "type": "VIDEO",
-    "caption": "Nvidia halted H200 AI chip shipments to China after CEO quit.",
-    "likes": 3,
-    "comments": 0,
-    "reach": 264,
-    "views": 303,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "avg_watch_s": 11.6,
-    "skip_rate": 43.2,
-    "reposts": 0
    }
   ]
  },
@@ -1218,6 +1388,13 @@
   "subscribers": 6,
   "channel_views": 579,
   "shorts": {
+   "sc65XFl_Zoo": {
+    "title": "Google adds visual answers to voice search",
+    "published": "2026-12-12T15:01:00Z",
+    "viewCount": 12,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "-V9SxSqVMoc": {
     "title": "Nvidia lists eleven risk factors",
     "published": "2026-12-11T15:01:01Z",
@@ -1535,7 +1712,7 @@
    }
   },
   "summary": {
-   "shorts": 45,
+   "shorts": 46,
    "zero_views": 11,
    "median_views": 3
   }
