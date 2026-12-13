@@ -1,16 +1,16 @@
 # Growth scoreboard, 2026-12-13
 
-Followers: **15**. Reels this week: 25 (last week 12).
+Followers: **15**. Reels this week: 28 (last week 12).
 
 | Gate | This week | Last week | Target | |
 |---|---|---|---|---|
-| % leave in the first 3 s | 60 | 46.4 | at most 45 | **not yet** |
-| s watched on average | 6.5 | 7.3 | at least 15 | **not yet** |
+| % leave in the first 3 s | 59.6 | 46.4 | at most 45 | **not yet** |
+| s watched on average | 6 | 7.3 | at least 15 | **not yet** |
 | sends per 1,000 reached | 0 | 0 | at least 5 | **not yet** |
 | likes per 1,000 reached | 0 | 0 | at least 30 | **not yet** |
 | new followers a week | 1 | n/a | at least 15 | **not yet** |
 
-Median reach per Reel: 42 (last week 104.5). Comments: 0.
+Median reach per Reel: 33.5 (last week 104.5). Comments: 0.
 
 **Bottleneck: % leave in the first 3 s.** People scroll past in the first 3 s: test stronger first lines and covers (the hook, not the facts).
 

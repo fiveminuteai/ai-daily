@@ -5,10 +5,10 @@
   "2026-12-13"
  ],
  "this_week": {
-  "reels": 25,
-  "reach": 42,
-  "skip_rate": 60,
-  "avg_watch_s": 6.5,
+  "reels": 28,
+  "reach": 33.5,
+  "skip_rate": 59.6,
+  "avg_watch_s": 6.0,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 60,
+   "value": 59.6,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 6.5,
+   "value": 6.0,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
