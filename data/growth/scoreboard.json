@@ -1,14 +1,14 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "window": [
-  "2026-12-06",
-  "2026-12-12"
+  "2026-12-07",
+  "2026-12-13"
  ],
  "this_week": {
-  "reels": 26,
-  "reach": 97.0,
-  "skip_rate": 49.8,
-  "avg_watch_s": 7.2,
+  "reels": 25,
+  "reach": 42,
+  "skip_rate": 60,
+  "avg_watch_s": 6.5,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -16,9 +16,9 @@
   "follows_per_week": 1
  },
  "last_week": {
-  "reels": 10,
-  "reach": 72.5,
-  "skip_rate": 52.8,
+  "reels": 12,
+  "reach": 104.5,
+  "skip_rate": 46.4,
   "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 49.8,
+   "value": 60,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.2,
+   "value": 6.5,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
