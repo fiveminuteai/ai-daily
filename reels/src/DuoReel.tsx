@@ -2,7 +2,7 @@
 // for correctness: the script, its fact-checks, the voices, music and timing; it writes the audio and a timeline,
 // and this file only draws the pictures from them. If a render fails, Python draws the Reel itself.
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Audio, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame,
+import {AbsoluteFill, Audio, continueRender, delayRender, Img, interpolate, spring, staticFile, useCurrentFrame,
         useVideoConfig, Easing} from 'remotion';
 import {Doubt, Rex, Spark, Vis} from './Characters';
 import {CommentDrop} from './CommentDrop';
@@ -312,6 +312,15 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
           color: MUTED, opacity: onCard ? 0 : 1}}>Source: {timeline.source}</div>
         {onCard && <div style={{position: 'absolute', top: 1340, width: '100%', textAlign: 'center', fontFamily: 'Inter', fontWeight: 800,
           fontSize: 42, color: INK, opacity: cp}}>{yt ? `Subscribe @${HANDLE.youtube}` : `Follow @${HANDLE.instagram}`}</div>}
+        {/* 13 Dec 2026, Pavan: the Hundred Roots studio mark in every channel's videos, placement our call. On the closing
+            card only: the hook stays first, no time is added (the Reel still loops), no extra sound, inside the safe
+            zone (above y 1440). The emblem is the official still, never recoloured or stretched. */}
+        {onCard && <div style={{position: 'absolute', top: 1396, width: '100%', display: 'flex', justifyContent: 'center',
+          alignItems: 'center', gap: 12, opacity: cp * 0.9}}>
+          <span style={{fontFamily: 'Inter', fontWeight: 600, fontSize: 26, color: MUTED}}>from</span>
+          <Img src={staticFile('hundred-roots-emblem.png')} style={{width: 40, height: 40}} />
+          <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 26, color: INK}}>Hundred Roots Studios</span>
+        </div>}
       </AbsoluteFill>
       {/* The hook as text from the first frame, for viewers watching muted (pilot 14 Nov, every duo from 15 Nov
           2026): seven words or fewer, inside Instagram's safe zone, gone after the first line. It is fully there
