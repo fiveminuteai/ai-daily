@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-13",
+  "slug": "2026-12-13-openai-reports-sharp-revenue-slowdown-in-november",
+  "headline": "OpenAI reports sharp revenue slowdown in November",
+  "dek": "OpenAI missed most of its November revenue targets, with enterprise sales down 42% and consumer subscription growth lagging, while overall monthly revenue growth stalled to just 1% for corporate customers and 6% for consumers[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "products",
+    "policy",
+    "models",
+    "openai",
+    "revenue",
+    "ai-products",
+    "enterprise"
+  ],
+  "what_happened": [
+    "OpenAI’s November revenue fell short, with enterprise sales down 42% and corporate growth at just 1% month‑over‑month[S1].",
+    "Former Anthropic and OpenAI safety staff join Encode to help craft AI safety legislation[S3].",
+    "AWS preview lets customers run Claude agents with managed loops and built‑in state handling[S4]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "OpenAI reports revenue slowdown in November",
+      "category": "products",
+      "paragraphs": [
+        "OpenAI missed most of its November revenue targets, according to the Wall Street Journal report cited by TechCrunch on 12 December 2026[S1]. Sales of its enterprise product fell short of the company’s goal by 42%[S1]. Consumer subscription growth also lagged behind expectations[S1].",
+        "The WSJ data shows corporate customer sales grew only 1% month‑over‑month, while the consumer side grew 6%[S1]. Key customers such as GitHub, Jane Street, and OpenRouter reduced their spending sharply[S1]. Annualized revenue was around $50 billion at the end of November, indicating stalled growth for several months[S1]. The slowdown is linked to earlier price cuts and a lukewarm launch of GPT 6.2, which CEO Sam Altman said “clearly, there was stuff people didn’t like about 6.2”[S1]. OpenAI hopes the newly announced GPT 6.3 Astra will improve performance[S1].",
+        "OpenAI’s revenue comes from enterprise licenses and consumer subscriptions to its AI models[S1]. Price reductions earlier in the year may have lowered per‑customer spend, while the underperforming GPT 6.2 release likely dampened demand[S1]. The company’s next model, GPT 6.3 Astra, is intended to reverse this trend[S1]."
+      ],
+      "card": {
+        "hook": "OpenAI’s November revenue fell short, with enterprise sales down 42% and corporate growth at just 1% month‑over‑month[S1].",
+        "points": [
+          "OpenAI missed most of its November revenue targets, according to the Wall Street Journal report cited by TechCrunch on 12 December 2026[S1].",
+          "Sales of its enterprise product fell short of the company’s goal by 42%[S1]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will OpenAI’s fixes revive AI tools?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 3,
+      "title": "Former AI safety staff join policy push",
+      "category": "policy",
+      "paragraphs": [
+        "Two former safety employees left their AI labs this week to work on legislation[S3]. Gavin Weinberg, who left Anthropic, and Jasmine Wang, who was fired from OpenAI, joined the nonprofit Encode to advise on technical AI policy matters[S3]. Their move reflects a growing belief that companies developing powerful AI cannot be trusted to self‑regulate and that lawmaking is needed to address collective‑action risks[S3].",
+        "Encode, founded in 2020, has co‑sponsored California’s SB 53, a 2025 law requiring major AI developers to disclose safety information, and helped pass New York’s RAISE Act[S3]. The group now co‑sponsors California bill SB 27, the Keeping Human Control of AI Act, which would let the state limit compute used for frontier AI research and require a waiting period after a model’s weights are changed before further development[S3]. Both plan to bring their insider knowledge to shape these legislative efforts[S3].",
+        "Critics argue that without external oversight, commercial pressure may push firms to prioritize speed over safety, creating systemic risk[S3]. Policy proposals like SB 27 aim to create enforceable limits on compute and development cycles to mitigate these dangers[S3]."
+      ],
+      "card": {
+        "hook": "OpenAI insider Jasmine Wang pushes California AI bill[S3].",
+        "points": [
+          "Gavin Weinberg left Anthropic and Jasmine Wang left OpenAI to join Encode, advising lawmakers[S3].",
+          "Watch California’s SB 27 progress and any new limits on AI development this year[S3]."
+        ],
+        "take": "Their move may tighten AI safety rules that could impact the tools you use at work[S3].",
+        "take_kind": "read",
+        "ask": "Will tighter AI rules help or hurt innovation[S3]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Former AI safety staff move to lawmaking, signaling distrust in self‑regulation.",
+        "desk": {
+          "rubric": 7,
+          "chief": 7.0,
+          "why": "Insider‑turned‑lawmaker could reshape AI regulation"
+        },
+        "bonus": 0.0,
+        "pain": "job",
+        "hook_type": "stakes",
+        "cover": "OpenAI insider joins California AI safety bill[S3].",
+        "cover_hi": "OpenAI insider",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Two AI safety staff left labs to push AI law[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Perfect, because laws love playing hide‑and‑seek."
+            },
+            {
+              "who": "spark",
+              "text": "They left Anthropic and OpenAI to help shape AI legislation[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, now the same folks who broke the rules get to rewrite them.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Weinberg says Anthropic is racing toward recursive self‑improvement[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Recursive improvement? As long as it doesn't start making coffee, this old box will stay out of trouble.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes land with a dry twist and a payoff, likely to get a couple of laughs from a scrolling 25‑year‑old."
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "Claude Managed agents on Amazon Bedrock",
+      "category": "models",
+      "paragraphs": [
+        "On December 1st Amazon announced a preview of Claude Managed Agents for Amazon Bedrock, letting customers build and run long‑running autonomous agents as a managed service[S4]. The service supplies the agent loop, sandboxed infrastructure, and session‑state management so developers only need to define the task and tools[S4]. AWS operates the loop and stores session data until the user deletes it, while the customer's AWS account controls tool execution and Access permissions[S4].",
+        "An agent consists of repeated calls to the Claude model, each call containing the full conversation, the chosen tool request, and the tool's result, forming an \"agent loop\" as illustrated in the source's Figure 1[S4]. The loop continues until the model decides the task is complete, then returns the final answer to the application[S4]. Managed infrastructure removes the need for teams to write repetitive code for model calls, tool execution, state tracking, and progress streaming, which often grows complex when moving from prototype to production[S4]. AWS provides built‑in prompt caching, the ability to steer or interrupt agents, and IAM‑based access control, all within the customer's account environment[S4].",
+        "Claude Managed Agents build on the concept that a single model call answers one message, but many tasks require multiple steps and tool usage[S4]. Previously, developers had to implement the loop themselves, handling tool sandboxing and state persistence, which added operational overhead[S4]. By offering a managed loop, AWS aims to reduce this burden and let teams focus on business‑specific logic rather than infrastructure plumbing[S4]."
+      ],
+      "card": {
+        "hook": "Amazon previewed Claude agents Dec 1, letting devs run autonomous tools[S4].",
+        "points": [
+          "On Dec 1 Amazon announced a preview of Claude Managed Agents as a managed service[S4].",
+          "Developers now only define tasks and tools; AWS handles loops, sandboxing, and state[S4].",
+          "Teams can delete session data, but AWS retains it until then[S4]."
+        ],
+        "take": "If you build AI tools, you can skip infrastructure code and focus on business logic[S4].",
+        "take_kind": "read",
+        "ask": "Will managed AI agents speed up your projects[S4]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Amazon’s new managed AI agents could simplify your dev workflow",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Amazon previews Claude agents service[S4].",
+        "cover_hi": "Claude agents",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Amazon preview lets customers run autonomous AI agents as a managed service[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, another robot to pretend my inbox doesn't exist."
+            },
+            {
+              "who": "spark",
+              "text": "Developers only define tasks and tools while AWS runs the loop and stores data[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Oh joy, the sky is finally filing my forms for me.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "The managed loop removes the need to write complex code for model calls and tools[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Amazing, my morning brew will be writing code while I sip.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "dry box jokes and witty retorts should get a couple laughs"
+        }
+      }
+    },
+    {
+      "story": 5,
+      "title": "Warren pushes tough AI rules as Banking chair",
+      "category": "products",
+      "paragraphs": [
+        "Sen[S5]. Elizabeth Warren, incoming chair of the Senate Banking Committee, announced a plan to tighten AI regulation on Wednesday at the Council on Foreign Relations[S5]. She said executives whose AI models cause harm should face civil and criminal penalties, including possible jail time[S5]. The agenda includes creating a new AI regulator and banning self‑improving models[S5].",
+        "Warren’s priorities were outlined after a recent grilling of Nvidia CEO Jensen Huang by the committee, and she intends to block any new AI models that do not meet government safety standards[S5]. She also wants to enforce antitrust laws against AI firms, echoing her earlier platform to break up Big Tech[S5]. Warren criticized tech leaders like Microsoft president Brad Smith for low credibility on regulation and called for uniform rules for all companies, including Anthropic[S5].",
+        "Her stance reflects growing concern that rapid AI development could cause public harm without clear oversight[S5]."
+      ],
+      "card": {
+        "hook": "Warren threatens jail for AI execs causing harm[S5].",
+        "points": [
+          "Warren proposes civil and criminal penalties, even jail, for executives whose AI models cause harm[S5].",
+          "That could mean tighter safety checks before new AI tools reach your phone or workplace[S5]."
+        ],
+        "take": "Expect AI services you use to face new safety reviews and possible shutdowns if they’re unsafe[S5].",
+        "take_kind": "read",
+        "ask": "Will tougher AI rules help or hurt innovation[S5]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Sen. Warren is moving to criminalize harmful AI, which could reshape the tools professionals rely on daily.",
+        "desk": {
+          "rubric": 6,
+          "chief": 6.0,
+          "why": "Senator’s criminal penalties could affect AI products"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Warren pushes jail for unsafe AI[S5].",
+        "cover_hi": "jail for unsafe AI",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Warren threatens jail for AI execs causing harm[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Jail threat? Just what my calendar needed."
+            },
+            {
+              "who": "spark",
+              "text": "Warren proposes civil and criminal penalties, even jail, for executives whose AI models cause harm[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "So AI misbehaves, we get corporate jailhouse",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "That could mean tighter safety checks before new AI tools reach your phone or workplace[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, more red tape for my morning coffee",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "snappy jokes that build to a coffee punchline"
+        }
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "The slowdown signals reduced spending by major corporate customers, which could limit funding for new AI projects and affect downstream businesses that rely on OpenAI’s models[S1].",
+      "speculative": true
+    },
+    {
+      "text": "Consumers may see fewer feature updates or price changes as OpenAI adjusts its product strategy after the underperforming GPT 6.2 launch[S1].",
+      "speculative": true
+    }
+  ],
+  "quote": null,
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-12T17:27:55+00:00",
+      "title": "OpenAI reports revenue slowdown in November",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-12T18:00:00+00:00",
+      "title": "Former AI safety staff join policy push",
+      "publisher": "TechCrunch",
+      "category": "policy"
+    },
+    {
+      "time": "2026-12-11T16:12:47+00:00",
+      "title": "Claude Managed agents on Amazon Bedrock",
+      "publisher": "AWS Machine Learning",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-11T13:00:00+00:00",
+      "title": "Warren pushes tough AI rules as Banking chair",
+      "publisher": "The Verge",
+      "category": "products"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-12T17:27:55+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "publisher": "AWS Machine Learning",
+      "published": "2026-12-11T16:12:47+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "publisher": "The Verge",
+      "published": "2026-12-11T13:00:00+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-13T00:45:21+00:00",
+  "verification": {
+    "checked": 81,
+    "ok": 54,
+    "repaired": 5,
+    "dropped": 22,
+    "unused": 30,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 926,
+  "reading_minutes": 5
+}

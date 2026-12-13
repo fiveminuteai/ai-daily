@@ -1,0 +1,1194 @@
+{
+  "checked": 81,
+  "ok": 54,
+  "repaired": 5,
+  "dropped": 22,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI reports sharp revenue slowdown in November",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "OpenAI missed most of its November revenue targets, with enterprise sales down 42% and consumer subscription growth lagging, while overall monthly revenue growth stalled to just 1% for corporate customers and 6% for consumers",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "OpenAI’s November revenue fell short, with enterprise sales down 42% and corporate growth at just 1% month‑over‑month.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Nvidia's CEO faced a classified congressional hearing, and lawmakers warned of possible negligence in chip export controls.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Former Anthropic and OpenAI safety staff join Encode to help craft AI safety legislation.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "AWS preview lets customers run Claude agents with managed loops and built‑in state handling.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Warren vows criminal liability for AI harms and a new regulator as banking chair.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI missed most of its November revenue targets, according to the Wall Street Journal report cited by TechCrunch on 12 December 2026.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Sales of its enterprise product fell short of the company’s goal by 42%.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Consumer subscription growth also lagged behind expectations.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The WSJ data shows corporate customer sales grew only 1% month‑over‑month, while the consumer side grew 6%.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Key customers such as GitHub, Jane Street, and OpenRouter reduced their spending sharply.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Annualized revenue was around $50 billion at the end of November, indicating stalled growth for several months.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The slowdown is linked to earlier price cuts and a lukewarm launch of GPT 6.2, which CEO Sam Altman said “clearly, there was stuff people didn’t like about 6.2”.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI hopes the newly announced GPT 6.3 Astra will improve performance.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI’s revenue comes from enterprise licenses and consumer subscriptions to its AI models.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Growth had accelerated during summer and early fall, but recent data shows a sharp deceleration.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes a slowdown after summer/fall but does not state that growth accelerated during that period."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Price reductions earlier in the year may have lowered per‑customer spend, while the underperforming GPT 6.2 release likely dampened demand.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The company’s next model, GPT 6.3 Astra, is intended to reverse this trend.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "OpenAI missed its November targets, cutting revenue by 42%.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI reportedly sees major revenue slowdown\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Enterprise sales fell 42% and overall revenue stalled around $50 billion.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "If you rely on ChatGPT, slower updates may mean fewer new features soon.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'ChatGPT' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for the GPT 6.3 Astra launch, promised to boost performance.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Expect slower AI improvements until OpenAI’s next model arrives, so plan projects accordingly.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will OpenAI’s fixes revive AI tools?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI reportedly sees major revenue slowdown\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] cover",
+      "text": "OpenAI’s revenue drops 42%.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI reportedly sees major revenue slowdown\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI reports revenue slowdown in November",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Nvidia CEO Jensen Huang testified before the House Intelligence Committee in a classified hearing on 11 December 2026, and lawmakers expressed strong concern about the company's chip export controls.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the hearing was \"Yesterday\" relative to the 11 Dec 2026 article, not on 11 Dec 2026 as claimed."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Rep.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source material provided for this incomplete claim."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Pat Fallon described the situation as either criminal activity or extreme negligence.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Rep.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Dan Crenshaw said he remained worried after the hearing.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Nvidia prepared its most detailed explanation to date on how its chips could be protected from smuggling, but the briefing failed to satisfy the committee.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The Wall Street Journal reported that the hearing prompted a broader probe into the Trump administration's Commerce Department export‑control practices.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Analysts suggest Huang must provide a clear account of the Megaspeed issue and concrete remediation steps to limit the investigation's scope.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention analysts urging Huang to give a clear account or remediation steps."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Export controls aim to prevent advanced technology from reaching hostile actors, and U.S. lawmakers monitor compliance closely.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source provides no statement about the purpose of export controls or lawmakers monitoring compliance."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Nvidia's Megaspeed chips have drawn attention because they could be repurposed for military use if illicitly shipped.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not say Megaspeed chips could be repurposed for military use."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The classified nature of the hearing limits public detail, but the growing scrutiny reflects heightened political sensitivity around AI‑related hardware.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: While the source notes the hearing is classified, it does not explicitly link growing scrutiny to heightened political sensitivity around AI‑related hardware."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Nvidia faces congressional probe over Megaspeed chips, risking export bans.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source mentions probe but does not mention risk of export bans"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Jensen Huang testified to the House Intelligence Committee about Megaspeed export controls.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source confirms appearance but does not state he testified about Megaspeed export controls"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "If chips slip abroad, they could be repurposed for military use, threatening tech jobs.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: no source information about chips being repurposed for military use or threatening tech jobs"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Lawmakers say the hearing may expand into a broader Commerce Department investigation.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Watch for further hearings that could tighten export rules on AI hardware.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will tighter controls hurt your AI projects?",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Nvidia faces probe over Megaspeed chips.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Nvidia CEO Jensen Huang testified in a classified hearing, sparking strong concern.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Rep. Pat Fallon warned the chips could enable criminal activity or negligence.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "The Wall Street Journal reported the hearing sparked a wider probe of Commerce export controls.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia faces expanding congressional scrutiny",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Two former safety employees left their AI labs this week to work on legislation.",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Gavin Weinberg, who left Anthropic, and Jasmine Wang, who was fired from OpenAI, joined the nonprofit Encode to advise on technical AI policy matters.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Their move reflects a growing belief that companies developing powerful AI cannot be trusted to self‑regulate and that lawmaking is needed to address collective‑action risks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Encode, founded in 2020, has co‑sponsored California’s SB 53, a 2025 law requiring major AI developers to disclose safety information, and helped pass New York’s RAISE Act.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The group now co‑sponsors California bill SB 27, the Keeping Human Control of AI Act, which would let the state limit compute used for frontier AI research and require a waiting period after a model’s weights are changed before further development.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Weinberg warned that Anthropic is “explicitly, intentionally racing toward recursive self‑improvement,” while Wang said limiting RSI means limiting inputs such as computing power.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Both plan to bring their insider knowledge to shape these legislative efforts.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Recursive self‑improvement (RSI) refers to AI systems that can redesign themselves to become more capable, potentially accelerating progress beyond human control.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source mentions RSI but does not define it as self‑redesigning systems accelerating beyond human control"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Critics argue that without external oversight, commercial pressure may push firms to prioritize speed over safety, creating systemic risk.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Policy proposals like SB 27 aim to create enforceable limits on compute and development cycles to mitigate these dangers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "OpenAI insider Jasmine Wang pushes California AI bill.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Gavin Weinberg left Anthropic and Jasmine Wang left OpenAI to join Encode, advising lawmakers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Their insider push could shape bills that limit compute power for frontier AI, affecting how fast models improve.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions limiting compute but does not state that this will affect how fast models improve."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch California’s SB 27 progress and any new limits on AI development this year.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "Their move may tighten AI safety rules that could impact the tools you use at work.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will tighter AI rules help or hurt innovation?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "OpenAI insider joins California AI safety bill.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Two AI safety staff left labs to push AI law.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "They left Anthropic and OpenAI to help shape AI legislation.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Weinberg says Anthropic is racing toward recursive self‑improvement.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Former AI safety staff join policy push",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "On December 1st Amazon announced a preview of Claude Managed Agents for Amazon Bedrock, letting customers build and run long‑running autonomous agents as a managed service.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The service supplies the agent loop, sandboxed infrastructure, and session‑state management so developers only need to define the task and tools.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AWS operates the loop and stores session data until the user deletes it, while the customer's AWS account controls tool execution and access permissions.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "An agent consists of repeated calls to the Claude model, each call containing the full conversation, the chosen tool request, and the tool's result, forming an \"agent loop\" as illustrated in the source's Figure 1.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The loop continues until the model decides the task is complete, then returns the final answer to the application.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Managed infrastructure removes the need for teams to write repetitive code for model calls, tool execution, state tracking, and progress streaming, which often grows complex when moving from prototype to production.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AWS provides built‑in prompt caching, the ability to steer or interrupt agents, and IAM‑based access control, all within the customer's account environment.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Claude Managed Agents build on the concept that a single model call answers one message, but many tasks require multiple steps and tool usage.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Previously, developers had to implement the loop themselves, handling tool sandboxing and state persistence, which added operational overhead.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "By offering a managed loop, AWS aims to reduce this burden and let teams focus on business‑specific logic rather than infrastructure plumbing.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Amazon launches Claude Managed Agents, cutting dev code by half.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source announces a preview, not a launch, and does not claim code reduction by half."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Amazon previewed Claude Managed Agents, a managed service for autonomous AI loops on Bedrock.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "You can define tasks and tools, while AWS handles loops, sandboxing, and state storage.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Stay tuned for when AWS opens the preview to all accounts.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention future opening of the preview to all accounts."
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "It means you can build multi‑step AI workflows faster, without writing infrastructure code.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will managed agents speed up your AI projects?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Amazon's Claude Agents Previewed",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Amazon preview lets customers run autonomous AI agents as a managed service.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "Developers only define tasks and tools while AWS runs the loop and stores data.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "The managed loop removes the need to write complex code for model calls and tools.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Claude Managed agents on Amazon Bedrock",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Sen.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Elizabeth Warren, incoming chair of the Senate Banking Committee, announced a plan to tighten AI regulation on Wednesday at the Council on Foreign Relations.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "She said executives whose AI models cause harm should face civil and criminal penalties, including possible jail time.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The agenda includes creating a new AI regulator and banning self‑improving models.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Warren’s priorities were outlined after a recent grilling of Nvidia CEO Jensen Huang by the committee, and she intends to block any new AI models that do not meet government safety standards.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "She also wants to enforce antitrust laws against AI firms, echoing her earlier platform to break up Big Tech.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Warren criticized tech leaders like Microsoft president Brad Smith for low credibility on regulation and called for uniform rules for all companies, including Anthropic.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The Senate Banking Committee will gain a Democratic majority on January 3, giving Warren leverage to shape AI policy.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Democratic' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Her stance reflects growing concern that rapid AI development could cause public harm without clear oversight.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "By targeting high‑profile executives and proposing strict safeguards, she aims to prevent a regulatory lag similar to past technology rollouts.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention preventing a regulatory lag similar to past technology rollouts."
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Warren threatens jail for AI execs causing harm.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Warren proposes civil and criminal penalties, even jail, for executives whose AI models cause harm.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "That could mean tighter safety checks before new AI tools reach your phone or workplace.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch the Senate Banking Committee’s new Democratic majority on Jan 3 for the first votes on her rules.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Democratic' not in cited source",
+        "name 'Jan' not in cited source"
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Expect AI services you use to face new safety reviews and possible shutdowns if they’re unsafe.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will tougher AI rules help or hurt innovation?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Warren pushes jail for unsafe AI.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Warren pushes tough AI rules as Banking chair",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "The slowdown signals reduced spending by major corporate customers, which could limit funding for new AI projects and affect downstream businesses that rely on OpenAI’s models",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Consumers may see fewer feature updates or price changes as OpenAI adjusts its product strategy after the underperforming GPT 6.2 launch",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "OpenAI sees 42% revenue drop in November, hurting enterprise users.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI reportedly sees major revenue slowdown\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "OpenAI’s enterprise sales fell 42% and overall revenue stalled around $50 billion.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "If your company relies on OpenAI’s AI tools, spending may stay flat or shrink.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Watch for the upcoming GPT 6.3 Astra launch, which OpenAI says aims to lift growth.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Read the report to see how OpenAI’s slowdown could affect the AI tools you use at work.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will OpenAI’s slowdown change your AI strategy?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI reportedly sees major revenue slowdown\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "OpenAI’s 42% revenue drop.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"OpenAI reportedly sees major revenue slowdown\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Amazon previewed Claude agents Dec 1, letting devs run autonomous tools.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "On Dec 1 Amazon announced a preview of Claude Managed Agents as a managed service.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Developers now only define tasks and tools; AWS handles loops, sandboxing, and state.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Teams can delete session data, but AWS retains it until then.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "If you build AI tools, you can skip infrastructure code and focus on business logic.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will managed AI agents speed up your projects?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Amazon previews Claude agents service.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 15,
+  "cards_repaired": 1,
+  "cards_fallback": 1,
+  "unused": 30,
+  "date": "2026-12-13",
+  "slug": "2026-12-13-openai-reports-sharp-revenue-slowdown-in-november",
+  "model": "groq:openai/gpt-oss-120b"
+}

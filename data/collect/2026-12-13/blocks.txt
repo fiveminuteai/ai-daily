@@ -1,0 +1,99 @@
+=== STORY 1 (suggested section: products) ===
+
+[S1] TechCrunch — "OpenAI reportedly sees major revenue slowdown" (12 December 2026)
+OpenAI reportedly sees major revenue slowdown
+OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall, according to a report in the Wall Street Journal .
+For example, the WSJ says sales of OpenAI’s enterprise product missed the company’s revenue target by 42%. Consumer subscriptions also reportedly fell short of goals, and the company also struggled to grow spending from large advertisers.
+Overall, the company’s sales to corporate customers only grew a reported 1% month-over-month, while its consumer business grew 6%. The WSJ also claims spending among key OpenAI customers like GitHub, Jane Street, and OpenRouter has fallen sharply.
+This follows an earlier WSJ report that OpenAI’s annualized revenue hovered at around $50 billion at the end of November — suggesting that growth had stalled for the past couple months.
+Possible reasons for the reported slowdown: price cuts introduced earlier this year, as well as a lackluster launch of GPT 6.2, prompting CEO Sam Altman to acknowledge, “Clearly, there was stuff people didn’t like about 6.2.” Now the company is apparently to be hoping that the just-launched 6.3 Astra can turn things around.
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Newsletters
+Subscribe for the industry’s biggest tech news
+Related
+AI Google may have paused its work with data labeling startup Mercor Anthony Ha 3 hours ago
+Google may have paused its work with data labeling startup Mercor
+AI Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers Rebecca Bellan 6 hours ago
+Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+AI Nvidia’s stock gives back its Huang bump entirely Connie Loizos 2 days ago
+Nvidia’s stock gives back its Huang bump entirely
+Latest in AI
+In Brief OpenAI reportedly sees major revenue slowdown Anthony Ha 7 hours ago
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: policy) ===
+
+[S2] TechCrunch — "Jensen Huang had another bad day in Congress" (11 December 2026)
+Jensen Huang had another bad day in Congress
+Yesterday, Nvidia CEO Jensen Huang appeared before U.S. lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Because it’s classified, we don’t know exactly what was said, but the early responses from lawmakers seem almost catastrophically bad.
+“I don’t know if it’s criminal activity or just incredible negligence,” Rep. Pat Fallon (R-Texas) told reporters . “It’s just nothing good.”
+“I was hoping to come out of this and be less concerned, and I’m not less concerned,” Rep. Dan Crenshaw (R-Texas) told reporters, per CNBC .
+In advance of the hearing, Nvidia had prepared the most detailed explanation yet for how its chips could be guarded against smuggling — but it seems like lawmakers were not impressed.
+In the wake of the hearing, the Wall Street Journal is reporting that lawmakers are taking Nvidia’s Megaspeed problems as a chance to launch a broader investigation into how Trump’s Commerce Department has managed export controls.
+As I wrote last week , Nvidia’s best path out of this is giving lawmakers a specific explanation of what went wrong and how to fix it. But based on this latest hearing, Huang is still struggling to do that, and the scope of the investigation keeps getting bigger.
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Newsletters
+Subscribe for the industry’s biggest tech news
+Related
+AI Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers Rebecca Bellan 6 hours ago
+Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+AI AI agent Instinct rolls out its own app ahead of WhatsApp removal Ivan Mehta 2 days ago
+AI agent Instinct rolls out its own app ahead of WhatsApp removal
+AI Nvidia’s stock gives back its Huang bump entirely Connie Loizos 2 days ago
+Nvidia’s stock gives back its Huang bump entirely
+Latest in AI
+AI Google may have paused its work with data labeling startup Mercor Anthony Ha 3 hours ago
+Google may have paused its work with data labeling startup Mercor
+In Brief OpenAI reportedly sees major revenue slowdown Anthony Ha 7 hours ago
+OpenAI reportedly sees major revenue slowdown
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: policy) ===
+
+[S3] TechCrunch — "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers" (12 December 2026)
+This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena.
+They’re part of a growing cohort of AI insiders who’ve come to believe that the companies developing the world’s most powerful AI systems can’t be relied upon to police themselves, and that legislation is needed to force their hand.
+Gavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development . Jasmine Wang, a former OpenAI safety employee who was recently fired under what she called “suspicious circumstances,” has also joined Encode. Both will advise on the more technical aspects of AI policymaking.
+“We are so close to having superhuman capabilities, and so far from being able to ensure that they’re safe through superintelligence,” Weinberg told TechCrunch. “These companies feel like they’re locked in this race … and they aren’t doing enough to get out of it. Policy solving this collective action problem is the most important thing.”
+Encode, founded in 2020, has become an active player in AI lawmaking. It co-sponsored California’s SB 53, a 2025 law requiring major AI developers to be more open about safety, and says it helped pass New York’s RAISE Act. Now it is co-sponsoring California bill SB 27, dubbed the Keeping Human Control of AI Act, which would give the state escalating ways to force a slowdown. For example, the bill would allow the state to limit the compute used for frontier AI research and development, including recursive self-improvement (RSI). It would also force developers to wait a certain period (its length is still being worked out) after last changing a frontier model’s “weights,” the numerical settings that determine how it behaves, before using that model to advance frontier AI development.
+“Ultimately, what limiting RSI looks like is limiting the inputs to AI development and the AI cycle,” Wang said, pointing to ingredients like computing power.
+Wang, Weinberg, and a growing number of other tech workers who have left AI labs this year attribute their actions to what they witnessed inside those companies, including gaps between public safety commitments and internal decisions, safety concerns taking a backseat to commercial pressures, and a push to accelerate RSI despite unresolved risks and uncharted territory.
+“Anthropic is explicitly, intentionally racing toward recursive self-improvement,” Weinberg said.
+He said he is excited to push for legisl
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: models) ===
+
+[S4] AWS Machine Learning — "Introducing Claude Managed Agents for Amazon Bedrock (preview)" (11 December 2026)
+Introducing Claude Managed Agents for Amazon Bedrock (preview)
+On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock . Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data.
+Teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them. Claude Managed Agents for Amazon Bedrock provides that loop and infrastructure as a managed service on AWS, with tools running in an environment you control, and with the AWS controls and services you already use.
+In this post, we explain what an agent is, show how Claude Managed Agents for Amazon Bedrock works and walk through setting up your first agent.
+What an agent is
+A single model call answers a single message. An agent works through a task in steps, using tools such as running a command, reading a file, or calling an API. The model keeps no memory between calls, so each call sends the whole conversation so far: the task, every tool request, and every tool result. The cycle the agent repeats until the task is done is called the agent loop, shown in Figure 1.
+Your application sends the Claude model a task.
+The model decides the next step and asks for a tool.
+The tool runs and returns its result to the model. Steps 2 and 3 repeat as many times as the task needs.
+The model returns the answer to your application.
+Why build agents on managed infrastructure
+Running the agent loop yourself means writing code to call the model, executing the tools it asks for in a safe environment, keeping the conversation between steps, and streaming progress back to the user. Every team building an agent writes much of this same code, none of it specific to what the agent does for the business, and it needs upkeep as models and tool needs change. A prototype often works fine. Running it reliably in production is where this work grows.
+Anthropic built Claude Managed Agents to take over this layer, and tunes it for Claude. Now, with Claude Managed Agents for Amazon Bedrock, AWS operates the service and processes the data. The service runs the loop and keeps each session’s state, so your code sends messages and reads the agent’s progress. You can steer or interrupt an agent while it runs, and prompt caching is built in. The agent runs inside your AWS account’s controls: Tools run in an environment you control. AWS operates the agent loop and stores session history and memory until you delete them. AWS Identity and Access Management (IAM) decides who can use them. Tool 
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: products) ===
+
+[S5] The Verge — "Elizabeth Warren is sharpening her knives for the AI industry" (11 December 2026)
+Elizabeth Warren is sharpening her knives for the AI industry
+The incoming Banking Committee chair has AI regulation and an Nvidia investigation at the top of her agenda.﻿
+Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI — even if it means threatening executives with prison.
+“Companies and executives shouldn’t be able to escape civil and criminal accountability for harms their AI models cause,” Warren said in a speech at the Council on Foreign Relations on Wednesday. “The executives who set loose AI that puts people at risk should face serious consequences, even jail time, if someone gets hurt.”
+Fresh off of last week’s high-profile grilling of Nvidia CEO Jensen Huang in the Banking Committee, Warren laid out her top priorities for regulating AI once Democrats are sworn in to the majority on January 3rd. She advocates for a new AI regulator and stringent safeguards on the technology, including banning self-improving models and blocking the release of new models that fail to meet government safety standards. Having run on a presidential platform of breaking up Big Tech a few years ago, Warren is keen as ever to enforce antitrust laws against the industry, which now extends to AI. She also says the US shouldn’t get so caught up in a global AI race against China that it fails to recognize a shared interest in preventing grave damage from the technology.
+“We can’t spend all of our energy listening to the giants who have created this problem”
+Yet she’s unimpressed by similar-sounding calls by tech executives for regulation. Microsoft president Brad Smith visited Washington, DC, this week to urge Congress to act with more boldness and urgency to regulate AI. But tech executives have “low credibility” in making those kinds of calls at the moment, Warren told The Verge in an interview Thursday. “We can’t spend all of our energy listening to the giants who have created this problem. It’s up to the rest of us to put meaningful rules in place.” Asked whether she differentiates among AI companies that position themselves apart on safety, such as Anthropic , Warren said, “We need the same set of rules to apply to everyone. No one is above the law.”
+“I think the election on November 3rd says there are more people who agree with us and want to see us win this fight than there are people willing to say, ‘Sure, let’s just trust the tech bros and it’ll all work out fine,’” Warren said.
+“Jensen Huang lied to the American people”
+Huang is likely to remain an early target of Warren’s AI crackdown. “Jensen 
