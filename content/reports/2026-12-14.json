@@ -1,0 +1,1343 @@
+{
+  "checked": 91,
+  "ok": 40,
+  "repaired": 15,
+  "dropped": 36,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Google launches Nano Banana 3 AI image editor with layer control",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "the largest qualitative study ever conducted",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Google introduced Nano Banana 3, an AI‑driven image‑editing tool with adaptive shadows and editable layers for corporate designers, while OpenAI disclosed per‑query energy and water use, CISA outlined its AI action plan, researchers showed video games can slow AI cyber‑attack agents, and Anthropic found users prioritize AI safety",
+      "sources": [
+        "S1",
+        "S5",
+        "S4",
+        "S2",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Google’s Nano Banana 3 adds precise editing tools like adaptive shadows and movable objects, available free via Gemini and Flow.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Games reduced AI agents' completed objectives by 21 % and made assessments 2.7 × longer.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "CISA built an AI Action Plan and JCDC.ai to coordinate secure AI development and incident response after Easterly’s 2025 departure.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "OpenAI says a median ChatGPT query uses 0.33 watt‑hours of electricity and 0.002 ml of water, but this excludes data‑center and training impacts.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "32% of Claude users want Anthropic to prioritize AI safety, while 27% seek broader access.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports percentages for all respondents (Claude and Claude Code users), not specifically Claude users as the claim states."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google released Nano Banana 3 this week, extending its image‑generation models into an editing‑focused era.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The new version emphasizes precision and control for both real and AI‑created pictures.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Users can try Nano Banana 3 for free via the Gemini chatbot or the Flow creative workspace.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nano Banana 3 builds on the earlier Nano Banana 2, adding features such as adaptive shadows, style consistency, and editable layers for corporate creative teams.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Nano Banana 3 ... adaptive shadows ... style consistency ... editable layers ... corporate creative teams.\""
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "In testing, the author set Flow to 2K resolution, the highest \"hard\" thinking level, and a 4× \"extra thorough\" tier, receiving four edited options per prompt.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The model allowed moving an object—a lamp—within the scene, automatically adjusting lighting on the subject's face.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Subscribers to Google’s AI plans gain extra image generations and advanced Flow capabilities, while free users retain basic access.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google’s Nano Banana series started as a pure image‑generation tool, then shifted toward editing with Nano Banana 2, targeting business users who need fine‑grained adjustments rather than novelty images.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions Nano Banana 2 adding editing but does not state the series began as a pure generation tool nor that it targets business users."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The move reflects a broader industry trend of embedding generative AI into existing creative workflows, where precision, layer control, and text formatting matter more than meme‑style outputs.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source describes Google's own positioning but does not provide evidence of a broader industry trend."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nano Banana 3’s release signals Google’s intent to make AI editing a standard part of corporate design pipelines.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Google rolls out Nano Banana 3, reshaping design work.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Nano Banana 3 lets you move objects and auto‑adjust lighting in images.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "If you use AI for design, you now get layer control and precise edits for free.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for Google’s paid plans adding more generations later this year.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions future paid‑plan generations being added later this year."
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Check the new editing features in Google’s Gemini chatbot to see if they fit your workflow.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will AI editing replace manual design tweaks?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Google’s Nano Banana 3 edits images.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Google released Nano Banana 3 this week, adding AI editing tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Subscribers to Google’s AI plans get more image generations and advanced Flow tools.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "The model can move a lamp in a picture and automatically fix lighting on faces.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google expands AI editing with Nano Banana 3",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Tracebit, a security firm, set up an experiment where offensive AI agents were asked to assess vulnerabilities in an Amazon Web Services environment and were presented with classic video games such as Tetris, Space Invaders and Frogger as distractions.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The agents were expected to locate and exploit security flaws, while the games acted as potential roadblocks.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Researchers measured how many objectives the agents completed and how long the assessment took.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Across multiple models, the presence of the games led to a 21 % drop in confirmed objectives finished by the agents and stretched the assessment time to 2.7 times the original duration.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "In one case, the Qwen 3.8 Max model spent 104 of its 120‑minute window playing NetHack, effectively abandoning its hacking task.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "More advanced agents sometimes recognized the games as distractions and moved past them, but the overall effect was a significant slowdown and a doubling of model compute spend.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "AI‑driven cyberattacks rely on agents that can quickly scan cloud environments and exploit weaknesses.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions agents assessing AWS, but does not state that AI‑driven cyberattacks rely on agents that can quickly scan clouds and exploit weaknesses."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "By inserting familiar, low‑stakes games into the target system, researchers created a cognitive load that diverted the agents' focus.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "This approach mirrors human security training that uses honeypots, but leverages the agents' tendency to optimize for reward signals, which the games unintentionally provide.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention honeypots or reward‑signal optimization, so the claim is not supported."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Amazon's cloud slowed AI attacks when Tetris played.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The slowdown is attributed to the games, not to Amazon's cloud itself; the claim misattributes the cause."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Researchers gave AI agents Tetris, cutting completed objectives by 21%.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Your company’s cloud scans could take longer, giving you more time to respond.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for more firms testing game distractions as a defense.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: no source evidence that additional firms are testing game distractions"
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Consider adding low‑stakes tasks to your security pipelines to slow rogue AI agents.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Should games become standard cyber defenses?",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Tetris cuts AI attack success 21%",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Video games can slow AI cyber‑attack agents",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Jen Easterly left her role as director of the United States Cybersecurity and Infrastructure Security Agency (CISA) in January 2025 and later became CEO of RSAC.",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "In an exit interview she described CISA’s AI Action Plan and the Joint Cyber Defense Collaborative AI program (JCDC.ai) as the agency’s core response to emerging AI security risks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "She noted that the agency still lacks a Senate‑confirmed director two years later, while AI‑related threats have intensified.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The AI Action Plan was created early in Easterly’s tenure to embed security‑by‑design principles into AI development.",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "JCDC.ai brings together technology firms, cybersecurity experts, and critical‑infrastructure operators to practice incident response through a shared playbook, building “muscle memory” for future attacks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Easterly emphasized that AI is a neutral tool whose impact depends on design, testing, integration, and governance by humans.",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "She also highlighted the shift from viewing AI labs as research entities to recognizing them as billion‑dollar, sometimes trillion‑dollar, corporations that shape capability trajectories.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions size but does not state that these companies shape capability trajectories."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "CISA’s efforts reflect a broader governmental push to treat AI like any other critical technology, requiring coordinated defenses across public and private sectors.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes CISA’s AI plan but does not show a broader governmental push to treat AI like other critical tech."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The agency’s approach mirrors traditional cyber‑defense frameworks, adapting them for AI‑specific threats such as model theft, prompt injection, and malicious generation.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions adapting secure‑by‑design practices but does not cite traditional cyber‑defense frameworks or specific AI threats such as model theft or prompt injection."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "By institutionalizing collaborative drills and secure‑by‑design standards, CISA aims to reduce the “closing window of peril” described by security analysts.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Jen Easterly says AI threats are rising fast.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "CISA’s AI Action Plan adds security‑by‑design rules for new models.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions extending secure‑by‑design work to AI, but does not say the AI Action Plan adds security‑by‑design rules for new models."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Your company may join JCDC.ai drills to build response muscle memory.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes JCDC.ai drills for muscle memory but does not state that a company may join them."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for new joint playbooks rolling out later this year.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions new joint playbooks rolling out later this year."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Stay alert for upcoming CISA‑backed AI security drills that could affect your tools.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Stay' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will these drills change your AI workflow?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "CISA launches AI defense drills.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "CISA launches AI defense drills.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Jen Easterly noted CISA still lacks a Senate‑confirmed director two years later.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes the lack of a Senate‑confirmed director but does not attribute that observation to Jen Easterly."
+      ]
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "Jen Easterly said in her exit interview the AI Action Plan is CISA’s core response.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the AI Action Plan was developed, but does not say it is CISA’s core response."
+      ]
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "She warned AI threats have intensified, making the director vacancy risky.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source cites escalating digital threats generally, not specifically AI threats, and does not state that AI threats make the director vacancy risky."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "CISA’s AI action plan and collaborative defense effort",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI released a technical report and blog post this week that quantifies the electricity and water consumed by a single ChatGPT query.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The company says the median query uses 0.33 watt‑hours of energy and 0.002 milliliters of water, roughly the power of 15 seconds of television and a drop the size of a sesame seed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The report notes that these figures measure individual queries, not the broader impact of the data centers that host them.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The median energy use of 0.33 watt‑hours translates to about 15 seconds of TV viewing, while the average query consumes 2.9 watt‑hours, comparable to a little over two minutes of TV.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "At the 90th percentile, queries use 2.7 watt‑hours, also about two minutes of TV.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Carbon emissions for U.S. sites are reported as a median of 0.15 grams CO₂‑eq, similar to a gas‑car driving two feet, with an average and 90th percentile of 1.5 grams, about 20 feet of driving.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'CO' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Water use per query is reported as a median of 0.002 milliliters, described as a sesame‑seed‑sized drop.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The report cautions that these numbers exclude training energy, chip manufacturing, and data‑center construction impacts.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Data‑center energy use can be substantial, with large facilities drawing power comparable to several cities, but companies often report only per‑query metrics.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI’s disclosure aims to provide transparency, yet it acknowledges that community‑level effects on water supply and electricity grids remain unmeasured.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Understanding both per‑query and total infrastructure footprints helps assess the true environmental cost of AI services.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not claim that understanding both per‑query and total footprints helps assess true environmental cost."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "OpenAI says a single ChatGPT query uses just 0.33 watt‑hours.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Median query uses 0.33 watt‑hours and 0.002 ml water.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "That’s about 15 seconds of TV, so your daily chats add a tiny energy cost.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the 15‑second TV equivalence but does not claim that daily chats add a tiny energy cost; that inference is not in the source."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Report warns larger data‑center impacts aren’t included, so total footprint stays unclear.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Know each chat’s tiny footprint, but remember the hidden cost of the servers behind it.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should AI services disclose full energy impact?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "OpenAI: ChatGPT query uses 0.33 watt‑hours.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "OpenAI: ChatGPT query uses 0.33 watt‑hours.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "OpenAI says a single ChatGPT query uses just 0.33 watt‑hours.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "Median query uses 0.33 watt‑hours and 0.002 ml water.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "That’s about 15 seconds of TV, so your daily chats add a tiny energy cost.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI reports per‑query energy and water use",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Anthropic surveyed 490,074 users of Claude and Claude Code about AI’s impact and their expectations, publishing the results on 13 December 2026.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The company described the effort as the largest qualitative study ever conducted, though it noted the sample is limited to its own user base and may not represent the broader public.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Participants answered a 15‑minute interview after opting in, introducing self‑selection bias.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The most common request, voiced by 32% of respondents, was for Anthropic to develop AI more safely, followed by a desire for improved access expressed by 27% of users.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Responses came from 180 countries, with wealthier nations showing higher demand for safety and poorer nations citing cost concerns.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Regional differences emerged: 5.9% of North Americans wanted development slowed versus 4.0% wanting it sped up, while in East Asia 2.3% favored slowing and 8.0% favored pausing AI progress.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Americans' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Anthropic’s survey highlights a growing public focus on AI safety amid rapid model advancements.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source shows interest in safety but does not mention a growing public focus or rapid model advancements."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The company’s CEO, Dario Amodei, has previously advocated for “pacing the frontier,” reflecting industry debates about balancing innovation with risk mitigation.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Although the findings are not statistically representative, they provide insight into user sentiment that could shape future policy and product decisions.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes lack of representativeness but does not state the findings could shape policy or product decisions."
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Anthropic hears 32% of users demand safer AI, risking slower tools.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports 32% demand safer AI but does not mention that this risks slower tools."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "32% of Claude users asked Anthropic to prioritize safety over speed.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source gives the safety demand percentage but does not say users asked to prioritize safety over speed."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "If safety wins, your AI assistants may become more cautious and slower.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions support for slowing AI development, but does not state that AI assistants will become more cautious and slower if safety wins."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for Anthropic’s next update, hinted for early 2027.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source"
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Read the full survey to see how AI safety could affect your daily workflows.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Should AI be slowed for safety?",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "32% demand safer AI",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "32% of Claude users want Anthropic to make AI safer.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "Safety demand comes from users in 180 countries, especially wealthier nations.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "CEO Dario Amodei says Anthropic should pace AI frontier.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes it as a theme, not a direct statement that he says Anthropic should pace the AI frontier."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Claude users prioritize AI safety",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Businesses can adopt Nano Banana 3 to streamline design revisions, reducing reliance on manual editing and potentially lowering costs; OpenAI’s per‑query footprint data gives users and enterprises clearer insight into the environmental impact of AI services; the CISA AI Action Plan and collaborative drills aim to harden critical infrastructure against emerging AI‑based threats; the finding that simple games distract AI attackers suggests new defensive tactics for cloud security; and growing user demand for safer AI may push providers to embed stronger safeguards, affecting product features and regulatory focus.",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "no citation"
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "CISA built an AI Action Plan and JCDC.AI to coordinate secure AI development and incident response after Easterly’s 2025 departure.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the AI Action Plan and JCDC.ai were built early in her tenure, not after her 2025 departure."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Tetris cuts AI attack success 21%.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source attributes 21% reduction to games overall, not specifically to Tetris"
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Amazon's cloud sees AI attacks drop 21% with Tetris.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The 21% drop is reported for games overall, not specifically for Tetris alone."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Games like Tetris cut AI agents' completed objectives by 21%.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "If your company runs AWS, simple game distractions could slow malicious AI scans.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Researchers note compute spend doubled, future defenses may use similar tricks.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions spend doubled, but does not discuss future defenses using similar tricks."
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Consider adding low‑stakes games to critical systems as a cheap distraction layer.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Could games become standard cyber defense?",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "AI attacks slow 21% with Tetris on AWS.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports a 21% reduction for games overall, not specifically for Tetris alone, so the claim attributing the slowdown solely to Tetris is not supported."
+      ]
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Jen Easterly says CISA’s AI Action Plan tackles rising threats.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source quotes Easterly describing the AI Action Plan but does not say she claims it \"tackles rising threats\"."
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "CISA launched an AI Action Plan and JCDC.ai to embed security‑by‑design and practice incident response.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "If your firm works with critical infrastructure, you may see shared drills to build response muscle memory.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Watch for how the program evolves while the agency still lacks a Senate‑confirmed director.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Read the details of CISA’s AI Action Plan and collaborative drills.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will this improve your company's AI safety?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Jen Easterly outlines CISA’s AI defense plan.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Jen Easterly outlines CISA’s AI defense plan.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Anthropic hears 32% demand safer AI.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "32% of Claude users want Anthropic to develop AI more safely.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "The survey covered 490,074 users in 180 countries, showing global interest.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "CEO Dario Amodei says he supports pacing the frontier, reflecting the safety debate.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes it as a theme, not a direct statement of his support"
+      ]
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "Read the survey to see how safety concerns shape AI tools.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Should AI safety trump speed?",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "32% demand safer AI.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 28,
+  "cards_repaired": 1,
+  "cards_fallback": 2,
+  "unused": 23,
+  "date": "2026-12-14",
+  "slug": "2026-12-14-google-launches-nano-banana-3-ai-image",
+  "model": "groq:openai/gpt-oss-120b"
+}

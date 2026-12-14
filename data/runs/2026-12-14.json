@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-14",
+ "started_at": "2026-12-14T00:15:39+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 9.0,
+   "items": 469,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 0
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 7
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 7
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 2
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 3
+    },
+    "github": {
+     "status": "ok",
+     "items": 13
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.6,
+   "stories": 19,
+   "editor": true,
+   "top": [
+    {
+     "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+     "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+     "score": 6.57,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "score": 6.19,
+     "interest": 8.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "mlq.ai (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "score": 6.0,
+     "interest": 7.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+     "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+     "score": 5.35,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+     "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+     "score": 5.34,
+     "interest": 8.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "score": 5.24,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Claude users’ biggest request is AI safety",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "score": 4.99,
+     "interest": 5.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google may have paused its work with data labeling startup Mercor",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "score": 4.67,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+     "score": 4.44,
+     "interest": 4.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+     "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+     "score": 4.37,
+     "interest": 6.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+     "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+     "score": 4.1,
+     "interest": 6.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": false
+    },
+    {
+     "title": "AI is writing the equivalent of the public internet every 15 days",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "score": 3.99,
+     "interest": 4.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "sid.ai (via Hacker News)"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+     "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+     "score": 6.57,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "score": 6.0,
+     "interest": 7.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+     "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+     "score": 5.35,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "score": 5.24,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Claude users’ biggest request is AI safety",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "score": 4.99,
+     "interest": 5.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.3,
+   "articles": 10,
+   "with_text": 10
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 9.8,
+   "word_count": 954,
+   "sources": 6
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.9,
+    "reel_desk": 962.0,
+    "layer1": 0.2,
+    "layer2": 868.5,
+    "gate": 1.5
+   },
+   "layer1": {
+    "checked": 112,
+    "ok": 82,
+    "repaired": 22,
+    "dropped": 8
+   },
+   "layer2": {
+    "checked": 91,
+    "ok": 40,
+    "repaired": 15,
+    "dropped": 36
+   },
+   "unused": 23,
+   "fails": [
+    "no 'why it matters'"
+   ],
+   "reel_desk": [
+    {
+     "story": "Google expands AI editing with Nano Banana 3",
+     "reel": 7,
+     "rubric": 7,
+     "chief": 7.0,
+     "why": "Google's new design AI tool impacts many designers directly",
+     "hook": "Google rolls out Nano Banana 3, reshaping design work.",
+     "chosen": true
+    },
+    {
+     "story": "Video games can slow AI cyber‑attack agents",
+     "reel": 5,
+     "hook": "Games reduced AI agents' completed objectives by 21 % and made assessments 2.7 × longer.",
+     "chosen": false
+    },
+    {
+     "story": "CISA’s AI action plan and collaborative defense effort",
+     "reel": 8,
+     "hook": "The AI Action Plan was created early in Easterly’s tenure to embed security‑by‑design principles into AI development.",
+     "chosen": true
+    },
+    {
+     "story": "OpenAI reports per‑query energy and water use",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 4.0,
+     "why": "Energy data is niche and less urgent for viewers",
+     "hook": "OpenAI says a single ChatGPT query uses just 0.33 watt‑hours.",
+     "chosen": false
+    },
+    {
+     "story": "Claude users prioritize AI safety",
+     "reel": 7,
+     "hook": "Anthropic hears 32% demand safer AI.",
+     "chosen": true
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-14-google-launches-nano-banana-3-ai-image",
+ "finished_at": "2026-12-14T00:49:31+00:00",
+ "seconds": 2032.9
+}
