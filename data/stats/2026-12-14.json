@@ -1,192 +1,56 @@
 {
  "date": "2026-12-14",
- "collected_at": "2026-12-14T07:36:41+00:00",
+ "collected_at": "2026-12-14T18:00:40+00:00",
  "website": {
-  "status": "ok",
-  "visitors_28d": 91,
-  "visitors_day": 1,
-  "daily": [
-   {
-    "day": "2026-11-17",
-    "visitors": 1
-   },
-   {
-    "day": "2026-11-18",
-    "visitors": 11
-   },
-   {
-    "day": "2026-11-19",
-    "visitors": 3
-   },
-   {
-    "day": "2026-11-20",
-    "visitors": 6
-   },
-   {
-    "day": "2026-11-21",
-    "visitors": 9
-   },
-   {
-    "day": "2026-11-22",
-    "visitors": 4
-   },
-   {
-    "day": "2026-11-23",
-    "visitors": 0
-   },
-   {
-    "day": "2026-11-24",
-    "visitors": 9
-   },
-   {
-    "day": "2026-11-25",
-    "visitors": 2
-   },
-   {
-    "day": "2026-11-26",
-    "visitors": 1
-   },
-   {
-    "day": "2026-11-27",
-    "visitors": 0
-   },
-   {
-    "day": "2026-11-28",
-    "visitors": 4
-   },
-   {
-    "day": "2026-11-29",
-    "visitors": 3
-   },
-   {
-    "day": "2026-11-30",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-01",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-02",
-    "visitors": 4
-   },
-   {
-    "day": "2026-12-03",
-    "visitors": 17
-   },
-   {
-    "day": "2026-12-04",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-05",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-06",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-07",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-08",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-09",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-10",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-11",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-12",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-13",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-14",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-15",
-    "visitors": 0
-   }
-  ],
-  "top_paths": [
-   {
-    "path": "/",
-    "title": "Five Minute AI",
-    "visitors": 11
-   },
-   {
-    "path": "/posts/2026-12-06-openai-and-anthropic-flag-long-standing-cryptography/verification",
-    "title": "Verification log · 6 Dec 2026 · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/privacy",
-    "title": "Privacy policy · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/posts/2026-12-03-openai-adds-proactive-dots-assistants-to-chatgpt",
-    "title": "OpenAI adds proactive “dots” assistants to ChatGPT Plus · Five Minute AI",
-    "visitors": 1
-   }
-  ],
-  "top_refs": [
-   {
-    "name": "(direct)",
-    "visitors": 10
-   },
-   {
-    "name": "Google",
-    "visitors": 1
-   },
-   {
-    "name": "www.facebook.com",
-    "visitors": 1
-   },
-   {
-    "name": "teams.public.onecdn.static.microsoft",
-    "visitors": 1
-   },
-   {
-    "name": "fiveminuteai.net",
-    "visitors": 1
-   }
-  ],
-  "reads_7d": {
-   "post_views": 2,
-   "read_30s": 0,
-   "read_half": 0,
-   "read_end": 0,
-   "read_end_rate": 0.0
-  }
+  "status": "error",
+  "error": "HTTP 404"
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 15,
-  "media_count": 139,
+  "media_count": 141,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 129,
+   "views": 150,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18007344735009527",
+    "timestamp": "2026-12-14T12:31:18+0000",
+    "permalink": "https://www.instagram.com/reel/Dg7dVFyAiZF/",
+    "type": "VIDEO",
+    "caption": "OpenAI says a single ChatGPT query uses just 0.33 watt-hours.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 1.4,
+    "skip_rate": 66.7,
+    "reposts": 0
+   },
+   {
+    "id": "17921197896542223",
+    "timestamp": "2026-12-14T10:31:40+0000",
+    "permalink": "https://www.instagram.com/reel/Dg7Pm8gJ55f/",
+    "type": "VIDEO",
+    "caption": "Anthropic hears 32% demand safer AI.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 1.9,
+    "skip_rate": 66.7,
+    "reposts": 0
+   },
    {
     "id": "18135321883771771",
     "timestamp": "2026-12-14T07:32:09+0000",
@@ -195,13 +59,13 @@
     "caption": "Google rolls out Nano Banana 3, reshaping design work.",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 0,
+    "reach": 6,
+    "views": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "skip_rate": 0,
+    "avg_watch_s": 2.2,
+    "skip_rate": 66.7,
     "reposts": 0
    },
    {
@@ -212,8 +76,8 @@
     "caption": "Google launches Nano Banana 3 AI image editor with layer control",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 0,
+    "reach": 2,
+    "views": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -229,13 +93,13 @@
     "caption": "Warren threatens jail for AI execs causing harm.",
     "likes": 0,
     "comments": 0,
-    "reach": 15,
-    "views": 18,
+    "reach": 140,
+    "views": 151,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 4.2,
-    "skip_rate": 66.7,
+    "avg_watch_s": 6.6,
+    "skip_rate": 40.3,
     "reposts": 0
    },
    {
@@ -246,13 +110,13 @@
     "caption": "Amazon previewed Claude agents Dec 1, letting devs run autonomous tools.",
     "likes": 0,
     "comments": 0,
-    "reach": 9,
-    "views": 12,
+    "reach": 12,
+    "views": 15,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 2.3,
-    "skip_rate": 88.9,
+    "avg_watch_s": 2.2,
+    "skip_rate": 83.3,
     "reposts": 0
    },
    {
@@ -280,8 +144,8 @@
     "caption": "OpenAI reports sharp revenue slowdown in November",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 5,
+    "reach": 2,
+    "views": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1045,13 +909,13 @@
     "caption": "Google will turn Search into personal knowledge agent for you.",
     "likes": 0,
     "comments": 0,
-    "reach": 116,
-    "views": 131,
+    "reach": 117,
+    "views": 132,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 9.6,
-    "skip_rate": 34.2,
+    "avg_watch_s": 9.5,
+    "skip_rate": 34.7,
     "reposts": 0
    },
    {
@@ -1342,40 +1206,6 @@
     "avg_watch_s": 4.5,
     "skip_rate": 70.2,
     "reposts": 0
-   },
-   {
-    "id": "18117065834135225",
-    "timestamp": "2026-11-20T13:32:26+0000",
-    "permalink": "https://www.instagram.com/reel/Df9xOA2irGa/",
-    "type": "VIDEO",
-    "caption": "Anthropic listed on Nasdaq at $111.50, reporting an $80.7 billion loss and $16.3 billion r",
-    "likes": 1,
-    "comments": 0,
-    "reach": 54,
-    "views": 64,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 4.6,
-    "skip_rate": 70.7,
-    "reposts": 0
-   },
-   {
-    "id": "18181322104386876",
-    "timestamp": "2026-11-20T10:31:56+0000",
-    "permalink": "https://www.instagram.com/p/Df9cpLCl4dT/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "A viral post listed 30 Claude plugins by GitHub stars. We read their GitHub pages. Five th",
-    "likes": 0,
-    "comments": 0,
-    "reach": 3,
-    "views": 7,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
    }
   ]
  },
@@ -1388,87 +1218,94 @@
   "subscribers": 6,
   "channel_views": 620,
   "shorts": {
+   "hHcnNA-jf3A": {
+    "title": "OpenAI says a single ChatGPT query uses just 0.33 watt‑hours",
+    "published": "2026-12-14T15:01:12Z",
+    "viewCount": 3,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "OikNpMi0Eks": {
     "title": "OpenAI’s November revenue fell short, with enterprise sales down 42% and corporate growth at just…",
     "published": "2026-12-13T17:01:34Z",
-    "viewCount": 0,
+    "viewCount": 3,
     "likeCount": 0,
     "commentCount": 1
    },
    "sc65XFl_Zoo": {
     "title": "Google adds visual answers to voice search",
     "published": "2026-12-12T15:01:00Z",
-    "viewCount": 44,
+    "viewCount": 46,
     "likeCount": 0,
     "commentCount": 1
    },
    "-V9SxSqVMoc": {
     "title": "Nvidia lists eleven risk factors",
     "published": "2026-12-11T15:01:01Z",
-    "viewCount": 0,
+    "viewCount": 1,
     "likeCount": 0,
     "commentCount": 1
    },
    "AkBCqSxFn9o": {
     "title": "Amazon launches instant TranscribeAudio API",
     "published": "2026-12-10T15:01:04Z",
-    "viewCount": 1,
+    "viewCount": 2,
     "likeCount": 0,
     "commentCount": 1
    },
    "BvW2PKJ3t_I": {
     "title": "Times sues SpaceXAI over news theft",
     "published": "2026-12-09T15:01:14Z",
-    "viewCount": 0,
+    "viewCount": 2,
     "likeCount": 0,
     "commentCount": 1
    },
    "kj9TuZPBI4U": {
     "title": "Musk fuels AI RSA panic",
     "published": "2026-12-07T15:01:24Z",
-    "viewCount": 1,
+    "viewCount": 3,
     "likeCount": 0,
     "commentCount": 1
    },
    "Z9t50kp_1Z8": {
     "title": "OpenAI and Anthropic found math flaws in internet cryptography, researchers say",
     "published": "2026-12-06T03:31:55Z",
-    "viewCount": 0,
+    "viewCount": 1,
     "likeCount": 0,
     "commentCount": 1
    },
    "CUdp8ZJf6js": {
     "title": "Trump says Nvidia hearing shows nothing criminal",
     "published": "2026-12-06T12:31:48Z",
-    "viewCount": 0,
+    "viewCount": 1,
     "likeCount": 0,
     "commentCount": 1
    },
    "91kKJMQHnn8": {
     "title": "An AI just recreated an NSA‑known attack on 256‑bit curves like Curve25519",
     "published": "2026-12-05T03:32:07Z",
-    "viewCount": 7,
+    "viewCount": 8,
     "likeCount": 0,
     "commentCount": 1
    },
    "RagK0fzuLKE": {
     "title": "Intuit and OpenAI launched NightFalcon, an AI tool that finds security gaps",
     "published": "2026-12-05T12:31:59Z",
-    "viewCount": 16,
+    "viewCount": 17,
     "likeCount": 0,
     "commentCount": 1
    },
    "jvTyJ-TM-_U": {
     "title": "Nvidia CEO admits chips to China",
     "published": "2026-12-04T03:31:53Z",
-    "viewCount": 2,
+    "viewCount": 3,
     "likeCount": 0,
     "commentCount": 1
    },
    "Bbdk5ffqHAU": {
     "title": "Amazon announced a pre‑approval process for AI toys after dangerous advice incidents",
     "published": "2026-12-04T12:19:38Z",
-    "viewCount": 0,
+    "viewCount": 2,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1482,28 +1319,28 @@
    "5odJv9qHghM": {
     "title": "OpenAI’s GPT‑6.2 cracks UK cyber test",
     "published": "2026-12-03T12:33:35Z",
-    "viewCount": 0,
+    "viewCount": 1,
     "likeCount": 0,
     "commentCount": 1
    },
    "w7G8BYjXhJg": {
     "title": "Meta’s Muse Charm sells for $299",
     "published": "2026-12-02T03:40:49Z",
-    "viewCount": 9,
+    "viewCount": 11,
     "likeCount": 0,
     "commentCount": 1
    },
    "j6qp2-QOeuY": {
     "title": "Nvidia CEO admits affair amid export probe",
     "published": "2026-12-02T04:30:01Z",
-    "viewCount": 0,
+    "viewCount": 3,
     "likeCount": 0,
     "commentCount": 1
    },
    "YBYXTpMWmis": {
     "title": "OpenAI proposes AI speed limit",
     "published": "2026-11-23T03:32:17Z",
-    "viewCount": 2,
+    "viewCount": 3,
     "likeCount": 1,
     "commentCount": 1
    },
@@ -1517,14 +1354,14 @@
    "qqt-6S20uCo": {
     "title": "Nvidia halted H200 sales in China after board ousted CEO Jensen Huang. #Shorts",
     "published": "2026-11-22T03:31:47Z",
-    "viewCount": 43,
+    "viewCount": 44,
     "likeCount": 1,
     "commentCount": 0
    },
    "9CDXcZlCVbY": {
     "title": "Anthropic IPO pits safety against profit. #Shorts",
     "published": "2026-11-22T07:31:47Z",
-    "viewCount": 1,
+    "viewCount": 2,
     "likeCount": 1,
     "commentCount": 0
    },
@@ -1538,7 +1375,7 @@
    "gvl1uWDKOWk": {
     "title": "Nvidia halts H200 sales to China. #Shorts",
     "published": "2026-11-22T13:32:36Z",
-    "viewCount": 2,
+    "viewCount": 3,
     "likeCount": 1,
     "commentCount": 0
    },
@@ -1552,7 +1389,7 @@
    "GY-0TYZv40c": {
     "title": "Apple hiring manager for Mac AI agent. #Shorts",
     "published": "2026-11-21T07:32:34Z",
-    "viewCount": 11,
+    "viewCount": 12,
     "likeCount": 2,
     "commentCount": 0
    },
@@ -1566,7 +1403,7 @@
    "vL2a_4MNYq8": {
     "title": "Google removes search button, adds AI sidebar. #Shorts",
     "published": "2026-11-21T13:32:34Z",
-    "viewCount": 12,
+    "viewCount": 13,
     "likeCount": 1,
     "commentCount": 0
    },
@@ -1587,14 +1424,14 @@
    "COeNgjecL2M": {
     "title": "Meta’s Muse leaked bank balances, alarming staff. #Shorts",
     "published": "2026-11-20T10:32:00Z",
-    "viewCount": 1,
+    "viewCount": 3,
     "likeCount": 1,
     "commentCount": 0
    },
    "HrOtxU-iuKU": {
     "title": "Anthropic listed on Nasdaq at $111.50, reporting an $80.7 billion loss and $16.3 billion revenue,…",
     "published": "2026-11-20T13:32:56Z",
-    "viewCount": 1,
+    "viewCount": 2,
     "likeCount": 1,
     "commentCount": 0
    },
@@ -1684,8 +1521,8 @@
    }
   },
   "summary": {
-   "shorts": 42,
-   "zero_views": 9,
+   "shorts": 43,
+   "zero_views": 1,
    "median_views": 3
   }
  }
