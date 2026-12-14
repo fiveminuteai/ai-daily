@@ -33,7 +33,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 55          # a run waits out brief model outages (fma.llm Chain.ROUND_WAITS)
+    timeout-minutes: 72          # a run waits out brief model outages (fma.llm Chain.ROUND_WAITS); +17 for the voice steps
     outputs:
       published: ${{ steps.run.outputs.published }}
     steps:
@@ -64,6 +64,37 @@ jobs:
             echo "::warning::Skipped today: the generator crashed twice. Nothing was published."
             echo "published=false" >> "$GITHUB_OUTPUT"
           }
+
+      # 15 Dec 2026, Pavan: a Reel line the voice gets wrong twice is reworded (fma/reword.py). It happens here, where
+      # the writer is, and before the queue, so captions, voice and every later render use the same words. The voice and
+      # speech models come from the caches deploy.yml fills; without them, or on any failure, the post goes on as written
+      # and the health check flags the line.
+      - uses: actions/cache/restore@v4
+        if: steps.run.outputs.published == 'true'
+        continue-on-error: true
+        with:
+          path: .cache/kokoro
+          key: kokoro-v1.0
+      - uses: actions/cache/restore@v4
+        if: steps.run.outputs.published == 'true'
+        continue-on-error: true
+        with:
+          path: ~/.cache/huggingface
+          key: faster-whisper-base-en-v1
+      - name: Voice packages
+        if: steps.run.outputs.published == 'true'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: pip install kokoro-onnx==0.4.7 faster-whisper==1.2.1
+      - name: Reword lines the voice gets wrong
+        if: steps.run.outputs.published == 'true'
+        continue-on-error: true
+        timeout-minutes: 13
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python -m fma.reword "$(TZ=Asia/Kolkata date +%F)" || echo "::warning::Reel lines not checked for rewording"
 
       # The day's social approval queue (Instagram, X, LinkedIn texts), shown in the control dashboard.
       # Building it never blocks the post.

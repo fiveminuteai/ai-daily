@@ -24,7 +24,7 @@ WORD_BUDGET = (50, 105)    # words in the story lines (the question, outro and s
 SIGN_OFFS = [   # (the guest's line, Spark's last word, Spark's tags); the last word lands as a sticker, so keep it short
     ("Smarter than your group chat.", "Low bar.", ("beat",)),
     ("We read the news so you don't have to.", "You're welcome.", ("beat",)),
-    ("Five minutes. No robots harmed.", "So far.", ("beat", "sweat")),
+    ("Five minutes. No robots were hurt.", "So far.", ("beat", "sweat")),
     ("The future, in five minutes.", "Give or take.", ("beat",)),
     ("Shorter than your coffee break.", "Usually.", ("beat",)),
     ("Your brain's daily update.", "No restart.", ("beat",)),
@@ -204,12 +204,12 @@ STOCK = {
     "doubt": ["Fascinating. I'll pretend I understood that.", "Great. Another thing to worry about.",
               "I'm a box. I've seen this before.", "Wake me when it does my laundry.",
               "Interesting. Mildly. Very mildly.", "Sure. And I'm a sports car.",
-              "Bold move. Let's see if it lasts.", "I have questions. Mostly sighs.",
+              "Bold move. Let's see if it lasts.", "I have questions. Mostly groans.",
               "Noted. Filed under maybe.", "So, the usual chaos. Lovely."],
-    "rex": ["Back in my day, we just roared.", "I've seen meteors with better plans.",
+    "rex": ["Back in my day, we just roared.", "I've seen volcanoes with better plans.",
             "Even fossils are impressed. Slightly.", "That's new. And I'm very old.",
             "Big news. Bigger than my tiny arms.", "I'll add it to my extinct list.",
-            "Fine. I'll allow it.", "Bold. Like a comet. Hmm.", "Noted. Roar.", "Huh. Times have changed."],
+            "Fine. I'll allow it.", "Bold. Like a comet. Hmm.", "Noted. Roar.", "Well. Times have changed."],
 }
 
 

@@ -446,7 +446,7 @@ Spark, guest, Spark, guest; a comic pause before the last two punchlines; then t
 
 - Spark: Five Minute AI. / guest: Smarter than your group chat. / Spark: Low bar.
 - Spark: Five Minute AI. / guest: We read the news so you don't have to. / Spark: You're welcome.
-- Spark: Five Minute AI. / guest: Five minutes. No robots harmed. / Spark: So far.
+- Spark: Five Minute AI. / guest: Five minutes. No robots were hurt. / Spark: So far.
 - Spark: Five Minute AI. / guest: The future, in five minutes. / Spark: Give or take.
 - Spark: Five Minute AI. / guest: Shorter than your coffee break. / Spark: Usually.
 - Spark: Five Minute AI. / guest: Your brain's daily update. / Spark: No restart.

@@ -43,6 +43,12 @@ def _words(text: str) -> list[tuple[str, str]]:
     return [(w.strip(".'’"), _norm(w)) for w in re.findall(r"[\w$%'’.]+", text) if _norm(w)]
 
 
+def foreign(text: str) -> bool:
+    """Letters outside the Latin alphabet (15 Dec 2026: a small model reworded a joke as "I have" plus two Chinese
+    characters, and the check heard "I have" and passed it)."""
+    return any(c.isalpha() and ord(c) > 0x24F for c in text)
+
+
 def _close(a: str, b: str) -> float:
     return difflib.SequenceMatcher(None, a, b).ratio()
 
@@ -125,6 +131,8 @@ def check(s: np.ndarray, sr: int, text: str, heard: list[str] | None) -> dict:
     w = words(text, heard) if heard is not None else {"wrong": [], "unverified": ["(not listened)"]}
     p, e = longest_pause(s, sr), spread(s, sr)
     fails = []
+    if foreign(text):      # the comparison below only knows Latin letters, so it would pass these unheard
+        fails.append("letters an English voice can't read")
     if w["wrong"]:
         fails.append("wrong words: " + ", ".join(w["wrong"]))
     if p > MAX_PAUSE:

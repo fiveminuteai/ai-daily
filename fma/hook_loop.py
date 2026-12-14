@@ -20,9 +20,9 @@ import re
 BANK = [  # (the guest's question, Spark's first tease, Spark's second tease)
     ("And why should I care?", "Oh, hold that sigh.", "Now the part to remember."),
     ("Okay, so what now?", "Don't shrug just yet.", "And here's the last piece."),
-    ("Fine. What else?", "Stay with me.", "Save your sigh for this one."),
+    ("Fine. What else?", "Stay with me.", "Save your shrug for this one."),
     ("Go on, what's the rest?", "Wait for this part.", "Eyes open for the last bit."),
-    ("And then what?", "Glad you asked.", "One last thing, and then you can sigh."),
+    ("Okay, and then what?", "Glad you asked.", "One last thing, and then you can sigh."),
 ]
 SHORT = ("And then?", "Wait for it.", "Last part.")    # for a Reel that is over the length cap
 CUTS = 5                               # how far shorten() can go
@@ -160,7 +160,7 @@ def weave(duo: dict) -> list[dict]:
     if len(facts) < 2 or lines[facts[1] - 1].get("who") != "guest":
         return lines
     loop = duo.get("loop")
-    if loop != dict(zip(MAX_WORDS, SHORT)) and not ok(loop, duo):
+    if loop not in [dict(zip(MAX_WORDS, b)) for b in (*BANK, SHORT)] and not ok(loop, duo):     # the fixed sets are trusted
         pick = int(hashlib.md5(lines[0]["text"].encode("utf-8")).hexdigest(), 16) % len(BANK)
         loop = dict(zip(MAX_WORDS, BANK[pick]))
     gentle = bool(duo.get("sensitive"))
