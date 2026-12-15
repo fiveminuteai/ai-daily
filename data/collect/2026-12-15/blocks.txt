@@ -1,0 +1,117 @@
+=== STORY 1 (suggested section: products) ===
+
+[S1] TechCrunch — "OpenAI’s Skydive offers high-speed voice-controlled computer use" (14 December 2026)
+The background hum in your office may take on a new tone if OpenAI’s newest product catches on.
+Skydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models, which in theory can perform digital tasks at a far higher speed than you can. OpenAI says this new feature works 17x faster than its existing Voice offering.
+A trio of OpenAI engineers put Skydive through its paces in a live demo on Monday, throwing instructions at the model as it played a number game, wrote an email, and then sketched a visual diagram of their explanation of the product.
+OpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace. Unlocking and combining the two features requires both a highly capable model like Astra and some investment on the infrastructure side.
+“The model, the network, and the client all have to perform at incredible speeds,” said Ryan Hileman, who works on Skydive’s product and engineering team. “If any one of them is slow, the entire system slows down.”
+Hanson Wang, a member of OpenAI’s research team, said when operating in the “fastest” mode, Skydive can click 300 times per minute, which is about 26x faster than the company’s Terra model in ChatGPT.
+Skydive doesn’t come cheap. It’s available to Pro users, but it takes a lot of tokens. Ari Weinstein, who leads OpenAI’s frontier interfaces team, called it a “bit compute-intensive to run,” but that may be an understatement: If you’re on the $100-a-month plan, you can use Skydive for 5 hours a week before spending your whole allowance; at $500 a month, you can use it for 25 hours a week. That suggests that it will be mainly used in limited bursts.
+The engineers also said a new safety stack had been developed for the offering because of the real-time nature of its interactions, which made the prompt-by-prompt approach used in the company’s other harnesses infeasible.
+One OpenAI safety engineer (identified only as Tomer) said that the new method relied on a two-stage approach, which includes a probe that examines the model’s internal activations and flags potential misbehavior that needs a follow-up review from a second reasoning system.
+“We found that we were able to make the probe larger than probes usually are, and get the accuracy up to a point where this works really well, and still kept the probe all running in real time,” Tomer said. “At the same time, we also needed to go and make sure that we sped up the
+
+[S2] The Verge — "OpenAI claims ChatGPT will use your computer faster than you can with Skydive" (14 December 2026)
+OpenAI claims ChatGPT will use your computer faster than you can with Skydive
+ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing.
+OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive , and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.
+Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly to improve responsiveness and understand c
+
+[S3] Engadget — "ChatGPT can now use your computer while you tell it what to do" (14 December 2026)
+Skydive allows the chatbot to respond nearly instantaneously to commands.
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: policy) ===
+
+[S4] The Verge — "Publishers say Meta planned book-scanning operation to train AI on millions of titles" (14 December 2026)
+Publishers say Meta planned book-scanning operation to train AI on millions of titles
+AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books.﻿
+Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners — potentially destroying them in the process, according to a report from Politico . Internal documents revealed as part of copyright lawsuits against Meta lay out “Project Vellum,” an operation that at one point involved plans to purchase and scan up to 20 million books within months, Politico reports.
+The documents surfaced after publishers and hundreds of authors sued Meta , accusing the company of copyright infringement for allegedly training its Muse Spark AI models on pirated copies of their books, as well as scanning physical versions without a license. In August, a report by 404 Media detailed how Amazon similarly purchased a trove of rare books to feed its AI models and destroyed them during the scanning process. Elon Musk, who owns xAI, also said in July that he instructed his team to scan rare books “the hard way” rather than “cutting off the spine and scanning.”
+It’s not clear whether Project Vellum involves the destruction of the scanned books, but internal documents suggest Meta considered the idea. One document points to last year’s ruling that determined Anthropic’s purchase of books to train AI models is fair use — but its use of pirated copies isn’t. “Bartz v. Anthropic; Training on books from piracy sites: Not okay. Buying a book, cutting off the spine, scanning the pages: Fine,” an internal slide deck viewed by Politico says. Other documents viewed by Politico show how a Meta staffer floated spending up to $80 million on 1 million books in two weeks, while suggesting that the company’s efforts are “starting to impact global supply of scanners.”
+In a statement to The Verge , Meta spokesperson Emil Vasquez said, “Courts have found this practice to be fair use, as we’ve seen with Anthropic,” adding that “open-source AI models are powering transformative innovations, productivity and creativity for individuals and companies, and fair use of copyright material is a vital legal framework for building this transformative technology.”
+Most Popular
+Boox’s Picco takes the tiny e-reader crown
+Xbox lifts bans triggered by profane GTA VI achievement
+Dune vs. Avengers is a fight for the soul of blockbuster movies
+Apple’s iOS 27.3 update expands Siri AI
+This is the title for the native ad
+
+[S5] Engadget — "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training" (14 December 2026)
+Court docs detail Meta's plans to buy millions of dollars worth of books for AI training
+Project Vellum shows the company’s wide-ranging efforts to buy and scan published works.
+Recently unsealed court documents shed new light on Meta's plans to harvest data from millions of books through an effort known inside the company as "Project Vellum." After a judge ruled last year that training AI models on pirated books was likely illegal, Meta changed its strategy to instead legally buy vast quantities of published works, according to documents reported by Politico .
+The documents detail the company's efforts to acquire millions of books and remove their spines to facilitate scanning. In one exchange, Meta employees raise the possibility of spending up to $80 million on 1 million books over a two-week period. It's unclear if they were able to achieve those numbers.
+The company considered other ways to ramp up their scanning efforts, including hiring an "army of contractors" to do the work. And, as 404 Media points out , Meta workers also discussed possibly buying book stores or acquiring p
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: models) ===
+
+[S6] TechCrunch — "Google’s new Gemini agent takes on Muse and Instinct" (14 December 2026)
+Google is launching yet another AI agent, adding to its growing list of agentic products designed for consumers and enterprises . And this time it is trying to take on Instinct and Muse.
+The idea behind the new product, called Gemini agent, is to provide a single conversation thread that can forward context from previous messages. The feature, which brings users to one tab and conversation thread, is similar to what Instinct or OpenAI’s Dot offer.
+The company also announced it was adding new capabilities to its real-time conversation feature, Gemini Live.
+Gemini agent will live in a new “Agent” tab, and like Gemini in Chrome, it will connect to other Google apps like Calendar, Gmail, and Drive. Through these connections and other personal context, the agent can research products, monitor products, place an order through Universal Commerce Protocol (UCP), and go through email.
+Gemini agent will be able to call businesses on behalf of the user to check store availability of an item, get pricing for services, book an appointment, and provide a summary of its tasks — capabilities pulled from new voice models released by Google.
+The company said that it is also releasing a new connector for Google Messages on Android in the U.S. that will allow this Gemini agent to pull details from texts, summarize chats, and help users draft and send replies.
+Google also announced it was adding new features to Gemini Live in more than 70 languages across iOS and Android. For instance, users can now show Gemini Live a video feed and ask for information on items seen in that video or build a shopping list. Store managers can also use Gemini Live to update inventory.
+Users can start several tasks across Gmail, Calendar, Drive, Docs, Sheets, and the web through one request, and also change directions while speaking. The company said that the Gemini agent will continue working even when a user locks their phone and will notify them of updates.
+The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, with plans to make it available in more countries next year.
+Google’s lineup of agents is a bit confusing, as it has already launched Gemini agent with a rollout for enterprises . Earlier this month, it launched Minis , which are avatars with email addresses but still powered by Gemini. Then there is Tasks (which was Sparks) in Gemini for work automation . A lot of these agents have overlapping features, so it’s hard to know what agent is available where and how they can help in different ways. Mayb
+
+[S7] WIRED — "Google Takes on Meta’s Muse With Gemini Agent" (14 December 2026)
+Google has updated its Gemini chatbot to make it function much more like a proactive assistant —just like Meta’s Muse . Gemini Agent, announced on Monday, now features a continuous conversation thread. You can also message it directly by text or email and ask the agent to complete digital tasks.
+This move appears to directly challenge Muse’s popularity , which has surpassed more than 35 million downloads since its September launch . “Other companies are choosing different names and fanciful things for their agent,” says Josh Woodward, Google’s vice president of Labs, Gemini app, and AI Studio. “We want people to think Gemini can help me know stuff and do stuff.” He says Gemini Agent helped navigate his upcoming travel plans.
+Gemini Agent is free to use and available through Google’s existing mobile apps as well as Gemini’s desktop site. Designed as a text thread, you can message the AI agent with requests, like help me track those holiday gift purchases or scan my calendar for the best afternoon to sneak away from everyone and see Robert Eggers’ Werwulf .
+Meta didn’t originate the pr
+
+[S8] Engadget — "Google is taking a page from the Muse playbook with its new Gemini Agent" (14 December 2026)
+Gemini Agent is a "personal, proactive and powerful way to get things done in one continuous conversation."
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: products) ===
+
+[S9] The Verge — "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri" (14 December 2026)
+Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri
+Apple’s new CEO pushed back on the idea that it’s been on the sidelines in the AI race.﻿
+If you ask John Ternus, Apple isn’t “passive” on AI — it just doesn’t want to “ship technology for technology’s sake.” Apple’s sluggish roll-out of its AI features was one of the biggest problems facing Apple’s new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast , Ternus defended Apple’s AI strategy and said he wants the company’s devices to be the best for all kinds of AI tools, even those from other companies.
+Here’s what Ternus had to say about AI at Apple, and how Apple’s handling the risks associated with AI.
+Ternus doesn’t believe Apple’s taking a “passive role” in AI.
+OMR’s Philipp Westermeyer asked why Apple has been “on the sidelines” in AI so far, but Ternus doesn’t see it that way. “I don’t think we’re taking on a passive role,” he said, adding, “What we want to do is we want to take technology and use it to build features and products that people love. We don’t want to ship technology for technology’s sake. And so our approach to AI has been just that.”
+According to Ternus, the company wants to introduce AI features “in a way that is true to Apple, which is, you know, we’re protecting people’s privacy and security, and so Siri AI is our approach to that.” How people react to that claim may be tested by the always-listening Siri Recap audio intelligence feature it recently launched for the Apple Watch.
+“We’re super excited about it, the way it taps into, you know, what we talk about as the intelligent personal hub, where your phone has so much information on it and we don’t have access to it at Apple, we don’t want access to it, but your phone has that. And so being able to tap into that with Siri AI is a really powerful thing and so that’s been our focus.”
+Apple’s CEO uses AI “a lot.”
+Ternus said he frequently uses Siri AI “many times a day” for things like finding photos and messages on his phone or asking questions with visual intelligence. “Actually just this morning I was trying to figure out how to turn on a coffee machine in my hotel room, and I just used Siri AI and it told me exactly how to do it,” Ternus said. He doesn’t just use Apple’s AI, either — Ternus said he also uses AI tools from other companies, saying, “I like to try all sorts of different things.”
+He wants Apple’s devices to be the best “for all forms of AI.”
+According to Ternus, whil
+
+[S10] The Verge — "Apple’s iOS 27.3 update expands Siri AI" (14 December 2026)
+Apple’s iOS 27.3 update expands Siri AI
+Siri‌ can now perform more tasks in Apple own apps.
+Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It’s another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone’s 20th anniversary.
+With iOS 27.3, Siri AI can now perform more actions across Apple’s own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to manage your calendar events, create playlists Apple Music, schedule or unsend messages, organize your Files folders and Safari tabs, and more. The redesigned Health app that Apple previewed in September is also rolling out in this update, which provides a new Insights tab for your most relevant health data, and a new Longevity tab that gives you a “health 
+
+[S11] The Verge — "Apple is delaying Siri Recap and Live Rewind" (14 December 2026)
+Apple is delaying Siri Recap and Live Rewind
+The features were originally supposed to arrive this year.
+Apple is delaying Siri Recap and Live Rewind, two features that would’ve let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.
+“We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,” Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas.
+Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intelligence . Siri Recap generates AI summaries of your conversations, whereas Live Rewind can display a transcript of the last 15 seconds on the Apple Watch. Both are opt-in features and require the latest hardware, as Apple’s privacy measures rely on a secure exclave found only in the S11 chip. The features are intended to jog memories and help users st
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: impact) ===
+
+[S12] WIRED — "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump" (14 December 2026)
+It’s clear from recent days that the political blast radius of the Nvidia “Chips for China” scandal extends well beyond reinstalled CEO Jensen Huang himself. Apart from the potential criminal and civil liability faced by both the CEO and the company, there is a series of increasingly sprawling questions about the Trump administration’s behavior over the last two years regarding Huang, his mistress, Nvidia, and Megaspeed.
+But the saga of Huang, AI, chips, Nvidia, spies, possible US regulatory crimes, and a good swath of Trump’s cabinet is also deeply confusing. So many players, so many overlapping events. Even someone as smart and well informed as a WIRED reader might wonder: What am I looking at, exactly?
+Some in the US national security establishment have been worried for a long time about what could, charitably, be called Nvidia’s lax focus on export controls. Many political pundits in recent days have described the still-growing and unfolding scandal as “Trump’s Watergate,” with some asking a version of the classic Watergate query—“What did the president know, and when did he know it?” Trump allies told Axios it was possible he could even face impeachment and removal from office if an investigation finds that China used its access to Nvidia chips to harm Americans, walking “ through the math for a vote to remove the president, senator by senator. ”
+A better comparison, though, might be “Trump’s Iran-Contra,” a multifaceted international scandal involving shady deals by the US government that collectively undermined US national security. Just how far into the administration the scandal might reach is unclear, but nearly every boldface name of Trumpworld factors into the story, none more so than commerce secretary Howard Lutnick, who is set to testify Thursday before the Senate Banking Committee, which famously grilled Huang earlier in the month.
+To understand the intersection of the Nvidia “Chips for China” scandal and the US government, it’s helpful to split the action into three stages.
+Stage I: The Ballroom Pay-to-Play
+When Donald Trump came to office, he inherited a series of tight export control restrictions from the Biden administration targeting Nvidia’s most prized and groundbreaking computer chips—part of what former Biden national security adviser Jake Sullivan had long discussed as the “ small yard, high fence ” policy. It was meant to sharply restrict foreign sales of a small set of cutting-edge technologies that could be used by China in the race to advance artificial intelligence.
+Nvidia, as Jensen Huang repeatedly reminded lawmakers in h

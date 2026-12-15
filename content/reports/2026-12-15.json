@@ -1,0 +1,1430 @@
+{
+  "checked": 87,
+  "ok": 48,
+  "repaired": 13,
+  "dropped": 26,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI launches Skydive voice control for desktop ChatGPT",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "If any one of them is slow, the entire system slows down.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "OpenAI added Skydive, a voice‑controlled AI feature that lets desktop ChatGPT users operate their computers in real time, running on the Astra model with a low‑latency safety stack and charging Pro subscribers by token usage",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Skydive lets Pro users command their computer by voice at up to 300 clicks per minute, but token costs limit continuous use.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Meta planned to spend up to $80 million to scan 1 million books for its Muse Spark AI, prompting copyright lawsuits.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Google's Gemini agent offers a single thread that can handle tasks across Gmail, Calendar and Drive, rolling out in four countries.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Apple expands Siri AI in iOS 27.3 while postponing watch‑based Recap and Live Rewind features.",
+      "sources": [
+        "S10",
+        "S11"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Nvidia's AI chip sales to China have sparked a political scandal involving the Trump administration and potential impeachment risks.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI released Skydive today as a new feature in the desktop ChatGPT app that lets users control their computer by speaking to the model.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The feature combines voice interaction with AI‑driven computer actions and runs on the Astra model with a low‑latency safety stack.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "It is marketed to Pro subscribers and costs tokens proportional to usage.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Skydive claims to operate 17 times faster than OpenAI’s previous voice offering and can click up to 300 times per minute in its fastest mode, roughly 26× faster than the Terra model.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The system processes a live video feed of the screen rather than static screenshots, enabling real‑time drawing of diagrams and text overlays.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "A two‑stage safety probe examines model activations and flags misbehavior, allowing the probe to be larger while staying real‑time.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Voice‑controlled AI assistants have existed for years, but they typically lag behind human speed and rely on screenshot analysis.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions that voice‑controlled assistants have existed for years or that they typically lag behind human speed; only the newer Skydive speed is discussed."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI’s earlier products combined voice with AI but suffered higher latency; Skydive’s integration of a high‑capacity model and new safety architecture reduces that gap.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Competing offerings from Anthropic, Perplexity, Google and Microsoft also provide computer‑control features, yet OpenAI attributes Skydive’s speed boost to advances in the GPT‑6 model family.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "OpenAI's Skydive lets you command your PC instantly.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Skydive runs on Astra and clicks up to 300 times per minute.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "If you’re a Pro subscriber, you can issue commands faster than you can type.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources note Skydive is available to Pro users and is fast, but do not state Pro subscribers can issue commands faster than typing"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for token costs that scale with usage as the feature rolls out.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Try Skydive if you need rapid voice‑driven workflows, but monitor token spend.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will you let AI control your screen?",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "OpenAI's Skydive speeds PC voice control.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI adds Skydive voice control to desktop ChatGPT",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Meta announced an internal project called Project Vellum to purchase and scan millions of physical books for training its Muse Spark AI models, after a court ruled that using pirated copies is likely illegal.",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Internal documents show the company considered buying up to 1 million books for $80 million within two weeks.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The effort sparked lawsuits from publishers and authors who allege copyright infringement.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Project Vellum aimed to acquire up to 20 million titles, with plans to remove spines and run the volumes through industrial scanners, potentially destroying the books in the process.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "A slide deck cited a precedent where Anthropic’s purchase‑and‑scan approach was deemed fair use, while training on pirated copies was not.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Meta staff discussed hiring an “army of contractors” and even buying bookstores to accelerate scanning.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "A Meta spokesperson, Emil Vasquez, said courts have found such scanning fair use and that open‑source models rely on it for “transformative innovations”.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Scanning physical books to create digital text is a common method for building large language model datasets, but it raises legal questions about copyright and fair use.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The recent court decision that training on pirated books is likely illegal prompted Meta to shift to a purchase‑based strategy, mirroring similar moves by Amazon and xAI.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "These actions highlight the tension between data needs for AI development and the rights of authors and publishers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Meta plans $80 million book scan, sparking lawsuits.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Meta’s internal Project Vellum aims to buy up to 1 million books for $80 million within weeks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"up to $80\"; keep \"up to\""
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "If Meta scans physical books, publishers worry about higher costs and fewer copies for readers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources discuss lawsuits and scanning but do not mention publishers worrying about higher costs or fewer copies for readers."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch upcoming court rulings and the lawsuits filed by publishers for the next legal outcome.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Read the lawsuit details to see how it might affect your reading apps.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will you trust AI‑generated books?",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Meta’s $80 million book‑scan plan.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"up to $80\"; keep \"up to\""
+      ]
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Meta plans to buy up to one million books and scan them.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Publishers and authors say the scanning could violate their copyrights.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Meta spokesperson Emil Vasquez says Courts have found scanning purchased books fair use for AI.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Meta’s book‑scanning plan raises copyright concerns",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google introduced Gemini agent, a new AI assistant that keeps a single conversation thread and can act on user requests across apps.",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The launch was announced on 14 December 2026 and the agent is available in the United States, Canada, Australia and South Korea on Android, iOS, web, macOS and Windows.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "It aims to compete with Meta's Muse and OpenAI's Instinct by offering proactive task handling and real‑time assistance.",
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Gemini agent lives in a dedicated “Agent” tab and links to Google services such as Calendar, Gmail and Drive, allowing it to research products, place orders via the Universal Commerce Protocol, and summarize email threads.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "New voice models let it call businesses, check store availability, book appointments and provide task summaries.",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "A connector for Google Messages on Android in the U.S. lets the agent pull details from texts, summarize chats and draft replies.",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Gemini Live was expanded to support more than 70 languages and can analyze video feeds to generate shopping lists or update inventory for store managers.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The service is free and can be messaged by text or email, with users able to start multiple tasks across Docs, Sheets and the web in a single request.",
+      "sources": [
+        "S7",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google's agentic lineup includes earlier releases such as Gemini for enterprises, Minis avatars and the Sparks‑renamed Tasks feature, which sometimes overlap in functionality.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The continuous‑thread design mirrors the approach used by Muse, which has exceeded 35 million downloads since its September launch, and by Instinct, which also offers a single‑thread experience.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "By integrating with existing Google apps and adding voice and video capabilities, Gemini agent seeks to provide a unified, proactive assistant that works even when the phone is locked.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Google's Gemini agent handles tasks across apps instantly.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source shows cross‑app task handling but does not state it is instant; claim adds unsupported speed attribute."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "The Gemini agent launches Dec 14, works on Android, iOS, web, macOS, Windows.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source lists platforms but does not give a Dec 14 launch date; claim’s date is unsupported."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "It can book appointments, order items, and summarize emails without opening apps.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms booking, ordering and summarizing capabilities but does not say these occur without opening apps; claim adds unsupported detail."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Google may expand to more regions later this year.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions expansion next year, not \"later this year\" as claimed."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "You can now ask Google to handle multiple chores from a single chat, saving time on daily tasks.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will you let an AI run your schedule?",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Google's Gemini agent launches across apps.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Google's new Gemini agent can handle tasks across apps in one thread.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "Google announced on 14 December 2026 that it's free on Android, iOS, web, macOS, Windows.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms it is free but does not explicitly list macOS and Windows platforms as claimed"
+      ]
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "It can call businesses, book appointments, and summarize emails using voice models.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions calling businesses and booking appointments, but only says it summarizes tasks, not specifically emails"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Google launches Gemini agent with continuous conversation thread",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Apple released iOS 27.3, adding new Siri AI actions in native apps and announced a delay for the Siri Recap and Live Rewind features on Apple Watch Series 12 and Ultra 4.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The update arrived on 14 December 2026 and was described by Apple CEO John Ternus as part of a broader AI strategy that avoids shipping technology for its own sake.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The delayed features remain in developer and public betas while Apple refines them.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "iOS 27.3 lets Siri AI manage calendar events, create Music playlists, unsend messages, organize Files folders, and control Safari tabs, extending beyond simple voice commands.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The Health app also gains an Insights tab and a Longevity tab for personalized health data.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Apple’s Audio Intelligence suite, which includes Siri Recap and Live Rewind, was originally slated for release in 2026 but is now postponed; both require the S11 chip’s secure enclave on the latest Watch hardware.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "CEO John Ternus said he uses Siri AI “many times a day” for tasks like finding photos and controlling a hotel coffee machine, and he also experiments with AI tools from other companies.",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Apple’s AI rollout has been slower than competitors such as Google, Microsoft, and OpenAI, prompting criticism when Ternus took over as CEO earlier this year.",
+      "sources": [
+        "S9",
+        "S11",
+        "S10"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The company emphasizes privacy, keeping user data on device and limiting server access, which shapes its incremental feature releases.",
+      "sources": [
+        "S9",
+        "S11",
+        "S10"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The delayed watch features illustrate Apple’s cautious approach, preferring to refine AI functions before wide release to maintain security and user trust.",
+      "sources": [
+        "S9",
+        "S11"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Apple delays Siri Recap on Watch, affecting your AI shortcuts.",
+      "sources": [
+        "S9"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the delay but does not state any effect on AI shortcuts."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "iOS 27.3 adds Siri actions like unsending messages and creating playlists.",
+      "sources": [
+        "S10"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Your Watch won’t get Recap or Live Rewind yet, so you keep using phone Siri.",
+      "sources": [
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms the Watch lacks Recap/Live Rewind, but does not state that users must keep using phone Siri; that part is not supported."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Apple says the features stay in beta and could arrive later this year.",
+      "sources": [
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the features remain in beta, but does not say they could arrive later this year, so the claim is not fully supported."
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "Watch for an update later in 2027 if you rely on watch AI.",
+      "sources": [
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source"
+      ]
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will you wait for watch AI features?",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Apple delays Siri Recap on Watch.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Apple delayed Siri Recap and Live Rewind on its newest Watch.",
+      "sources": [
+        "S9",
+        "S11"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "Apple announced iOS 27.3 lets Siri manage calendars, playlists and unsend messages.",
+      "sources": [
+        "S9",
+        "S10"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Apple says it delays to keep data private and secure on the Watch.",
+      "sources": [
+        "S9",
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source cites delay to refine features and address feedback, not specifically to keep data private and secure on the Watch."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Apple expands Siri AI but delays watch features",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The Nvidia \"Chips for China\" scandal, involving CEO Jensen Huang, has expanded into a political controversy that implicates the Trump administration and several cabinet members.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The issue centers on alleged lax export controls that allowed advanced AI chips to reach China despite restrictions introduced under the previous Biden administration.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Congressional hearings are scheduled, with Commerce Secretary Howard Lutnick expected to testify before the Senate Banking Committee on Thursday.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Export controls introduced by the Biden team were described as a \"small yard, high fence\" policy aimed at limiting sales of cutting‑edge AI chips to China.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "hype word 'cutting-edge'",
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Critics say the Trump administration rolled back or ignored these limits, enabling Nvidia to sell the chips, a move that some observers compare to the Iran‑Contra affair.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Legal experts note that both criminal and civil liability could affect Huang and Nvidia, while political analysts warn that the scandal could lead to impeachment discussions if evidence shows the president knew of the violations.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The Senate Banking Committee previously questioned Huang, and the upcoming testimony by Lutnick is expected to probe the depth of the administration's involvement.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms Lutnick will testify and that the committee previously grilled Huang, but does not state that his testimony is expected to probe the depth of the administration's involvement."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Export controls are government rules that restrict the sale of technology deemed sensitive for national security, especially when it could enhance another country's AI capabilities.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Nvidia's high‑performance GPUs are considered critical for AI research, making them a focal point of U.S. policy.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'U.S' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The controversy illustrates how corporate decisions on technology sales can intersect with geopolitical strategy and domestic politics, raising questions about oversight and accountability.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes political fallout but does not explicitly state that the controversy raises questions about oversight and accountability."
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Trump administration tied to Nvidia chip scandal.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Congress schedules hearings, with Commerce Secretary Howard Lutnick set to testify Thursday.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Congress' not in cited source"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "If your AI tools rely on Nvidia GPUs, future export limits could restrict availability.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source discusses existing export restrictions, not future limits that could restrict AI tool availability."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for the Senate Banking Committee hearing results, which may spark impeachment talks.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] take",
+      "text": "Stay alert: policy shifts may affect AI hardware you use at work.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Should tech firms be held accountable for export breaches?",
+      "sources": [
+        "S12"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Trump ties to Nvidia chip scandal.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "Nvidia's chips to China sparked a scandal involving the Trump administration.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "Cabinet members are accused of rolling back export limits on AI chips.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source reports policy change but does not state cabinet members are accused of rolling back export limits."
+      ]
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "Export controls called a 'small yard, high fence' were bypassed, critics say.",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia chips scandal deepens political fallout",
+      "sources": [
+        "S12"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Skydive’s speed—up to 300 clicks per minute and 17× faster than previous offerings—means users can complete routine tasks like drafting documents or navigating apps with spoken commands, reducing reliance on manual input and potentially boosting productivity for professionals and enterprises alike",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "OpenAI added Skydive, a voice‑controlled AI feature that lets desktop ChatGPT users operate their computers in real time, running on the Astra model with a low‑latency safety stack and charging Pro subscribers by token usage.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source S1 describes the feature but does not state it runs on the Astra model; S2 says it runs on the GPT‑6.1 Terra model, so the claim about Astra is not supported."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Watch for the Senate Banking Committee hearing results, which may Spark impeachment talks.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions impeachment possibility but does not link it to Senate Banking Committee hearing results."
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Meta plans to buy up to 1 million books for AI training.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Meta’s Project Vellum could spend up to $80 million buying books.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Publishers allege copyright infringement, fearing their works could be used without permission.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Watch for court rulings on the fairness of purchase‑and‑scan methods.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Your favorite ebooks might be used to train AI without authors’ consent, so watch copyright debates.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Should companies scan books for AI?",
+      "sources": [
+        "S5",
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Meta to spend $80 M scanning books.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"up to $80\"; keep \"up to\""
+      ]
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Google launches Gemini agent, a single‑thread AI that handles tasks across apps.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The agent works on Android, iOS, web, macOS and Windows in the US, Canada, Australia and South Korea.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "It can research products, place orders, book appointments and summarize emails using Gmail, Calendar and Drive.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Gemini Live now supports over 70 languages and can analyze video feeds for shopping lists.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "If you use Google apps, you can try the new Gemini agent for free.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will you let an AI manage your schedule?",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Google's Gemini agent adds single‑thread AI across apps.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "Apple delays Siri Recap on Watch, 14 Dec.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "iOS 27.3 adds Siri actions like unsending messages and playlist creation.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Siri Recap and Live Rewind remain in beta, not arriving on Series 12 or Ultra 4.",
+      "sources": [
+        "S10",
+        "S9",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Apple says the delay reflects its cautious, privacy‑first AI strategy.",
+      "sources": [
+        "S11"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources mention privacy focus but do not state the delay reflects a cautious, privacy‑first AI strategy."
+      ]
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "If you rely on Watch AI shortcuts, you’ll keep using existing Siri functions until Apple finalizes the features.",
+      "sources": [
+        "S9"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Will you wait for Apple’s AI updates?",
+      "sources": [
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "Apple delays Siri Recap on Watch.",
+      "sources": [
+        "S9"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Jensen Huang’s chip scandal drags Trump into hearings.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions a hearing but does not state that Trump himself is dragged into it."
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Export controls let Nvidia’s AI chips reach China despite Biden limits.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Legal and political fallout may impact Nvidia’s business and stock.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Senate Banking Committee hearing on Thursday could spark impeachment talks.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "Watch the Thursday hearing for signs of political fallout.",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Will politics keep AI chips off the market?",
+      "sources": [
+        "S12"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Jensen Huang scandal pulls Trump into chip hearings.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions hearings grilling Huang, not Trump being pulled into chip hearings."
+      ]
+    },
+    {
+      "where": "repair layer2",
+      "text": "Export controls called a 'small yard, high fence' were bypassed, critics say.",
+      "sources": [
+        "S12"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes relaxation of export controls but does not state they were bypassed or cite critics making that claim."
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 19,
+  "cards_repaired": 3,
+  "cards_fallback": 1,
+  "unused": 26,
+  "date": "2026-12-15",
+  "slug": "2026-12-15-openai-launches-skydive-voice-control-for-desktop",
+  "model": "groq:openai/gpt-oss-120b"
+}

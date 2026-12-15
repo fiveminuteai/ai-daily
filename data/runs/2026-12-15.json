@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-15",
+ "started_at": "2026-12-15T00:15:38+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.9,
+   "items": 657,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 6
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 5
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 11
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 4
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 6
+    },
+    "github": {
+     "status": "ok",
+     "items": 10
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.7,
+   "stories": 220,
+   "editor": true,
+   "top": [
+    {
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "score": 7.62,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "score": 7.61,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google’s new Gemini agent takes on Muse and Instinct",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "score": 7.57,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "score": 7.09,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "score": 7.02,
+     "interest": 8.0,
+     "category": "products",
+     "player": "rivalry",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+     "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+     "score": 6.56,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "score": 6.19,
+     "interest": 7.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "OpenAI"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "score": 6.14,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The free Gemini Agent begins rolling out in Gemini app today",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "score": 6.14,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": false
+    },
+    {
+     "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+     "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+     "score": 5.47,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Claude can build widgets for iOS and Android devices",
+     "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+     "score": 5.35,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+     "score": 5.1,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "",
+     "outlets": [
+      "MIT Technology Review"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "score": 7.62,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "score": 7.61,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google’s new Gemini agent takes on Muse and Instinct",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "score": 7.57,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "score": 7.09,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+     "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+     "score": 6.56,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.3,
+   "articles": 14,
+   "with_text": 14
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 9.8,
+   "word_count": 1257,
+   "sources": 12
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.0,
+    "reel_desk": 930.3,
+    "layer1": 0.2,
+    "layer2": 990.6,
+    "gate": 180.9
+   },
+   "layer1": {
+    "checked": 111,
+    "ok": 87,
+    "repaired": 17,
+    "dropped": 7
+   },
+   "layer2": {
+    "checked": 87,
+    "ok": 48,
+    "repaired": 13,
+    "dropped": 26
+   },
+   "unused": 26,
+   "fails": [
+    "word count 1257 outside 880-1150"
+   ],
+   "reel_desk": [
+    {
+     "story": "OpenAI adds Skydive voice control to desktop ChatGPT",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 6.0,
+     "why": "OpenAI Skydive boosts productivity but niche appeal, interesting to power users",
+     "hook": "OpenAI's Skydive lets you command your PC instantly.",
+     "chosen": false
+    },
+    {
+     "story": "Meta’s book‑scanning plan raises copyright concerns",
+     "reel": 7,
+     "hook": "Meta plans to buy up to 1 million books for AI training.",
+     "chosen": true
+    },
+    {
+     "story": "Google launches Gemini agent with continuous conversation thread",
+     "reel": 7,
+     "hook": "Google launches Gemini agent, a single‑thread AI that handles tasks across apps.",
+     "chosen": true
+    },
+    {
+     "story": "Apple expands Siri AI but delays watch features",
+     "reel": 7,
+     "hook": "Apple delays Siri Recap on Watch, 14 Dec.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia chips scandal deepens political fallout",
+     "reel": 7,
+     "hook": "Nvidia's chips to China sparked a scandal involving the Trump administration.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-15-openai-launches-skydive-voice-control-for-desktop",
+ "finished_at": "2026-12-15T00:53:58+00:00",
+ "seconds": 2299.8
+}

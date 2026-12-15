@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-15",
+  "slug": "2026-12-15-openai-launches-skydive-voice-control-for-desktop",
+  "headline": "OpenAI launches Skydive voice control for desktop ChatGPT",
+  "dek": "OpenAI released Skydive today as a new feature in the desktop ChatGPT app that lets users control their computer by speaking to the model[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "products",
+    "policy",
+    "models",
+    "impact",
+    "openai",
+    "voice-control",
+    "desktop"
+  ],
+  "what_happened": [
+    "Skydive lets Pro users command their computer by voice at up to 300 clicks per minute, but token costs limit continuous use[S1].",
+    "Meta planned to spend up to $80 million to scan 1 million books for its Muse Spark AI, prompting copyright lawsuits[S4][S5].",
+    "Google's Gemini agent offers a single thread that can handle tasks across Gmail, Calendar and Drive, rolling out in four countries[S6]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "OpenAI adds Skydive voice control to desktop ChatGPT",
+      "category": "products",
+      "paragraphs": [
+        "OpenAI released Skydive today as a new feature in the desktop ChatGPT app that lets users control their computer by speaking to the model[S1]. The feature combines voice interaction with AI‑driven computer actions and runs on the Astra model with a low‑latency safety stack[S1]. It is marketed to Pro subscribers and costs tokens proportional to usage[S1].",
+        "Skydive claims to operate 17 times faster than OpenAI’s previous voice offering and can click up to 300 times per minute in its fastest mode, roughly 26× faster than the Terra model[S1][S2]. The system processes a live video feed of the screen rather than static screenshots, enabling real‑time drawing of diagrams and text overlays[S2][S3]. A two‑stage safety probe examines model activations and flags misbehavior, allowing the probe to be larger while staying real‑time[S1].",
+        "OpenAI’s earlier products combined voice with AI but suffered higher latency; Skydive’s integration of a high‑capacity model and new safety architecture reduces that gap[S1]. Competing offerings from Anthropic, Perplexity, Google and Microsoft also provide computer‑control features, yet OpenAI attributes Skydive’s speed boost to advances in the GPT‑6 model family[S2]."
+      ],
+      "card": {
+        "hook": "OpenAI's Skydive lets you command your PC instantly[S1].",
+        "points": [
+          "Skydive runs on Astra and clicks up to 300 times per minute[S1].",
+          "Watch for token costs that scale with usage as the feature rolls out[S1]."
+        ],
+        "take": "Try Skydive if you need rapid voice‑driven workflows, but monitor token spend[S1].",
+        "take_kind": "read",
+        "ask": "Will you let AI control your screen[S1][S2][S3]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Voice‑controlled AI now works faster than you can type, boosting productivity for power users.",
+        "desk": {
+          "rubric": 7,
+          "chief": 6.0,
+          "why": "OpenAI Skydive boosts productivity but niche appeal, interesting to power users"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "OpenAI's Skydive speeds PC voice control[S1].",
+        "cover_hi": "Skydive speeds"
+      }
+    },
+    {
+      "story": 2,
+      "title": "Meta’s book‑scanning plan raises copyright concerns",
+      "category": "policy",
+      "paragraphs": [
+        "Meta announced an internal Project called Project Vellum to purchase and scan millions of physical books for training its Muse Spark AI models, After a court ruled that using pirated copies is likely illegal[S5][S4]. Internal documents show the company considered buying up to 1 million books for $80 million within two weeks[S4][S5]. The effort sparked lawsuits from publishers and authors who allege copyright infringement[S4].",
+        "Project Vellum aimed to acquire up to 20 million titles, with plans to remove spines and run the volumes through industrial scanners, potentially destroying the books in the process[S4]. A slide deck cited a precedent where Anthropic’s purchase‑and‑scan approach was deemed fair use, while training on pirated copies was not[S4]. Meta staff discussed hiring an “army of contractors” and even buying bookstores to accelerate scanning[S5]. A Meta spokesperson, Emil Vasquez, said Courts have found such scanning fair use and that open‑source models rely on it for “transformative innovations”[S4].",
+        "Scanning physical books to create digital text is a common method for building large language model datasets, but it raises legal questions about copyright and fair use[S4]. The recent court decision that training on pirated books is likely illegal prompted Meta to shift to a purchase‑based strategy, mirroring similar moves by Amazon and xAI[S4]. These actions highlight the tension between data needs for AI development and the rights of authors and publishers[S4]."
+      ],
+      "card": {
+        "hook": "Meta plans to buy up to 1 million books for AI training[S4].",
+        "points": [
+          "Meta’s Project Vellum could spend up to $80 million buying books[S4].",
+          "Publishers allege copyright infringement, fearing their works could be used without permission[S4].",
+          "Watch for court rulings on the fairness of purchase‑and‑scan methods[S4]."
+        ],
+        "take": "Your favorite ebooks might be used to train AI without authors’ consent, so watch copyright debates[S4].",
+        "take_kind": "read",
+        "ask": "Should companies scan books for AI[S5][S4]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Meta’s book‑scanning plan could reshape how authors’ works are used for AI, affecting readers and creators alike.",
+        "pain": "money",
+        "hook_type": "stakes",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Meta plans to buy up to one million books and scan them[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Wonderful, turning every forgotten tome into another pixel‑sized dust bunny."
+            },
+            {
+              "who": "spark",
+              "text": "Publishers and authors say the scanning could violate their copyrights[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, more paperwork for my nonexistent filing cabinet.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Meta spokesperson Emil Vasquez says Courts have found scanning purchased books fair use for AI[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Scanning books? Fantastic, now we have an infinite treadmill of words to chase.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "jokes land, flow is smooth, but not meme‑worthy"
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "Google launches Gemini agent with continuous conversation thread",
+      "category": "models",
+      "paragraphs": [
+        "Google introduced Gemini agent, a new AI assistant that keeps a single conversation thread and can act on user requests across apps[S6][S7][S8]. The launch was announced on 14 December 2026 and the agent is available in the United States, Canada, Australia and South Korea on Android, iOS, web, macOS and Windows[S6]. It aims to compete with Meta's Muse and OpenAI's Instinct by offering proactive task handling and real‑time assistance[S7][S8].",
+        "Gemini agent lives in a dedicated “Agent” tab and links to Google services such as Calendar, Gmail and Drive, allowing it to research products, place orders via the Universal Commerce Protocol, and summarize email threads[S6]. New voice models let it call businesses, check store availability, book appointments and provide task summaries[S6][S7][S8]. A connector for Google Messages on Android in the U.S. lets the agent pull details from texts, summarize chats and draft replies[S6][S7][S8]. Gemini Live was expanded to support more than 70 languages and can analyze video feeds to generate shopping lists or update inventory for store managers[S6]. The service is free and can be messaged by text or email, with users able to start multiple tasks across Docs, Sheets and the web in a single request[S7][S6].",
+        "Google's agentic lineup includes earlier releases such as Gemini for enterprises, Minis avatars and the Sparks‑renamed Tasks feature, which sometimes overlap in functionality[S6]. The continuous‑thread design mirrors the approach used by Muse, which has exceeded 35 million downloads since its September launch, and by Instinct, which also offers a single‑thread experience[S7]. By integrating with existing Google apps and adding voice and video capabilities, Gemini agent seeks to provide a unified, proactive assistant that works even when the phone is locked[S6]."
+      ],
+      "card": {
+        "hook": "Google launches Gemini agent, a single‑thread AI that handles tasks across apps[S6].",
+        "points": [
+          "The agent works on Android, iOS, web, macOS and Windows in the US, Canada, Australia and South Korea[S6].",
+          "It can research products, place orders, book appointments and summarize emails using Gmail, Calendar and Drive[S6].",
+          "Gemini Live now supports over 70 languages and can analyze video feeds for shopping lists[S6]."
+        ],
+        "take": "If you use Google apps, you can try the new Gemini agent for free[S6].",
+        "take_kind": "do",
+        "ask": "Will you let an AI manage your schedule[S6][S7][S8]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Google’s new Gemini agent lets you handle multiple tasks from a single conversation thread, competing with Meta and OpenAI.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Google's Gemini agent adds single‑thread AI across apps[S6].",
+        "cover_hi": "single‑thread AI",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google launches Gemini agent, a single‑thread AI that handles tasks across apps[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, an AI that actually does something"
+            },
+            {
+              "who": "spark",
+              "text": "It can research products, place orders, book appointments and summarize emails using Gmail, Calendar and Drive[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Summarizing emails? Great, more reasons to ignore them",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Gemini Live now supports over 70 languages and can analyze video feeds for shopping lists[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, my grocery list just got a translator",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "Funny, cohesive, and the last line ties back to the earlier joke."
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "Apple expands Siri AI but delays watch features",
+      "category": "products",
+      "paragraphs": [
+        "Apple released iOS 27.3, adding new Siri AI actions in native apps and announced a delay for the Siri Recap and Live Rewind features on Apple Watch Series 12 and Ultra 4[S9][S10][S11]. The update arrived on 14 December 2026 and was described by Apple CEO John Ternus as part of a broader AI strategy that avoids shipping technology for its own sake[S9][S10][S11]. The delayed features remain in developer and public betas while Apple refines them[S9][S10][S11].",
+        "iOS 27.3 lets Siri AI manage calendar events, create Music playlists, unsend messages, organize Files folders, and control Safari tabs, extending beyond simple voice commands[S9][S10][S11]. The Health app also gains an Insights tab and a Longevity tab for personalized health data[S9][S10][S11]. Apple’s Audio Intelligence suite, which includes Siri Recap and Live Rewind, was originally slated for release in 2026 but is now postponed; both require the S11 chip’s secure enclave on the latest Watch hardware[S9][S10][S11].",
+        "Apple’s AI rollout has been slower than competitors such as Google, Microsoft, and OpenAI, prompting criticism when Ternus took over as CEO earlier this year[S9][S11][S10]. The company emphasizes privacy, keeping user data on device and limiting server access, which shapes its incremental feature releases[S9][S11][S10]. The delayed watch features illustrate Apple’s cautious approach, preferring to refine AI functions before wide release to maintain security and user trust[S9][S11]."
+      ],
+      "card": {
+        "hook": "Apple delays Siri Recap on Watch, 14 Dec[S9].",
+        "points": [
+          "iOS 27.3 adds Siri actions like unsending messages and playlist creation[S9].",
+          "Siri Recap and Live Rewind remain in beta, not arriving on Series 12 or Ultra 4[S10][S9][S11]."
+        ],
+        "take": "If you rely on Watch AI shortcuts, you’ll keep using existing Siri functions until Apple finalizes the features[S9].",
+        "take_kind": "read",
+        "ask": "Will you wait for Apple’s AI updates[S9][S10][S11]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Apple’s AI rollout slows, leaving watch users without new Siri features for now.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Apple delays Siri Recap on Watch[S9].",
+        "cover_hi": "delays Siri Recap",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Apple delayed Siri Recap and Live Rewind on its newest Watch[S9][S11]."
+            },
+            {
+              "who": "guest",
+              "text": "So the reminder feature took a coffee break."
+            },
+            {
+              "who": "spark",
+              "text": "Apple announced iOS 27.3 lets Siri manage calendars, playlists and unsend messages[S9][S10]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, the calendar will finally ghost me first.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes follow each other, the last line circles back to the first, and they’re relatable enough for a quick share"
+        }
+      }
+    },
+    {
+      "story": 5,
+      "title": "Nvidia chips scandal deepens political fallout",
+      "category": "impact",
+      "paragraphs": [
+        "The Nvidia \"Chips for China\" scandal, involving CEO Jensen Huang, has expanded into a political controversy that implicates the Trump administration and several cabinet members[S12]. The issue centers on alleged lax export controls that allowed advanced AI chips to reach China despite restrictions introduced under the previous Biden administration[S12]. Congressional hearings are scheduled, with Commerce Secretary Howard Lutnick expected to testify before the Senate Banking Committee on Thursday[S12].",
+        "Critics say the Trump administration rolled back or ignored these limits, enabling Nvidia to sell the chips, a move that some observers compare to the Iran‑Contra affair[S12]. Legal experts note that both criminal and civil liability could affect Huang and Nvidia, while political analysts warn that the scandal could lead to impeachment discussions if evidence shows the president knew of the violations[S12].",
+        "Export controls are government rules that restrict the sale of technology deemed sensitive for national security, especially when it could enhance another country's AI capabilities[S12]."
+      ],
+      "card": {
+        "hook": "Nvidia's chips to China sparked a scandal involving the Trump administration[S12].",
+        "points": [
+          "Export controls called a 'small yard, high fence' were bypassed, critics say[S12]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Should tech firms be held accountable for export breaches?",
+        "reel": 7,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Nvidia's chips to China sparked a scandal involving the Trump administration[S12]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, thrilling chip drama for my coffee break."
+            },
+            {
+              "who": "spark",
+              "text": "Export controls called a 'small yard, high fence' were bypassed, critics say[S12]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now fences get a gym membership.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes flow, reference each other, and feel like a quirky box reacting to news.",
+          "sensitive": true
+        },
+        "pain": "job",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Skydive’s speed—up to 300 clicks per minute and 17× faster than previous offerings—means users can complete routine tasks like drafting documents or navigating apps with spoken commands, reducing reliance on manual input and potentially boosting productivity for professionals and enterprises alike[S1][S2][S3].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "If any one of them is slow, the entire system slows down.",
+    "speaker": "Ryan Hileman",
+    "source": "S1"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-14T19:38:11+00:00",
+      "title": "OpenAI adds Skydive voice control to desktop ChatGPT",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-14T20:55:53+00:00",
+      "title": "Meta’s book‑scanning plan raises copyright concerns",
+      "publisher": "Engadget",
+      "category": "policy"
+    },
+    {
+      "time": "2026-12-14T17:00:00+00:00",
+      "title": "Google launches Gemini agent with continuous conversation thread",
+      "publisher": "TechCrunch",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-14T17:37:01+00:00",
+      "title": "Apple expands Siri AI but delays watch features",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-14T11:00:00+00:00",
+      "title": "Nvidia chips scandal deepens political fallout",
+      "publisher": "WIRED",
+      "category": "impact"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-14T19:38:11+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "publisher": "The Verge",
+      "published": "2026-12-14T19:00:00+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "ChatGPT can now use your computer while you tell it what to do",
+      "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+      "publisher": "Engadget",
+      "published": "2026-12-14T19:00:00+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "publisher": "The Verge",
+      "published": "2026-12-14T15:27:04+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
+      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+      "publisher": "Engadget",
+      "published": "2026-12-14T20:55:53+00:00"
+    },
+    {
+      "id": "S6",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "id": "S7",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "publisher": "WIRED",
+      "published": "2026-12-14T17:01:57+00:00"
+    },
+    {
+      "id": "S8",
+      "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+      "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+      "publisher": "Engadget",
+      "published": "2026-12-14T18:52:47+00:00"
+    },
+    {
+      "id": "S9",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "publisher": "The Verge",
+      "published": "2026-12-14T17:37:01+00:00"
+    },
+    {
+      "id": "S10",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "publisher": "The Verge",
+      "published": "2026-12-14T18:32:19+00:00"
+    },
+    {
+      "id": "S11",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "publisher": "The Verge",
+      "published": "2026-12-14T18:16:12+00:00"
+    },
+    {
+      "id": "S12",
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "publisher": "WIRED",
+      "published": "2026-12-14T11:00:00+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-15T00:50:47+00:00",
+  "verification": {
+    "checked": 87,
+    "ok": 48,
+    "repaired": 13,
+    "dropped": 26,
+    "unused": 26,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 1257,
+  "reading_minutes": 6
+}
