@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "window": [
-  "2026-12-08",
-  "2026-12-14"
+  "2026-12-09",
+  "2026-12-15"
  ],
  "this_week": {
   "reels": 27,
-  "reach": 33,
-  "skip_rate": 61.5,
+  "reach": 32,
+  "skip_rate": 59.2,
   "avg_watch_s": 5.6,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
@@ -16,7 +16,7 @@
   "follows_per_week": 1
  },
  "last_week": {
-  "reels": 16,
+  "reels": 20,
   "reach": 104.0,
   "skip_rate": 47.0,
   "avg_watch_s": 7.3,
@@ -29,7 +29,7 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 61.5,
+   "value": 59.2,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
@@ -93,17 +93,17 @@
    "youtube": null
   },
   {
-   "id": "18122934208786116",
-   "day": "2026-12-08",
-   "caption": "OpenAI says it had no duty to warn police about shooter.",
-   "reach": 110,
-   "skip_rate": 35.2,
-   "avg_watch_s": 11.3,
-   "likes_per_1k": 9.1,
+   "id": "17921197896542223",
+   "day": "2026-12-14",
+   "caption": "Anthropic hears 32% demand safer AI.",
+   "reach": 151,
+   "skip_rate": 32.9,
+   "avg_watch_s": 10.9,
+   "likes_per_1k": 6.6,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
    "comments": 0,
-   "ours": "2026-12-08-reel-1",
+   "ours": "2026-12-14-reel-3",
    "youtube": null
   }
  ]
