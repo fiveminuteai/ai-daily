@@ -336,7 +336,9 @@ def main(argv: list[str]) -> int:
         return 1 if bad else 0
     from . import config
     from .llm import Chain, providers_from_config
-    for c in day(argv[0], Chain(providers_from_config(config.site_config()))):
+    changes = day(argv[0], Chain(providers_from_config(config.site_config())))
+    print(f"Reel lines checked with the voice: {len(changes)} needed new words")     # a clean day says so too
+    for c in changes:
         print(f"{'reworded' if c['new'] else 'STILL FAILS'}: {plain(c['old'])!r} (heard {c['heard']!r})" + (f" -> {plain(c['new'])!r}" if c["new"] else ""))
         if not c["new"]:
             print(f"::warning::The voice still gets a Reel line wrong: {plain(c['old'])[:120]} ({'; '.join(c['fails'])})")

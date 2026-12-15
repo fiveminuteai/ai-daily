@@ -27,6 +27,14 @@ class PublishError(Exception):
     """Posting failed. The message never contains a URL or a token."""
 
 
+OUTAGE = re.compile(r"HTTP 5\d\d|Meta error [12]\b|: \w*(Timeout|ConnectionError|SSLError|ChunkedEncodingError)$")
+
+
+def outage(error: str) -> bool:
+    """Instagram itself is down or unreachable: nothing is wrong with the post, and the same call works later."""
+    return bool(OUTAGE.search(error or ""))
+
+
 def find_posted(http, ig_id: str, token: str, caption: str) -> dict | None:
     """The recent post with this caption, if there is one: {"id", "permalink"}. Before a retry, so a post that went
     out although its run reported a failure (a timeout after media_publish, say) is recorded, not posted twice."""
@@ -150,8 +158,8 @@ def publish_reel(http, ig_id: str, token: str, video: str, caption: str, sleep=t
             "access_token": token}
     try:
         container = _call(http, "post", f"{API}/{ig_id}/media", "reel", data={**base, **extra})["id"]
-    except PublishError:
-        if not extra:
+    except PublishError as exc:
+        if not extra or outage(str(exc)):      # only a refusal is about the extras; an outage must not cost the AI label
             raise
         container = _call(http, "post", f"{API}/{ig_id}/media", "reel", data=base)["id"]
     _wait(http, container, token, REEL_WAIT_TRIES, REEL_WAIT_SECONDS, sleep)

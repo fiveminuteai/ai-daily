@@ -102,7 +102,7 @@ def build_queue(post: dict, site: dict, existing: dict | None = None) -> dict:
         prev = old.get(iid)
         if prev:
             item.update({k2: prev[k2] for k2 in ("edited_text", "status", "decided_at", "posted_url", "scheduled_at",
-                                                  "media_id", "error", "attempts", "youtube_url", "youtube_error",
+                                                  "media_id", "error", "attempts", "outages", "youtube_url", "youtube_error",
                                                   "youtube_tries") if k2 in prev})
         items.append(item)
     # YouTube's own Short (7 Dec 2026, fma/youtube_loop.py): one a day, its own story, cut and time
@@ -117,7 +117,7 @@ def build_queue(post: dict, site: dict, existing: dict | None = None) -> dict:
         prev = old.get(item["id"])
         if prev:
             item.update({k2: prev[k2] for k2 in ("edited_text", "status", "decided_at", "posted_url", "scheduled_at",
-                                                  "media_id", "error", "attempts") if k2 in prev})
+                                                  "media_id", "error", "attempts", "outages") if k2 in prev})
         items.append(item)
     # a Reel already in this day's queue stays, unchanged, even if the schedule now has fewer slots: a change of
     # times only shapes new queues, never what is already queued, approved or posted
@@ -226,10 +226,10 @@ def _now() -> datetime:
 
 
 def _post(root: Path, iid: str, plan: dict, site: dict, http, token: str | None, edited: str | None,
-          attempts: int = 0, now: datetime | None = None) -> str:
+          attempts: int = 0, now: datetime | None = None, outages: int = 0) -> str:
     """Publish one Instagram item now and record the result. Raises PublishError (recorded) on failure.
     `attempts` is how many tries already failed; a retry first checks Instagram so nothing is posted twice."""
-    from .instagram import PublishError, find_posted, publish_carousel, publish_reel, slide_urls
+    from .instagram import PublishError, find_posted, outage, publish_carousel, publish_reel, slide_urls
 
     ig_id = str(site.get("instagram_id") or "")
     try:
@@ -238,7 +238,7 @@ def _post(root: Path, iid: str, plan: dict, site: dict, http, token: str | None,
         try:
             found = find_posted(http, ig_id, token or "", plan["text"])
         except PublishError:
-            if attempts:
+            if attempts or outages:
                 raise
             found = None             # Instagram unreachable for the check: the publish call below will say so
         if found:
@@ -265,6 +265,11 @@ def _post(root: Path, iid: str, plan: dict, site: dict, http, token: str | None,
             # the Reel isn't on the site yet (the deploy is still rendering): not a failed attempt for two hours,
             # or five quick 404s while a late post deploys would give the Reel up for good
             _save_item(root, iid, status="approved", error=str(exc), edited_text=edited)
+        elif outage(str(exc)) and early(root, iid, now, WAIT_FOR_INSTAGRAM):
+            # 14 Dec 2026: Instagram was down from 10:00 to about 11:10; the 10:00 Reel used all five tries in the
+            # first 13 minutes and never went out. An outage costs no try: every later run tries again
+            _save_item(root, iid, status="failed", error=str(exc), edited_text=edited, attempts=attempts,
+                       outages=outages + 1)
         else:
             _save_item(root, iid, status="failed", error=str(exc), edited_text=edited, attempts=attempts + 1)
         raise
@@ -277,18 +282,19 @@ def _post(root: Path, iid: str, plan: dict, site: dict, http, token: str | None,
 
 
 WAIT_FOR_MEDIA = timedelta(hours=2)
+WAIT_FOR_INSTAGRAM = timedelta(hours=10)      # how long after its slot a post still goes out once an outage ends
 
 
 def waiting(error: str) -> bool:
     return "not on the site yet" in error or "media not ready" in error
 
 
-def early(root: Path, iid: str, now: datetime | None = None) -> bool:
-    """True within WAIT_FOR_MEDIA of the item's slot."""
+def early(root: Path, iid: str, now: datetime | None = None, wait: timedelta = WAIT_FOR_MEDIA) -> bool:
+    """True within `wait` of the item's slot."""
     try:
         item = next(i for i in json.loads(queue_path(root, iid[:10]).read_text(encoding="utf-8"))["items"]
                     if i["id"] == iid)
-        return (now or _now()) < datetime.fromisoformat(item["scheduled_at"]) + WAIT_FOR_MEDIA
+        return (now or _now()) < datetime.fromisoformat(item["scheduled_at"]) + wait
     except (OSError, ValueError, KeyError, StopIteration, TypeError):
         return False
 
@@ -489,7 +495,8 @@ def due(root: Path, site: dict, http, token: str | None, now: datetime | None = 
                     "text": item.get("edited_text") or item["text"], "story": item.get("story"), "duo": item.get("duo"),
                     "slides": item.get("slides")}
             try:
-                out.append(_post(root, item["id"], plan, site, http, token, item.get("edited_text"), tried, now=now))
+                out.append(_post(root, item["id"], plan, site, http, token, item.get("edited_text"), tried, now=now,
+                                 outages=item.get("outages", 0)))
             except PublishError as exc:
                 out.append(f"{item['id']} FAILED (recorded): {exc}")
                 if item["platform"] == "instagram_reel" and not waiting(str(exc)):

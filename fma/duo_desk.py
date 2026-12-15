@@ -228,7 +228,10 @@ def stock_duo(card: dict, guest: str = "doubt", seed: str = "") -> dict | None:
         for k, (f, r) in enumerate(zip(facts, said)):
             lines += [{"who": "spark", "text": f}, {"who": "guest", "text": r, **({"fx": ["beat"]} if k == len(facts) - 1 else {})}]
         duo = {"guest": guest, "lines": lines, "stock": True, "laughs": 0, "laughs_why": "stock reactions (last resort)"}
-        left = [p for p in problems(duo) if not re.fullmatch(r"\d+ (?:lines|words); write \d+ to \d+", p)]
+        # 13 Dec 2026: Reel 1 went out as Spark alone because its checked lines said "revenue", a hard word. Plain
+        # words are a rule for the writer; the last resort says the checked lines as they are.
+        left = [p for p in problems(duo) if not re.fullmatch(r"\d+ (?:lines|words); write \d+ to \d+", p)
+                and not re.match(r"line \d+: hard words ", p)]
         if not left:
             return duo
     return None

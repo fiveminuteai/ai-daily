@@ -397,3 +397,13 @@ def test_a_card_with_no_written_duo_still_gets_one_never_spark_alone():
                                                 "card": dict(card)}]}
     out = top_up(NoTime(), post, 4)
     assert out["sections"][0]["card"]["duo"]["stock"]
+
+
+def test_the_last_resort_duo_is_never_refused_over_a_hard_word():
+    """13 Dec 2026: Reel 1 went out as Spark alone: its checked lines said "revenue", and stock_duo() returned None."""
+    from fma.duo_desk import GUESTS, stock_duo
+    card = {"hook": "OpenAI's November revenue fell short, with enterprise sales down 42%[S1].",
+            "points": ["OpenAI allegedly missed its quarterly revenue targets[S1]."]}
+    for guest in GUESTS:
+        duo = stock_duo(card, guest)
+        assert duo and [ln["text"] for ln in duo["lines"] if ln["who"] == "spark"] == [card["hook"], *card["points"]]

@@ -363,3 +363,58 @@ def test_x_and_linkedin_can_be_marked_posted_by_hand_with_their_link(root):
     assert it["status"] == "posted" and it["posted_url"].startswith("https://www.linkedin.com/")
     sq.act(root, "2026-10-31-x", "posted", "https://x.com/fiveminute_ai/status/1", SITE, None, None)
     assert item(root, "x")["status"] == "posted"
+
+
+def test_an_instagram_outage_costs_no_try_and_the_reel_goes_out_when_it_ends(reel_root):
+    """14 Dec 2026: Instagram answered "HTTP 500 (Meta error 1)" from 10:00 to about 11:10. The 10:00 Reel used its
+    five tries in 13 minutes, was given up for good and never went out."""
+    from datetime import datetime, timedelta
+    from conftest import FakeResponse
+
+    class Down(FakeGraph):
+        down = True
+
+        def get(self, url, params=None, **kw):
+            if url == f"{GRAPH}/1784/media":          # the list of recent posts still answers: ours is not on it
+                return FakeResponse(200, json_data={"data": []})
+            return super().get(url, params, **kw)
+
+        def post(self, url, data=None, **kw):
+            if self.down:
+                self.calls.append(("POST", url, data))
+                return FakeResponse(500, json_data={"error": {"code": 1, "message": "An unknown error has occurred."}})
+            return super().post(url, data=data, **kw)
+
+    slot = datetime.fromisoformat(item(reel_root, "instagram_reel")["scheduled_at"])
+    g = Down()
+    sq.act(reel_root, "2026-10-31-reel-1", "approve", None, LIVE_SITE, g, "T", now=slot - timedelta(hours=1))
+    for k in range(sq.MAX_ATTEMPTS + 3):
+        assert "FAILED" in sq.due(reel_root, LIVE_SITE, g, "T", now=slot + timedelta(minutes=4 * k + 1))[0]
+    it = item(reel_root, "instagram_reel")
+    assert it["status"] == "failed" and it["attempts"] == 0 and it["outages"] == sq.MAX_ATTEMPTS + 3
+    # an outage is not a refusal of the AI label: the Reel is not tried again without it in the same breath
+    assert all(d.get("is_ai_generated") == "true" for m, u, d in g.calls if m == "POST" and d.get("media_type") == "REELS")
+    g.down = False
+    assert "posted to Instagram" in sq.due(reel_root, LIVE_SITE, g, "T", now=slot + timedelta(hours=4))[0]
+    assert item(reel_root, "instagram_reel")["status"] == "posted"
+
+
+def test_an_outage_that_outlasts_the_day_is_given_up_and_a_refusal_still_counts(reel_root):
+    from datetime import datetime, timedelta
+    from fma.instagram import outage
+    from conftest import FakeResponse
+
+    class Down(FakeGraph):
+        def post(self, url, data=None, **kw):
+            return FakeResponse(500, json_data={"error": {"code": 1, "message": "x"}})
+
+    slot = datetime.fromisoformat(item(reel_root, "instagram_reel")["scheduled_at"])
+    sq.act(reel_root, "2026-10-31-reel-1", "approve", None, LIVE_SITE, Down(), "T", now=slot - timedelta(hours=1))
+    late = slot + sq.WAIT_FOR_INSTAGRAM + timedelta(minutes=1)
+    for _ in range(sq.MAX_ATTEMPTS):
+        sq.due(reel_root, LIVE_SITE, Down(), "T", now=late)
+    assert sq.due(reel_root, LIVE_SITE, Down(), "T", now=late) == []
+    assert outage("reel: ReadTimeout") and outage("publish: HTTP 503") and outage("reel: HTTP 400 (Meta error 2: try later)")
+    for real in ("reel: HTTP 400 (Meta error 200: blocked)", "reel: HTTP 403 (Meta error 10)", "caption is empty",
+                 "Instagram could not prepare the media (ERROR)", "reel: HTTP 400 (Meta error 190: token)"):
+        assert not outage(real), real
