@@ -151,6 +151,13 @@ def test_every_feed_down_keeps_the_page_and_says_so(tmp_path):
     assert "every feed failed" in rep["fields"][0]["error"] and len(shown(tmp_path)) == 1
 
 
+def test_a_brief_is_written_from_one_article_even_when_two_outlets_are_grouped(tmp_path):
+    model = Model()
+    go(tmp_path, model, http=http_for(ROW, ("Mercy Hospital uses AI tool for emergency calls", "https://h.test/z", NOW, "")))
+    assert model.calls[0].count("=== STORY") == 1 and "[S2] Health News" not in model.calls[0]
+    assert len(shown(tmp_path)[0]["links"]) == 1
+
+
 def test_one_story_appears_in_one_field_only(tmp_path):
     two = {**CFG, "fields": [CFG["fields"][0], {**CFG["fields"][0], "id": "science", "name": "Science"}]}
     go(tmp_path, Model(), cfg=two)
@@ -172,7 +179,15 @@ def test_a_removed_brief_never_comes_back(tmp_path):
 
 def test_one_outlet_cannot_fill_a_field():
     rows = [(9 - n, "Loud", n) for n in range(5)] + [(1, "Quiet", "q")]
-    assert F.top(rows, 5, 2) == [0, 1, "q"]
+    assert F.top(rows, 5, 2) == [0, 1, 2, "q"]         # a third only because the field is short
+    assert F.top(rows + [(2, "B", "b"), (2, "C", "c")], 5, 2) == [0, 1, "b", "c", "q"]
+
+
+def test_our_reading_must_be_hedged():
+    src = [{"id": "S1", "story": 1, "title": ROW[0], "url": "u", "publisher": "P", "published": NOW.isoformat(), "text": ARTICLE}]
+    for read, kept in (("Doctors now spend less time on notes [S1].", 0), ("Doctors could spend less time on notes [S1].", 1)):
+        out, _ = F.code_check({1: {"title": "Hospital uses AI tool", "brief": GOOD[0], "read": read}}, src)
+        assert len(out[1]["read"]) == kept
 
 
 def test_only_gemini_is_used_in_the_cloud(monkeypatch):

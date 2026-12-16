@@ -36,7 +36,7 @@ from .write import HYPE_WORDS, fix_citations, tidy_heading
 log = logging.getLogger(__name__)
 
 MIN_WORDS, MIN_SENTENCES = 45, 3
-LEAD_CHARS, OTHER_CHARS = 5000, 1500
+ARTICLE_CHARS = 5000
 MAYBE = re.compile(r"\b(could|may|might)\b", re.I)
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -170,7 +170,9 @@ def choose(items: list[Item], stored: list[dict], removed: list[str], taken: lis
 
 
 def read_articles(stories: list[Story], http, settings: dict) -> list[Story]:
-    """Keep stories whose article can really be read, up to new_per_run."""
+    """Keep stories whose article can really be read, up to new_per_run. items[0] is the one article the brief is written
+    from; the others only count as coverage. First edition, 17 Dec 2026: Allstate's outage and Australia's attacks were
+    grouped as one event, and the Allstate brief ended with two true sentences about Australia."""
     out = []
     for st in stories:
         if len(out) >= settings["new_per_run"]:
@@ -179,7 +181,7 @@ def read_articles(stories: list[Story], http, settings: dict) -> list[Story]:
             it.text = extract_item(it, http)
         good = [i for i in st.items[:2] if len(i.text) >= settings["min_text"] and about_title(i.title, i.text)]
         if good:
-            out.append(Story(items=good, score=st.score))
+            out.append(Story(items=[good[0], *(i for i in st.items if i is not good[0])], score=st.score))
         else:
             log.info("not readable, skipped: %s", st.title[:90])
     return out
@@ -190,14 +192,11 @@ def read_articles(stories: list[Story], http, settings: dict) -> list[Story]:
 def number(stories: list[Story]) -> tuple[list[dict], str]:
     sources, blocks = [], []
     for n, st in enumerate(stories, 1):
-        lines = [f"=== STORY {n} ==="]
-        for k, it in enumerate(st.items):
-            sid = f"S{len(sources) + 1}"
-            text = it.text[:LEAD_CHARS if k == 0 else OTHER_CHARS]     # the checks read exactly what the writer read
-            sources.append({"id": sid, "story": n, "title": it.title, "url": it.url, "publisher": it.source_name,
-                            "published": it.published.isoformat(), "text": text})
-            lines.append(f"[{sid}] {it.source_name} — \"{it.title}\" ({it.published:%d %B %Y})\n{text}")
-        blocks.append("\n\n".join(lines))
+        it = st.items[0]
+        text = it.text[:ARTICLE_CHARS]             # the checks read exactly what the writer read
+        sources.append({"id": f"S{n}", "story": n, "title": it.title, "url": it.url, "publisher": it.source_name,
+                        "published": it.published.isoformat(), "text": text})
+        blocks.append(f"=== STORY {n} ===\n[S{n}] {it.source_name} — \"{it.title}\" ({it.published:%d %B %Y})\n{text}")
     return sources, "\n\n".join(blocks)
 
 
@@ -363,15 +362,12 @@ def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list
                 # the daily post's rule for a second angle on one event (fma.gate.dedupe_stories)
                 report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": "same event as another brief here"})
                 continue
-            own = [x for x in sources if x["story"] == n]
-            lead = own[0]
-            cited = {i for t in d["brief"] + d["read"] for i in cites(t)}
-            used = [x for x in own if x is lead or x["id"] in cited]
+            lead = sources[n - 1]
             new.append({"title": d["title"], "brief": " ".join(plain(t) for t in d["brief"]),
                         "read": " ".join(plain(t) for t in d["read"]), "url": lead["url"], "publisher": lead["publisher"],
                         "source_title": lead["title"], "published": lead["published"], "weight": st.items[0].weight,
                         "also": sorted({i.source_name for i in st.items} - {lead["publisher"]}),
-                        "links": [{"url": x["url"], "publisher": x["publisher"], "title": x["title"]} for x in used],
+                        "links": [{"url": lead["url"], "publisher": lead["publisher"], "title": lead["title"]}],
                         "written": now.isoformat(timespec="seconds"), "model": writer, "checker": chain.used})
     report["written"] = len(new)
     rows = [(stored_score(x, now, float(s["half_life_hours"])), x["publisher"], x) for x in [*stored, *new]]

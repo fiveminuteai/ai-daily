@@ -11,6 +11,10 @@ on:
         description: "One field's id (healthcare, cybersecurity...), or empty for all"
         required: false
         default: ""
+      read_test:
+        description: "Only test which outlets can be read from GitHub (no model calls)"
+        type: boolean
+        default: false
       commit:
         description: "Commit the result to main"
         type: boolean
@@ -36,20 +40,24 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Test the outlets
+        if: inputs.read_test
+        run: python -m fma.fields candidates --read
       - name: Update the fields
+        if: '!inputs.read_test'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ONLY: ${{ inputs.only }}
         run: python -m fma.fields run ${ONLY:+--only "$ONLY"} --minutes 20
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && !inputs.read_test
         with:
           name: fields
           path: |
             content/fields
             data/fields
       - name: Commit
-        if: inputs.commit
+        if: inputs.commit && !inputs.read_test
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
