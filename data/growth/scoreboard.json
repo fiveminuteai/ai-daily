@@ -5,9 +5,9 @@
   "2026-12-16"
  ],
  "this_week": {
-  "reels": 25,
+  "reels": 27,
   "reach": 34,
-  "skip_rate": 59.2,
+  "skip_rate": 55.4,
   "avg_watch_s": 5.6,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
@@ -29,7 +29,7 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 59.2,
+   "value": 55.4,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
@@ -79,20 +79,6 @@
    "youtube": null
   },
   {
-   "id": "18122824106120033",
-   "day": "2026-12-16",
-   "caption": "Google rolls out $0.10 AI decision model.",
-   "reach": 6,
-   "skip_rate": 20,
-   "avg_watch_s": 12.9,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-16-reel-2",
-   "youtube": null
-  },
-  {
    "id": "18041469476853660",
    "day": "2026-12-10",
    "caption": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export-control pr",
@@ -104,6 +90,20 @@
    "saves_per_1k": 0.0,
    "comments": 0,
    "ours": "2026-12-10-reel-2",
+   "youtube": null
+  },
+  {
+   "id": "17921197896542223",
+   "day": "2026-12-14",
+   "caption": "Anthropic hears 32% demand safer AI.",
+   "reach": 152,
+   "skip_rate": 32.7,
+   "avg_watch_s": 10.9,
+   "likes_per_1k": 6.6,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-14-reel-3",
    "youtube": null
   }
  ]
