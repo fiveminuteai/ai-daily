@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="post wrap-narrow">
+  <header class="post-head">
+    <p class="kicker"><a class="badge" href="{{ base }}ai-in/">AI by field</a><span>Updated <time datetime="{{ field.updated }}">{{ field.updated_long }}</time></span></p>
+    <h1 class="headline">AI in {{ field.name|lower }}</h1>
+    <p class="dek">{% if field.stories|length == 1 %}The story that matters{% else %}The {{ field.count_word }} stories that matter{% endif %} now. {{ field.blurb }}</p>
+    <p class="byline">Drafted with AI, every sentence checked against the article linked under it. What couldn't be confirmed was cut.</p>
+    {% for c in field.corrections %}<p class="correction"><strong>Correction, {{ c.date }}.</strong> We removed "{{ c.title }}": {{ c.reason }}</p>
+    {% endfor %}
+  </header>
+  {% for s in field.stories %}
+  <section class="story" data-topic="{{ field.color }}" aria-labelledby="f{{ loop.index }}">
+    <span class="chip">{{ loop.index }} · {{ s.date_short }}</span>
+    <h2 id="f{{ loop.index }}">{{ s.title }}</h2>
+    <p>{{ s.brief }}</p>
+    {% if s.read %}<p class="spec"><span class="spec-label">Our read · analysis, not reported fact</span>{{ s.read }}</p>{% endif %}
+    <p class="field-src">Source: {% for l in s.links %}<a href="{{ l.url }}" rel="noopener">{{ l.publisher }}: {{ l.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+  </section>
+  {% endfor %}
+  <nav class="field-nav" aria-label="Other fields">
+    <h2 class="eyebrow">Other fields</h2>
+    <ul class="tag-row">
+      {% for f in fields if f.id != field.id %}<li><a class="tag" data-topic="{{ f.color }}" href="{{ base }}{{ f.path }}">{{ f.name }}</a></li>{% endfor %}
+    </ul>
+  </nav>
+</article>
+{% endblock %}

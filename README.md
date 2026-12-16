@@ -38,6 +38,15 @@ Visuals (a timeline of when the day's stories broke, bar charts of numbers from 
 SVGs drawn by the site from verified data, in a wide and a narrow layout. No images are copied from sources.
 Share cards (Open Graph PNGs) are generated with Pillow.
 
+### AI by field (`/ai-in/`)
+
+After the daily post, `python -m fma.fields run` updates eight field pages (healthcare, cybersecurity, finance, education,
+law, work, science, robots), up to five stories each. Feeds and limits are in `config/fields.yaml`. A story is written
+once, checked by the same code checks as the post plus one model pass that must quote the source, and leaves after a week.
+It uses only Gemini's free tier, so it can't touch the post's Groq quota, and a failure keeps the previous page.
+Take a wrong brief down with `python -m fma.fields remove FIELD "start of title" --reason "..."`; try it by hand with the
+"AI by field" workflow, which gives you the result to read before anything is committed.
+
 ## Design
 
 "Morning Paper" (30 Oct 2026), replacing the earlier dark "Night Signal" look after readers said it felt

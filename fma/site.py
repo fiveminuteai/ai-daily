@@ -483,13 +483,14 @@ def about_jsonld(site: dict, origin: str, base: str) -> dict:
                                              "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ABOUT_FAQ]}]}
 
 
-def llms_txt(posts: list[dict], site: dict, origin: str, base: str) -> str:
+def llms_txt(posts: list[dict], site: dict, origin: str, base: str, fields: list[dict] = ()) -> str:
     """/llms.txt (llmstxt.org): what the site is and where the good pages are, for AI crawlers that read it."""
     root = f"{origin}{base}"
     lines = [f"# {site['name']}", "", f"> {site.get('tagline', '')}", "",
              "Daily AI news, generated from linked public sources and fact-checked sentence by sentence.", "",
              "## Pages", f"- [How it's made]({root}about/): sources, models and the checking process",
-             f"- [Archive]({root}archive/): every post", f"- [Topics]({root}tags/)", "", "## Latest posts"]
+             f"- [Archive]({root}archive/): every post", f"- [Topics]({root}tags/)",
+             *[f"- [AI in {f['name'].lower()}]({root}{f['path']}): {f['blurb']}" for f in fields], "", "## Latest posts"]
     lines += [f"- [{p['headline']}]({root}{p['url_path']}): {p['date']}" for p in posts[:20]]
     return "\n".join(lines) + "\n"
 
@@ -533,6 +534,10 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
                        labels=CAT_LABEL, topics=TOPICS, topic_blurbs=TOPIC_BLURBS, nav="",
                        site_ld=site_jsonld(site, origin, base), page_ld=None)
 
+    from .fields import pages as field_pages
+    fields = field_pages(content_dir)
+    env.globals["has_fields"] = bool(fields)
+
     posts = [prepare(p, site) for p in load_posts(content_dir)]
     for i, p in enumerate(posts):
         p["issue"] = len(posts) - i                    # "No. 2" on the front page: posts so far, oldest is No. 1
@@ -574,6 +579,24 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
             canonical=f"checks/{c['slug']}/", og_type="article"))
         check_slides(out_dir / "checks" / c["slug"], c, site)
 
+    # AI by field (fma/fields.py, 17 Dec 2026): the top stories in healthcare, cybersecurity and so on
+    for f in fields:
+        f["updated_long"] = fmt_date(local_day(f["updated"], site.get("timezone", "Asia/Kolkata")))
+        f["count_word"] = {2: "two", 3: "three", 4: "four", 5: "five"}.get(len(f["stories"]), str(len(f["stories"])))
+        for s in f["stories"]:
+            s["date_short"] = fmt_date(local_day(s["published"], site.get("timezone", "Asia/Kolkata")), "short")
+    for f in fields:
+        title = f"AI in {f['name'].lower()}: the top stories now"
+        og_card(out_dir / f"og/ai-in-{f['id']}.png", f"AI in {f['name'].lower()}", site["name"], "By field", f["blurb"],
+                topics=[f["color"]])
+        write(f"{f['path']}index.html", env.get_template("field.html").render(
+            field=f, fields=fields, page_title=title, description=f"{f['blurb']} Short briefs, every line checked against its source.",
+            og_image=f"{base}og/ai-in-{f['id']}.png", canonical=f["path"], og_type="article", nav="fields"))
+    if fields:
+        write("ai-in/index.html", env.get_template("fields.html").render(
+            fields=fields, page_title="AI by field", description="The AI stories that matter now in each line of work.",
+            og_image=f"{base}og/default.png", canonical="ai-in/", og_type="website", nav="fields"))
+
     # share kits for the last week: ready-to-paste posts and an Instagram card. Unlisted pages (noindex, not in the
     # sitemap); share/ always holds today's
     for i, p in enumerate(posts[:7]):
@@ -589,7 +612,7 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
             write("share/index.html", page)
 
     write("index.html", env.get_template("index.html").render(
-        latest=posts[0] if posts else None, week=posts[:7], page_title=None, description=site["tagline"],
+        latest=posts[0] if posts else None, week=posts[:7], fields=fields, page_title=None, description=site["tagline"],
         og_image=f"{base}og/{posts[0]['slug']}.png" if posts else f"{base}og/default.png", canonical="", og_type="website"))
     by_month: dict[str, list[dict]] = {}
     for p in posts:
@@ -608,11 +631,12 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
             tag=t, label=CAT_LABEL.get(t, t), posts=ps, page_title=CAT_LABEL.get(t, f"Tag: {t}"), nav="topics",
             description=f"{site['name']} posts tagged {t}.", og_image=f"{base}og/default.png",
             canonical=f"tags/{tag_slug(t)}/", og_type="website"))
-    write("llms.txt", llms_txt(posts, site, origin, base))
+    write("llms.txt", llms_txt(posts, site, origin, base, fields))
     write("about/index.html", env.get_template("about.html").render(page_ld=about_jsonld(site, origin, base),
         page_title="How this blog is made", description="Five Minute AI is AI-assisted and generated automatically from linked sources.",
         og_image=f"{base}og/default.png", canonical="about/", og_type="website", nav="about",
-        sources=first_by_name(config.sources_config()["sources"]), providers=site.get("providers", [])))
+        sources=first_by_name(config.sources_config()["sources"]), providers=site.get("providers", []), field_sources=fields,
+        field_outlets=first_by_name([s for f in fields for s in f["sources"]])))
     for slug, title, desc in (("privacy", "Privacy policy", f"What {site['name']} collects: almost nothing."),
                               ("terms", "Terms of use", f"How to use {site['name']}'s posts and videos.")):
         write(f"{slug}/index.html", env.get_template(f"{slug}.html").render(
@@ -625,6 +649,8 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
               "ds": p["date_short"], "x": " ".join([s["title"] for s in p["sections"]] +
                                                     [CITE_RE.sub("", t) for s in p["sections"] for t in s["paragraphs"]])}
              for p in posts]
+    index += [{"u": f"{base}{f['path']}#f{n}", "t": s["title"], "d": f"AI in {f['name'].lower()}", "date": s["published"][:10],
+               "ds": s["date_short"], "x": f"{s['brief']} {s['read']}"} for f in fields for n, s in enumerate(f["stories"], 1)]
     write("search.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     write("404.html", env.get_template("404.html").render(page_title="Not found", description=site["tagline"],
                                                            og_image=f"{base}og/default.png", canonical="", og_type="website"))
@@ -633,7 +659,8 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
         rfc=lambda iso: format_datetime(_utc(iso).astimezone(ZoneInfo(site.get("timezone", "Asia/Kolkata"))))))
     urls = (["", "archive/", "tags/", "about/", "search/", "privacy/", "terms/"] + [p["url_path"] for p in posts]
             + [f"{p['url_path']}verification/" for p in posts if (content_dir / "reports" / f"{p['date']}.json").exists()]
-            + [f"tags/{tag_slug(t)}/" for t in tags] + [f"checks/{c['slug']}/" for c in checks])
+            + [f"tags/{tag_slug(t)}/" for t in tags] + [f"checks/{c['slug']}/" for c in checks]
+            + (["ai-in/"] if fields else []) + [f["path"] for f in fields])
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "\n".join(f"  <url><loc>{html.escape(origin + base + u)}</loc></url>" for u in urls) + "\n</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}share/\nSitemap: {origin}{base}sitemap.xml\n")

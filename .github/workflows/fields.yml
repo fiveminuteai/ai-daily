@@ -1,0 +1,59 @@
+name: AI by field
+
+# The daily run updates the field pages itself (daily.yml). This is the hand-started version: a first edition, or a catch-up
+# after a bad day. It uses only Gemini's free tier (config/fields.yaml) and leaves the result as a download to read first;
+# tick "commit" to put it on main. It never deploys: the pages go live with the next deploy.
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "One field's id (healthcare, cybersecurity...), or empty for all"
+        required: false
+        default: ""
+      commit:
+        description: "Commit the result to main"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-post           # never at the same time as the daily post: same files, same quota
+  cancel-in-progress: false
+
+jobs:
+  fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Update the fields
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONLY: ${{ inputs.only }}
+        run: python -m fma.fields run ${ONLY:+--only "$ONLY"} --minutes 20
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fields
+          path: |
+            content/fields
+            data/fields
+      - name: Commit
+        if: inputs.commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/fields data/fields
+          git commit -m "AI by field, $(TZ=Asia/Kolkata date +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1

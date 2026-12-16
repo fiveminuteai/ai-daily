@@ -1,0 +1,491 @@
+"""AI by field (17 Dec 2026, Pavan): the top five AI stories in healthcare, cybersecurity, finance and other working
+fields, each a short brief at /ai-in/<field>/, written and checked the way the daily post is.
+
+    python -m fma.fields run [--only healthcare] [--provider ollama] [--minutes 14]    update the fields
+    python -m fma.fields candidates [--only healthcare]                                what each field would pick
+    python -m fma.fields remove FIELD "start of the title" --reason TEXT               take a wrong brief down for good
+
+How it stays free: a story is written once and stays until better ones push it out or it is a week old, so a day costs
+at most one writing call and one checking call per field. They run only on Gemini's free tier, after the daily post is
+done; Groq's free day belongs to the post. How it stays accurate: the writer sees only the article text; every
+sentence passes the same code check as the daily post (names, numbers, limits, hype), then a second model pass must
+quote the source for it, and that quote must really be in that story's own article. What can't be confirmed is cut,
+and a brief left too thin is not published. A field that fails keeps yesterday's page; nothing here can stop the post."""
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from . import config
+from .extract import about_title, extract_item
+from .feeds import Http, fetch_rss, is_ai_related
+from .gate import DANGLING, calm
+from .llm import Chain, LLMError, Provider, cloud_allowed, providers_from_config
+from .models import Item, Story
+from .rank import cluster, norm_url, same_story, score_story, stems, tokens
+from .verify import (LLM_CHECK_SYSTEM, Verifier, cites, code_confirms, corpus, evidence_found, norm, plain, pub_label,
+                     split_sentences, summarise)
+from .write import HYPE_WORDS, fix_citations, tidy_heading
+
+log = logging.getLogger(__name__)
+
+MIN_WORDS, MIN_SENTENCES = 45, 3
+LEAD_CHARS, OTHER_CHARS = 5000, 1500
+IST = timezone(timedelta(hours=5, minutes=30))
+
+SYSTEM = """You write short news briefs on AI for people who work in one field and are not AI specialists.
+Accuracy is the whole brand. You only state what the numbered sources say, in your own words.
+You reply with one JSON object and nothing else."""
+
+RULES = """Rules, all mandatory:
+1. Every sentence ends with the citation of its own story's source, like [S2]. Never cite another story's source.
+2. Use only facts in that story's source text. Copy every number, date, product, company and person's name exactly as
+   the source writes it. If you are not sure, leave it out. Keep the source's limits and certainty: "up to 5,000" stays
+   a ceiling; "could", "plans to" or "is designed to" never becomes "did"; a claim someone makes stays theirs ("X says").
+3. Your own words: no direct quotations.
+4. Plain, calm, short sentences (under 22 words). Explain any jargon in a few words. No hype, no exclamation marks, no
+   questions. Never use these words: {hype}.
+5. "brief" is 4 to 6 sentences, 70 to 110 words: what happened, who did it, the detail that matters, and the limit or
+   doubt the source gives. The first sentence stands alone and names who did what. Do not start it with "The article",
+   "This", "It" or "They".
+6. "title" is a plain sentence-case headline under 80 characters that claims no more than the source: one case is not a
+   trend, a test or plan is not a launch.
+7. "read" is one sentence, at most 30 words, on what it could mean for {readers}. It is our reading, so it may look
+   ahead, but any fact in it must be in the source. Cite the source.
+8. "fit" is false when the story is not really about AI in {field} (an advert, an opinion essay, a product promotion by
+   its own maker with no news, or AI mentioned only in passing), or when an earlier story here already reports the same event. For those leave the
+   other fields empty."""
+
+
+# ---------------------------------------------------------------- config and storage
+
+def load_config() -> dict:
+    return config.load_yaml("fields.yaml")
+
+
+def folder(root: Path | None = None) -> Path:
+    return (root or config.ROOT) / "content" / "fields"
+
+
+def load_field(fid: str, root: Path | None = None) -> dict:
+    try:
+        return json.loads((folder(root) / f"{fid}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"id": fid, "updated": "", "stories": [], "removed": []}
+
+
+def save_field(data: dict, root: Path | None = None) -> None:
+    folder(root).mkdir(parents=True, exist_ok=True)
+    (folder(root) / f"{data['id']}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n",
+                                                     encoding="utf-8", newline="\n")
+
+
+# ---------------------------------------------------------------- choosing stories
+
+def collect(field: dict, cfg: dict, http, now: datetime) -> tuple[list[Item], dict]:
+    """The field's fresh items that are about AI. One broken feed never stops the rest."""
+    s = cfg["settings"]
+    terms = cfg["ai_terms"] + field.get("ai_extra", [])
+    skip = re.compile("|".join(cfg["skip_titles"]), re.I)
+    oldest = now - timedelta(hours=s["window_hours"])
+    items, stats = [], {}
+    for src in field["sources"]:
+        try:
+            got = fetch_rss({**src, "outlet": src["name"], "max_items": 60}, http)
+        except Exception as exc:  # noqa: BLE001
+            log.warning("field source %s failed: %s", src["id"], exc)
+            stats[src["id"]] = f"error:{type(exc).__name__}"
+            continue
+        n = 0
+        about = re.compile(src["about"], re.I) if src.get("about") else None     # a broad feed: only its items on this field
+        for it in got:
+            if about and not about.search(f"{it.title} {it.summary[:300]}"):
+                continue
+            if not it.published or not oldest <= it.published <= now + timedelta(hours=2) or skip.search(it.title):
+                continue
+            if not is_ai_related(it.title, terms):
+                if not is_ai_related(it.summary[:300], terms):
+                    continue
+                it.weight -= 0.35          # AI only in the summary: often a passing mention
+            items.append(it)
+            n += 1
+        stats[src["id"]] = f"ok:{n}"
+    return items, stats
+
+
+def same_as(title: str, url: str, other: dict) -> bool:
+    return norm_url(url) == norm_url(other["url"]) or same_story(tokens(title), stems(title),
+                                                                 tokens(other["source_title"]), stems(other["source_title"]))
+
+
+def stored_score(st: dict, now: datetime, half_life: float) -> float:
+    """A written story's score today: the same formula as a new one, from what was stored with it."""
+    it = Item(source_id="", source_name=st["publisher"], title=st["source_title"], url=st["url"],
+              published=datetime.fromisoformat(st["published"]), weight=float(st.get("weight", 1.0)))
+    others = [Item(source_id="", source_name=o, title="", url="", published=it.published, weight=0.0)
+              for o in st.get("also", [])]
+    return score_story(Story(items=[it, *others]), now, half_life)
+
+
+def top(rows: list[tuple[float, str, object]], n: int, per_outlet: int) -> list:
+    """The n best (score, outlet, thing) with at most per_outlet from one outlet."""
+    out, seen = [], {}
+    for _, outlet, thing in sorted(rows, key=lambda r: -r[0]):
+        if seen.get(outlet, 0) < per_outlet and len(out) < n:
+            seen[outlet] = seen.get(outlet, 0) + 1
+            out.append(thing)
+    return out
+
+
+def choose(items: list[Item], stored: list[dict], removed: list[str], taken: list[dict], settings: dict,
+           now: datetime) -> list[Story]:
+    """New stories that belong in the field's top five, best first, then spares for ones that can't be read."""
+    hl = float(settings["half_life_hours"])
+    gone = {norm_url(u) for u in removed}
+    fresh = []
+    for st in cluster(items):
+        if any(norm_url(i.url) in gone for i in st.items):
+            continue
+        if any(same_as(i.title, i.url, o) for i in st.items for o in [*stored, *taken]):
+            continue
+        st.score = score_story(st, now, hl)
+        fresh.append(st)
+    rows = [(stored_score(o, now, hl), o["publisher"], o) for o in stored]
+    rows += [(st.score, st.lead.source_name, st) for st in fresh]
+    wanted = [x for x in top(rows, settings["keep"], settings["per_outlet"]) if isinstance(x, Story)]
+    if not wanted:
+        return []
+    spares = [st for st in sorted(fresh, key=lambda s: -s.score) if st not in wanted]
+    return wanted + spares[:6]
+
+
+def read_articles(stories: list[Story], http, settings: dict) -> list[Story]:
+    """Keep stories whose article can really be read, up to new_per_run."""
+    out = []
+    for st in stories:
+        if len(out) >= settings["new_per_run"]:
+            break
+        for it in st.items[:2]:
+            it.text = extract_item(it, http)
+        good = [i for i in st.items[:2] if len(i.text) >= settings["min_text"] and about_title(i.title, i.text)]
+        if good:
+            out.append(Story(items=good, score=st.score))
+        else:
+            log.info("not readable, skipped: %s", st.title[:90])
+    return out
+
+
+# ---------------------------------------------------------------- writing and checking
+
+def number(stories: list[Story]) -> tuple[list[dict], str]:
+    sources, blocks = [], []
+    for n, st in enumerate(stories, 1):
+        lines = [f"=== STORY {n} ==="]
+        for k, it in enumerate(st.items):
+            sid = f"S{len(sources) + 1}"
+            text = it.text[:LEAD_CHARS if k == 0 else OTHER_CHARS]     # the checks read exactly what the writer read
+            sources.append({"id": sid, "story": n, "title": it.title, "url": it.url, "publisher": it.source_name,
+                            "published": it.published.isoformat(), "text": text})
+            lines.append(f"[{sid}] {it.source_name} — \"{it.title}\" ({it.published:%d %B %Y})\n{text}")
+        blocks.append("\n\n".join(lines))
+    return sources, "\n\n".join(blocks)
+
+
+def write_prompt(field: dict, n: int, block: str) -> str:
+    return (RULES.format(hype=", ".join(HYPE_WORDS), readers=field["readers"], field=field["name"].lower())
+            + f"\n\nWrite one brief for each of the {n} stories below, for a page called \"AI in {field['name'].lower()}\".\n"
+              'Reply as {"stories": [{"story": 1, "fit": true, "title": "...", "brief": ["sentence [S1]", "..."], '
+              '"read": "sentence [S1]"}]}\n\nSOURCES\n' + block)
+
+
+def drafts(reply: dict) -> dict[int, dict]:
+    """The model's reply in a known shape, by story number. Anything malformed is left out."""
+    out = {}
+    for d in (reply or {}).get("stories") or []:
+        try:
+            n = int(d["story"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if d.get("fit") is False:
+            continue
+        brief = d.get("brief")
+        text = " ".join(str(x).strip() for x in brief if x) if isinstance(brief, list) else str(brief or "")
+        if text and d.get("title"):
+            out[n] = {"title": tidy_heading(calm(str(d["title"]))), "brief": calm(fix_citations(text)),
+                      "read": calm(fix_citations(str(d.get("read") or "")))}
+    return out
+
+
+def code_check(draft: dict[int, dict], sources: list[dict]) -> tuple[dict[int, dict], list[dict]]:
+    """Layer 1: each sentence against its own story's sources only, with the daily post's checks."""
+    out, entries = {}, []
+    for n, d in draft.items():
+        own = [s for s in sources if s["story"] == n]
+        ids = [s["id"] for s in own]
+        if not own:
+            continue
+        v = Verifier(own, max_quotes=0)          # it knows no other story, so nothing can be borrowed from one
+
+        def mine(text: str, where: str) -> str:
+            keep = []
+            for s in split_sentences(text):
+                if all(i in ids for i in cites(s)):
+                    keep.append(s)
+                else:
+                    v.log.append({"where": where, "text": plain(s), "sources": cites(s), "status": "dropped",
+                                  "problems": ["cites another story's source"]})
+            return v.paragraph(" ".join(keep), where, ids) if keep else ""
+
+        brief = mine(d["brief"], f"story {n}")
+        read = mine(d["read"], f"story {n} our read")
+        title = v.section_title({"title": d["title"]}, [f"x[{ids[0]}]"])
+        out[n] = {"title": title, "brief": split_sentences(brief), "read": split_sentences(read)[:1]}
+        entries += v.log
+    return out, entries
+
+
+CHECK_RULES = """Fact-check each claim against the SOURCES of its own story. For every claim, first copy the exact sentence or phrase
+from the sources that supports it (word for word, at most 40 words), then decide whether that evidence says the same thing.
+A claim is NOT supported if the evidence is about a different product, person, result or event, if a number, name or date
+differs, if it presents an older event as new, or if no evidence exists. It is also NOT supported if it is more certain or
+bigger than the evidence: a ceiling ("up to", "as many as") stated as a count, an attempt, plan or design stated as done, one
+person's claim stated as fact, one case called a trend, or a "first" the sources don't state. Paraphrase is fine.
+A claim starting [title] is a headline: being short is fine. A claim starting [analysis] is our commentary: an opinion or a
+look ahead is allowed, but any fact it states as true now must be supported; if it states none, mark it supported and copy
+the source sentence it builds on."""
+
+
+def model_check(chain, checked: dict[int, dict], sources: list[dict]) -> tuple[dict[int, dict], list[dict]]:
+    """Layer 2: one call for the whole field. A claim stays only if the checker supports it AND its quote is in that
+    story's own article (or the code fact-checker confirms the claim by itself). No verdict means it goes."""
+    by_id = {s["id"]: s for s in sources}
+    claims = []                                   # (key, story, kind, text)
+    for n, d in checked.items():
+        for kind, texts in (("title", [d["title"]]), ("fact", d["brief"]), ("analysis", d["read"])):
+            for t in texts:
+                claims.append((f"C{len(claims) + 1}", n, kind, t))
+    if not claims:
+        return {}, []
+    lines = []
+    for n in checked:
+        own = [s for s in sources if s["story"] == n]
+        lines.append(f"=== STORY {n} ===\nCLAIMS\n" + "\n".join(
+            f"{k}: {'' if kind == 'fact' else f'[{kind}] '}{plain(t)}" for k, m, kind, t in claims if m == n)
+            + "\nSOURCES\n" + "\n\n".join(f"{s['publisher']} — {s['title']}{pub_label(s)}\n{s['text']}" for s in own))
+    reply = chain.ask_json(LLM_CHECK_SYSTEM, CHECK_RULES + '\nReply as {"checks": [{"id": "C1", "evidence": "exact words '
+                           'from the source", "supported": true, "reason": "short reason"}]} with one entry per claim.\n\n'
+                           + "\n\n".join(lines), temperature=0.0, careful=True)
+    verdicts = {str(c.get("id")): c for c in (reply or {}).get("checks", []) if isinstance(c, dict)}
+    bad, entries = set(), []
+    for k, n, kind, text in claims:
+        own = [s for s in sources if s["story"] == n]
+        c, why = verdicts.get(k), None
+        evidence = str((c or {}).get("evidence") or "")
+        if c is None:
+            why = "checker returned no verdict"
+        elif c.get("supported") is not True:
+            why = str(c.get("reason") or "not supported by the source")
+        elif kind == "analysis" and not evidence.strip():
+            pass
+        elif not evidence_found(evidence, " ".join(norm(f"{s['publisher']} — {s['title']}{pub_label(s)}") + " " + corpus(s)
+                                                   for s in own)) \
+                and not code_confirms(text, [s["id"] for s in own], by_id):
+            why = f"checker's evidence quote is not in the source: \"{evidence[:160]}\""
+        if why:
+            bad.add(k)
+            entries.append({"where": f"story {n}", "text": plain(text), "sources": [s["id"] for s in own],
+                            "status": "dropped", "problems": [f"model check: {why}"]})
+    out = {}
+    for n in checked:
+        keep = {kind: [t for k, m, kd, t in claims if m == n and kd == kind and k not in bad]
+                for kind in ("title", "fact", "analysis")}
+        out[n] = {"title": (keep["title"] or [None])[0], "brief": keep["fact"], "read": keep["analysis"]}
+    return out, entries
+
+
+def finished(d: dict) -> str | None:
+    """Why a checked brief is not good enough to publish, or None."""
+    words = sum(len(plain(s).split()) for s in d["brief"])
+    if not d["title"]:
+        return "its title failed the check"
+    if len(d["brief"]) < MIN_SENTENCES or words < MIN_WORDS:
+        return f"only {len(d['brief'])} checked sentences ({words} words)"
+    if DANGLING.match(plain(d["brief"][0])):
+        return "its first sentence was cut and the next one points at nothing"
+    return None
+
+
+def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list[dict], root: Path | None = None) -> dict:
+    """One field's update. Returns its report; the file is saved only with what passed."""
+    s = cfg["settings"]
+    data = load_field(field["id"], root)
+    oldest = now - timedelta(hours=s["window_hours"])
+    stored = [x for x in data["stories"] if datetime.fromisoformat(x["published"]) >= oldest]
+    items, stats = collect(field, cfg, http, now)
+    report = {"field": field["id"], "feeds": stats, "candidates": len(items), "written": 0, "rejected": [], "entries": [],
+              "checked": 0, "dropped": 0}
+    if not any(v.startswith("ok") for v in stats.values()):
+        raise LLMError("every feed failed")
+    stories = read_articles(choose(items, stored, data.get("removed", []), taken, s, now), http, s)
+    new = []
+    if stories:
+        sources, block = number(stories)
+        first, entries = code_check(drafts(chain.ask_json(SYSTEM, write_prompt(field, len(stories), block), temperature=0.3)),
+                                    sources)
+        writer = chain.used
+        final, more = model_check(chain, first, sources)
+        dropped2 = {e["text"] for e in more}
+        entries = [e for e in entries if not (e["status"] != "dropped" and e["text"] in dropped2)] + more
+        tally = summarise(entries)
+        report.update(checked=tally["checked"], dropped=tally["dropped"], entries=[e for e in entries if e["status"] == "dropped"])
+        for n, st in enumerate(stories, 1):
+            d = final.get(n)
+            why = "not about AI in this field, or nothing usable written" if d is None else finished(d)
+            if why:
+                report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": why})
+                continue
+            if any(len(stems(d["title"]) & stems(x["title"])) >= 4 for x in [*stored, *new]):
+                # the daily post's rule for a second angle on one event (fma.gate.dedupe_stories)
+                report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": "same event as another brief here"})
+                continue
+            own = [x for x in sources if x["story"] == n]
+            lead = own[0]
+            cited = {i for t in d["brief"] + d["read"] for i in cites(t)}
+            used = [x for x in own if x is lead or x["id"] in cited]
+            new.append({"title": d["title"], "brief": " ".join(plain(t) for t in d["brief"]),
+                        "read": " ".join(plain(t) for t in d["read"]), "url": lead["url"], "publisher": lead["publisher"],
+                        "source_title": lead["title"], "published": lead["published"], "weight": st.items[0].weight,
+                        "also": sorted({i.source_name for i in st.items} - {lead["publisher"]}),
+                        "links": [{"url": x["url"], "publisher": x["publisher"], "title": x["title"]} for x in used],
+                        "written": now.isoformat(timespec="seconds"), "model": writer, "checker": chain.used})
+    report["written"] = len(new)
+    rows = [(stored_score(x, now, float(s["half_life_hours"])), x["publisher"], x) for x in [*stored, *new]]
+    data["stories"] = top(rows, s["keep"], s["per_outlet"])
+    data["updated"] = now.isoformat(timespec="seconds")
+    save_field(data, root)
+    return report
+
+
+# ---------------------------------------------------------------- the run
+
+def make_chain(cfg: dict, provider: str | None, minutes: float) -> Chain:
+    site = config.site_config()
+    if provider:
+        providers = [p for p in providers_from_config(site) if p.name == provider]
+    else:
+        s = cfg["settings"]
+        base = next(p for p in site["providers"] if p["name"] == "gemini")
+        providers = [Provider(name="gemini", base_url=base["base_url"], model=m, key_env=base["key_env"], timeout=180,
+                              min_interval_s=float(s["min_interval_s"])) for m in s["models"]] if cloud_allowed() else []
+    chain = Chain(providers)
+    chain.ROUND_WAITS = (45,)
+    chain.deadline = time.monotonic() + minutes * 60
+    return chain
+
+
+def run(only: str | None = None, provider: str | None = None, minutes: float | None = None, chain=None, http=None,
+        now: datetime | None = None, root: Path | None = None, cfg: dict | None = None) -> dict:
+    cfg = cfg or load_config()
+    now = now or datetime.now(timezone.utc)
+    http = http or Http()
+    chain = chain or make_chain(cfg, provider, minutes or cfg["settings"]["deadline_minutes"])
+    root = root or config.ROOT
+    picked = [f for f in cfg["fields"] if not only or f["id"] == only]
+    # the field that has waited longest goes first, so a day cut short never starves the same one twice
+    picked.sort(key=lambda f: load_field(f["id"], root).get("updated", ""))
+    summary = {"at": now.isoformat(timespec="seconds"), "fields": []}
+    for f in picked:
+        # a story already on another field's page is not written again
+        taken = [x for g in cfg["fields"] if g is not f for x in load_field(g["id"], root)["stories"]]
+        try:
+            if not chain:
+                raise LLMError("no model available")
+            rep = update_field(f, cfg, chain, http, now, taken, root)
+        except Exception as exc:  # noqa: BLE001 - this field keeps its old page; the others go on
+            log.warning("field %s not updated: %s", f["id"], exc)
+            rep = {"field": f["id"], "error": f"{type(exc).__name__}: {str(exc)[:300]}"}
+        summary["fields"].append(rep)
+        n = len(load_field(f["id"], root)["stories"])
+        print(f"{f['id']:14} {n} stories shown, " + (f"NOT UPDATED: {rep['error']}" if "error" in rep else
+              f"{rep['written']} new, {rep['checked']} lines checked, {rep['dropped']} cut, {len(rep['rejected'])} briefs refused"),
+              flush=True)
+    out = root / "data" / "fields"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"{now.astimezone(IST):%Y-%m-%d}.json").write_text(
+        json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    return summary
+
+
+def remove(fid: str, start: str, reason: str, root: Path | None = None) -> str:
+    """Take a brief down for good: it is logged and its address is never written up again in this field."""
+    data = load_field(fid, root)
+    hit = [x for x in data["stories"] if x["title"].lower().startswith(start.lower())]
+    if len(hit) != 1:
+        raise SystemExit(f"{len(hit)} stories start with {start!r}; need exactly one")
+    data["stories"].remove(hit[0])
+    data["removed"] = [*data.get("removed", []), *[x["url"] for x in hit[0]["links"]]]
+    data.setdefault("corrections", []).append({"date": datetime.now(IST).date().isoformat(),
+                                               "title": hit[0]["title"], "reason": reason})
+    save_field(data, root)
+    return hit[0]["title"]
+
+
+def pages(content_dir: Path, cfg: dict | None = None) -> list[dict]:
+    """The fields that have stories, ready for the site templates."""
+    cfg = cfg or load_config()
+    out = []
+    for f in cfg["fields"]:
+        try:
+            data = json.loads((content_dir / "fields" / f"{f['id']}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if data.get("stories"):
+            out.append({**f, "stories": data["stories"], "updated": data["updated"], "path": f"ai-in/{f['id']}/",
+                        "corrections": data.get("corrections", [])})
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="python -m fma.fields")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run")
+    r.add_argument("--only")
+    r.add_argument("--provider")
+    r.add_argument("--minutes", type=float)
+    r.add_argument("--root", type=Path, help="write somewhere else (a trial)")
+    c = sub.add_parser("candidates")
+    c.add_argument("--only")
+    d = sub.add_parser("remove")
+    d.add_argument("field")
+    d.add_argument("title")
+    d.add_argument("--reason", required=True)
+    a = ap.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    if a.cmd == "remove":
+        print("removed:", remove(a.field, a.title, a.reason))
+        return 0
+    if a.cmd == "candidates":
+        cfg, now, http = load_config(), datetime.now(timezone.utc), Http()
+        for f in cfg["fields"]:
+            if a.only and f["id"] != a.only:
+                continue
+            items, stats = collect(f, cfg, http, now)
+            got = choose(items, [], [], [], cfg["settings"], now)
+            print(f"\n## {f['id']}: {len(items)} items; " + " ".join(f"{k}={v}" for k, v in stats.items()))
+            for st in got:
+                print(f"  {st.score:5.2f} {st.lead.published:%d %b} {st.lead.source_name}: {st.title[:110]}")
+        return 0
+    summary = run(a.only, a.provider, a.minutes, root=a.root)
+    return 1 if all("error" in f for f in summary["fields"]) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

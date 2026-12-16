@@ -1,0 +1,231 @@
+"""AI by field (fma/fields.py): free, checked like the daily post, and never able to hurt it."""
+from __future__ import annotations
+
+import json
+from datetime import datetime, timedelta, timezone
+
+import pytest
+import yaml
+
+from conftest import ROOT, FakeHttp, FakeResponse
+from fma import fields as F
+from fma.feeds import parse_date
+
+NOW = datetime(2026, 12, 17, 1, 0, tzinfo=timezone.utc)
+ARTICLE = ("Mercy Hospital in Leeds has started using an AI tool from Corti to write up emergency calls. "
+           "The hospital said the tool handled 1,200 calls in its first month. "
+           "Doctors still read every note before it is filed. "
+           "A trial of the tool covered up to 40 staff in two departments. "
+           "Dr Anna Reed, who led the trial, said the notes still miss some details about medicines. "
+           "The hospital plans to extend the tool to its clinics next year if the results hold. ")
+OTHER = ("The bank Northfield said on Monday that its AI chatbot now answers 300 questions a day from customers. "
+         "Staff check a sample of the answers each week. The bank said it has no plan to replace its call centre. "
+         "The chatbot was built with the company Sable and covers cards and loans. ")
+CFG = {"settings": {"keep": 5, "window_hours": 168, "half_life_hours": 60, "per_outlet": 2, "new_per_run": 5, "min_text": 300,
+                    "deadline_minutes": 1, "models": ["m"], "min_interval_s": 0},
+       "ai_terms": ["AI"], "skip_titles": [r"\bwebinar\b"],
+       "fields": [{"id": "healthcare", "name": "Healthcare", "color": "impact", "readers": "doctors", "blurb": "AI in hospitals.",
+                   "sources": [{"id": "a", "name": "Health News", "url": "https://h.test/feed", "weight": 1.0}]}]}
+
+
+def feed(*rows) -> bytes:
+    items = "".join(f"<item><title>{t}</title><link>{u}</link><pubDate>{d:%a, %d %b %Y %H:%M:%S} GMT</pubDate>"
+                    f"<description>{s}</description></item>" for t, u, d, s in rows)
+    return f"<rss><channel>{items}</channel></rss>".encode()
+
+
+def http_for(*rows, text=ARTICLE):
+    page = "<html><article>" + "".join(f"<p>{x}.</p>" for x in text.split(". ") if x.strip()) + "</article></html>"
+    return FakeHttp({"https://h.test/feed": FakeResponse(200, feed(*rows)), "https://h.test/": FakeResponse(200, page)})
+
+
+ROW = ("Mercy Hospital uses AI tool to write up emergency calls", "https://h.test/a", NOW - timedelta(hours=5), "")
+GOOD = ["Mercy Hospital in Leeds has started using an AI tool from Corti to write up emergency calls [S1].",
+        "The hospital said the tool handled 1,200 calls in its first month [S1].",
+        "Doctors still read every note before it is filed at the hospital [S1].",
+        "Dr Anna Reed, who led the trial, said the notes still miss some details about medicines [S1]."]
+
+
+class Model:
+    """Writes `stories`, then supports every claim with the article sentence it is told to quote."""
+    used = "fake:model"
+
+    def __init__(self, brief=GOOD, title="Hospital uses AI tool to write up emergency calls", read="", fit=True, refuse=(),
+                 evidence=None, fail=False):
+        self.reply = {"stories": [{"story": 1, "fit": fit, "title": title, "brief": brief, "read": read}]}
+        self.refuse, self.evidence, self.fail, self.calls = refuse, evidence, fail, []
+
+    def __bool__(self):
+        return True
+
+    def ask_json(self, system, user, **kw):
+        self.calls.append(user)
+        if self.fail:
+            raise F.LLMError("daily limit reached")
+        if "CLAIMS" not in user:
+            return self.reply
+        import re
+        out = []
+        for k, text in re.findall(r"^(C\d+): (.*)$", user, re.M):
+            bare = re.sub(r"^\[\w+\] ", "", text)
+            best = max(re.split(r"(?<=\.) ", ARTICLE), key=lambda s: len(set(s.lower().split()) & set(bare.lower().split())))
+            out.append({"id": k, "evidence": self.evidence or best, "supported": not any(r in text for r in self.refuse)})
+        return {"checks": out}
+
+
+def go(tmp_path, model, http=None, now=NOW, cfg=CFG):
+    return F.run(chain=model, http=http or http_for(ROW), now=now, root=tmp_path, cfg=cfg)
+
+
+def shown(tmp_path, fid="healthcare"):
+    return F.load_field(fid, tmp_path)["stories"]
+
+
+def test_a_checked_brief_is_published_with_its_source(tmp_path):
+    go(tmp_path, Model())
+    [s] = shown(tmp_path)
+    assert "1,200 calls" in s["brief"] and "[S1]" not in s["brief"]
+    assert s["links"] == [{"url": "https://h.test/a", "publisher": "Health News", "title": ROW[0]}]
+
+
+def test_a_wrong_number_and_a_made_up_name_are_cut(tmp_path):
+    go(tmp_path, Model(brief=GOOD + ["The tool cost the hospital 9,000 pounds [S1].", "Fujitsu will audit the tool [S1]."]))
+    [s] = shown(tmp_path)
+    assert "9,000" not in s["brief"] and "Fujitsu" not in s["brief"] and "1,200" in s["brief"]
+
+
+def test_the_second_check_can_remove_a_line_and_a_missing_verdict_removes_it_too(tmp_path):
+    go(tmp_path, Model(refuse=("1,200",)))
+    assert "1,200" not in shown(tmp_path)[0]["brief"]
+
+
+def test_a_made_up_evidence_quote_is_not_enough(tmp_path):
+    draft = {1: {"title": "Hospital uses AI tool", "brief": ["Managers were surprised by how quickly everyone adapted [S1]."], "read": []}}
+    src = [{"id": "S1", "story": 1, "title": ROW[0], "url": "u", "publisher": "Health News", "published": NOW.isoformat(), "text": ARTICLE}]
+    out, log = F.model_check(Model(evidence="managers told us they were surprised by the pace of change"), draft, src)
+    assert out[1]["brief"] == [] and "not in the source" in log[-1]["problems"][0]
+
+
+def test_a_brief_left_too_thin_is_not_published(tmp_path):
+    rep = go(tmp_path, Model(brief=GOOD[:2]))
+    assert shown(tmp_path) == [] and "only 2 checked sentences" in rep["fields"][0]["rejected"][0]["why"]
+
+
+def test_a_sentence_citing_another_story_is_cut():
+    src = [{"id": f"S{n}", "story": n, "title": t, "url": "u", "publisher": "P", "published": NOW.isoformat(), "text": x}
+           for n, t, x in ((1, ROW[0], ARTICLE), (2, "Northfield bank chatbot", OTHER))]
+    out, log = F.code_check({1: {"title": "Hospital uses AI tool", "brief": " ".join(GOOD[:1] + ["Staff check a sample of the answers each week [S2]."]),
+                                 "read": ""}}, src)
+    assert len(out[1]["brief"]) == 1 and log[0]["problems"] == ["cites another story's source"]
+
+
+def test_a_story_the_writer_calls_off_topic_is_left_out(tmp_path):
+    go(tmp_path, Model(fit=False))
+    assert shown(tmp_path) == []
+
+
+def test_a_written_story_is_not_written_again_so_a_quiet_day_costs_nothing(tmp_path):
+    go(tmp_path, Model())
+    again = Model()
+    go(tmp_path, again, now=NOW + timedelta(days=1))
+    assert again.calls == [] and len(shown(tmp_path)) == 1
+
+
+def test_a_story_older_than_a_week_leaves(tmp_path):
+    go(tmp_path, Model())
+    go(tmp_path, Model(), now=NOW + timedelta(days=8))
+    assert shown(tmp_path) == []
+
+
+def test_no_quota_keeps_yesterdays_page(tmp_path):
+    go(tmp_path, Model())
+    before = F.load_field("healthcare", tmp_path)
+    new = ("AI notes miss medicines, trial doctors say", "https://h.test/b", NOW + timedelta(hours=20), "")
+    rep = go(tmp_path, Model(fail=True), http=http_for(ROW, new), now=NOW + timedelta(days=1))
+    assert "error" in rep["fields"][0] and F.load_field("healthcare", tmp_path) == before
+
+
+def test_every_feed_down_keeps_the_page_and_says_so(tmp_path):
+    go(tmp_path, Model())
+    rep = go(tmp_path, Model(), http=FakeHttp({}), now=NOW + timedelta(days=1))
+    assert "every feed failed" in rep["fields"][0]["error"] and len(shown(tmp_path)) == 1
+
+
+def test_one_story_appears_in_one_field_only(tmp_path):
+    two = {**CFG, "fields": [CFG["fields"][0], {**CFG["fields"][0], "id": "science", "name": "Science"}]}
+    go(tmp_path, Model(), cfg=two)
+    assert len(shown(tmp_path)) + len(shown(tmp_path, "science")) == 1
+
+
+def test_adverts_and_non_ai_items_never_reach_the_writer(tmp_path):
+    model = Model()
+    go(tmp_path, model, http=http_for(("Webinar: AI for nurses", "https://h.test/w", NOW, ""), ("New ward opens", "https://h.test/n", NOW, "")))
+    assert model.calls == []
+
+
+def test_a_removed_brief_never_comes_back(tmp_path):
+    go(tmp_path, Model())
+    F.remove("healthcare", "Hospital uses", "the source corrected its story", root=tmp_path)
+    go(tmp_path, Model(), now=NOW + timedelta(hours=2))
+    assert shown(tmp_path) == [] and F.load_field("healthcare", tmp_path)["corrections"][0]["reason"].startswith("the source")
+
+
+def test_one_outlet_cannot_fill_a_field():
+    rows = [(9 - n, "Loud", n) for n in range(5)] + [(1, "Quiet", "q")]
+    assert F.top(rows, 5, 2) == [0, 1, "q"]
+
+
+def test_only_gemini_is_used_in_the_cloud(monkeypatch):
+    """Groq's free day belongs to the daily post."""
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    for k in ("GEMINI_API_KEY", "GROQ_API_KEY"):
+        monkeypatch.setenv(k, "x")
+    chain = F.make_chain(F.load_config(), None, 1)
+    assert chain.providers and {p.name for p in chain.providers} == {"gemini"}
+
+
+def test_the_config_is_sound():
+    cfg = F.load_config()
+    ids = [s["id"] for f in cfg["fields"] for s in f["sources"]]
+    assert len(ids) == len(set(ids)) and all(f["color"] in ("models", "architecture", "research", "products", "tools", "policy", "impact")
+                                             for f in cfg["fields"])
+    # at most one writing and one checking call per field; every model has room for it (about 20 free requests a day each)
+    assert 2 * len(cfg["fields"]) <= 20
+
+
+def test_the_daily_run_updates_fields_after_the_post_and_cannot_fail_it():
+    steps = yaml.safe_load((ROOT / ".github/workflows/daily.yml").read_text(encoding="utf-8"))["jobs"]["generate"]["steps"]
+    names = [s.get("name") for s in steps]
+    step = steps[names.index("AI by field")]
+    assert names.index("Write today's post") < names.index("AI by field") < names.index("Commit the post")
+    assert step["continue-on-error"] is True and "published == 'true'" in step["if"] and set(step["env"]) == {"GEMINI_API_KEY"}
+
+
+def test_pages_are_built_and_linked(tmp_path):
+    from fma.site import build
+    content = tmp_path / "content"
+    (content / "posts").mkdir(parents=True)
+    go(tmp_path, Model(read="Hospitals could spend less time on notes [S1]."))
+    out = build(content_dir=content, out_dir=tmp_path / "public")
+    page = (out / "ai-in/healthcare/index.html").read_text(encoding="utf-8")
+    assert "AI in healthcare" in page and 'href="https://h.test/a"' in page and "Our read" in page
+    assert "ai-in/healthcare/" in (out / "ai-in/index.html").read_text(encoding="utf-8")
+    assert "ai-in/healthcare/" in (out / "sitemap.xml").read_text(encoding="utf-8")
+    assert "ai-in/healthcare/" in (out / "llms.txt").read_text(encoding="utf-8")
+    assert any("ai-in/healthcare/" in x["u"] for x in json.loads((out / "search.json").read_text(encoding="utf-8")))
+
+
+def test_health_flags_a_stale_field(tmp_path):
+    from fma.health import Report, check_fields
+    go(tmp_path, Model())
+    r = Report("2026-12-17")
+    check_fields(r, tmp_path, NOW + timedelta(hours=6))
+    assert not r.failed
+    r = Report("2026-12-20")
+    check_fields(r, tmp_path, NOW + timedelta(days=3))
+    assert r.failed
+
+
+@pytest.mark.parametrize("text", ["Dec 16, 2026 3:22pm", "Wed, 16 Dec 2026 15:22:00 GMT"])
+def test_fierce_healthcares_dates_are_read(text):
+    assert parse_date(text) == datetime(2026, 12, 16, 15, 22, tzinfo=timezone.utc)

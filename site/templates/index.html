@@ -45,6 +45,20 @@
     </div>
   </section>
 
+  {% if fields %}
+  <section class="by-field" aria-labelledby="by-field-h">
+    <div class="week-head">
+      <div><h2 id="by-field-h">AI in your field</h2><p class="hint" style="margin:6px 0 0">The top stories in each line of work, refreshed every morning.</p></div>
+      <a class="more" href="{{ base }}ai-in/">All fields →</a>
+    </div>
+    <div class="cards" style="--n: 4">
+      {% for f in fields %}
+      <a class="card" data-topic="{{ f.color }}" href="{{ base }}{{ f.path }}"><span class="chip">{{ f.name }}</span><b>{{ f.stories[0].title }}</b></a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <section class="week" aria-labelledby="week-h">
     <div class="week-head">
       <div><h2 id="week-h">This week in AI</h2><p class="hint" style="margin:6px 0 0">One post a day. Use the topics to see only what you follow.</p></div>

@@ -15,6 +15,12 @@
     <li><strong>Gate.</strong> The post is published only if it is the right length, has its three "what happened" bullets and at least three stories, contains no hype words, every source link resolves, every image exists, and it isn't a repeat of a recent post. If the first draft fails, the job tries once more. If that fails too, there is no post that day. A missing day is better than a wrong one.</li>
   </ol>
 
+  {% if field_sources %}
+  <h2>AI by field</h2>
+  <p>After the daily post, the same program updates the <a href="{{ base }}ai-in/">field pages</a>: up to five stories each for {% for f in field_sources %}{{ f.name|lower }}{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}. Each brief is written from one article, its names and numbers are checked by code, and a second pass must find the words in that article that support every sentence. Lines that fail are cut, and a story leaves after a week. If a field has fewer than five stories that pass, the page shows fewer.</p>
+  <p class="muted">Outlets read for them: {% for s in field_outlets %}{{ s.name }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>
+  {% endif %}
+
   <h2>House rules</h2>
   <ul>
     <li>Facts in the sections, opinion only in "Why it matters", and opinion is labelled <em>speculation</em>.</li>

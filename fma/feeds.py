@@ -75,7 +75,10 @@ def parse_date(s: str | None) -> datetime | None:
         try:
             d = datetime.fromisoformat(s.replace("Z", "+00:00"))
         except ValueError:
-            return None
+            try:                              # Fierce Healthcare: "Dec 16, 2026 3:22pm"
+                d = datetime.strptime(s, "%b %d, %Y %I:%M%p")
+            except ValueError:
+                return None
     if d.tzinfo is None:
         d = d.replace(tzinfo=timezone.utc)
     return d.astimezone(timezone.utc)

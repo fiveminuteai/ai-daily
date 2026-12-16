@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page">
+  <h1 class="page-title">AI by field</h1>
+  <p class="muted">The AI stories that matter now in each line of work, five at most, refreshed every morning after the daily post. Each brief is checked sentence by sentence against the article it links to.</p>
+  <div class="cards" style="--n: 4">
+    {% for f in fields %}
+    <a class="card" data-topic="{{ f.color }}" href="{{ base }}{{ f.path }}"><span class="chip">{{ f.name }}</span><b>{{ f.stories[0].title }}</b><span class="muted field-more">{{ f.blurb }}</span></a>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

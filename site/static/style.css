@@ -355,3 +355,17 @@ html, body { overflow-x: clip; }
 /* About FAQ (10 Nov 2026) */
 .faq dt { font-weight: 700; margin-top: 1.1em; }
 .faq dd { margin: .3em 0 0; }
+
+/* AI by field (17 Dec 2026) */
+.by-field { padding: var(--s7) 0 0; }
+.by-field h2 { font: 700 1.7rem/1.15 var(--display); letter-spacing: -.02em; margin: 0; }
+.field-more { display: block; margin-top: 10px; font-size: .88rem; line-height: 1.45; }
+.field-src { font-size: .92rem; color: var(--muted); }
+.field-src a { color: var(--ink-2); }
+.field-nav { margin-top: var(--s7); }
+@media (max-width: 639px) {
+  .by-field .cards { grid-template-columns: 1fr 1fr; gap: var(--s3); }
+  .by-field .card { padding: var(--s4) var(--s3); }
+  .by-field .card b { font-size: .95rem; margin-top: var(--s2); }
+  .by-field .chip { font-size: .6rem; letter-spacing: .06em; }
+}

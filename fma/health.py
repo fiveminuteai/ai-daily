@@ -226,6 +226,9 @@ def check_pages(r: Report, http, origin: str, post: dict | None) -> None:
     pages = ["", "about/", "llms.txt", "sitemap.xml", "feed.xml"]
     if post:
         pages.insert(1, post.get("url_path") or f"posts/{post['slug']}/")
+    from .config import CONTENT_DIR
+    pages += [f"ai-in/{p.stem}/" for p in sorted((CONTENT_DIR / "fields").glob("*.json"))
+              if json.loads(p.read_text(encoding="utf-8")).get("stories")]
     for path in pages:
         url = f"{origin}/{path}"
         try:
@@ -307,6 +310,30 @@ def check_dashboard(r: Report, http, url: str | None) -> None:
         r.fail("dashboard", f"{url}: {type(exc).__name__}")
 
 
+def check_fields(r: Report, root: Path, now: datetime) -> None:
+    """The /ai-in/ pages: each updated within a day and a half, and with enough stories to be worth a page. Quiet until
+    the first edition exists."""
+    from .fields import load_config, load_field
+    folder = root / "content" / "fields"
+    if not folder.is_dir():
+        return
+    for f in load_config()["fields"]:
+        if not (folder / f"{f['id']}.json").exists():
+            r.warn("fields", f"{f['id']}: no page yet")
+            continue
+        data = load_field(f["id"], root)
+        hours = (now - datetime.fromisoformat(data["updated"])).total_seconds() / 3600
+        n = len(data["stories"])
+        if hours > 60:
+            r.fail("fields", f"{f['id']}: not updated for {hours:.0f} hours")
+        elif hours > 36:
+            r.warn("fields", f"{f['id']}: missed its last update ({hours:.0f} hours old)")
+        elif n < 3:
+            r.warn("fields", f"{f['id']}: only {n} stories")
+        else:
+            r.ok("fields", f"{f['id']}: {n} stories")
+
+
 # ---------------------------------------------------------------- running it
 
 def _load(path: Path) -> dict | None:
@@ -335,6 +362,7 @@ def run(date: str, now: datetime, root: Path | None = None, http=None, offline: 
     if not offline:
         check_media(r, media, post)
     check_queue(r, queue, now, media)
+    check_fields(r, root, now)
     if not offline and http is not None:
         check_pages(r, http, origin, post)
         check_media_files(r, http, origin, date, media)

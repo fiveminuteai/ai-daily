@@ -33,7 +33,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 72          # a run waits out brief model outages (fma.llm Chain.ROUND_WAITS); +17 for the voice steps
+    timeout-minutes: 90          # a run waits out brief model outages (fma.llm Chain.ROUND_WAITS); +17 voice steps, +18 fields
     outputs:
       published: ${{ steps.run.outputs.published }}
     steps:
@@ -95,6 +95,16 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python -m fma.reword "$(TZ=Asia/Kolkata date +%F)" || echo "::warning::Reel lines not checked for rewording"
+
+      # 17 Dec 2026, Pavan: the top AI stories in healthcare, cybersecurity and other fields (fma/fields.py). Only Gemini's
+      # free tier, which the post barely uses, and only once the post is written. A failure keeps yesterday's pages.
+      - name: AI by field
+        if: steps.run.outputs.published == 'true'
+        continue-on-error: true
+        timeout-minutes: 18
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m fma.fields run || echo "::warning::No field page was updated"
 
       # The day's social approval queue (Instagram, X, LinkedIn texts), shown in the control dashboard.
       # Building it never blocks the post.
