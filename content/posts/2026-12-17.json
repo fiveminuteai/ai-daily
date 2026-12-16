@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-17",
+  "slug": "2026-12-17-google-to-let-schools-disable-ai-features",
+  "headline": "Google to let schools disable AI features in Search after $1 billion FTC settlement",
+  "dek": "Google will pay $1 billion to settle FTC claims and must offer a non‑AI Search option for K‑12 admins, with parental controls to turn off AI Overviews, AI Mode, and Lens[S1][S2][S3].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "products",
+    "models",
+    "policy",
+    "impact",
+    "google",
+    "coppa",
+    "education"
+  ],
+  "what_happened": [
+    "Google will let schools and parents disable AI features in Search after a $1 billion FTC settlement[S1][S2][S3].",
+    "DeepSeek Flash 1214 solved 113 of 129 coding tasks for $0.13 each, ranking fourth overall[S4].",
+    "Google now lets free macOS users over 18 in four countries have Gemini perform multi‑step desktop tasks without taking cursor control[S5][S6]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "Google will let schools turn off AI in Search",
+      "category": "products",
+      "paragraphs": [
+        "Google agreed On Wednesday to pay $1 billion to settle FTC claims that it rolled out Gemini to users under 13 without parental consent[S1][S2][S3]. The settlement forces the company to let K‑12 administrators choose a Search version without AI Overviews, AI Mode, or Lens[S2][S3]. Parents will also receive controls to disable these features for their children’s accounts[S2][S3].",
+        "The FTC said the penalty is the largest ever for a Children’s Online Privacy Protection Act violation, requiring Google to delete personal data collected from children unless consent is obtained[S1][S2]. Google will implement a program to ensure future AI tools comply with COPPA and will offer a non‑AI Search that still includes Web, Images, Videos, News, and Books tabs[S2][S3]. Christopher Mufarrige of the FTC emphasized that parents, not companies, decide how children interact with powerful technologies[S1].",
+        "Earlier in the year, lawmakers and parents criticized Google’s plan to force AI features in school‑focused products, arguing it could expose students to unwanted risks[S1]. The settlement follows similar actions against other tech firms, such as TikTok’s $400 million FTC deal[S3]."
+      ],
+      "card": {
+        "hook": "Google pays $1 billion, letting schools turn off AI[S1].",
+        "points": [
+          "Google agreed to a $1 billion FTC settlement over under‑13 Gemini rollout[S1].",
+          "Schools can now choose a Search version without AI Overviews, AI Mode, or Lens[S2]."
+        ],
+        "take": "You can opt out of AI in school searches, keeping kids’ data safer[S2].",
+        "take_kind": "read",
+        "ask": "Should schools control AI tools for students[S1][S2][S3]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Parents can now block AI features in school searches after a huge FTC settlement",
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "cover": "Google pays $1 billion, schools disable AI[S1].",
+        "cover_hi": "disable AI",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google agreed Wednesday to pay $1 billion over kids using AI[S1][S2][S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now my allowance looks like a charity donation."
+            },
+            {
+              "who": "spark",
+              "text": "The FTC says Parents will get controls to turn off AI for kids[S2][S3]."
+            },
+            {
+              "who": "guest",
+              "text": "So even I need a bedtime password.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Christopher Mufarrige said parents, not companies, decide how children use powerful tech[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Turns out the lullaby now reads the user agreement.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes are clear, flow naturally, and the last line pays off the parental‑lock gag"
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "category": "models",
+      "paragraphs": [
+        "The model solved 113 of 129 tasks, achieving an 87.6% success rate and tying for fourth place among 36 evaluated models[S4]. Its total run cost was $14.86, or $0.13 per solved task, making it the cheapest top‑ten performer[S4].",
+        "The benchmark contains 129 real‑world coding changes from Requesty's Go backend, split into easy, medium, hard, xhard and xtreme difficulty levels[S4]. DeepSeek 1214 improved on the earlier V4.1 Flash 1017 by solving 15 more points, with most gains on the hardest tasks[S4]. Among the top ten models, Only Claude Opus 5.5 and Gemini 4 Carbon matched or exceeded its performance on xhard tasks, while the next cheapest per solved task, GPT‑6.1 Sol, cost $0.30 each[S4]. All models ran in identical agent harnesses with the same toolset and an 80‑turn limit per task[S4].",
+        "Coding benchmarks evaluate how well AI systems can understand a codebase, modify it according to a description, and pass hidden tests that verify correctness[S4]. Requesty's benchmark mirrors real development workflows, requiring models to read, edit, and write files while preserving existing functionality[S4]."
+      ],
+      "card": {
+        "hook": "DeepSeek Flash solves 113 tasks, costing just $14.86[S4].",
+        "points": [
+          "It solved 113 of 129 real‑world coding tasks, an 87.6% success rate[S4].",
+          "Its $0.13 per solved task makes it the cheapest top‑ten performer, beating most rivals on cost[S4]."
+        ],
+        "take": "If you run code‑heavy AI pipelines, note DeepSeek’s lower per‑task cost could shrink your bills[S4].",
+        "take_kind": "read",
+        "ask": "Will cheaper AI change your dev budget[S4]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "DeepSeek's new model cuts coding costs while matching top AI performers",
+        "pain": "money",
+        "hook_type": "number",
+        "cover": "DeepSeek Flash solves 113 tasks[S4].",
+        "cover_hi": "solves 113",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "DeepSeek Flash solves 113 tasks, costing just $14.86[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Now I'm officially the expensive option."
+            },
+            {
+              "who": "spark",
+              "text": "It solved 113 of 129 real‑world coding tasks, an 87.6% success rate[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Higher success rate than my attempts at darning socks.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Its $0.13 per solved task makes it the cheapest top‑ten performer, beating most rivals on cost[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Finally, a line item that doesn't make my landlord cry.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 8,
+          "laughs_why": "The guest's dry self-deprecation creates a consistent character arc where the AI's cheapness makes the inanimate box feel like a luxury item, offering quotable setups that flow naturally from the stat"
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "Gemini computer use opens to free Mac users",
+      "category": "models",
+      "paragraphs": [
+        "Google has made the Gemini \"Computer Use\" feature free for personal accounts on macOS[S5][S6]. The update was announced in mid‑December 2026 and follows a November rollout that was limited to paid AI Plus, Pro and Ultra subscribers[S5][S6].",
+        "The Gemini app now lets the AI click, type, scroll and navigate programs in the background while showing a live preview in the chat window[S5][S6]. Users can ask Gemini to pull specs from PDFs, batch‑edit photos, compare shipping quotes or draft resale listings without losing control of their cursor[S5][S6]. The feature also adds chat‑file creation, live Docs and Sheets editing, and direct integration with Apple Mail, Notes, Reminders, Calendar and Messages[S5][S6]. A Windows version receives folder access, screen sharing and a floating mini‑chat shortcut[S5][S6].",
+        "Computer‑use AI lets large language models interact with a user’s desktop to automate repetitive steps, a capability first seen in PC versions of Gemini[S6][S5]. By offering it for free, Google lowers the barrier for everyday users to offload routine chores, while still keeping the user in the loop via a preview pane[S6][S5]."
+      ],
+      "card": {
+        "hook": "Google makes Gemini free for Mac chores[S5].",
+        "points": [
+          "Gemini now runs computer‑use tasks on macOS for free users[S5].",
+          "You can ask it to edit photos or pull PDF specs without leaving the chat[S5].",
+          "A Windows version adds folder access and a floating shortcut[S6][S5]."
+        ],
+        "take": "You can offload routine Mac tasks to Gemini at no cost, keeping control via the preview pane[S5].",
+        "take_kind": "read",
+        "ask": "Will you let AI handle your daily Mac chores[S5][S6]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Free Gemini desktop AI could cut your daily Mac chores",
+        "desk": {
+          "rubric": 7,
+          "chief": 5.0,
+          "why": "Free Gemini for Mac useful but not office‑shaking"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Google makes Gemini free on Mac[S5].",
+        "cover_hi": "free on Mac"
+      }
+    },
+    {
+      "story": 4,
+      "title": "Meta adds teen safety features after settlement",
+      "category": "policy",
+      "paragraphs": [
+        "Meta began rolling out new teen safety tools on 16 December 2026, following an August agreement to pay up to $18 billion to settle a lawsuit by 29 U.S. state attorneys general[S7]. The features target users aged 13 to 17 on Facebook and Instagram and include timed break reminders and parental controls[S7].",
+        "The system shows a reminder after 15 minutes of continuous use, then prompts at 60 and 90 minutes of total daily usage[S7]. If teens keep scrolling, Meta nudges them toward Instagram Projects, an interest‑exploration space[S7]. Parents can set a default two‑hour daily limit that counts usage across both apps, and the platform can detect multiple teen accounts and alert parents to new account creation[S7].",
+        "Meta’s age‑detection technology, expanded globally last month, supports these safeguards by preventing under‑age users from posing as adults[S7]."
+      ],
+      "card": {
+        "hook": "Meta now forces 15‑minute break alerts for teens[S7].",
+        "points": [
+          "The tools start Dec 16, showing a reminder after 15 minutes of use[S7].",
+          "If you have teen kids, you’ll see daily limits and school‑hour mute options[S7]."
+        ],
+        "take": "Check your teen’s app settings for new limits and alerts[S7].",
+        "take_kind": "do",
+        "ask": "Will these limits change your family’s screen habits[S7]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Meta’s new teen break reminders could curb your kids’ screen time",
+        "desk": {
+          "rubric": 8,
+          "chief": 6.0,
+          "why": "Meta teen break alerts affect many families, moderate interest"
+        },
+        "bonus": 0.0,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Meta adds 15‑minute teen break alerts[S7].",
+        "cover_hi": "",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Meta now forces 15‑minute break alerts for teens[S7]."
+            },
+            {
+              "who": "guest",
+              "text": "Okay, so my toddler is winning."
+            },
+            {
+              "who": "spark",
+              "text": "The tools start Dec 16, showing a reminder after 15 minutes of use[S7]."
+            },
+            {
+              "who": "guest",
+              "text": "Patience? I've been a box for decades. I know things.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "If you have adolescent kids, you’ll see daily limits and school‑hour mute options[S7]."
+            },
+            {
+              "who": "guest",
+              "text": "Wait, you can mute the group chat? I'm taking notes.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 8,
+          "laughs_why": "The toddler callback and the dry 'taking notes' on the mute button create a clear narrative arc that is punchy, clean, and quotable."
+        }
+      }
+    },
+    {
+      "story": 5,
+      "title": "Thinking Machines inks new funding and product milestones",
+      "category": "impact",
+      "paragraphs": [
+        "Thinking Machines, founded by Mira Murati in 2025, secured a record $2 billion in funding to build open‑weight AI models and released its Inkling product line in 2026, followed by Inkling 2 in November, which the company says competes with top Chinese open models[S8]. The firm also launched Tinker, a tool used by Bridgewater, helping it reach a $100 million annual run rate[S8]. Murati, who left OpenAI in 2024, celebrated Inkling 2 while the company’s valuation was reported to approach $40 billion[S8].",
+        "Inkling 2 is positioned as competitive with the best Chinese open‑source models, a market where China currently leads[S8]. Tinker’s adoption by Bridgewater is cited as a factor in achieving a $100 million yearly revenue stream for Thinking Machines[S8]. The $2 billion funding round set a record for AI startups and underpins the development of an open‑weight alternative to the closed systems of OpenAI and Anthropic[S8]. Murati’s partnership with Nvidia, backed personally by Jensen Huang, provides hardware support for building sophisticated frontier models from scratch[S8].",
+        "Murati founded Thinking Machines to create open‑weight models that can be widely understood and tailored, addressing concerns about a few entities controlling superintelligent AI[S8]. The venture’s significant funding and partnerships aim to diversify AI development and reduce concentration of power in the industry[S8]."
+      ],
+      "card": {
+        "hook": "Mira Murati secures $2 billion to open AI models[S8].",
+        "points": [
+          "Thinking Machines raised a record $2 billion funding round and launched Inkling 2, aiming at open‑weight AI[S8].",
+          "Open‑weight models could let you customize AI tools for your work, instead of relying on closed services[S8].",
+          "The firm’s valuation may approach $40 billion, so watch for more products and pricing updates[S8]."
+        ],
+        "take": "Expect more customizable AI tools as open‑weight models roll out soon[S8].",
+        "take_kind": "read",
+        "ask": "Will open AI models level the playing field[S8]?",
+        "interest": 4,
+        "reel": 8,
+        "angle": "Mira Murati’s new startup could break OpenAI’s monopoly on AI tools for professionals.",
+        "desk": {
+          "rubric": 7,
+          "chief": 9.0,
+          "why": "$2 B fund, OpenAI challenger—big industry shakeup"
+        },
+        "bonus": 0.0,
+        "pain": "power",
+        "hook_type": "stakes",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Thinking Machines raised a record $2 billion to build open‑weight AI models[S8]."
+            },
+            {
+              "who": "guest",
+              "text": "Open‑weight? Sounds like a gym for algorithms."
+            },
+            {
+              "who": "spark",
+              "text": "Its Inkling 2 product claims to rival the best Chinese open‑source models[S8]."
+            },
+            {
+              "who": "guest",
+              "text": "Rivaling open‑source? Great, now my doubts have competition.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Murati partnered with Nvidia, personally backed by Jensen Huang, for hardware support[S8]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, another hardware handshake for the box.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes flow, reference each other, and the final line rewards the earlier gym gag"
+        }
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Schools and parents can now prevent AI‑driven search tools from exposing children to unwanted content, while the FTC’s record penalty reinforces compliance with children’s privacy laws, potentially prompting other tech firms to adopt similar safeguards[S1].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "offload tedious, multi-step desktop chores",
+    "speaker": "Google",
+    "source": "S6"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-16T17:49:10+00:00",
+      "title": "Google will let schools turn off AI in Search",
+      "publisher": "Ars Technica",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-16T16:53:55+00:00",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "publisher": "requesty.ai (via Hacker News)",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-15T21:45:14+00:00",
+      "title": "Gemini computer use opens to free Mac users",
+      "publisher": "The Verge",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-16T15:34:04+00:00",
+      "title": "Meta adds teen safety features after settlement",
+      "publisher": "TechCrunch",
+      "category": "policy"
+    },
+    {
+      "time": "2026-12-16T11:00:00+00:00",
+      "title": "Thinking Machines inks new funding and product milestones",
+      "publisher": "WIRED",
+      "category": "impact"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "publisher": "Ars Technica",
+      "published": "2026-12-16T17:49:10+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "publisher": "The Verge",
+      "published": "2026-12-16T18:20:59+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-16T17:39:53+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "publisher": "requesty.ai (via Hacker News)",
+      "published": "2026-12-16T16:53:55+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "publisher": "The Verge",
+      "published": "2026-12-15T21:45:14+00:00"
+    },
+    {
+      "id": "S6",
+      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+      "publisher": "Engadget",
+      "published": "2026-12-16T03:15:56+00:00"
+    },
+    {
+      "id": "S7",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-16T15:34:04+00:00"
+    },
+    {
+      "id": "S8",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "publisher": "WIRED",
+      "published": "2026-12-16T11:00:00+00:00"
+    }
+  ],
+  "model": "groq:qwen/qwen3.8-27b",
+  "generated_at": "2026-12-16T19:57:40+00:00",
+  "verification": {
+    "checked": 95,
+    "ok": 60,
+    "repaired": 14,
+    "dropped": 21,
+    "unused": 16,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 1079,
+  "reading_minutes": 5
+}

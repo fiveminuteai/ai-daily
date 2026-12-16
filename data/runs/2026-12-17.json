@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-17",
+ "started_at": "2026-12-16T19:28:05+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 4.6,
+   "items": 667,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 6
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 10
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 6
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 4
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 9
+    },
+    "github": {
+     "status": "ok",
+     "items": 16
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.1,
+   "stories": 243,
+   "editor": true,
+   "top": [
+    {
+     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "score": 9.58,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "TechCrunch",
+      "The Verge",
+      "reuters.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "score": 8.08,
+     "interest": 9.0,
+     "category": "models",
+     "player": "rivalry",
+     "outlets": [
+      "requesty.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Gemini’s computer use is now free on Mac",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "score": 7.43,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+     "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+     "score": 7.41,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+     "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+     "score": 7.18,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+     "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+     "score": 6.83,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "rivalry",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI attack tools are making margin calls on tech debt",
+     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+     "score": 6.78,
+     "interest": 7.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "allstate.com (via Hacker News)",
+      "krebsonsecurity.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "score": 6.64,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget",
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "You can talk to Muse on Meta’s AI smart glasses now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "score": 6.58,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+     "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+     "score": 6.05,
+     "interest": 7.0,
+     "category": "impact",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "score": 5.92,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "score": 5.89,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "score": 9.58,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "TechCrunch",
+      "The Verge",
+      "reuters.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "score": 8.08,
+     "interest": 9.0,
+     "category": "models",
+     "player": "rivalry",
+     "outlets": [
+      "requesty.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Gemini’s computer use is now free on Mac",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "score": 7.43,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+     "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+     "score": 7.41,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+     "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+     "score": 6.83,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "rivalry",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 2.7,
+   "articles": 13,
+   "with_text": 13
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 7.2,
+   "word_count": 1079,
+   "sources": 8
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:qwen/qwen3.8-27b",
+   "seconds": {
+    "write": 176.2,
+    "reel_desk": 841.2,
+    "layer1": 0.1,
+    "layer2": 748.4,
+    "gate": 320.0
+   },
+   "layer1": {
+    "checked": 111,
+    "ok": 88,
+    "repaired": 17,
+    "dropped": 6
+   },
+   "layer2": {
+    "checked": 95,
+    "ok": 60,
+    "repaired": 14,
+    "dropped": 21
+   },
+   "unused": 16,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "Google will let schools turn off AI in Search",
+     "reel": 7,
+     "hook": "Google pays $1 billion, letting schools turn off AI.",
+     "chosen": true
+    },
+    {
+     "story": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "reel": 7,
+     "hook": "DeepSeek Flash solves 113 tasks, costing just $14.86.",
+     "chosen": true
+    },
+    {
+     "story": "Gemini computer use opens to free Mac users",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 5.0,
+     "why": "Free Gemini for Mac useful but not office‑shaking",
+     "hook": "Google makes Gemini free for Mac chores.",
+     "chosen": false
+    },
+    {
+     "story": "Meta adds teen safety features after settlement",
+     "reel": 7,
+     "rubric": 8,
+     "chief": 6.0,
+     "why": "Meta teen break alerts affect many families, moderate interest",
+     "hook": "Meta now forces 15‑minute break alerts for teens.",
+     "chosen": false
+    },
+    {
+     "story": "Thinking Machines inks new funding and product milestones",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 9.0,
+     "why": "$2 B fund, OpenAI challenger—big industry shakeup",
+     "hook": "Mira Murati secures $2 billion to open AI models.",
+     "chosen": true
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-17-google-to-let-schools-disable-ai-features",
+ "finished_at": "2026-12-16T20:03:08+00:00",
+ "seconds": 2102.5
+}

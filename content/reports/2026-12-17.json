@@ -1,0 +1,1243 @@
+{
+  "checked": 95,
+  "ok": 60,
+  "repaired": 14,
+  "dropped": 21,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Google to let schools disable AI features in Search after $1 billion FTC settlement",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "offload tedious, multi-step desktop chores",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Google will pay $1 billion to settle FTC claims and must offer a non‑AI Search option for K‑12 admins, with parental controls to turn off AI Overviews, AI Mode, and Lens",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Google will let schools and parents disable AI features in Search after a $1 billion FTC settlement.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "DeepSeek Flash 1214 solved 113 of 129 coding tasks for $0.13 each, ranking fourth overall.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Google now lets free macOS users over 18 in four countries have Gemini perform multi‑step desktop tasks without taking cursor control.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Meta introduces timed break alerts and parental limits for teen users after an $18 billion settlement.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Thinking Machines raised $2 billion, launched Inkling 2 and Tinker, and nears a $40 billion valuation.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google agreed on Wednesday to pay $1 billion to settle FTC claims that it rolled out Gemini to users under 13 without parental consent.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The settlement forces the company to let K‑12 administrators choose a Search version without AI Overviews, AI Mode, or Lens.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Parents will also receive controls to disable these features for their children’s accounts.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The FTC said the penalty is the largest ever for a Children’s Online Privacy Protection Act violation, requiring Google to delete personal data collected from children unless consent is obtained.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google will implement a program to ensure future AI tools comply with COPPA and will offer a non‑AI Search that still includes Web, Images, Videos, News, and Books tabs.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Christopher Mufarrige of the FTC emphasized that parents, not companies, decide how children interact with powerful technologies.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "COPPA limits how companies can gather data from children under 13, and violations can lead to hefty fines.",
+      "sources": [
+        "S1",
+        "S3",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the penalty but does not explicitly state that COPPA limits data collection from children under 13; the claim about limits lacks supporting evidence."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Earlier in the year, lawmakers and parents criticized Google’s plan to force AI features in school‑focused products, arguing it could expose students to unwanted risks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The settlement follows similar actions against other tech firms, such as TikTok’s $400 million FTC deal.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Google pays $1 billion after FTC settlement, letting schools disable AI in Search.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms the $1 billion payment but does not state in the same sentence that the settlement also lets schools disable AI; claim combines two facts not jointly evidenced."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Google agreed to a $1 billion FTC settlement over kids’ AI use.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Schools can now turn off AI summaries, Lens, and Overviews in Search.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for the new non‑AI Search rollout later this year.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Parents and teachers should check the new Search settings to protect kids’ data.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Should schools control AI tools for students?",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Google lets schools disable AI in Search.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Google scraps plan to force schools to allow AI summaries to\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Google agreed Wednesday to pay $1 billion over kids using AI.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "The FTC says Parents will get controls to turn off AI for kids.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Christopher Mufarrige said parents, not companies, decide how children use powerful tech.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google will let schools turn off AI in Search",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "DeepSeek released version V4.1 Flash 1214 on 15 December 2026 and ran it on the Requesty Coding Benchmark the next day.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the run occurred on 15 December, not the day after release as claimed."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The model solved 113 of 129 tasks, achieving an 87.6% success rate and tying for fourth place among 36 evaluated models.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Its total run cost was $14.86, or $0.13 per solved task, making it the cheapest top‑ten performer.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The benchmark contains 129 real‑world coding changes from Requesty's Go backend, split into easy, medium, hard, xhard and xtreme difficulty levels.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "DeepSeek 1214 improved on the earlier V4.1 Flash 1017 by solving 15 more points, with most gains on the hardest tasks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Among the top ten models, only Claude Opus 5.5 and Gemini 4 Carbon matched or exceeded its performance on xhard tasks, while the next cheapest per solved task, GPT‑6.1 Sol, cost $0.30 each.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "All models ran in identical agent harnesses with the same toolset and an 80‑turn limit per task.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Coding benchmarks evaluate how well AI systems can understand a codebase, modify it according to a description, and pass hidden tests that verify correctness.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Requesty's benchmark mirrors real development workflows, requiring models to read, edit, and write files while preserving existing functionality.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Cost per solved task is a practical metric for enterprises considering AI assistance in software maintenance.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions ranking by cost per solved task but does not state it is a practical metric for enterprises; the enterprise context is not supported."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "DeepSeek 1214 beats GPT‑6 on coding, slashing costs.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'slashing' is not in the source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "It solved 113 of 129 real‑world coding tasks, an 87.6% success rate.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "At $0.13 per solved task, it’s the cheapest top‑ten model for dev teams.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for future benchmarks to see if it keeps its cost edge.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "You could lower AI coding aid expenses by choosing cheaper high‑performers like DeepSeek 1214.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will cheap AI models dominate dev tools?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "DeepSeek 1214 cheapest top‑ten coder.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "DeepSeek Flash 1214 leads coding benchmark",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Evidence shows 1214 is tied for fourth, not leading the benchmark."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google has made the Gemini \"Computer Use\" feature free for personal accounts on macOS.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The change applies to users over 18 in the United States, India, Japan and Korea.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'United' not in cited source",
+        "name 'States' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The update was announced in mid‑December 2026 and follows a November rollout that was limited to paid AI Plus, Pro and Ultra subscribers.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The Gemini app now lets the AI click, type, scroll and navigate programs in the background while showing a live preview in the chat window.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Users can ask Gemini to pull specs from PDFs, batch‑edit photos, compare shipping quotes or draft resale listings without losing control of their cursor.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The feature also adds chat‑file creation, live Docs and Sheets editing, and direct integration with Apple Mail, Notes, Reminders, Calendar and Messages.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "A Windows version receives folder access, screen sharing and a floating mini‑chat shortcut.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The expansion mirrors OpenAI's recent Skydive launch for macOS, which uses video interpretation for desktop tasks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes Skydive’s video interpretation but does not say Gemini’s expansion mirrors that launch."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Computer‑use AI lets large language models interact with a user’s desktop to automate repetitive steps, a capability first seen in PC versions of Gemini.",
+      "sources": [
+        "S6",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "By offering it for free, Google lowers the barrier for everyday users to offload routine chores, while still keeping the user in the loop via a preview pane.",
+      "sources": [
+        "S6",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "This approach differs from earlier models that required full cursor control, aiming to preserve security and user awareness.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes no cursor control now but provides no evidence that earlier models required full cursor control."
+      ]
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Google makes Gemini free for Mac chores.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Gemini now runs computer‑use tasks on macOS for free users.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "You can ask it to edit photos or pull PDF specs without leaving the chat.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "A Windows version adds folder access and a floating shortcut.",
+      "sources": [
+        "S6",
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "You can offload routine Mac tasks to Gemini at no cost, keeping control via the preview pane.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will you let AI handle your daily Mac chores?",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Google makes Gemini free on Mac.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Gemini computer use opens to free Mac users",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Meta began rolling out new teen safety tools on 16 December 2026, following an August agreement to pay up to $18 billion to settle a lawsuit by 29 U.S. state attorneys general.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The features target users aged 13 to 17 on Facebook and Instagram and include timed break reminders and parental controls.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The rollout starts in participating U.S. states and will expand through February 2027.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The system shows a reminder after 15 minutes of continuous use, then prompts at 60 and 90 minutes of total daily usage.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "If teens keep scrolling, Meta nudges them toward Instagram Projects, an interest‑exploration space.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Parents can set a default two‑hour daily limit that counts usage across both apps, and the platform can detect multiple teen accounts and alert parents to new account creation.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Additional measures hide reaction counts, block midnight‑to‑6 a.m. access, mute notifications during school hours, and limit cosmetic‑filter effects.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Evidence covers blocking access and muting school‑hour notifications but does not mention hiding reaction counts or limiting cosmetic‑filter effects, so the claim is not fully supported."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The changes stem from a settlement that requires Meta to improve teen safety and to encourage other platforms, like TikTok and YouTube, to adopt similar rules, with $5.3 billion of the settlement tied to their compliance.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Evidence shows settlement money tied to other platforms adopting measures, but does not state that the changes require Meta to improve teen safety; the claim adds that requirement, which is not evidenced."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Meta’s age‑detection technology, expanded globally last month, supports these safeguards by preventing under‑age users from posing as adults.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The rollout reflects growing regulatory pressure on social media companies to limit excessive screen time among minors.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions a settlement but does not describe broader regulatory pressure to limit screen time, so the claim is not supported."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Meta now forces 15‑minute break alerts for teens.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "The tools start Dec 16, showing a reminder after 15 minutes of use.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "If you have teen kids, you’ll see daily limits and school‑hour mute options.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for wider rollout through Feb 2027 and other platforms’ compliance.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source",
+        "name 'Feb' not in cited source"
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "Check your teen’s app settings for new limits and alerts.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will these limits change your family’s screen habits?",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Meta adds 15‑minute teen break alerts.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Meta said will block teen scrolling after 90 minutes of daily use.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions prompts at 90 minutes, not a block of scrolling; no evidence of blocking after 90 minutes."
+      ]
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "State attorneys generals required the tools for teens aged 13 to 17.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not say the attorneys general required the tools; it only mentions the settlement and rollout."
+      ]
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Meta agreed to pay up to $18 billion to settle the lawsuit.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Meta adds teen safety features after settlement",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Thinking Machines, founded by Mira Murati in 2025, secured a record $2 billion in funding to build open‑weight AI models and released its Inkling product line in 2026, followed by Inkling 2 in November, which the company says competes with top Chinese open models.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The firm also launched Tinker, a tool used by Bridgewater, helping it reach a $100 million annual run rate.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Murati, who left OpenAI in 2024, celebrated Inkling 2 while the company’s valuation was reported to approach $40 billion.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Inkling 2 is positioned as competitive with the best Chinese open‑source models, a market where China currently leads.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Tinker’s adoption by Bridgewater is cited as a factor in achieving a $100 million yearly revenue stream for Thinking Machines.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The $2 billion funding round set a record for AI startups and underpins the development of an open‑weight alternative to the closed systems of OpenAI and Anthropic.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Murati’s partnership with Nvidia, backed personally by Jensen Huang, provides hardware support for building sophisticated frontier models from scratch.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The company’s projected $40 billion valuation reflects investor confidence in its diversified AI approach.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source only reports the $40 billion valuation; it does not mention investor confidence or a diversified AI approach as the reason."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "OpenAI and Anthropic dominate the market with closed, proprietary AI systems, limiting broader access and customization.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes the systems are closed but does not state that OpenAI and Anthropic dominate the market or that they limit broader access and customization."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Murati founded Thinking Machines to create open‑weight models that can be widely understood and tailored, addressing concerns about a few entities controlling superintelligent AI.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The venture’s significant funding and partnerships aim to diversify AI development and reduce concentration of power in the industry.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Mira Murati secures $2 billion to open AI models.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Thinking Machines raised a record $2 billion funding round and launched Inkling 2, aiming at open‑weight AI.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Open‑weight models could let you customize AI tools for your work, instead of relying on closed services.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "The firm’s valuation may approach $40 billion, so watch for more products and pricing updates.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] take",
+      "text": "Expect more customizable AI tools as open‑weight models roll out soon.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will open AI models level the playing field?",
+      "sources": [
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Mira Murati secures $2 billion for open AI.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Funding was for Thinking Machines, not for \"open AI\" as the claim states."
+      ]
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "Thinking Machines raised a record $2 billion to build open‑weight AI models.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "Its Inkling 2 product claims to rival the best Chinese open‑source models.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "Murati partnered with Nvidia, personally backed by Jensen Huang, for hardware support.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Thinking Machines inks new funding and product milestones",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Schools and parents can now prevent AI‑driven search tools from exposing children to unwanted content, while the FTC’s record penalty reinforces compliance with children’s privacy laws, potentially prompting other tech firms to adopt similar safeguards.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "DeepSeek Flash 1214: 0.13",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "GPT-6.1 Sol: 0.3",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "value or label not in chart source"
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Google pays $1 billion, letting schools turn off AI.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Google agreed to a $1 billion FTC settlement over under‑13 Gemini rollout.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Schools can now choose a Search version without AI Overviews, AI Mode, or Lens.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Parents will get controls to disable those features for their kids’ accounts.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Google scraps plan to force schools to allow AI summaries to\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "You can opt out of AI in school searches, keeping kids’ data safer.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Should schools control AI tools for students?",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Google pays $1 billion, schools disable AI.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair layer2",
+      "text": "The FTC says Parents will get controls to turn off AI for kids.",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions parents receiving options, but it does not attribute this statement to the FTC; the claim that the FTC says this is not supported by the provided text."
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "DeepSeek Flash solves 113 tasks, costing just $14.86.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "It solved 113 of 129 real‑world coding tasks, an 87.6% success rate.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Its $0.13 per solved task makes it the cheapest top‑ten performer, beating most rivals on cost.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Watch for future benchmarks to see if other models close the cost gap.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"\""
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "If you run code‑heavy AI pipelines, note DeepSeek’s lower per‑task cost could shrink your bills.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Will cheaper AI change your dev budget?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "DeepSeek Flash solves 113 tasks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 15,
+  "cards_repaired": 2,
+  "unused": 16,
+  "date": "2026-12-17",
+  "slug": "2026-12-17-google-to-let-schools-disable-ai-features",
+  "model": "groq:qwen/qwen3.8-27b"
+}

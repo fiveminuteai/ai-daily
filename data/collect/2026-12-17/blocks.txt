@@ -1,0 +1,160 @@
+=== STORY 1 (suggested section: products) ===
+
+[S1] Ars Technica — "Google’s hard stance on AI search in schools just cost it $1 billion" (16 December 2026)
+On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data.
+An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google’s initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal.
+Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported.
+Exact terms of the settlement will be filed later today, Reuters’ report said.
+In a press release , the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA). It prohibits Google from misrepresenting children’s access to AI tools and required Google to delete “any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools.”
+Google also agreed to implement a program to ensure its AI tools comply with COPPA.
+In a statement, Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said that “parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”
+Google accused of using kids to boost AI
+For Google, pressure to let kids opt out of AI in school didn’t come only from the FTC and parents—some of whom sued Google in a Texas federal court to halt the plan, Bloomberg reported . Its own employees protested the move, and dozens of lawmakers demanded probes into Google’s seeming bid to “strong-arm” schools into using its AI, Bloomberg reported.
+In late November, lawmakers sent a letter to FTC chair Andrew Ferguson and the Department of Justice Acting Assistant Attorney General Stanley Woodward, Jr. They warned that Google’s bid to force AI on kids could “expose students to technology that appears more and more likely to have serious negative impacts on young learners.”
+Not only would Google “essentially shut down their access to the open Internet,” lawmakers alleged, but surveys indicated that students using AI may also become vulnerab
+
+[S2] The Verge — "Google scraps plan to force schools to allow AI summaries to use search" (16 December 2026)
+Google scraps plan to force schools to allow AI summaries to use search
+The reversal is part of a $1 billion settlement with the FTC.
+Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).
+On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.” Parents will also get access to similar options for their kids’ accounts.
+Google will soon let school administrators “choose a version of Search that does not have AI Overviews, AI Mode, or Lens”
+As part of the settlement with the FTC, Google agreed to pay $1 billion to resolve claims it violated the Children’s Online Privacy Protection Act (COPPA) and deceptively rolled out its AI to minors without parents’ consent, an unnamed FTC official told Reuters , making it the largest COPPA settlement to date. The FTC confir
+
+[S3] TechCrunch — "Google will let schools switch off AI in Search after $1B FTC settlement" (16 December 2026)
+Google is conceding the fight over AI, at least when it comes to its use by schools and children. On Wednesday, the company announced that it will allow K-12 school administrators to choose a version of Google Search that does not have AI features, such as AI Overviews, AI Mode, or Google Lens. Instead, Search will only include tabs for the web, images, videos, news, and books.
+The tech giant said it would also bring a similar set of features to parents, so they could control whether their children have access to AI.
+The changes, which will roll out in the months ahead, were made following an agreement with the U.S. Federal Trade Commission (FTC). The company agreed to pay $1 billion to settle claims by the agency, marking the largest settlement to date under the Children’s Online Privacy Protection Act (COPPA), Reuters says. Previously, TikTok’s $400 million settlement with the FTC had been the largest.
+The agency had accused Google of deceptively rolling out its Gemini AI to users under 13 without parental consent and violating COPPA, which restricts how companies can collect data 
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S4] requesty.ai (via Hacker News) — "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark" (16 December 2026)
+03 1214 against earlier DeepSeek versions
+04 The harder the task, the bigger the jump
+05 How 1214 works differently
+DeepSeek V4.1 Flash 1214 solved 113 of the 129 tasks in the Requesty Coding Benchmark , 87.6%. That ties it for 4th place out of 36 models with Claude Sonnet 5.5 and GPT-6 Astra. The whole run cost $14.86, or $0.13 per solved task. The three models above it cost 7.7x to 30x more for each task they solve.
+We ran it the day after release, alongside the previous version, DeepSeek V4.1 Flash 1017, on the same tasks, harness and machine. 1214 solved 15 points more, and almost all of the gain is on the hardest tasks.
+How we tested
+The Requesty Coding Benchmark has 129 tasks taken from real changes to our own Go backend: the router, billing, provider adapters and analytics. The model gets the repository at the commit before the change and a description of what to build. It is graded on hidden tests it never sees: the tests the original change made pass, plus the existing tests, which must keep passing. A task counts as solved only when all of them pass.
+Tasks are split by difficulty: 14 easy, 28 medium, 39 hard, 30 xhard and 18 xtreme. Every model runs in the same agent harness with the same tools (run commands, read, edit and write files, task lists, web search), in its own container per task, with a limit of 80 turns.
+Both DeepSeek versions ran on 15 December 2026, 12 tasks at a time. Costs are what Requesty billed for each run, not list prices multiplied out. The other 34 models on the leaderboard come from our published results and two newer runs (GLM 5.4 and GPT-6.3 Astra), all on the same tasks and harness.
+The leaderboard
+1
+claude-opus-5-5
+92.2%
+86.7%
+$1.01
+2
+claude-fable-5.1
+89.1%
+80.0%
+$3.90
+3
+gemini-4-argon
+88.4%
+$2.43
+4
+deepseek-v4.1-flash-1214
+87.6%
+83.3%
+$0.13
+claude-sonnet-5-5
+70.0%
+$0.59
+gpt-6-astra
+73.3%
+$2.40
+7
+gpt-6.1-sol
+86.8%
+66.7%
+$0.30
+8
+gpt-6.2-astra
+86.0%
+76.7%
+$1.37
+gemini-4-carbon
+$3.16
+10
+gpt-6.3-astra
+84.5%
+$0.91
+18
+deepseek-v4.1-flash
+56.7%
+$0.41
+23
+deepseek-v4.1-flash-1017
+72.9%
+46.7%
+$0.12
+28
+deepseek-v4-pro
+68.2%
+36.7%
+$2.66
+Among the top ten, 1214 is the cheapest per solved task by a wide margin: the next cheapest is GPT-6.1 Sol at $0.30. Only Claude Opus 5.5 and Gemini 4 Carbon solve as many xhard tasks or more.
+1214 against earlier DeepSeek versions
+Tasks solved
+xhard solved
+Cost per solved task
+$0.120
+$0.132
+1017 scored below the original V4.1 Flash on our tasks, but solved them far more cheaply. 1214 keeps that low cost and puts the score 11 points above the original V4.1 Flash.
+The harder the task, the bigger 
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: models) ===
+
+[S5] The Verge — "Gemini’s computer use is now free on Mac" (15 December 2026)
+Gemini’s computer use is now free on Mac
+Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿
+Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like “pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.”
+The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. Yesterday OpenAI announced Skydive , a GPT-6.1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models.
+Other features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.” Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps. The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut.
+Most Popular
+Grand Theft Auto VI on PS5 is discounted for the first time
+I tried Apple’s new indoor security camera
+Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now
+ChatGPT’s Skydive is a wild vision of the AI computer future
+This is the title for the native ad
+
+[S6] Engadget — "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users" (16 December 2026)
+Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users
+They can ask Gemini to do multi-step tasks without giving up control of their computer.
+Google has expanded the availability of Gemini's "Computer Use" feature for the Mac app. Back in November, the company brought over the feature , which allows the AI app to do repetitive tasks on its own, to Mac from its PC counterpart. However, access to it was limited to paying Google AI Plus, Pro and Ultra users. Now, even free users will be able to use the feature and ask Gemini to do repetitive tasks, as long they're 18 and above in the US, India, Japan and Korea.
+In its update notes for Gemini, Google said the expansion will allow free users to "offload tedious, multi-step desktop chores" without having to give up their screen. With the feature, Gemini will be able to click, type, scroll and navigate programs and websites for them in the background. The AI assistant will not be taking control of their cursor or their computer and will only give them a live preview in the chat, so they can keep on working li
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: policy) ===
+
+[S7] TechCrunch — "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement" (16 December 2026)
+Meta is rolling out new safety features for teens after agreeing in August to pay up to $18 billion to settle a lawsuit brought by 29 U.S. state attorneys general . New features for teens aged 13 to 17, including break reminders, are arriving today, with more changes coming in February.
+To encourage teens to take a break, the company will show them reminders after 15 minutes of continuous usage on Facebook or Instagram. They will also get additional prompts to stop using the apps when they reach 60 minutes and 90 minutes of total daily usage. If teens continue to use them, Meta will nudge them toward features like Projects on Instagram, which is the company’s experience for exploring age-appropriate interests.
+As part of Wednesday’s rollout, parents will be able to set their teens’ feeds to display posts from people they follow and their friends in chronological order by default. For teens who don’t have the chronological feed enabled, Meta will prompt them to choose that option. The company said these changes are rolling out to participating U.S. states by the end of the month.
+Many of the company’s changes will take effect next year, when it will allow parents to set a default two-hour daily usage time across Instagram and Facebook. Meta said that the usage time on either of the apps will count toward the limit, and it has put safeguards in place to detect teens using multiple accounts. The company will also notify parents if a teen is trying to create additional accounts. Last month, Meta globally expanded its age-detection technology designed to prevent teens from passing themselves off as adults .
+Meta will also block teens’ access to its social apps by default between midnight and 6 a.m. while muting notifications between 10 p.m. and 7 a.m. Meta will also mute notifications during school hours from 8 a.m. to 3 p.m., apart from security alerts and direct messages.
+Parents will be able to adjust these time limits and also choose to restrict direct messaging on Facebook and Instagram.
+The company is also adding measures like hiding reaction counts by default and restricting filters mimicking cosmetic surgery or extreme makeup effects.
+Meta is also urging TikTok and YouTube to adopt some of these measures, as $5.3 billion of the settlement money is contingent on these platforms agreeing to new rules.
+When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.
+Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publication
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: impact) ===
+
+[S8] WIRED — "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal" (16 December 2026)
+Mira Murati has had a bumpy year. It started with some of her cofounders leaving the startup they built with her, Thinking Machines, and going back to their former employer, OpenAI. And now it’s ending with the release of Artificial , a movie about OpenAI’s tumult—including Murati’s part in it.
+But there were promising developments as well. When Murati founded Thinking Machines in 2025, she got a record $2 billion in funding to create an open-weight alternative to the closed AI systems offered up by OpenAI and Anthropic. This summer, the company released Inkling and in November followed that up with Inkling 2, which it claims is competitive with the best Chinese open models. (China currently dominates that space.) Another one of its products, Tinker, counts Bridgewater as a customer and has reportedly helped Thinking Machines hit a $100 million annual run rate .
+Murati, 37, says she joined OpenAI because she “very quickly believed that AGI would be the last and most important major technology that we built, and I wanted to be at the heart of it,” she told me in 2023. After rising to chief technology officer, then briefly CEO when Sam Altman stepped down, she left in 2024 to “ do [her] own exploration .”
+Thinking Machines is an explicit reaction to the dangers she perceived in having AI controlled by very few people. Creating an alternative would require building a sophisticated frontier model from scratch. One advantage she has is a partnership with Nvidia, personally supported by Jensen Huang. (He’s also had quite a year.)
+Murati is parsimonious with interviews, so I was eager to talk to her again. As we spoke, she was celebrating the launch of Inkling 2, anticipating a new influx of cash that would reportedly value the company at $40 billion, and dealing with the impact of a Hollywood treatment that she did not ask for. The interview is edited for clarity and length.
+WIRED: Soon after you cofounded Thinking Machines, you explained the mission in an interview with me . You said you wanted to make AI more widely understood, highly customizable, and make the systems more capable. That you would be an alternative to the closed systems of companies like the one you left. Has anything changed?
+MIRA MURATI: That's exactly what we've been doing from the very beginning. There is this very strong, high-momentum trajectory of having maybe one or two superintelligent models that everybody consumes and everybody rents. These models are trained in one single place by a few people versus having an incredible diversity of human minds. Everybody is inheriting the same 
