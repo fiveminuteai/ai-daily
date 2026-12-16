@@ -1,0 +1,1508 @@
+{
+  "checked": 85,
+  "ok": 47,
+  "repaired": 6,
+  "dropped": 32,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Google DeepMind launches Gemini Decision 2 decision model",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "This new AI content agreement aligns with our approach",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Google DeepMind introduced Gemini Decision 2, a multimodal decision model that scores text, images, audio, video and PDFs in milliseconds, costs $0.10 per M input tokens and has processed over 30 billion decisions since its API launch",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'M' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Gemini Decision 2 scores multimodal inputs in milliseconds with 120‑170 ms latency and a $0.10 per M token price.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'M' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "The New York Times will let Google train AI on its articles and show AI‑generated summaries, marking its second major licensing deal.",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Gemini 4 agents cut simulation time from weeks to days for over 10,000 pilot researchers.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions speedup but does not link it to the over 10,000 pilot researchers as the claim asserts."
+      ]
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Nvidia halted shipments of four AI chips to China, cancelling RTX Pro 5500 orders worth over $35 billion for ByteDance, Alibaba and Tencent.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "DeepSeek‑V4.1‑Flash‑1214 adds parallel tool calling, boosting benchmark scores while keeping output length unchanged.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google DeepMind announced Gemini Decision 2 on 15 December 2026 as the newest decision model in its portfolio.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The model is offered through the Gemini Decisions API in Google AI Studio and in public preview for Gemini for business.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "It is priced at $0.10 per 1 M input tokens with no output‑token fees.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Gemini Decision 2 scores text, images, audio, video and PDF inputs in milliseconds and returns probability scores for fixed questions in a single step.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "It improves the Artificial Analysis Decision Index score by 13 points to 79, tying for the top spot.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Latency is reduced to 120‑170 ms, and the model handles up to 256 K tokens in one request, enabling long‑context tasks such as contract compliance checks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Since the Gemini Decisions API launch last month, developers have already processed more than 30 billion decisions through the service.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Decision models differ from generative models by outputting a probability for each answer option instead of generating text token by token.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "This design makes them well suited for yes/no, multiple‑choice, or rubric‑scoring questions across multimodal data.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The new version builds on Gemini Decision 1, adding faster speeds, higher accuracy on multimodal and long‑context benchmarks, and support for video frame scoring.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Google DeepMind slashes decision AI cost",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'slashes' is not in the source"
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Gemini Decision 2 costs $0.10 per million input tokens, no output fees",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "You can run fast, cheap AI checks on contracts or docs in milliseconds",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Public preview is live; watch for broader business rollout later",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "You can now add cheap, instant AI decision checks to your workflow—no extra output costs",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will you trust AI scores over human review?",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Google DeepMind AI decisions $0.10M",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '0.10 million' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Google DeepMind announced Gemini Decision 2 can score video frames in milliseconds.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Google says it costs $0.10 per million input tokens, no output fees.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "It lifts the Artificial Analysis Decision Index to 79, tying for top spot.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google DeepMind releases Gemini Decision 2",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The New York Times announced a multiyear AI licensing agreement with Google on 15 December 2026, allowing Google to use the newspaper’s articles for its AI models and to show AI‑generated summaries and excerpts in its products.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "This is the second such deal for the Times after a similar arrangement with Amazon last year.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The agreement joins Google’s broader News AI pilot that now includes over 400 publishers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Under the deal Google can train its language models on the Times’ text‑based content and display real‑time AI summaries and short excerpts drawn from existing articles.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Google reports that its News AI program now has more than 400 global publications paying for content licensing and delivery.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Financial terms of the partnership were not disclosed, and the Times continues legal actions against other AI firms over alleged verbatim copying of its work.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "News publishers have been negotiating licensing terms to ensure their journalism is compensated when used to train large language models.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The Times previously signed a content and training deal with Amazon in 2025 and is currently involved in copyright lawsuits against OpenAI, Microsoft, Perplexity and SpaceX over unlicensed use of its articles.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2025' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Google’s approach of paying publishers aims to create a more sustainable model for AI content generation while giving users up‑to‑date news summaries.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions payments and summaries but does not state the aim of creating a more sustainable model."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Google licenses New York Times articles for AI summaries.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "The Times signed a multiyear AI licensing deal with Google on Dec 15, 2026.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not provide the specific signing date of Dec 15, 2026."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Google will show AI‑generated news summaries in its products, so your feeds may become shorter.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Claim adds speculation that feeds may become shorter, which is not stated in the source."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "The Times continues lawsuits against other AI firms, so future licensing rules could change.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Claim extrapolates that future licensing rules could change, which is not supported by the source."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Expect AI‑summarized news in your apps, but stay aware of possible bias.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Do AI news summaries feel trustworthy to you?",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Google licenses NYT articles.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "The New York Times let Google train its AI on its articles.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Google will show AI‑generated summaries of Times stories in its products.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "The deal is part of Google’s News AI pilot with over 400 publishers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the pilot has over 400 publishers but does not explicitly state the NYT deal is part of that pilot."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "New York times signs AI licensing deal with Google",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Google DeepMind released Gemini 4, an AI model integrated into the Google Antigravity platform, to help scientists run faster experiments and verify results.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The model is offered through a free‑access pilot that already includes more than 10,000 researchers.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Gemini 4 began appearing in case studies on 15 December 2026, showing its use in quantum physics, protein prediction and software simulation.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source provides case‑study description but does not specify the 15 December 2026 start date claimed."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Gemini 4 agents can write analysis scripts, run simulations and refine protein structures, reducing simulation runtimes from weeks to days.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions script writing and simulation but does not combine this with the claim of reducing runtimes from weeks to days in a single statement."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Researchers have applied the model to formally verify quantum proofs and to improve the accuracy of protein shape predictions.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions proof verification and protein‑structure accuracy separately; no single sentence supports both aspects together as the claim states."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The Antigravity platform lets users submit workflows that the model executes, handling complex technical steps and merging updates into open‑source code bases.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Over 10,000 users are currently in the free pilot, and the team reports faster completion of massive computer simulations across multiple domains.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Scientific work often depends on heavy computing and specialized software, which can take weeks to produce results.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "AI models like Gemini 4 act as agents that automate coding, data analysis and validation, allowing scientists to focus on interpretation.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "By embedding these capabilities in a cloud platform, Google aims to make advanced AI tools broadly available without requiring deep AI expertise, accelerating discovery in fields such as chemistry, biology and materials science.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Google's Gemini 4 cuts weeks to days for scientists.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Over 10,000 researchers are already using Gemini 4 in the free pilot.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "It lets anyone run complex simulations without deep coding, speeding projects you rely on.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions agents handling scripts, but does not state that anyone can run complex simulations without deep coding."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for new case studies rolling out after December 15.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions watching for new case studies after December 15."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "If you run data‑heavy tasks, expect faster results once Gemini 4 becomes generally available.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will AI labs replace traditional research teams?",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "10,000 researchers on Gemini 4 pilot.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"more than 10,000\"; keep \"more than\""
+      ]
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Google DeepMind says Gemini 4 cuts simulation weeks to days.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "The free pilot already includes over 10,000 researchers, says the team.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Gemini 4 agents write scripts and refine protein structures, the team reports.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Gemini 4 speeds up scientific research",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Nvidia announced it is pausing shipments of four AI chips to China, including the L20, RTX Pro 5000 and RTX Pro 6000D, after recent investigations into its CEO Jensen Huang's alleged chip diversions.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The pause comes despite the chips being legally exportable under current U.S. rules.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Nvidia also cancelled a small December shipment of the RTX Pro 5500, affecting Chinese firms ByteDance, Alibaba and Tencent.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The four halted chips are used for running and training AI models, and the RTX Pro 5500 was cancelled because its computing power would exceed U.S. export‑control limits.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Chinese tech giants had prepared over $35 billion for the RTX Pro 5500 cards before the cancellation.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Earlier in November Nvidia introduced new tracking controls on its chips, and the company has also paused shipments to several Southeast Asian countries following broader U.S. export restrictions.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Asian' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Nvidia has long advocated looser export rules, arguing that selling chips to China would keep the country dependent on U.S. technology.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The pause marks a shift from its prior strategy of expanding sales in China to demonstrate compliance with U.S. policy.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Ongoing probes into Huang and new U.S. export controls have increased pressure on the chipmaker to limit advanced AI hardware abroad.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Nvidia pauses four AI chip shipments to China, hitting big firms.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Nvidia reportedly pauses AI chip shipments to China\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Nvidia stopped L20, RTX Pro 5000, 6000D and 5500 shipments after CEO probe.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Chinese giants like ByteDance, Alibaba and Tencent lose access to high‑end AI hardware.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for further export limits as U.S. probes continue into Huang.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Read the update to see how Nvidia’s pause could affect your AI projects.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will this slow AI work in your company?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Nvidia reportedly pauses AI chip shipments to China\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Nvidia pauses AI chips to China.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Nvidia reportedly pauses AI chip shipments to China\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Nvidia announced it is pausing shipments of four AI chips to China.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "The pause cancels a RTX Pro 5500 shipment for ByteDance, Alibaba and Tencent.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Nvidia says the RTX Pro 5500 exceeds U.S. export‑control limits, prompting the halt.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia pauses shipments of several AI chips to China",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "DeepSeek‑V4.1‑Flash‑1214 was released on Hugging Face on 12 December 2026 as an upgrade to DeepSeek‑V4.1‑Flash and DeepSeek‑V4.1‑Flash‑1017.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The model keeps the same total output length as its predecessor but adds parallel tool calling to cut round‑trip latency.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It is positioned as an open‑source alternative that approaches the performance of larger proprietary models.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the model trails leading proprietary models, not that it approaches their performance."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Across benchmarks the new model scores 61.1 on Terminal‑Bench 4.1, 46.5 on Terminal‑Bench Science 0.1, and 83.3 on OSWorld V2.1 (offline subset).",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Compared with the 1017 version, it raises the SWE‑sweep score from 4.9 to 13.1 and the THU‑ResearchMath score from 42.7 to 65.7.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The improvement is attributed to parallel tool calling, which reduces wait time and shortens end‑to‑end task completion, especially on long‑horizon coding tasks.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "DeepSeek‑V4.1‑Flash‑1214 builds on a series of Flash models that aim to deliver strong results with relatively small parameter counts.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions building on earlier Flash models but does not state they aim for strong results with relatively small parameter counts."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Earlier versions suffered from slow tool‑call cycles, limiting real‑time usefulness.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not explicitly say earlier versions suffered from slow tool‑call cycles; it only notes the new version reduces round trips."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "By enabling multiple tool calls at once, the model can reason and act faster, narrowing the gap between open‑source and commercial offerings.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms faster reasoning via parallel calls but does not claim this narrows the gap between open‑source and commercial models."
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "DeepSeek cuts tool latency dramatically.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "DeepSeek‑V4.1‑Flash‑1214 adds parallel tool calling, slashing round‑trip wait time.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'slashing' is not in the source"
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "That means faster AI‑assisted coding for anyone using open‑source models.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for more updates as the model rolls out on Hugging Face.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention future updates or a rollout schedule on Hugging Face."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "If you rely on AI for coding, expect quicker responses from this open‑source model.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will open‑source speed win over paid APIs?",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "DeepSeek slashes tool latency.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'slashes' is not in the source"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "DeepSeek‑V4.1‑Flash‑1214 improves tool‑calling efficiency",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Gemini Decision 2’s low latency and long‑context capability let companies run contract compliance checks and other yes/no or multiple‑choice evaluations at scale, cutting manual review time and lowering per‑decision costs for enterprises",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Nvidia’s pause on shipments of four AI chips to China, including the high‑performance RTX Pro 5500, could slow AI research and product development at Chinese tech giants that had earmarked billions for these GPUs, potentially delaying AI‑driven services",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "DeepSeek‑V4.1‑Flash‑1214: 61.1",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "DeepSeek‑V4.1‑Flash‑1017: 39.2",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "Minimax M4: 56.6",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "Kimi K3.1 Pro: 68.2",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "GPT 6.2 Sol: 61.5",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "chart",
+      "text": "Claude Opus 5.5: 66.4",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "Google DeepMind released Gemini 4, an AI model integrated into The Google Antigravity platform, to help scientists run faster experiments and verify results.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes benefits but does not state that Gemini 4 was released or explicitly integrated to run faster experiments and verify results."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "By embedding these capabilities in a Cloud platform, Google aims to make advanced AI tools broadly available without requiring deep AI expertise, accelerating discovery in fields such as chemistry, biology and materials science.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention a Cloud platform or that no AI expertise is required."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Gemini Decision 2’s low latency and long‑context capability let companies run contract compliance checks and other yes/no or multiple‑choice evaluations at scale, cutting manual review time and lowering per‑decision costs for enterprises.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Latency is supported, but the claim also asserts lowered per‑decision costs, which the source does not explicitly state."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Nvidia’s pause on shipments of four AI chips to China, including the high‑performance RTX Pro 5500, could slow AI research and product development at Chinese tech giants that had earmarked billions for these GPUs, potentially delaying AI‑driven services.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says RTX Pro 5500 cancellation is separate; the four paused chips listed do not include the RTX Pro 5500, so the claim’s inclusion is inaccurate."
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Google rolls out $0.10 AI decision model.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Gemini Decision 2 costs $0.10 per 1 M input tokens, with no output‑token fees.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "It scores text, images, audio, video and PDFs in 120‑170 ms, enabling cheap contract compliance checks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "The service is in public preview now, so developers can start using it immediately.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "You can run fast, multimodal AI checks for just a few cents per million tokens.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will low‑cost AI decisions reshape your workflow?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Google’s $0.10 AI decision model launches.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Google can train on Times articles for AI summaries.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "The New York Times signed a multiyear AI licensing agreement with Google.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Google will use the Times' text to generate real‑time AI summaries and excerpts.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "The News AI pilot now includes over 400 publishers paying for content licensing.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Read the details of the Times‑Google licensing partnership.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "How do you feel about AI‑generated news?",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Google trains on Times articles for AI summaries.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Google’s Gemini 4 lets over 10,000 researchers finish simulations faster.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Over 10,000 researchers are in the free‑access pilot of Gemini 4.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The model runs workflows, handling coding and merging code, so scientists get results sooner.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions coding agents but does not mention merging code, so claim is not fully supported."
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The team reports faster completion of massive simulations across many fields.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Scientists using Gemini 4 report faster completion of massive simulations.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will AI agents become standard in research?",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Google’s Gemini 4 speeds research for 10,000 scientists.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"more than 10,000\"; keep \"more than\""
+      ]
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "Nvidia reportedly pauses AI chip shipments, risking $35 billion projects.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"more than $35\"; keep \"more than\""
+      ]
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Nvidia halted four AI chips, including L20 and RTX Pro 6000D, to China.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Chinese firms ByteDance, Alibaba and Tencent lose access to planned RTX Pro 5500 cards.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Watch for further U.S. export‑control updates that could affect future shipments.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Read the latest on Nvidia's export pause and its impact on AI workloads.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Will this slow AI development in China?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Nvidia reportedly pauses AI chip shipments to China\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "Nvidia pauses $35 billion AI chip orders to China.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "9 words, card limit is 8"
+      ]
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "DeepSeek cuts tool‑calling latency on Hugging Face.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "The Flash‑1214 model adds parallel tool calling, keeping output length unchanged.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Benchmarks show its Terminal‑Bench score is 61.1, improving coding task speed.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source gives score but does not mention coding task speed"
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "It raises SWE‑sweep from 4.9 to 13.1, showing better long‑horizon performance.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "Read the model card on Hugging Face for details.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Will faster AI tools change your workflow?",
+      "sources": [
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "DeepSeek adds parallel tool calling.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 20,
+  "cards_repaired": 4,
+  "cards_fallback": 1,
+  "unused": 34,
+  "date": "2026-12-16",
+  "slug": "2026-12-16-google-deepmind-launches-gemini-decision-2-decision",
+  "model": "groq:openai/gpt-oss-120b"
+}

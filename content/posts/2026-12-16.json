@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-16",
+  "slug": "2026-12-16-google-deepmind-launches-gemini-decision-2-decision",
+  "headline": "Google DeepMind launches Gemini Decision 2 decision model",
+  "dek": "Google DeepMind announced Gemini Decision 2 on 15 December 2026 as the newest decision model in its portfolio[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "models",
+    "products",
+    "architecture",
+    "google",
+    "deepmind",
+    "decision-models",
+    "ai-licensing"
+  ],
+  "what_happened": [
+    "Google DeepMind announced Gemini Decision 2 on 15 December 2026 as the newest decision model in its portfolio[S1].",
+    "The New York Times will let Google train AI on its articles and show AI‑generated summaries, marking its second major licensing deal[S3].",
+    "The model is offered through a free‑access pilot that already includes more than 10,000 researchers[S5][S6]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "Google DeepMind releases Gemini Decision 2",
+      "category": "models",
+      "paragraphs": [
+        "Google DeepMind announced Gemini Decision 2 on 15 December 2026 as the newest decision model in its portfolio[S1]. The model is offered through the Gemini Decisions API in Google AI Studio and in public preview for Gemini for business[S1]. It is priced at $0.10 per 1 M input tokens with no output‑token fees[S1].",
+        "Gemini Decision 2 scores text, images, audio, video and PDF inputs in milliseconds and returns probability scores for fixed questions in a single step[S1]. It improves the Artificial Analysis Decision Index score by 13 points to 79, tying for the top spot[S1]. Latency is reduced to 120‑170 ms, and the model handles up to 256 K tokens in one request, enabling long‑context tasks such as contract compliance checks[S1]. Since the Gemini Decisions API launch last month, developers have already processed more than 30 billion decisions through the service[S1].",
+        "Decision models differ from generative models by outputting a probability for each answer option instead of generating text token by token[S1]. This design makes them well suited for yes/no, multiple‑choice, or rubric‑scoring questions across multimodal data[S1]. The New version builds on Gemini Decision 1, adding faster speeds, higher accuracy on multimodal and long‑context benchmarks, and support for video frame scoring[S1]."
+      ],
+      "card": {
+        "hook": "Google rolls out $0.10 AI decision model[S1].",
+        "points": [
+          "Gemini Decision 2 costs $0.10 per 1 M input tokens, with no output‑token fees[S1].",
+          "It scores text, images, audio, video and PDFs in 120‑170 ms, enabling cheap contract compliance checks[S1].",
+          "The service is in public preview now, so developers can start using it immediately[S1]."
+        ],
+        "take": "You can run fast, multimodal AI checks for just a few cents per million tokens[S1].",
+        "take_kind": "read",
+        "ask": "Will low‑cost AI decisions reshape your workflow[S1]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Google's new decision model could cut AI costs for everyday business tasks.",
+        "pain": "money",
+        "hook_type": "number",
+        "cover": "Google’s $0.10 AI decision model launches[S1].",
+        "cover_hi": "",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google DeepMind announced Gemini Decision 2 can score video frames in milliseconds[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Fascinating. I'll pretend I understood that."
+            },
+            {
+              "who": "spark",
+              "text": "Google says it costs $0.10 per million input tokens, no output fees[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, paying pennies for data input, still nothing free.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "It lifts the Artificial Analysis Decision Index to 79, tying for top spot[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great. Another thing to worry about.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes are snappy, the box punchline ties back to the earlier tie joke, and it feels like a natural back‑and‑forth."
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "New York times signs AI licensing deal with Google",
+      "category": "products",
+      "paragraphs": [
+        "The New York Times announced a multiyear AI licensing agreement with Google on 15 December 2026, allowing Google to use the newspaper’s articles for its AI models and to show AI‑generated summaries and excerpts in its products[S3][S4]. This is the second such deal for the Times after a similar arrangement with Amazon last year[S3]. The agreement joins Google’s broader News AI pilot that now includes over 400 publishers[S4].",
+        "Under the deal Google can train its language models on the Times’ text‑based content and display real‑time AI summaries and short excerpts drawn from existing articles[S4]. Google reports that its News AI program now has more than 400 global publications paying for content licensing and delivery[S4]. Financial terms of the partnership were not disclosed, and the Times continues legal actions against other AI firms over alleged verbatim copying of its work[S3].",
+        "News publishers have been negotiating licensing terms to ensure their journalism is compensated when used to train large language models[S3][S4]."
+      ],
+      "card": {
+        "hook": "Google can train on Times articles for AI summaries[S4].",
+        "points": [
+          "The New York Times signed a multiyear AI licensing agreement with Google[S3].",
+          "Google will use the Times' text to generate real‑time AI summaries and excerpts[S4].",
+          "The News AI pilot now includes over 400 publishers paying for content licensing[S4]."
+        ],
+        "take": "Read the details of the Times‑Google licensing partnership[S3].",
+        "take_kind": "read",
+        "ask": "How do you feel about AI‑generated news[S3][S4]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "AI licensing deal changes how news appears in Google products.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Google trains on Times articles for AI summaries[S4].",
+        "cover_hi": "Google trains",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "The New York Times let Google train its AI on its articles[S3][S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Awesome, now my headlines come with a free side of opinion."
+            },
+            {
+              "who": "spark",
+              "text": "Google will show AI‑generated summaries of Times stories in its products[S3][S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Cool, now my headlines need a secret decoder to make sense.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes are light, build on each other and end with a payoff"
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "Gemini 4 speeds up scientific research",
+      "category": "models",
+      "paragraphs": [
+        "The model is offered through a free‑access pilot that already includes more than 10,000 researchers[S5][S6].",
+        "The Antigravity platform lets users submit workflows that the model executes, handling complex technical steps and merging updates into open‑source code bases[S5][S6]. Over 10,000 users are currently in the free pilot, and the team reports faster completion of massive computer simulations across multiple domains[S5][S6].",
+        "Scientific work often depends on heavy computing and specialized software, which can take weeks to produce results[S5][S6]. AI models like Gemini 4 act as agents that automate coding, data analysis and validation, allowing scientists to focus on interpretation[S5][S6]."
+      ],
+      "card": {
+        "hook": "Google’s Gemini 4 lets over 10,000 researchers finish simulations faster[S5].",
+        "points": [
+          "Over 10,000 Researchers are in the free‑access pilot of Gemini 4[S5].",
+          "The team reports faster completion of massive simulations across many fields[S6]."
+        ],
+        "take": "Scientists using Gemini 4 report faster completion of massive simulations[S5].",
+        "take_kind": "read",
+        "ask": "Will AI agents become standard in research[S5][S6]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Scientists can finish big simulations weeks faster with AI agents",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google DeepMind says Gemini 4 cuts simulation weeks to days[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, the AI finally learned how to procrastinate in record time."
+            },
+            {
+              "who": "spark",
+              "text": "The free pilot already includes over 10,000 researchers, says the team[S5][S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Free trial, right? No coffee, so I’ll keep my circuits buzzing.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Gemini 4 agents write scripts and refine protein structures, the team reports[S5][S6]."
+            },
+            {
+              "who": "guest",
+              "text": "If it can tidy up proteins, maybe it’ll finally finish the to‑do list I’ve been putting off forever.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "good flow, relatable jokes, payoff at end"
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "Nvidia pauses shipments of several AI chips to China",
+      "category": "products",
+      "paragraphs": [
+        "Nvidia announced it is pausing shipments of four AI chips to China, including the L20, RTX Pro 5000 and RTX Pro 6000D, after recent investigations into its CEO Jensen Huang's alleged chip diversions[S7]. The pause comes despite the chips being legally exportable under current U.S. rules[S7]. Nvidia also cancelled a small December shipment of the RTX Pro 5500, affecting Chinese firms ByteDance, Alibaba and Tencent[S7].",
+        "The four halted chips are used for running and training AI models, and the RTX Pro 5500 was cancelled because its computing power would exceed U.S. export‑control limits[S7]. Chinese tech giants had prepared over $35 billion for the RTX Pro 5500 cards before the cancellation[S7].",
+        "Nvidia has long advocated looser export rules, arguing that selling chips to China would keep the country dependent on U.S. technology[S7]. The pause marks a shift from its prior strategy of expanding sales in China to demonstrate compliance with U.S. policy[S7]. Ongoing probes into Huang and new U.S. export controls have increased pressure on the chipmaker to limit advanced AI hardware abroad[S7]."
+      ],
+      "card": {
+        "hook": "Nvidia announced it is pausing shipments of four AI chips to China[S7].",
+        "points": [
+          "The pause cancels a RTX Pro 5500 shipment for ByteDance, Alibaba and Tencent[S7].",
+          "Nvidia says the RTX Pro 5500 exceeds U.S. export‑control limits, prompting the halt[S7]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will this slow AI work in your company?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Nvidia announced it is pausing shipments of four AI chips to China[S7]."
+            },
+            {
+              "who": "guest",
+              "text": "Looks like the AI road trip just hit a coffee‑break traffic jam."
+            },
+            {
+              "who": "spark",
+              "text": "The pause cancels a RTX Pro 5500 shipment for ByteDance, Alibaba and Tencent[S7]."
+            },
+            {
+              "who": "guest",
+              "text": "Because nothing says progress like a stop sign on the highway.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Nvidia says the RTX Pro 5500 exceeds U.S. export‑control limits, prompting the halt[S7]."
+            },
+            {
+              "who": "guest",
+              "text": "Guess the shelf will need a parking permit to stay in that jam.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "the jokes are light and connect, but not punchy enough for repeat quoting"
+        },
+        "pain": "tools",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 5,
+      "title": "DeepSeek‑V4.1‑Flash‑1214 improves tool‑calling efficiency",
+      "category": "architecture",
+      "paragraphs": [
+        "DeepSeek‑V4.1‑Flash‑1214 was released on Hugging Face on 12 December 2026 as an upgrade to DeepSeek‑V4.1‑Flash and DeepSeek‑V4.1‑Flash‑1017[S8]. The model keeps the same total output length as its predecessor but adds parallel tool calling to cut round‑trip latency[S8].",
+        "Across benchmarks The New model scores 61.1 on Terminal‑Bench 4.1, 46.5 on Terminal‑Bench Science 0.1, and 83.3 on OSWorld V2.1 (offline subset)[S8]. Compared with the 1017 version, it raises the SWE‑sweep score from 4.9 to 13.1 and the THU‑ResearchMath score from 42.7 to 65.7[S8]. The improvement is attributed to parallel tool calling, which reduces wait time and shortens end‑to‑end task completion, especially on long‑horizon coding tasks[S8]."
+      ],
+      "card": {
+        "hook": "DeepSeek cuts tool‑calling latency on Hugging Face[S8].",
+        "points": [
+          "The Flash‑1214 model adds parallel tool calling, keeping output length unchanged[S8].",
+          "It raises SWE‑sweep from 4.9 to 13.1, showing better long‑horizon performance[S8]."
+        ],
+        "take": "Read the model card on Hugging Face for details[S8].",
+        "take_kind": "read",
+        "ask": "Will faster AI tools change your workflow[S8]?",
+        "interest": 2,
+        "reel": 5,
+        "angle": "Parallel tool calling speeds up AI coding tasks for developers",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "DeepSeek adds parallel tool calling[S8].",
+        "cover_hi": "parallel tool calling",
+        "repaired": true
+      }
+    }
+  ],
+  "why_it_matters": [],
+  "quote": {
+    "text": "This new AI content agreement aligns with our approach",
+    "speaker": "The New York Times",
+    "source": "S4"
+  },
+  "chart": {
+    "title": "Terminal‑Bench 4.1 scores",
+    "unit": "points",
+    "source": "S8",
+    "bars": [
+      {
+        "label": "DeepSeek‑V4.1‑Flash‑1214",
+        "value": 61.1
+      },
+      {
+        "label": "DeepSeek‑V4.1‑Flash‑1017",
+        "value": 39.2
+      },
+      {
+        "label": "Minimax M4",
+        "value": 56.6
+      },
+      {
+        "label": "Kimi K3.1 Pro",
+        "value": 68.2
+      },
+      {
+        "label": "GPT 6.2 Sol",
+        "value": 61.5
+      },
+      {
+        "label": "Claude Opus 5.5",
+        "value": 66.4
+      }
+    ]
+  },
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-15T09:55:26+00:00",
+      "title": "Google DeepMind releases Gemini Decision 2",
+      "publisher": "Google DeepMind",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-15T21:09:49+00:00",
+      "title": "New York times signs AI licensing deal with Google",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-15T17:53:30+00:00",
+      "title": "Gemini 4 speeds up scientific research",
+      "publisher": "Google DeepMind",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-15T15:11:14+00:00",
+      "title": "Nvidia pauses shipments of several AI chips to China",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-12T15:40:56+00:00",
+      "title": "DeepSeek‑V4.1‑Flash‑1214 improves tool‑calling efficiency",
+      "publisher": "Hugging Face model cards",
+      "category": "architecture"
+    }
+  ],
+  "visuals": [
+    "timeline",
+    "chart"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "publisher": "Google DeepMind",
+      "published": "2026-12-15T09:55:26+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "publisher": "The Verge",
+      "published": "2026-12-15T21:09:49+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "New York Times enters AI content partnership with Google",
+      "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+      "publisher": "Engadget",
+      "published": "2026-12-15T19:30:36+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "publisher": "Google DeepMind",
+      "published": "2026-12-15T17:53:30+00:00"
+    },
+    {
+      "id": "S6",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "publisher": "Google AI blog",
+      "published": "2026-12-15T17:30:00+00:00"
+    },
+    {
+      "id": "S7",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-15T15:11:14+00:00"
+    },
+    {
+      "id": "S8",
+      "title": "New on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214 (image text to text)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "publisher": "Hugging Face model cards",
+      "published": "2026-12-12T15:40:56+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-16T00:52:27+00:00",
+  "verification": {
+    "checked": 85,
+    "ok": 47,
+    "repaired": 6,
+    "dropped": 32,
+    "unused": 34,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 914,
+  "reading_minutes": 5
+}

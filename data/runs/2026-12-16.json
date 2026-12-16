@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-16",
+ "started_at": "2026-12-16T00:15:49+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 6.5,
+   "items": 656,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 5
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 5
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 11
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 2
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 7
+    },
+    "github": {
+     "status": "ok",
+     "items": 11
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.9,
+   "stories": 252,
+   "editor": true,
+   "top": [
+    {
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+     "score": 9.12,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Google DeepMind",
+      "blog.google (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "score": 7.73,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+     "score": 7.4,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog",
+      "Google DeepMind"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Gemini’s computer use is now free on Mac",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "score": 7.14,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "score": 6.83,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Nvidia reportedly pauses AI chip shipments to China",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "score": 6.71,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "score": 6.13,
+     "interest": 4.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "Google DeepMind",
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "New on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214 (image text to text)",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "score": 6.04,
+     "interest": 7.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "Hugging Face model cards"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "score": 5.88,
+     "interest": 6.0,
+     "category": "policy",
+     "player": "rivalry",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+     "url": "https://www.health100.com/phr_privacy_policy",
+     "score": 5.79,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "health100.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+     "score": 5.53,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+     "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+     "score": 5.47,
+     "interest": 6.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+     "score": 9.12,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Google DeepMind",
+      "blog.google (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "score": 7.73,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+     "score": 7.4,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Google AI blog",
+      "Google DeepMind"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia reportedly pauses AI chip shipments to China",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "score": 6.71,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "New on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214 (image text to text)",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "score": 6.04,
+     "interest": 7.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "Hugging Face model cards"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 2.0,
+   "articles": 16,
+   "with_text": 16
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 7.2,
+   "word_count": 914,
+   "sources": 7
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.3,
+    "reel_desk": 1021.2,
+    "layer1": 0.1,
+    "layer2": 988.3,
+    "gate": 21.8
+   },
+   "layer1": {
+    "checked": 115,
+    "ok": 89,
+    "repaired": 14,
+    "dropped": 12
+   },
+   "layer2": {
+    "checked": 85,
+    "ok": 47,
+    "repaired": 6,
+    "dropped": 32
+   },
+   "unused": 34,
+   "fails": [
+    "no 'why it matters'"
+   ],
+   "reel_desk": [
+    {
+     "story": "Google DeepMind releases Gemini Decision 2",
+     "reel": 7,
+     "hook": "Google rolls out $0.10 AI decision model.",
+     "chosen": true
+    },
+    {
+     "story": "New York times signs AI licensing deal with Google",
+     "reel": 7,
+     "hook": "Google can train on Times articles for AI summaries.",
+     "chosen": true
+    },
+    {
+     "story": "Gemini 4 speeds up scientific research",
+     "reel": 7,
+     "hook": "Google’s Gemini 4 lets over 10,000 researchers finish simulations faster.",
+     "chosen": false
+    },
+    {
+     "story": "Nvidia pauses shipments of several AI chips to China",
+     "reel": 8,
+     "hook": "Nvidia announced it is pausing shipments of four AI chips to China.",
+     "chosen": true
+    },
+    {
+     "story": "DeepSeek‑V4.1‑Flash‑1214 improves tool‑calling efficiency",
+     "reel": 5,
+     "hook": "DeepSeek cuts tool‑calling latency on Hugging Face.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-16-google-deepmind-launches-gemini-decision-2-decision",
+ "finished_at": "2026-12-16T00:52:56+00:00",
+ "seconds": 2226.4
+}
