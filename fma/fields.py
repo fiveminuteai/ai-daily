@@ -37,6 +37,7 @@ log = logging.getLogger(__name__)
 
 MIN_WORDS, MIN_SENTENCES = 45, 3
 LEAD_CHARS, OTHER_CHARS = 5000, 1500
+MAYBE = re.compile(r"\b(could|may|might)\b", re.I)
 IST = timezone(timedelta(hours=5, minutes=30))
 
 SYSTEM = """You write short news briefs on AI for people who work in one field and are not AI specialists.
@@ -49,15 +50,16 @@ RULES = """Rules, all mandatory:
    the source writes it. If you are not sure, leave it out. Keep the source's limits and certainty: "up to 5,000" stays
    a ceiling; "could", "plans to" or "is designed to" never becomes "did"; a claim someone makes stays theirs ("X says").
 3. Your own words: no direct quotations.
-4. Plain, calm, short sentences (under 22 words). Explain any jargon in a few words. No hype, no exclamation marks, no
+4. Plain, calm, short sentences (under 22 words). Write "AI", never "artificial intelligence". Explain any jargon in a few words. No hype, no exclamation marks, no
    questions. Never use these words: {hype}.
 5. "brief" is 4 to 6 sentences, 70 to 110 words: what happened, who did it, the detail that matters, and the limit or
    doubt the source gives. The first sentence stands alone and names who did what. Do not start it with "The article",
    "This", "It" or "They".
 6. "title" is a plain sentence-case headline under 80 characters that claims no more than the source: one case is not a
    trend, a test or plan is not a launch.
-7. "read" is one sentence, at most 30 words, on what it could mean for {readers}. It is our reading, so it may look
-   ahead, but any fact in it must be in the source. Cite the source.
+7. "read" is one sentence, at most 30 words, on what it could mean for {readers}. It is our reading, not news, so it
+   says "could", "may" or "might", and any fact in it must be in the source. A proposal or plan is still only that. Cite
+   the source.
 8. "fit" is false when the story is not really about AI in {field} (an advert, an opinion essay, a product promotion by
    its own maker with no news, or AI mentioned only in passing), or when an earlier story here already reports the same event. For those leave the
    other fields empty."""
@@ -134,13 +136,15 @@ def stored_score(st: dict, now: datetime, half_life: float) -> float:
 
 
 def top(rows: list[tuple[float, str, object]], n: int, per_outlet: int) -> list:
-    """The n best (score, outlet, thing) with at most per_outlet from one outlet."""
-    out, seen = [], {}
-    for _, outlet, thing in sorted(rows, key=lambda r: -r[0]):
-        if seen.get(outlet, 0) < per_outlet and len(out) < n:
-            seen[outlet] = seen.get(outlet, 0) + 1
-            out.append(thing)
-    return out
+    """The n best (score, outlet, thing) with at most per_outlet from one outlet; one more each only if the field would
+    otherwise come up short."""
+    rows, out, seen = sorted(rows, key=lambda r: -r[0]), [], {}
+    for cap in (per_outlet, per_outlet + 1):
+        for _, outlet, thing in rows:
+            if seen.get(outlet, 0) < cap and len(out) < n and not any(thing is x for x in out):
+                seen[outlet] = seen.get(outlet, 0) + 1
+                out.append(thing)
+    return [t for _, _, t in rows if any(t is x for x in out)]
 
 
 def choose(items: list[Item], stored: list[dict], removed: list[str], taken: list[dict], settings: dict,
@@ -244,6 +248,11 @@ def code_check(draft: dict[int, dict], sources: list[dict]) -> tuple[dict[int, d
 
         brief = mine(d["brief"], f"story {n}")
         read = mine(d["read"], f"story {n} our read")
+        if read and not MAYBE.search(plain(read)):
+            # 17 Dec 2026, first edition: "students now face new testing requirements" for a proposal still open to comment
+            v.log.append({"where": f"story {n} our read", "text": plain(read), "sources": ids, "status": "dropped",
+                          "problems": ["our reading stated as fact"]})
+            read = ""
         title = v.section_title({"title": d["title"]}, [f"x[{ids[0]}]"])
         out[n] = {"title": title, "brief": split_sentences(brief), "read": split_sentences(read)[:1]}
         entries += v.log
@@ -382,7 +391,7 @@ def make_chain(cfg: dict, provider: str | None, minutes: float) -> Chain:
         s = cfg["settings"]
         base = next(p for p in site["providers"] if p["name"] == "gemini")
         providers = [Provider(name="gemini", base_url=base["base_url"], model=m, key_env=base["key_env"], timeout=180,
-                              min_interval_s=float(s["min_interval_s"])) for m in s["models"]] if cloud_allowed() else []
+                              min_interval_s=float(s["min_interval_s"]), extra=s.get("extra")) for m in s["models"]] if cloud_allowed() else []
     chain = Chain(providers)
     chain.ROUND_WAITS = (45,)
     chain.deadline = time.monotonic() + minutes * 60
@@ -461,6 +470,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--root", type=Path, help="write somewhere else (a trial)")
     c = sub.add_parser("candidates")
     c.add_argument("--only")
+    c.add_argument("--read", action="store_true", help="also try up to three articles per source: some sites block GitHub's servers")
     d = sub.add_parser("remove")
     d.add_argument("field")
     d.add_argument("title")
@@ -478,6 +488,13 @@ def main(argv: list[str] | None = None) -> int:
             if a.only and f["id"] != a.only:
                 continue
             items, stats = collect(f, cfg, http, now)
+            if a.read:
+                print(f"\n## {f['id']}")
+                for src in f["sources"]:
+                    mine = [i for i in items if i.source_id == src["id"]]
+                    sizes = [len(extract_item(i, http)) for i in mine[:3]]
+                    print(f"  {src['id']:20} {stats[src['id']]:16} article sizes {sizes}", flush=True)
+                continue
             got = choose(items, [], [], [], cfg["settings"], now)
             print(f"\n## {f['id']}: {len(items)} items; " + " ".join(f"{k}={v}" for k, v in stats.items()))
             for st in got:

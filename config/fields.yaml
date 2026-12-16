@@ -12,6 +12,7 @@ settings:
   # best model first; each has its own daily free quota
   models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash]
   min_interval_s: 13
+  extra: {reasoning_effort: low}    # the checking call is raised to medium (fma.llm)
 
 # A story must name AI in its headline, or in the first lines of its feed summary (those rank lower).
 ai_terms: [AI, A.I., LLM, LLMs, GPT, ChatGPT, Gemini, Claude, Anthropic, OpenAI, DeepMind, Mistral, DeepSeek, Copilot, "machine learning",
