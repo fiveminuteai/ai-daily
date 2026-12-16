@@ -100,6 +100,16 @@ def test_before_the_morning_post_is_due_the_check_looks_at_yesterday():
     assert day_to_check(datetime(2026, 11, 16, 17, 50, tzinfo=timezone.utc), site) == "2026-11-16"  # 23:20 IST
 
 
+def test_an_early_post_is_the_one_checked(tmp_path):
+    """17 Dec 2026: the post came at 01:37 IST, and a 05:15 check looked for the day before's Reels, already replaced."""
+    from datetime import datetime, timezone
+    from fma.health import day_to_check
+    site, now = {"schedule": {"daily": "05:45"}}, datetime(2026, 12, 16, 23, 45, tzinfo=timezone.utc)
+    assert day_to_check(now, site, tmp_path) == "2026-12-16"
+    (tmp_path / "2026-12-17.json").write_text("{}")
+    assert day_to_check(now, site, tmp_path) == "2026-12-17"
+
+
 def test_a_day_with_fewer_than_half_duo_reels_fails_the_check():
     """19 Nov 2026: 17 and 18 Nov had 1 duo Reel of 4 and only per-Reel warnings, which reached no one."""
     from fma.health import Report, check_media

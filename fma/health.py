@@ -373,16 +373,20 @@ def run(date: str, now: datetime, root: Path | None = None, http=None, offline: 
     return r
 
 
-def day_to_check(now: datetime, site: dict | None = None) -> str:
+def day_to_check(now: datetime, site: dict | None = None, posts: Path | None = None) -> str:
     """The India date whose post should exist by now. 16 Nov 2026: a check that ran at 03:37 IST failed because
     it looked for that day's post, which is only written at 05:45. Before the daily run's time plus 90 minutes
-    (time for a normal run), the day to check is yesterday's."""
+    (time for a normal run), the day to check is yesterday's; unless today's post is already out, because its deploy
+    takes yesterday's rendered Reels off the site (17 Dec 2026: the post came at 01:37 and a 05:15 check failed)."""
     from datetime import time as dtime, timedelta
     from . import config
     ist = now.astimezone(IST)
     hh, mm = (str(((site or config.site_config()).get("schedule") or {}).get("daily") or "05:45").split(":") + ["0"])[:2]
     ready = (datetime.combine(ist.date(), dtime(int(hh), int(mm)), IST) + timedelta(minutes=90))
-    return (ist.date() - timedelta(days=1)).isoformat() if ist < ready else ist.date().isoformat()
+    today = ist.date().isoformat()
+    if ist >= ready or (posts and any(posts.glob(f"{today}*.json"))):
+        return today
+    return (ist.date() - timedelta(days=1)).isoformat()
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -392,7 +396,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--write", action="store_true", help="save data/health/<date>.json")
     a = ap.parse_args(argv)
     now = datetime.now(timezone.utc)
-    date = a.date or day_to_check(now)
+    date = a.date or day_to_check(now, posts=config.ROOT / "content" / "posts")
     http = None
     if not a.offline:
         import requests
