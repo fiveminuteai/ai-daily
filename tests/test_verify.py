@@ -348,6 +348,8 @@ def test_quote_credited_to_the_wrong_speaker_is_dropped():
 
 def test_brand_names_get_the_sources_capitals_back():
     from fma.verify import SourceCasing
+    face = SourceCasing(["They attacked Hugging Face in July. The site Hugging Face said so, and Hugging Face recovered."])
+    assert face.restore("Researchers could face risks at hugging face.") == "Researchers could face risks at Hugging Face."
     c = SourceCasing(["Users of Claude Code on the Cursor marketplace were hit. Claude Code is an agent; the Cursor "
                       "team said source code was safe. Read the code again, said a Cursor engineer."])
     assert c.restore("Claude code extension backdoor on cursor marketplace") == \

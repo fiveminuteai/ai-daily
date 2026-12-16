@@ -19,8 +19,10 @@ import logging
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from threading import Lock
 
 from . import config
 from .extract import about_title, extract_item
@@ -50,7 +52,8 @@ RULES = """Rules, all mandatory:
    the source writes it. If you are not sure, leave it out. Keep the source's limits and certainty: "up to 5,000" stays
    a ceiling; "could", "plans to" or "is designed to" never becomes "did"; a claim someone makes stays theirs ("X says").
 3. Your own words: no direct quotations.
-4. Plain, calm, short sentences (under 22 words). Write "AI", never "artificial intelligence". Explain any jargon in a few words. No hype, no exclamation marks, no
+4. Plain, calm, short sentences (under 22 words). Write "AI", never "artificial intelligence", and never join it to a
+   word ("AI tool", not "AI-powered tool"). Explain any jargon in a few words. No hype, no exclamation marks, no
    questions. Never use these words: {hype}.
 5. "brief" is 4 to 6 sentences, 70 to 110 words: what happened, who did it, the detail that matters, and the limit or
    doubt the source gives. The first sentence stands alone and names who did what. Do not start it with "The article",
@@ -58,7 +61,7 @@ RULES = """Rules, all mandatory:
 6. "title" is a plain sentence-case headline under 80 characters that claims no more than the source: one case is not a
    trend, a test or plan is not a launch.
 7. "read" is one sentence, at most 30 words, on what it could mean for {readers}. It is our reading, not news, so it
-   says "could", "may" or "might", and any fact in it must be in the source. A proposal or plan is still only that. Cite
+   starts "This could", "This may" or "This might", and any fact in it must be in the source. A proposal or plan is still only that. Cite
    the source.
 8. "fit" is false when the story is not really about AI in {field} (an advert, an opinion essay, a product promotion by
    its own maker with no news, or AI mentioned only in passing), or when an earlier story here already reports the same event. For those leave the
@@ -207,10 +210,19 @@ def write_prompt(field: dict, n: int, block: str) -> str:
               '"read": "sentence [S1]"}]}\n\nSOURCES\n' + block)
 
 
+def listed(reply, key: str) -> list[dict]:
+    """The entries under `key`, also when the model sent the bare list or one entry (17 Dec 2026: three fields of eight were
+    lost to a bare list)."""
+    if isinstance(reply, list) and len(reply) == 1 and isinstance(reply[0], dict) and key in reply[0]:
+        reply = reply[0]
+    rows = reply if isinstance(reply, list) else (reply.get(key) or ([reply] if len(reply) > 1 else [])) if isinstance(reply, dict) else []
+    return [x for x in rows if isinstance(x, dict)] if isinstance(rows, list) else []
+
+
 def drafts(reply: dict) -> dict[int, dict]:
     """The model's reply in a known shape, by story number. Anything malformed is left out."""
     out = {}
-    for d in (reply or {}).get("stories") or []:
+    for d in listed(reply, "stories"):
         try:
             n = int(d["story"])
         except (KeyError, TypeError, ValueError):
@@ -289,7 +301,7 @@ def model_check(chain, checked: dict[int, dict], sources: list[dict]) -> tuple[d
     reply = chain.ask_json(LLM_CHECK_SYSTEM, CHECK_RULES + '\nReply as {"checks": [{"id": "C1", "evidence": "exact words '
                            'from the source", "supported": true, "reason": "short reason"}]} with one entry per claim.\n\n'
                            + "\n\n".join(lines), temperature=0.0, careful=True)
-    verdicts = {str(c.get("id")): c for c in (reply or {}).get("checks", []) if isinstance(c, dict)}
+    verdicts = {str(c.get("id")): c for c in listed(reply, "checks")}
     bad, entries = set(), []
     for k, n, kind, text in claims:
         own = [s for s in sources if s["story"] == n]
@@ -317,15 +329,17 @@ def model_check(chain, checked: dict[int, dict], sources: list[dict]) -> tuple[d
     return out, entries
 
 
-def finished(d: dict) -> str | None:
-    """Why a checked brief is not good enough to publish, or None."""
+def finished(d: dict, opening: str = "") -> str | None:
+    """Why a checked brief is not good enough to publish, or None. `opening` is the first sentence as drafted: it says who did
+    what, so without it the rest hangs in the air ("LRVHealth led the funding round", with the round itself cut)."""
     words = sum(len(plain(s).split()) for s in d["brief"])
     if not d["title"]:
         return "its title failed the check"
     if len(d["brief"]) < MIN_SENTENCES or words < MIN_WORDS:
         return f"only {len(d['brief'])} checked sentences ({words} words)"
-    if DANGLING.match(plain(d["brief"][0])):
-        return "its first sentence was cut and the next one points at nothing"
+    first = stems(plain(d["brief"][0]))
+    if DANGLING.match(plain(d["brief"][0])) or (opening and len(first & stems(opening)) < 0.8 * len(first)):
+        return "its first sentence was cut, so the rest has no beginning"
     return None
 
 
@@ -344,8 +358,8 @@ def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list
     new = []
     if stories:
         sources, block = number(stories)
-        first, entries = code_check(drafts(chain.ask_json(SYSTEM, write_prompt(field, len(stories), block), temperature=0.3)),
-                                    sources)
+        draft = drafts(chain.ask_json(SYSTEM, write_prompt(field, len(stories), block), temperature=0.3))
+        first, entries = code_check(draft, sources)
         writer = chain.used
         final, more = model_check(chain, first, sources)
         dropped2 = {e["text"] for e in more}
@@ -354,13 +368,14 @@ def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list
         report.update(checked=tally["checked"], dropped=tally["dropped"], entries=[e for e in entries if e["status"] == "dropped"])
         for n, st in enumerate(stories, 1):
             d = final.get(n)
-            why = "not about AI in this field, or nothing usable written" if d is None else finished(d)
+            why = "not about AI in this field, or nothing usable written" if d is None \
+                else finished(d, plain((split_sentences(draft[n]["brief"]) or [""])[0]))
             if why:
                 report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": why})
                 continue
-            if any(len(stems(d["title"]) & stems(x["title"])) >= 4 for x in [*stored, *new]):
+            if any(len(stems(d["title"]) & stems(x["title"])) >= 4 for x in [*stored, *new, *taken]):
                 # the daily post's rule for a second angle on one event (fma.gate.dedupe_stories)
-                report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": "same event as another brief here"})
+                report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": "same event as a brief already shown"})
                 continue
             lead = sources[n - 1]
             new.append({"title": d["title"], "brief": " ".join(plain(t) for t in d["brief"]),
@@ -379,7 +394,20 @@ def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list
 
 # ---------------------------------------------------------------- the run
 
-def make_chain(cfg: dict, provider: str | None, minutes: float) -> Chain:
+def one_field_each(cfg: dict, root: Path) -> None:
+    """Two fields updated at the same moment can pick the same event; the later one in the list gives it up."""
+    seen: list[dict] = []
+    for f in cfg["fields"]:
+        data = load_field(f["id"], root)
+        keep = [x for x in data["stories"] if not any(norm_url(x["url"]) == norm_url(o["url"])
+                                                      or len(stems(x["title"]) & stems(o["title"])) >= 4 for o in seen)]
+        if len(keep) < len(data["stories"]):
+            data["stories"] = keep
+            save_field(data, root)
+        seen += keep
+
+
+def make_chain(cfg: dict, provider: str | None, minutes: float, turn: int = 0) -> Chain:
     site = config.site_config()
     if provider:
         providers = [p for p in providers_from_config(site) if p.name == provider]
@@ -387,7 +415,7 @@ def make_chain(cfg: dict, provider: str | None, minutes: float) -> Chain:
         s = cfg["settings"]
         base = next(p for p in site["providers"] if p["name"] == "gemini")
         providers = [Provider(name="gemini", base_url=base["base_url"], model=m, key_env=base["key_env"], timeout=180,
-                              min_interval_s=float(s["min_interval_s"]), extra=s.get("extra")) for m in s["models"]] if cloud_allowed() else []
+                              min_interval_s=float(s["min_interval_s"]), extra=s.get("extra")) for m in [*s["models"][turn:], *s["models"][:turn]]] if cloud_allowed() else []
     chain = Chain(providers)
     chain.ROUND_WAITS = (45,)
     chain.deadline = time.monotonic() + minutes * 60
@@ -398,14 +426,14 @@ def run(only: str | None = None, provider: str | None = None, minutes: float | N
         now: datetime | None = None, root: Path | None = None, cfg: dict | None = None) -> dict:
     cfg = cfg or load_config()
     now = now or datetime.now(timezone.utc)
-    http = http or Http()
-    chain = chain or make_chain(cfg, provider, minutes or cfg["settings"]["deadline_minutes"])
     root = root or config.ROOT
+    minutes = minutes or cfg["settings"]["deadline_minutes"]
     picked = [f for f in cfg["fields"] if not only or f["id"] == only]
     # the field that has waited longest goes first, so a day cut short never starves the same one twice
     picked.sort(key=lambda f: load_field(f["id"], root).get("updated", ""))
-    summary = {"at": now.isoformat(timespec="seconds"), "fields": []}
-    for f in picked:
+    waiting, reports, lock = list(picked), {}, Lock()
+
+    def one(f: dict, chain, http) -> None:
         # a story already on another field's page is not written again
         taken = [x for g in cfg["fields"] if g is not f for x in load_field(g["id"], root)["stories"]]
         try:
@@ -415,11 +443,27 @@ def run(only: str | None = None, provider: str | None = None, minutes: float | N
         except Exception as exc:  # noqa: BLE001 - this field keeps its old page; the others go on
             log.warning("field %s not updated: %s", f["id"], exc)
             rep = {"field": f["id"], "error": f"{type(exc).__name__}: {str(exc)[:300]}"}
-        summary["fields"].append(rep)
+        reports[f["id"]] = rep
         n = len(load_field(f["id"], root)["stories"])
         print(f"{f['id']:14} {n} stories shown, " + (f"NOT UPDATED: {rep['error']}" if "error" in rep else
               f"{rep['written']} new, {rep['checked']} lines checked, {rep['dropped']} cut, {len(rep['rejected'])} briefs refused"),
               flush=True)
+
+    def work(turn: int) -> None:
+        mine, web = chain or make_chain(cfg, provider, minutes, turn), http or Http()
+        while True:
+            with lock:
+                if not waiting:
+                    return
+                f = waiting.pop(0)
+            one(f, mine, web)
+
+    # The free models answer slowly (about 75 s a call), so two fields go at once, each starting on a different model:
+    # that also spreads the 16 calls over two daily limits of about 20.
+    with ThreadPoolExecutor(1 if chain or provider else 2) as pool:
+        list(pool.map(work, range(1 if chain or provider else 2)))
+    one_field_each(cfg, root)
+    summary = {"at": now.isoformat(timespec="seconds"), "fields": [reports[f["id"]] for f in picked]}
     out = root / "data" / "fields"
     out.mkdir(parents=True, exist_ok=True)
     (out / f"{now.astimezone(IST):%Y-%m-%d}.json").write_text(

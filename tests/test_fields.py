@@ -119,6 +119,29 @@ def test_a_sentence_citing_another_story_is_cut():
     assert len(out[1]["brief"]) == 1 and log[0]["problems"] == ["cites another story's source"]
 
 
+def test_a_brief_that_lost_its_opening_is_not_published(tmp_path):
+    rep = go(tmp_path, Model(brief=["Mercy Hospital paid 9,000 pounds for an AI tool from Corti [S1]."] + GOOD[1:] +
+                             ["The hospital plans to extend the tool to its clinics next year if the results hold [S1]."]))
+    assert shown(tmp_path) == [] and "no beginning" in rep["fields"][0]["rejected"][0]["why"]
+
+
+def test_a_bare_list_reply_is_read_too(tmp_path):
+    model = Model()
+    ask = model.ask_json
+    model.ask_json = lambda *a, **k: next(iter(ask(*a, **k).values()))
+    go(tmp_path, model)
+    assert len(shown(tmp_path)) == 1
+
+
+def test_the_same_event_ends_up_in_one_field(tmp_path):
+    two = {**CFG, "fields": [{**CFG["fields"][0], "id": i} for i in ("law", "education")]}
+    st = {"title": "Google agrees to $1 billion FTC settlement over AI search in schools", "url": "https://a.test/1"}
+    F.save_field({"id": "law", "stories": [st]}, tmp_path)
+    F.save_field({"id": "education", "stories": [{"title": "Google settlement with FTC lets schools turn off AI search", "url": "https://b.test/2"}]}, tmp_path)
+    F.one_field_each(two, tmp_path)
+    assert len(shown(tmp_path, "law")) == 1 and shown(tmp_path, "education") == []
+
+
 def test_a_story_the_writer_calls_off_topic_is_left_out(tmp_path):
     go(tmp_path, Model(fit=False))
     assert shown(tmp_path) == []
@@ -197,6 +220,7 @@ def test_only_gemini_is_used_in_the_cloud(monkeypatch):
         monkeypatch.setenv(k, "x")
     chain = F.make_chain(F.load_config(), None, 1)
     assert chain.providers and {p.name for p in chain.providers} == {"gemini"}
+    assert F.make_chain(F.load_config(), None, 1, turn=1).providers[0].model != chain.providers[0].model
 
 
 def test_the_config_is_sound():

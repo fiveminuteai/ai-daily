@@ -337,7 +337,10 @@ class SourceCasing:
                     out += [text[last:m.start()], best]
                     last, n = nxt.end(), n + 2
                     continue
-            if w.islower() and len(w) >= 3 and m.start() > 0:
+            # after "could", "may"... the word is a verb: "could face risks" became "could Face risks" on 17 Dec 2026,
+            # because the source only ever wrote "Hugging Face"
+            verb = n > 0 and words[n - 1].group(0).lower() in {"could", "may", "might", "can", "will", "would", "should", "must", "cannot"}
+            if w.islower() and len(w) >= 3 and m.start() > 0 and not verb:
                 best = self._dominant(self.one.get(w), 1.0)
                 if best and best[0].isupper():
                     out += [text[last:m.start()], best]
