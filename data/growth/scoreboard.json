@@ -1,24 +1,24 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "window": [
-  "2026-12-10",
-  "2026-12-16"
+  "2026-12-11",
+  "2026-12-17"
  ],
  "this_week": {
   "reels": 27,
-  "reach": 34,
+  "reach": 33,
   "skip_rate": 55.4,
   "avg_watch_s": 5.6,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0,
-  "follows_per_week": 1
+  "follows_per_week": 0
  },
  "last_week": {
-  "reels": 20,
-  "reach": 68.0,
-  "skip_rate": 45.0,
+  "reels": 22,
+  "reach": 99.0,
+  "skip_rate": 51.4,
   "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
@@ -57,13 +57,27 @@
   },
   {
    "metric": "follows_per_week",
-   "value": 1,
+   "value": 0,
    "target": "at least 15",
    "what": "new followers a week",
    "met": false
   }
  ],
  "best": [
+  {
+   "id": "18127894124512324",
+   "day": "2026-12-17",
+   "caption": "Meta now forces 15-minute break alerts for teens.",
+   "reach": 1,
+   "skip_rate": 0,
+   "avg_watch_s": 27.9,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-17-reel-4",
+   "youtube": null
+  },
   {
    "id": "18001088241060874",
    "day": "2026-12-15",
@@ -79,31 +93,17 @@
    "youtube": null
   },
   {
-   "id": "18041469476853660",
-   "day": "2026-12-10",
-   "caption": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export-control pr",
-   "reach": 696,
-   "skip_rate": 43.8,
-   "avg_watch_s": 12.1,
-   "likes_per_1k": 2.9,
+   "id": "18125463881282687",
+   "day": "2026-12-17",
+   "caption": "Google pays $1 billion, letting schools turn off AI.",
+   "reach": 103,
+   "skip_rate": 31.4,
+   "avg_watch_s": 15.9,
+   "likes_per_1k": 0.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
    "comments": 0,
-   "ours": "2026-12-10-reel-2",
-   "youtube": null
-  },
-  {
-   "id": "17921197896542223",
-   "day": "2026-12-14",
-   "caption": "Anthropic hears 32% demand safer AI.",
-   "reach": 152,
-   "skip_rate": 32.7,
-   "avg_watch_s": 10.9,
-   "likes_per_1k": 6.6,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-14-reel-3",
+   "ours": "2026-12-17-reel-2",
    "youtube": null
   }
  ]
