@@ -142,6 +142,26 @@ def test_the_same_event_ends_up_in_one_field(tmp_path):
     assert len(shown(tmp_path, "law")) == 1 and shown(tmp_path, "education") == []
 
 
+def test_one_lawsuit_under_two_unlike_headlines_is_one_event(tmp_path):
+    """Both briefs stood on the law page in the 17 Dec 2026 trial run."""
+    a, b = ({"title": "State attorneys general sue AI firms using existing common law",
+            "source_title": "State AGs say they don’t need new laws to rein in frontier AI",
+            "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+            "brief": "Four state attorneys general sued major AI companies to halt advanced AI releases until safety is verified. The lawsuit targets Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX, and several Chinese AI firms. State AGs rely on existing legal doctrines including public nuisance, negligence, and child privacy laws. The AGs ask courts to mandate court-approved safety evaluators and force companies to report safety incidents."},
+           {"title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+            "source_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+            "brief": "Four states sued OpenAI, Anthropic, Google, Meta, and SpaceX for developing AI models they cannot reliably control. The lawsuit compares AI to nuclear weapons, arguing that the most advanced models are ultrahazardous. The states seek a nationwide injunction to halt the development of dangerous AI models and enforce independent oversight. This highlights the growing concern over AI safety and the need for regulation."})
+    other = {"title": "Former Anthropic and OpenAI researchers alleged to loosen safety standards",
+            "source_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "brief": "Former Anthropic and OpenAI researchers alleged that their companies relaxed safety requirements before launching powerful AI models. Specifically, Anthropic revised its safety policy days before Opus 4 launch, while OpenAI safety researchers were told to justify launch decisions retroactively. The states suing Anthropic and OpenAI want mandatory independent oversight to ensure AI safety. These allegations raise questions about AI companies' ability to self-regulate."}
+    assert F.same_event(a, b) and not F.same_event(a, other) and not F.same_event(b, other)
+    F.save_field({"id": "law", "stories": [a, other, b]}, tmp_path)
+    F.one_field_each({**CFG, "fields": [{**CFG["fields"][0], "id": "law"}]}, tmp_path)
+    assert [x["url"] for x in shown(tmp_path, "law")] == [a["url"], other["url"]]
+
+
 def test_a_story_the_writer_calls_off_topic_is_left_out(tmp_path):
     go(tmp_path, Model(fit=False))
     assert shown(tmp_path) == []

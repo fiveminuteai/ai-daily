@@ -129,6 +129,16 @@ def same_as(title: str, url: str, other: dict) -> bool:
                                                                  tokens(other["source_title"]), stems(other["source_title"]))
 
 
+def same_event(a: dict, b: dict) -> bool:
+    """Two briefs on one event, however their headlines are worded. 17 Dec 2026: "State attorneys general sue AI firms using
+    existing common law" and "States sue AI giants to halt 'ultrahazardous' AI development" share two title words, so a
+    trial run showed both. Their whole texts share 40% of their words; over 53 briefs no unrelated pair passed 30%."""
+    if norm_url(a["url"]) == norm_url(b["url"]) or len(stems(a["title"]) & stems(b["title"])) >= 4:
+        return True
+    x, y = (stems(" ".join((d["title"], d.get("source_title", ""), d.get("brief", "")))) for d in (a, b))
+    return min(len(x), len(y)) >= 15 and len(x & y) >= 0.36 * min(len(x), len(y))
+
+
 def stored_score(st: dict, now: datetime, half_life: float) -> float:
     """A written story's score today: the same formula as a new one, from what was stored with it."""
     it = Item(source_id="", source_name=st["publisher"], title=st["source_title"], url=st["url"],
@@ -373,7 +383,9 @@ def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list
             if why:
                 report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": why})
                 continue
-            if any(len(stems(d["title"]) & stems(x["title"])) >= 4 for x in [*stored, *new, *taken]):
+            this = {"title": d["title"], "brief": " ".join(plain(t) for t in d["brief"]), "url": st.items[0].url,
+                    "source_title": st.items[0].title}
+            if any(same_event(this, x) for x in [*stored, *new, *taken]):
                 # the daily post's rule for a second angle on one event (fma.gate.dedupe_stories)
                 report["rejected"].append({"title": st.items[0].title, "url": st.items[0].url, "why": "same event as a brief already shown"})
                 continue
@@ -395,16 +407,19 @@ def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list
 # ---------------------------------------------------------------- the run
 
 def one_field_each(cfg: dict, root: Path) -> None:
-    """Two fields updated at the same moment can pick the same event; the later one in the list gives it up."""
+    """One event, one brief, over all the pages: the higher one stays, and the field listed first. Two fields updated at the
+    same moment can pick the same event."""
     seen: list[dict] = []
     for f in cfg["fields"]:
         data = load_field(f["id"], root)
-        keep = [x for x in data["stories"] if not any(norm_url(x["url"]) == norm_url(o["url"])
-                                                      or len(stems(x["title"]) & stems(o["title"])) >= 4 for o in seen)]
+        keep = []
+        for x in data["stories"]:
+            if not any(same_event(x, o) for o in seen):
+                keep.append(x)
+                seen.append(x)
         if len(keep) < len(data["stories"]):
             data["stories"] = keep
             save_field(data, root)
-        seen += keep
 
 
 def make_chain(cfg: dict, provider: str | None, minutes: float, turn: int = 0) -> Chain:
