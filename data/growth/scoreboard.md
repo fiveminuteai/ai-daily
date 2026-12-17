@@ -17,4 +17,4 @@ Median reach per Reel: 33 (last week 99). Comments: 0.
 Best Reels this week (by watch time):
 - Meta now forces 15-minute break alerts for teens. (27.9 s, reach 1, skip 0%)
 - Nvidia's chips to China sparked a scandal involving the Trump administ (18.9 s, reach 101, skip 55.4%)
-- Google pays $1 billion, letting schools turn off AI. (15.9 s, reach 103, skip 31.4%)
+- Google pays $1 billion, letting schools turn off AI. (15.8 s, reach 104, skip 32.1%)
