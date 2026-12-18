@@ -1,27 +1,50 @@
 {
  "id": "healthcare",
- "updated": "2026-12-16T23:03:56+00:00",
+ "updated": "2026-12-18T00:49:03+00:00",
  "stories": [
   {
-   "title": "AI analysis of heart scans may spot heart failure risk",
-   "brief": "Researchers from Emory University led a study using AI to analyze routine heart scans. The AI evaluated liver tissue images captured incidentally during routine coronary artery calcium CT scans. In a study of over 59,000 adults, high AI liver scores correlated with greater heart failure risk. People with no detectable artery calcium but high AI scores had 2.44 times the risk of heart failure. However, researchers do not yet know the exact biological changes behind the imaging features. Prospective studies must still show if this information improves patient outcomes or reduces hospitalizations.",
-   "read": "This could allow doctors to extract extra diagnostic value from existing patient imaging without added radiation.",
-   "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
-   "publisher": "MedCity News",
-   "source_title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
-   "published": "2026-12-10T01:26:18+00:00",
-   "weight": 1.1,
+   "title": "Ellipsis Health raises $70M to expand voice AI care manager",
+   "brief": "Ellipsis Health secured $70 million in series B funding to build out its clinical operating system. CVS Health Ventures and Salesforce co-led the financing round. The capital will expand the startup's AI care manager, Sage, across post-discharge follow-up and chronic condition support. The funding will also support new AI agents designed to help clinicians identify at-risk patients. Ellipsis Health acquired startup Kouper Health in November to embed Sage deeper into electronic health records. Clinicians retain their own judgment while using the platform.",
+   "read": "This could help care teams track patient data across multiple health settings to spot health changes sooner.",
+   "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+   "publisher": "Fierce Healthcare",
+   "source_title": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager",
+   "published": "2026-12-17T11:31:00+00:00",
+   "weight": 1.2,
    "also": [
-    "Medical Xpress"
+    "HIT Consultant"
    ],
    "links": [
     {
-     "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
-     "publisher": "MedCity News",
-     "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds"
+     "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+     "publisher": "Fierce Healthcare",
+     "title": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager"
     }
    ],
-   "written": "2026-12-16T23:03:56+00:00",
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "AMA releases guidelines for healthcare AI regulatory sandboxes",
+   "brief": "The American Medical Association published recommendations outlining six core elements for healthcare AI regulatory sandboxes. The AMA Center for Digital Health and AI developed the issue brief. Principles include inclusive governance, non-waivable patient protections, and defined exit pathways. Regulatory sandboxes allow time-limited evaluation of new care models under oversight. The organization encouraged state legislators and medical boards to use the guidance when creating programs. The group clarified that it is not advocating for sandboxes in every state.",
+   "read": "This may help ensure that clinical AI testing generates credible evidence while preserving patient protections across state lines.",
+   "url": "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements",
+   "publisher": "Fierce Healthcare",
+   "source_title": "AMA issues guidance on healthcare AI regulatory sandboxes, including 6 'core elements'",
+   "published": "2026-12-15T13:15:00+00:00",
+   "weight": 1.2,
+   "also": [
+    "Healthcare Innovation"
+   ],
+   "links": [
+    {
+     "url": "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements",
+     "publisher": "Fierce Healthcare",
+     "title": "AMA issues guidance on healthcare AI regulatory sandboxes, including 6 'core elements'"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
@@ -47,48 +70,6 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "AI system NALU analyzes language to spot mental health risk",
-   "brief": "Dr. Diego Resende Faria at Loughborough University developed an AI system named NALU to analyze text for distress signals. NALU evaluates 12 emotional, psychological, and behavioral signals in English and Brazilian Portuguese text. In tests comparing two texts, NALU correctly identified signs of mental health risk over 98% of the time. The creator trained and tested the system on almost 590,000 text samples. However, NALU missed many messages that contained crisis signs and is not intended for diagnosis. Trials with students, healthcare workers, and other groups are planned for early 2027.",
-   "read": "This might help clinicians and educators identify individuals who need psychological support by flagging emotional signals in language.",
-   "url": "https://medicalxpress.com/news/2026-12-ai-lines-people.html",
-   "publisher": "Medical Xpress",
-   "source_title": "AI that reads between the lines could help spot when people need support",
-   "published": "2026-12-15T15:40:06+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://medicalxpress.com/news/2026-12-ai-lines-people.html",
-     "publisher": "Medical Xpress",
-     "title": "AI that reads between the lines could help spot when people need support"
-    }
-   ],
-   "written": "2026-12-16T23:03:56+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Study finds patient trust in medical chatbots depends on context",
-   "brief": "Researchers from Carnegie Mellon University and partner institutions studied patient preferences for medical chatbots over human providers. The authors conducted two scenario-based experiments using U.S. adults with a mean age in the early 40s. Participants generally preferred human clinicians for minor health concerns. However, participants favored chatbots more when human wait times increased or when they experienced prior healthcare stigma. The authors noted that hypothetical responses in scenario vignettes may not reflect real-world patient choices.",
-   "read": "This could guide health systems in offering chatbots as accessible alternatives for marginalized patients facing long appointment wait times.",
-   "url": "https://medicalxpress.com/news/2026-12-patients-medical-ai-conditional.html",
-   "publisher": "Medical Xpress",
-   "source_title": "Patients' trust in medical AI found to be conditional",
-   "published": "2026-12-15T12:40:01+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://medicalxpress.com/news/2026-12-patients-medical-ai-conditional.html",
-     "publisher": "Medical Xpress",
-     "title": "Patients' trust in medical AI found to be conditional"
-    }
-   ],
-   "written": "2026-12-16T23:03:56+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
    "title": "Providence deploys NotesAI to track care goals in clinical text",
    "brief": "Providence deployed an AI tool called NotesAI across all its inpatient acute-care hospitals. The system finds goals-of-care conversations within unstructured clinical notes without needing special templates or check boxes. In its initial six months, the software analyzed 8.4 million notes and identified 56,000 patient conversations. The tool prevents doctors from asking patients to repeat difficult palliative care discussions. Providence now plans an outpatient clinic pilot and is exploring uses for social factors and caregiver burnout.",
    "read": "Clinicians might quickly locate past patient wishes in free-text notes without filling out extra forms or repeating hard questions.",
@@ -107,6 +88,27 @@
    ],
    "written": "2026-12-16T22:34:31+00:00",
    "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "AI system NALU analyzes language to spot mental health risk",
+   "brief": "Dr. Diego Resende Faria at Loughborough University developed an AI system named NALU to analyze text for distress signals. NALU evaluates 12 emotional, psychological, and behavioral signals in English and Brazilian Portuguese text. In tests comparing two texts, NALU correctly identified signs of mental health risk over 98% of the time. The creator trained and tested the system on almost 590,000 text samples. However, NALU missed many messages that contained crisis signs and is not intended for diagnosis. Trials with students, healthcare workers, and other groups are planned for early 2027.",
+   "read": "This might help clinicians and educators identify individuals who need psychological support by flagging emotional signals in language.",
+   "url": "https://medicalxpress.com/news/2026-12-ai-lines-people.html",
+   "publisher": "Medical Xpress",
+   "source_title": "AI that reads between the lines could help spot when people need support",
+   "published": "2026-12-15T15:40:06+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://medicalxpress.com/news/2026-12-ai-lines-people.html",
+     "publisher": "Medical Xpress",
+     "title": "AI that reads between the lines could help spot when people need support"
+    }
+   ],
+   "written": "2026-12-16T23:03:56+00:00",
+   "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }
  ],

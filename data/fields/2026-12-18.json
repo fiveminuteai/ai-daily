@@ -1,0 +1,342 @@
+{
+ "at": "2026-12-18T00:49:03+00:00",
+ "fields": [
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:2",
+    "fastcompany": "ok:6",
+    "hrkatha": "ok:9",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:0",
+    "cio": "ok:4",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:2",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 26,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Amazon could be forced to disclose info on use of ‘anti-union’ AI",
+     "url": "https://www.computerweekly.com/news/366655911/Amazon-could-be-forced-to-disclose-info-on-use-of-anti-union-AI",
+     "why": "its title failed the check"
+    },
+    {
+     "title": "Scaling AI agents for the enterprise",
+     "url": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "Amazon faces legal tribunal over alleged use of union-tracking AI",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The legal tribunal specifically revolves around Amazon's use of 'one-click-to-quit' QR codes, not its union-tracking AI tool (Atlas)."
+     ]
+    }
+   ],
+   "checked": 24,
+   "dropped": 1
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:0",
+    "edsurge": "ok:4",
+    "hechinger": "ok:2",
+    "chalkbeat": "ok:4",
+    "the74": "ok:1",
+    "hindu-edu": "ok:2"
+   },
+   "candidates": 13,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+     "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+     "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "Current classroom teachers and union representatives were notably absent from the coalition list.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that union representatives were tapped as part of the coalition, contradicting the claim that they were absent (only classroom teachers were absent, while representatives from the city's teachers union specifically were absent from the list)."
+     ]
+    }
+   ],
+   "checked": 21,
+   "dropped": 1
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:10",
+    "eff": "ok:5",
+    "lawnext": "ok:5",
+    "politico-eu": "ok:5",
+    "medianama": "ok:2",
+    "fedscoop": "ok:5",
+    "statescoop": "ok:6",
+    "verge-policy": "ok:3",
+    "ars-policy": "ok:3",
+    "tc-policy": "ok:5"
+   },
+   "candidates": 49,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "“Regulate the Harm, not the Tool!”: What telecom operators want from TRAI’s draft AI guidelines",
+     "url": "https://www.medianama.com/2026/12/223-vodafone-jio-airtel-trai-ai-guidelines/",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    },
+    {
+     "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "Senator Chris Van Hollen noted that the United Kingdom gives far more money to its AI safety counterpart.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Senator' not in cited source",
+      "name 'Kingdom' not in cited source"
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "Bharti Airtel, Reliance Jio Infocomm, and Vi asked the Telecom Regulatory Authority of India to drop separate telecom AI rules.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'India' not in cited source"
+     ]
+    },
+    {
+     "where": "section title",
+     "text": "Indian telecom operators urge TRAI to avoid separate AI rules",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Indian' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "Major financial institutions warned customers that account holders remain responsible for transactions initiated by AI agents.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Major' not in cited source"
+     ]
+    }
+   ],
+   "checked": 39,
+   "dropped": 4
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "ok:5",
+    "sciencedaily": "ok:2",
+    "mit-ai": "ok:2",
+    "quanta": "ok:2",
+    "techxplore-ml": "error:SSLError",
+    "physorg": "ok:2"
+   },
+   "candidates": 13,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Science in 2027: the discoveries to watch for in the coming year",
+     "url": "https://www.nature.com/articles/d41586-026-03975-3",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 24,
+   "dropped": 0
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:1",
+    "tc-transport": "ok:7",
+    "verge-transport": "ok:2",
+    "techxplore-robots": "error:SSLError",
+    "freightwaves": "ok:9",
+    "robot-news": "ok:8",
+    "electrek": "ok:7",
+    "dronelife": "ok:2",
+    "robohub": "ok:3"
+   },
+   "candidates": 39,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Pneura develops soft robotic arm for automatic home EV charging",
+     "url": "https://roboticsandautomationnews.com/2026/12/17/pneura-develops-soft-robotic-arm-for-automatic-home-ev-charging/108888/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1",
+     "text": "Chief executive Ros Shinkle plans to use frontier AI software from outside labs to power the machine.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Chief' not in cited source"
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "Beta tests in employee houses begin in mid-2027, with customer shipments planned for 2028 at a price of $20,000.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "number '2027' not in cited source",
+      "name 'mid-2027' not in cited source"
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 2
+  },
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:1",
+    "fierce-health": "ok:7",
+    "medcity": "ok:4",
+    "kff": "ok:0",
+    "npr-health": "ok:0",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:5",
+    "medicalxpress-ai": "ok:7",
+    "hitconsultant": "ok:9"
+   },
+   "candidates": 33,
+   "written": 5,
+   "rejected": [],
+   "entries": [
+    {
+     "where": "story 3",
+     "text": "The guides aim to provide baseline controls for responsible technology use.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source specifies that providing baseline controls was the purpose of an earlier set of playbooks released in late May, not the newly released cybersecurity playbooks."
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "Patient participation dropped 19% in participating states, but CMS noted the data cannot establish causation.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that the number of beneficiaries receiving specific WISeR-selected services declined 19%, not that overall 'patient participation' dropped 19%."
+     ]
+    }
+   ],
+   "checked": 40,
+   "dropped": 2
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:2",
+    "krebs": "ok:1",
+    "securityweek": "ok:1",
+    "therecord": "ok:1",
+    "cyberscoop": "ok:4",
+    "register-sec": "ok:10"
+   },
+   "candidates": 19,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+     "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 28,
+   "dropped": 0
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:7",
+    "businessline": "ok:5",
+    "insurancejournal": "ok:3",
+    "pymnts": "ok:2",
+    "bbc-business": "ok:0",
+    "fortune": "ok:1",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:2"
+   },
+   "candidates": 20,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Democrats Promote ‘AI Bill of Rights’ to Retain Human Control",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/17/896281.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI researchers who caused the Hugging Face hack didn’t get an internal memo to stop ‘risky’ evaluations, fired staffer says under oath",
+     "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+     "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  }
+ ]
+}

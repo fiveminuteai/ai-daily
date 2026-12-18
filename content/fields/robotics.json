@@ -1,6 +1,6 @@
 {
  "id": "robotics",
- "updated": "2026-12-16T22:34:31+00:00",
+ "updated": "2026-12-18T00:49:03+00:00",
  "stories": [
   {
    "title": "Slip Robotics raises $60 million to scale trailer-loading robots",
@@ -26,6 +26,29 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "Tuesday Labs tests home robot ahead of planned 2028 deliveries",
+   "brief": "Tuesday Labs has built a small humanoid robot named Voxel designed to help tidy homes. The robot cannot do domestic chores yet, but it can dance, give fist bumps, and show emotional expressions. However, home robots remain unproven, and rival Figure AI recorded only a 67% success rate when making a bed.",
+   "read": "This might indicate that domestic mobile robots will require substantial testing and external AI models before matching factory arm reliability.",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "publisher": "TechCrunch",
+   "source_title": "Will a cuter robot get physical AI into homes faster?",
+   "published": "2026-12-15T20:28:45+00:00",
+   "weight": 1.2,
+   "also": [
+    "Robotics & Automation News"
+   ],
+   "links": [
+    {
+     "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+     "publisher": "TechCrunch",
+     "title": "Will a cuter robot get physical AI into homes faster?"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "Kodiak AI starts driverless freight service on Texas highway",
    "brief": "Kodiak AI launched a commercial driverless truck service carrying goods daily for Ikea on Interstate 45. The autonomous big rig operates between Dallas and Houston without a human safety driver in the cab. Kodiak plans to have five driverless trucks operating on highways by the end of 2026. The company also signed a binding deal to deliver 75 self-driving trucks to DTL Transport starting in 2028. Its founder noted that validating safety for non-deterministic situations remains a major hurdle.",
    "read": "Truck drivers and logistics managers could see more commercial freight routes operating without human safety drivers in Texas.",
@@ -49,46 +72,46 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Tesla applies for driverless vehicle testing permit in California",
-   "brief": "Tesla applied to the California Department of Motor Vehicles for a driverless testing permit. The permit would allow Tesla to test autonomous vehicles on public roads without human safety monitors. The California DMV confirmed it is currently reviewing the application. Tesla already tests autonomous technology with human drivers present in California. To run a commercial service, Tesla must still secure a deployment permit and a CPUC ride-hailing permit.",
-   "read": "Drivers and fleet operators could see Tesla move closer to testing fully driverless vehicles on California roads.",
-   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-   "publisher": "TechCrunch",
-   "source_title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-   "published": "2026-12-16T22:30:49+00:00",
+   "title": "Lytx adds custom video detections and assistant to fleet software",
+   "brief": "Lytx introduced the Lytx Intelligence Suite to help fleet managers build custom video safety detections. Users describe target events as yes-or-no queries, attaching them to vehicle triggers like ignition activity or geofences. The software package also includes a coaching agent, a conversational data assistant, and links to external AI assistants. Lytx built these tools using 341 billion miles of driving data and 126 billion minutes of video. The company did not state how the system checks for false detections beyond a test on a single vehicle.",
+   "read": "This could let logistics managers and drivers track unique operating risks without waiting for vendors to train new vision models.",
+   "url": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections",
+   "publisher": "FreightWaves",
+   "source_title": "Lytx launches AI suite that lets fleets build custom video safety detections",
+   "published": "2026-12-17T21:20:13+00:00",
    "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-     "publisher": "TechCrunch",
-     "title": "Tesla kicks off regulatory push to bring robotaxi service to California"
+     "url": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections",
+     "publisher": "FreightWaves",
+     "title": "Lytx launches AI suite that lets fleets build custom video safety detections"
     }
    ],
-   "written": "2026-12-16T22:34:31+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Avride expands sidewalk delivery robots across all of Jersey City",
-   "brief": "Avride expanded its autonomous delivery robot service to cover all of Jersey City, New Jersey. The company uses over 100 robots to deliver orders for Uber Eats, Grubhub, and Wonder. Its system relies on AI trained across more than 30 US markets and Japan. Avride targets future rollouts in Arlington, central Philadelphia, and Miami. Critics argue sidewalk robots block access for wheelchair users, while residents report concerns over delivery jobs.",
-   "read": "",
-   "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-   "publisher": "The Verge",
-   "source_title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-   "published": "2026-12-16T14:00:00+00:00",
-   "weight": 1.1,
+   "title": "China mandates export licenses for high-performance legged robots",
+   "brief": "China's Ministry of Commerce announced export licensing requirements for certain legged robots and associated components. The rule takes effect on Dec. 29 and targets technologies that have potential military applications. Controls apply to footed robots meeting specific limits, such as weighing at least 80 kilograms under rated load. Listed items also include high-torque integrated joints, specialized simulation software, and training systems for legged machines. The measure is a licensing framework rather than a complete export ban, and it excludes two-legged robots that cannot be combined into controlled items.",
+   "read": "This may require robotics engineers and logistics teams to obtain government permits before shipping qualified legged systems or components outside China.",
+   "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+   "publisher": "Robotics & Automation News",
+   "source_title": "China to impose export controls on certain legged robot items",
+   "published": "2026-12-17T18:04:35+00:00",
+   "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-     "publisher": "The Verge",
-     "title": "Avride’s delivery robots are taking over Jersey City — your town could be next"
+     "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+     "publisher": "Robotics & Automation News",
+     "title": "China to impose export controls on certain legged robot items"
     }
    ],
-   "written": "2026-12-16T22:34:31+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

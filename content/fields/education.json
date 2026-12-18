@@ -1,7 +1,28 @@
 {
  "id": "education",
- "updated": "2026-12-16T22:05:05+00:00",
+ "updated": "2026-12-18T00:49:03+00:00",
  "stories": [
+  {
+   "title": "NYC high schools start required AI literacy sessions",
+   "brief": "New York City high schools began holding the first of two required 45-minute AI literacy sessions for students. A study by the Research Alliance for New York City Schools suggests that 90 minutes might not be enough. Even with trained teachers, about 30% of surveyed students still lacked confidence in judging whether AI tools were safe. Over half of participating students reported using generative AI daily or several times a week. However, students reported deep anxieties about privacy, false information, and losing valuable skills.",
+   "read": "This could mean high school students need more instructional time to learn how to use AI tools safely.",
+   "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+   "publisher": "Chalkbeat",
+   "source_title": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
+   "published": "2026-12-17T18:38:37+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+     "publisher": "Chalkbeat",
+     "title": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "Google settles with FTC and lets schools disable AI search features",
    "brief": "Google agreed to pay $1 billion to settle a Federal Trade Commission complaint over claims it pushed its Gemini chatbot onto children without parental consent. The settlement will let schools use a version of Google search without AI overviews and other AI features. School districts, parents, and educator groups had objected after Google previously required schools to accept AI features with search. Several large districts had already used technical workarounds to disable the AI summaries. Google maintained that responsibly designed AI features can help students, but it will give schools controls based on defined groups like grade level.",
@@ -17,27 +38,6 @@
      "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
      "publisher": "Chalkbeat",
      "title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features"
-    }
-   ],
-   "written": "2026-12-16T22:05:05+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Alpha School leaders set up scholarship groups under federal tax credit",
-   "brief": "Leaders connected to the private Alpha School network formed nonprofit scholarship-granting organizations across 49 states and the District of Columbia. The groups plan to collect and distribute money from the new Federal Scholarship Tax Credit signed by President Donald Trump. Documents suggest these funds could help families purchase Alpha's software, other AI tools, or private school tuition. An Alpha spokesperson stated the scholarships will support public, private, and homeschool students, including programs with no Alpha ties. Critics argue Alpha's AI-driven two-hour model is impersonal and question claims that students learn twice as fast.",
-   "read": "Families could gain access to federal tax-credit scholarships to help pay for AI tutoring software, private schooling, or outside tutoring.",
-   "url": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
-   "publisher": "Chalkbeat",
-   "source_title": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits",
-   "published": "2026-12-16T00:43:46+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
-     "publisher": "Chalkbeat",
-     "title": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits"
     }
    ],
    "written": "2026-12-16T22:05:05+00:00",
@@ -83,6 +83,27 @@
     }
    ],
    "written": "2026-12-16T22:05:05+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Education Department hires contractors to review civil rights cases with AI",
+   "brief": "The U.S. Department of Education hired two technology companies to help process backlogged school civil rights complaints. The agency is set to pay $107 million for services previously handled by federal civil rights lawyers. Kaizen Laboratories received a $5 million contract to use AI to analyze discrimination complaints and recommend investigations. Kaiva Tech won a contract worth up to $102.5 million to help review incoming filings. Critics worry the AI systems may miss important context and nuance in student discrimination reports.",
+   "read": "This may mean discrimination complaints filed by students and parents are screened by automated systems instead of attorneys.",
+   "url": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
+   "publisher": "The Hechinger Report",
+   "source_title": "Trump administration turns to AI to screen civil rights complaints",
+   "published": "2026-12-11T06:00:00+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
+     "publisher": "The Hechinger Report",
+     "title": "Trump administration turns to AI to screen civil rights complaints"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   }

@@ -1,7 +1,72 @@
 {
  "id": "law",
- "updated": "2026-12-16T22:34:31+00:00",
+ "updated": "2026-12-18T00:49:03+00:00",
  "stories": [
+  {
+   "title": "Former researchers allege OpenAI and Anthropic weakened safety checks",
+   "brief": "Former researchers at Anthropic and OpenAI submitted sworn statements in a lawsuit filed by four state attorneys general. The legal action seeks to pause frontier AI development until independent experts confirm model safety. The statements allege that both companies altered safety standards because of commercial pressures. Anthropic allegedly eased its security rules right before launching Claude Opus 4 in May 2025. At OpenAI, former staff say launch teams approved their own safety cases and minimized misbehavior evidence. Both firms have invested in safety, but Anthropic opposes the lawsuit and OpenAI did not comment.",
+   "read": "This could support calls from state attorneys general for mandatory independent audits before companies deploy advanced AI models.",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "publisher": "TechCrunch",
+   "source_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "published": "2026-12-17T00:21:58+00:00",
+   "weight": 1.1,
+   "also": [
+    "EFF"
+   ],
+   "links": [
+    {
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "publisher": "TechCrunch",
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Senate appropriators seek more funding for federal AI standards body",
+   "brief": "Senate lawmakers explored increasing resources for the federal AI standards body during an appropriations hearing. Members questioned Arvind Raman, who acts as director of the Center for Advancing Innovation and Standards for Super Intelligence. A federal budget request proposed raising the body's budget from $11 million to $27 million. Raman stated that voluntary guidelines build industry consensus, but rules may need to become more concrete. Chairman Jerry Moran reminded the panel that a continuing resolution currently freezes funding.",
+   "read": "This may mean compliance teams face evolving voluntary federal benchmarks while Congress considers stronger support for official AI safety standards.",
+   "url": "https://fedscoop.com/senate-appropriators-interest-supporting-ai-standards-caissi/",
+   "publisher": "FedScoop",
+   "source_title": "Senate appropriators express interest in better supporting AI standards body",
+   "published": "2026-12-18T00:44:10+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://fedscoop.com/senate-appropriators-interest-supporting-ai-standards-caissi/",
+     "publisher": "FedScoop",
+     "title": "Senate appropriators express interest in better supporting AI standards body"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Labor Department and White House launch workforce AI data hub",
+   "brief": "The Department of Labor and a White House AI team launched an online workforce portal. The project, called the SI Workforce Hub, tracks how AI impacts employment across the country. It compiles public information from federal agencies alongside private data from 40 companies. Participating businesses include Anthropic, OpenAI, Meta, Microsoft, and Nvidia. An initial post claimed AI creates economic opportunities and mostly alters existing jobs rather than eliminating them. Other recent findings suggest AI has reduced entry-level hiring and made post-graduate job searches harder.",
+   "read": "This could provide policymakers and public servants with unified economic metrics to shape future employment and workforce training regulations.",
+   "url": "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
+   "publisher": "FedScoop",
+   "source_title": "Labor launches data-driven hub to show AI’s impact on the workforce",
+   "published": "2026-12-17T16:40:54+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
+     "publisher": "FedScoop",
+     "title": "Labor launches data-driven hub to show AI’s impact on the workforce"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "Civil society groups urge TRAI to allow consumer challenges to AI",
    "brief": "Three civil society groups asked India's telecom regulator to ensure consumers can challenge automated network decisions. The Internet Freedom Foundation, CAG, and PRAN submitted comments on TRAI's draft AI guidelines. The groups argue that proposed rules focus on internal governance while omitting protections for subscribers. They recommend mandatory human reviews when automated systems suspend services, block traffic, or reject complaints. The organizations also seek mandatory independent audits and public disclosures of automated actions.",
@@ -38,27 +103,6 @@
      "url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/",
      "publisher": "MediaNama",
      "title": "Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp?"
-    }
-   ],
-   "written": "2026-12-16T22:34:31+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "State attorneys general sue AI firms using existing common law",
-   "brief": "Four state attorneys general sued major AI companies to halt advanced AI releases until safety is verified. The lawsuit targets Alphabet, Anthropic, Google, OpenAI, Meta, SpaceX, and several Chinese AI firms. State AGs rely on existing legal doctrines including public nuisance, negligence, and child privacy laws. The AGs ask courts to mandate court-approved safety evaluators and force companies to report safety incidents.",
-   "read": "Legal and public policy teams might see state officials use established tort and nuisance laws to regulate high-risk AI deployments.",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "publisher": "TechCrunch",
-   "source_title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "published": "2026-12-16T20:48:54+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-     "publisher": "TechCrunch",
-     "title": "State AGs say they don’t need new laws to rein in frontier AI"
     }
    ],
    "written": "2026-12-16T22:34:31+00:00",

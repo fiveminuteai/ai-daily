@@ -1,7 +1,49 @@
 {
  "id": "finance",
- "updated": "2026-12-16T23:03:56+00:00",
+ "updated": "2026-12-18T00:49:03+00:00",
  "stories": [
+  {
+   "title": "Chicago Fed President warns AI buildout poses inflation threat",
+   "brief": "Chicago Federal Reserve President Austan Goolsbee warned that AI data center construction is driving overheating inflation. Speaking in a CNBC interview, Goolsbee noted price pressures from AI are jumping out of focused sectors into the broader economy. He declined to commit to future interest rate decisions, saying the core problem remains on the inflation side. The Federal Open Market Committee raised rates by a quarter percentage point to a range of 4%-4.25% eight days prior. Goolsbee said he will monitor consumer electronics prices to evaluate the impact of AI.",
+   "read": "This could influence central bank interest rate decisions and investment strategies across fixed-income markets.",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "publisher": "CNBC",
+   "source_title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "published": "2026-12-17T19:40:59+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+     "publisher": "CNBC",
+     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.5-flash"
+  },
+  {
+   "title": "JPMorgan deploys AI agents to 11,000 wealth management advisors",
+   "brief": "JPMorgan Chase is rolling out a platform with more than 25 specialized AI agents to nearly 11,000 wealth management advisors. The tool assists with loan underwriting, portfolio analysis, trust administration and tax strategies. It features an AI coordinator that selects specific models based on task complexity. The system is designed to replicate practices of top bankers and help junior advisors develop faster. JPMorgan oversaw $5.01 trillion in client assets across its private bank and wealth operations as of September.",
+   "read": "This could increase productivity and change operational workflows for wealth management professionals.",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "publisher": "CNBC",
+   "source_title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "published": "2026-12-17T14:30:01+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+     "publisher": "CNBC",
+     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents"
+    }
+   ],
+   "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.5-flash"
+  },
   {
    "title": "McKinsey warns AI adoption could reduce bank profit pools by 10 percent",
    "brief": "McKinsey reported that wider adoption of AI could lower the banking industry's profit pools by 9 to 10 percent. Senior Partner Ido Segev stated this shift translates to a 1 to 2 percent ROE reduction for average banks. Early adopters might gain temporary cost advantages from using 20 to 30 AI agents per employee. However, competition from new entrants and financial technology firms could force banks to pass savings to customers.",
@@ -59,27 +101,6 @@
      "url": "https://www.insurancejournal.com/news/international/2026/12/16/896063.htm",
      "publisher": "Insurance Journal",
      "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns"
-    }
-   ],
-   "written": "2026-12-16T23:03:56+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "New York Fed President Williams cites AI boom driving inflation",
-   "brief": "New York Federal Reserve President John Williams stated more interest-rate hikes will likely be appropriate next year. He noted that pricing pressures from the AI boom have become a persistent driver of inflation. Williams described a two-track economy with strong AI spending alongside weaker non-AI structures investment. He expects it will take time for supply and demand in the AI supply chain to balance out.",
-   "read": "This could mean higher borrowing costs and continued monetary tightening for investors and financial institutions into next year.",
-   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "publisher": "CNBC",
-   "source_title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "published": "2026-12-15T20:34:26+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-     "publisher": "CNBC",
-     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact"
     }
    ],
    "written": "2026-12-16T23:03:56+00:00",
