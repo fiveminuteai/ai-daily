@@ -1,6 +1,6 @@
 # Growth scoreboard, 2026-12-18
 
-Followers: **15**. Reels this week: 26 (last week 24).
+Followers: **16**. Reels this week: 26 (last week 24).
 
 | Gate | This week | Last week | Target | |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@ Followers: **15**. Reels this week: 26 (last week 24).
 | s watched on average | 6.2 | 7.3 | at least 15 | **not yet** |
 | sends per 1,000 reached | 0 | 0 | at least 5 | **not yet** |
 | likes per 1,000 reached | 0 | 0 | at least 30 | **not yet** |
-| new followers a week | 0 | n/a | at least 15 | **not yet** |
+| new followers a week | 1 | n/a | at least 15 | **not yet** |
 
 Median reach per Reel: 32.5 (last week 100.5). Comments: 0.
 

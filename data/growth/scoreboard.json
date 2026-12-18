@@ -13,7 +13,7 @@
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0,
-  "follows_per_week": 0
+  "follows_per_week": 1
  },
  "last_week": {
   "reels": 24,
@@ -25,7 +25,7 @@
   "saves_per_1k": 0.0,
   "comments": 0
  },
- "followers": 15,
+ "followers": 16,
  "gates": [
   {
    "metric": "skip_rate",
@@ -57,7 +57,7 @@
   },
   {
    "metric": "follows_per_week",
-   "value": 0,
+   "value": 1,
    "target": "at least 15",
    "what": "new followers a week",
    "met": false

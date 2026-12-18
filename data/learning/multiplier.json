@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:01:45+00:00",
+ "updated": "2026-12-18T21:49:03+00:00",
  "window_days": 90,
  "judged_at_days": 11,
  "medians": {
@@ -2375,7 +2375,7 @@
    "judged": "early",
    "x": {
     "reach": 0.11,
-    "watch_s": 0.34,
+    "watch_s": 0.35,
     "held": 0.38,
     "sent_saved": null
    },
@@ -2494,6 +2494,27 @@
    "time": "16:00"
   },
   {
+   "id": "2026-12-15-reel-1",
+   "date": "2026-12-15",
+   "kind": "duo",
+   "hook": "Meta plans to buy up to 1 million books for AI training.",
+   "judged": "early",
+   "x": {
+    "reach": 0.03,
+    "watch_s": 0.32,
+    "held": 0.0,
+    "sent_saved": null
+   },
+   "overall": 0.09,
+   "category": "policy",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "money",
+   "pace": "brisk",
+   "hook_number": true,
+   "time": "10:00"
+  },
+  {
    "id": "2026-12-15-reel-2",
    "date": "2026-12-15",
    "kind": "duo",
@@ -2534,27 +2555,6 @@
    "pace": "slow",
    "hook_number": true,
    "time": "09:00"
-  },
-  {
-   "id": "2026-12-15-reel-1",
-   "date": "2026-12-15",
-   "kind": "duo",
-   "hook": "Meta plans to buy up to 1 million books for AI training.",
-   "judged": "early",
-   "x": {
-    "reach": 0.03,
-    "watch_s": 0.18,
-    "held": 0.0,
-    "sent_saved": null
-   },
-   "overall": 0.08,
-   "category": "policy",
-   "player": "giant",
-   "hook_type": "stakes",
-   "pain": "money",
-   "pace": "brisk",
-   "hook_number": true,
-   "time": "10:00"
   }
  ],
  "judged": 86,
