@@ -17,7 +17,11 @@ still wrong is written in the Reel's record, so the health check can FAIL it.
 from __future__ import annotations
 
 import difflib
+import functools
+import json
 import re
+from collections import Counter
+from pathlib import Path
 
 import numpy as np
 
@@ -57,6 +61,44 @@ CLOSE = 0.6     # a heard word this close to the script word may be the model's 
                 # "assistants" / "assistance"): a human checks it. Further off ("why" / "where") is a wrong word.
 
 
+@functools.lru_cache(maxsize=1)
+def common_words(folder: Path | None = None) -> frozenset[str]:
+    """Words our own posts write in lower case, at least twice, outside web addresses. A capital on a line's first word
+    only starts the sentence when the word is one of these. 18 Dec 2026: "Mistral 5 Nano shows..." was heard as "Mr. 5"
+    in its own short clip and failed the Reel as a wrong word, while every name later in a line is only unverified; the
+    same speech model heard "Mistral" right across the whole Reel."""
+    if folder is None:
+        from .config import ROOT
+        folder = ROOT / "content" / "posts"
+    seen: Counter = Counter()
+
+    def prose(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k not in ("url", "urls", "slug", "image", "id", "links", "sources", "source_id"):
+                    yield from prose(v)
+        elif isinstance(o, list):
+            for v in o:
+                yield from prose(v)
+        elif isinstance(o, str) and " " in o:
+            yield o
+
+    for p in sorted(Path(folder).glob("*.json")):
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for s in prose(data):
+            s = re.sub(r"\S*(?:://|/|\.[a-z]{2,}\b)\S*", " ", s)          # addresses: "mistral.ai", "a/b"
+            seen.update(re.findall(r"(?<![\w.-])([a-z][a-z'’]+)(?![\w-])", s))
+    return frozenset(w for w, n in seen.items() if n >= 2)
+
+
+def _starts_with_name(w: str) -> bool:
+    common = common_words()
+    return bool(common) and w[:1].isupper() and _norm(w) not in common and w.lower().strip("'’s") not in common
+
+
 def words(text: str, heard: list[str]) -> dict:
     """Which script words the model did not hear as written. A word it heard as a clearly different word, or not at
     all, is wrong. A near miss, a name or a number is only unverified: listed for a human ear, never passed silently.
@@ -74,7 +116,7 @@ def words(text: str, heard: list[str]) -> dict:
                 continue
             near = max((_close(n, g) for g in got[j1:j2]), default=0.0)
             joined = any(n in g and len(g) > len(n) for g in got[j1:j2])
-            name = (i > 0 and w[:1].isupper()) or bool(re.search(r"[a-z][A-Z]", w)) or w.isupper()
+            name = (i > 0 and w[:1].isupper()) or (i == 0 and _starts_with_name(w)) or bool(re.search(r"[a-z][A-Z]", w)) or w.isupper()
             ok_ish = name or NUM.search(w) or "$" in w or near >= CLOSE or joined
             (unsure if ok_ish else wrong).append(w)
     return {"wrong": wrong, "unverified": unsure}

@@ -83,3 +83,15 @@ def test_the_health_check_fails_a_reel_with_a_bad_line():
                                                      "unverified": ["Nvidia"]}})
     assert r.failed
     assert any(i["level"] == "WARN" and "Nvidia" in i["msg"] for i in r.items)
+
+
+def test_a_name_that_opens_a_line_is_only_unverified_but_a_plain_first_word_is_still_checked(tmp_path, monkeypatch):
+    """18 Dec 2026: "Mistral 5 Nano shows..." heard as "Mr. 5" in its short clip failed Reel 3; the whole Reel was right."""
+    (tmp_path / "p.json").write_text('{"intro": "That is why it matters, and why now. See mistral.ai and mistral.ai."}',
+                                     encoding="utf-8")
+    common = readback.common_words.__wrapped__(tmp_path)
+    assert "why" in common and "mistral" not in common          # an address is not prose
+    monkeypatch.setattr(readback, "common_words", lambda: common)
+    heard = "Mr. 5, Nano shows highest refusal rates".split()
+    assert readback.words("Mistral 5 Nano shows highest refusal rates.", heard) == {"wrong": [], "unverified": ["Mistral"]}
+    assert readback.words("Why does it matter?", "Where does it matter?".split())["wrong"] == ["Why"]
