@@ -47,27 +47,6 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Labor Department and White House launch workforce AI data hub",
-   "brief": "The Department of Labor and a White House AI team launched an online workforce portal. The project, called the SI Workforce Hub, tracks how AI impacts employment across the country. It compiles public information from federal agencies alongside private data from 40 companies. Participating businesses include Anthropic, OpenAI, Meta, Microsoft, and Nvidia. An initial post claimed AI creates economic opportunities and mostly alters existing jobs rather than eliminating them. Other recent findings suggest AI has reduced entry-level hiring and made post-graduate job searches harder.",
-   "read": "This could provide policymakers and public servants with unified economic metrics to shape future employment and workforce training regulations.",
-   "url": "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
-   "publisher": "FedScoop",
-   "source_title": "Labor launches data-driven hub to show AI’s impact on the workforce",
-   "published": "2026-12-17T16:40:54+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
-     "publisher": "FedScoop",
-     "title": "Labor launches data-driven hub to show AI’s impact on the workforce"
-    }
-   ],
-   "written": "2026-12-18T00:49:03+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
    "title": "Civil society groups urge TRAI to allow consumer challenges to AI",
    "brief": "Three civil society groups asked India's telecom regulator to ensure consumers can challenge automated network decisions. The Internet Freedom Foundation, CAG, and PRAN submitted comments on TRAI's draft AI guidelines. The groups argue that proposed rules focus on internal governance while omitting protections for subscribers. They recommend mandatory human reviews when automated systems suspend services, block traffic, or reject complaints. The organizations also seek mandatory independent audits and public disclosures of automated actions.",
    "read": "Public servants and compliance officers may need to review draft telecom rules to ensure users can appeal automated service blocks.",
@@ -110,5 +89,7 @@
    "checker": "gemini:gemini-3.6-flash"
   }
  ],
- "removed": []
+ "removed": [
+  "https://fedscoop.com/labor-white-house-ai-workforce-hub/"
+ ]
 }

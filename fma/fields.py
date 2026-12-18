@@ -40,6 +40,7 @@ log = logging.getLogger(__name__)
 MIN_WORDS, MIN_SENTENCES = 45, 3
 ARTICLE_CHARS = 5000
 MAYBE = re.compile(r"\b(could|may|might)\b", re.I)
+NAME = re.compile(r"\b[A-Z][\w&.-]*(?:\s+(?:of\s+|for\s+|and\s+)?[A-Z][\w&.-]*)+")   # "SI Workforce Hub", "Department of Labor"
 IST = timezone(timedelta(hours=5, minutes=30))
 
 SYSTEM = """You write short news briefs on AI for people who work in one field and are not AI specialists.
@@ -135,8 +136,15 @@ def same_event(a: dict, b: dict) -> bool:
     trial run showed both. Their whole texts share 40% of their words; over 53 briefs no unrelated pair passed 30%."""
     if norm_url(a["url"]) == norm_url(b["url"]) or len(stems(a["title"]) & stems(b["title"])) >= 4:
         return True
-    x, y = (stems(" ".join((d["title"], d.get("source_title", ""), d.get("brief", "")))) for d in (a, b))
-    return min(len(x), len(y)) >= 15 and len(x & y) >= 0.36 * min(len(x), len(y))
+    text = [" ".join((d["title"], d.get("source_title", ""), d.get("brief", ""))).replace("’", "'") for d in (a, b)]
+    x, y = (stems(t) for t in text)
+    if min(len(x), len(y)) >= 15 and len(x & y) >= 0.36 * min(len(x), len(y)):
+        return True
+    # 18 Dec 2026, first automatic run: the SI Workforce Hub launch stood on the law and the work page (24% shared). A shared
+    # name of two words or more and three shared headline words; "Hugging Face" or "New South Wales" alone are not enough.
+    heads = [stems(d["title"]) | stems(d.get("source_title", "")) for d in (a, b)]
+    names = [{m.group(0) for m in NAME.finditer(t)} for t in text]
+    return bool(names[0] & names[1]) and len(heads[0] & heads[1]) >= 3
 
 
 def stored_score(st: dict, now: datetime, half_life: float) -> float:

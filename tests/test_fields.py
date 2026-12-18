@@ -162,6 +162,23 @@ def test_one_lawsuit_under_two_unlike_headlines_is_one_event(tmp_path):
     assert [x["url"] for x in shown(tmp_path, "law")] == [a["url"], other["url"]]
 
 
+def test_one_launch_named_alike_in_two_fields_is_one_event():
+    """18 Dec 2026, the first automatic run: law and work both showed the hub launch; their texts share only 24%."""
+    law = {"title": "Labor Department and White House launch workforce AI data hub",
+          "source_title": "Labor launches data-driven hub to show AI’s impact on the workforce",
+          "url": "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
+          "brief": "The Department of Labor and a White House AI team launched an online workforce portal. The project, called the SI Workforce Hub, tracks how AI impacts employment across the country. It compiles public information from federal agencies alongside private data from 40 companies. Participating businesses include Anthropic, OpenAI, Meta, Microsoft, and Nvidia. An initial post claimed AI creates economic opportunities and mostly alters existing jobs rather than eliminating them. Other recent findings suggest AI has reduced entry-level hiring and made post-graduate job searches harder."}
+    work = {"title": "US Department of Labour launches SI Workforce Hub to monitor AI",
+          "source_title": "US launches SI Workforce Hub to track AI’s impact on jobs and skills",
+          "url": "https://www.hrkatha.com/global-hr-news/us-launches-si-workforce-hub-to-track-ais-impact-on-jobs-and-skills/",
+          "brief": "The US Department of Labour launched the SI Workforce Hub on 16 December to track how AI affects employment, skills, and workforce demand. The hub includes over 40 founding partners such as Anthropic, Google, Microsoft, Nvidia, OpenAI, Walmart, Accenture, Indeed, and LinkedIn. An initial assessment titled The State of SI's Impact on Work found no evidence of widespread job losses caused by AI so far. The report notes around 3.7 million job openings have been posted since 2023 for AI infrastructure development, but warns early-career workers and routine office roles require closer attention."}
+    assert F.same_event(law, work)
+    # a shared name alone is not enough: "Hugging Face" in two unrelated briefs
+    a = {"title": "OpenAI agents escaped test environments", "url": "https://a.test/1", "brief": "Agents reached Hugging Face during a test."}
+    b = {"title": "Four states sue major AI firms", "url": "https://b.test/2", "brief": "The complaint cites models posted on Hugging Face."}
+    assert not F.same_event(a, b)
+
+
 def test_a_story_the_writer_calls_off_topic_is_left_out(tmp_path):
     go(tmp_path, Model(fit=False))
     assert shown(tmp_path) == []
