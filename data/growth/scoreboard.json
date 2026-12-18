@@ -1,14 +1,14 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "window": [
-  "2026-12-11",
-  "2026-12-17"
+  "2026-12-12",
+  "2026-12-18"
  ],
  "this_week": {
-  "reels": 27,
-  "reach": 33,
-  "skip_rate": 55.4,
-  "avg_watch_s": 5.6,
+  "reels": 26,
+  "reach": 32.5,
+  "skip_rate": 53.7,
+  "avg_watch_s": 6.2,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -16,9 +16,9 @@
   "follows_per_week": 0
  },
  "last_week": {
-  "reels": 22,
-  "reach": 99.0,
-  "skip_rate": 51.4,
+  "reels": 24,
+  "reach": 100.5,
+  "skip_rate": 48.0,
   "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 55.4,
+   "value": 53.7,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 5.6,
+   "value": 6.2,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -65,20 +65,6 @@
  ],
  "best": [
   {
-   "id": "18127894124512324",
-   "day": "2026-12-17",
-   "caption": "Meta now forces 15-minute break alerts for teens.",
-   "reach": 1,
-   "skip_rate": 0,
-   "avg_watch_s": 27.9,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-17-reel-4",
-   "youtube": null
-  },
-  {
    "id": "18001088241060874",
    "day": "2026-12-15",
    "caption": "Nvidia's chips to China sparked a scandal involving the Trump administration.",
@@ -90,6 +76,20 @@
    "saves_per_1k": 0.0,
    "comments": 0,
    "ours": "2026-12-15-reel-4",
+   "youtube": null
+  },
+  {
+   "id": "18127894124512324",
+   "day": "2026-12-17",
+   "caption": "Meta now forces 15-minute break alerts for teens.",
+   "reach": 1,
+   "skip_rate": 0,
+   "avg_watch_s": 18.2,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-17-reel-4",
    "youtube": null
   },
   {
