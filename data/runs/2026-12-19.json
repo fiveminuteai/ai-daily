@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-19",
+ "started_at": "2026-12-19T00:15:38+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.2,
+   "items": 656,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 7
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 9
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 5
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 6
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 7
+    },
+    "github": {
+     "status": "ok",
+     "items": 8
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 2.0,
+   "stories": 276,
+   "editor": true,
+   "top": [
+    {
+     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "score": 8.54,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "Engadget",
+      "The Verge",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "score": 8.36,
+     "interest": 8.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "OpenAI",
+      "openai.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "score": 8.0,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "blog.google (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+     "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+     "score": 7.44,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": false
+    },
+    {
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "score": 7.17,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI adds live video chat to ChatGPT",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "score": 6.72,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "score": 6.44,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "score": 6.22,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "score": 6.04,
+     "interest": 4.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "github.com (via Hacker News)",
+      "modulovalue.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "score": 5.92,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "score": 5.85,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "score": 5.85,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "score": 8.54,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Ars Technica",
+      "Engadget",
+      "The Verge",
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "score": 8.36,
+     "interest": 8.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "OpenAI",
+      "openai.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "score": 7.17,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "score": 6.44,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "score": 5.92,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.2,
+   "articles": 13,
+   "with_text": 13
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 6.8,
+   "word_count": 1251,
+   "sources": 8
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.1,
+    "reel_desk": 1171.1,
+    "layer1": 0.1,
+    "layer2": 750.3,
+    "gate": 1.1
+   },
+   "layer1": {
+    "checked": 113,
+    "ok": 86,
+    "repaired": 19,
+    "dropped": 8
+   },
+   "layer2": {
+    "checked": 91,
+    "ok": 54,
+    "repaired": 15,
+    "dropped": 22
+   },
+   "unused": 22,
+   "fails": [
+    "word count 1249 outside 880-1150"
+   ],
+   "reel_desk": [
+    {
+     "story": "Anthropic releases Claude Conjectures catalog and grant program",
+     "reel": 6,
+     "hook": "Anthropic announced On Thursday a catalog of hundreds of biology conjectures.",
+     "chosen": false
+    },
+    {
+     "story": "Gpt‑live‑1.2 adds full‑duplex video to voice model",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 9.0,
+     "why": "Live video in ChatGPT is a game‑changer for daily work, huge buzz and clear stakes",
+     "hook": "OpenAI adds live video to ChatGPT, letting you see while you speak.",
+     "chosen": true
+    },
+    {
+     "story": "ChatGPT adds Skydive voice control to Windows",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 5.0,
+     "why": "Voice‑control Skydive is useful but less headline‑worthy than the others",
+     "hook": "OpenAI adds Skydive voice control, freeing your hands on Windows.",
+     "chosen": false
+    },
+    {
+     "story": "Nvidia board faces public testimony on chip smuggling",
+     "reel": 7,
+     "hook": "January hearing asks Nvidia board to testify.",
+     "chosen": true
+    },
+    {
+     "story": "Meta data center tests new permitting law",
+     "reel": 7,
+     "hook": "Meta got a state nod for a data center under new law.",
+     "chosen": true
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-19-anthropic-launches-100-million-grant-program-for",
+ "finished_at": "2026-12-19T00:50:54+00:00",
+ "seconds": 2116.0
+}

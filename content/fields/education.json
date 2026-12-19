@@ -1,7 +1,30 @@
 {
  "id": "education",
- "updated": "2026-12-18T00:49:03+00:00",
+ "updated": "2026-12-19T00:53:58+00:00",
  "stories": [
+  {
+   "title": "Alpha School affiliates form scholarship network for federal tax credits",
+   "brief": "Andrew Price, Jack McDonald, and Jeffrey Jumonville registered scholarship-granting organizations in 49 states and the District of Columbia. The founders hold ties to Alpha School, a private school chain that charges up to $75,000 in tuition. The groups plan to use federal scholarship tax credits signed by President Donald Trump in 2025. Families could receive funds for tuition, tutoring, or AI learning tools. However, critics argue the Alpha model is impersonal and falls short of accelerated learning claims.",
+   "read": "This could help families use tax credits to buy Alpha's software or other AI learning tools.",
+   "url": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
+   "publisher": "Chalkbeat",
+   "source_title": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits",
+   "published": "2026-12-16T00:43:46+00:00",
+   "weight": 1.2,
+   "also": [
+    "The 74"
+   ],
+   "links": [
+    {
+     "url": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
+     "publisher": "Chalkbeat",
+     "title": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "NYC high schools start required AI literacy sessions",
    "brief": "New York City high schools began holding the first of two required 45-minute AI literacy sessions for students. A study by the Research Alliance for New York City Schools suggests that 90 minutes might not be enough. Even with trained teachers, about 30% of surveyed students still lacked confidence in judging whether AI tools were safe. Over half of participating students reported using generative AI daily or several times a week. However, students reported deep anxieties about privacy, false information, and losing valuable skills.",
@@ -24,23 +47,23 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Google settles with FTC and lets schools disable AI search features",
-   "brief": "Google agreed to pay $1 billion to settle a Federal Trade Commission complaint over claims it pushed its Gemini chatbot onto children without parental consent. The settlement will let schools use a version of Google search without AI overviews and other AI features. School districts, parents, and educator groups had objected after Google previously required schools to accept AI features with search. Several large districts had already used technical workarounds to disable the AI summaries. Google maintained that responsibly designed AI features can help students, but it will give schools controls based on defined groups like grade level.",
-   "read": "",
-   "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
-   "publisher": "Chalkbeat",
-   "source_title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features",
-   "published": "2026-12-16T19:24:10+00:00",
-   "weight": 1.2,
+   "title": "AI agent passes online college courses undetected",
+   "brief": "Software engineer Riley Walz built an AI agent that completed an associate degree undetected at Newlane University. Walz used the AI agent to write coursework, including an anthropology essay for adjunct professor Amiee Flynn-Curran. Flynn-Curran had praised the text for informal phrasing that felt human. Walz later admitted to consulting chatbot answers during an oral exam. Flynn-Curran called the undisclosed interview conduct unethical after Walz revealed the experiment. She noted oral exams served as the school safeguard against automated essay writing.",
+   "read": "This may prompt university staff to reconsider oral exams and writing assessments when detecting AI work.",
+   "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
+   "publisher": "Inside Higher Ed",
+   "source_title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
+   "published": "2026-12-18T08:00:00+00:00",
+   "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
-     "publisher": "Chalkbeat",
-     "title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features"
+     "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
+     "publisher": "Inside Higher Ed",
+     "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access."
     }
    ],
-   "written": "2026-12-16T22:05:05+00:00",
+   "written": "2026-12-19T00:53:58+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   },
@@ -83,27 +106,6 @@
     }
    ],
    "written": "2026-12-16T22:05:05+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Education Department hires contractors to review civil rights cases with AI",
-   "brief": "The U.S. Department of Education hired two technology companies to help process backlogged school civil rights complaints. The agency is set to pay $107 million for services previously handled by federal civil rights lawyers. Kaizen Laboratories received a $5 million contract to use AI to analyze discrimination complaints and recommend investigations. Kaiva Tech won a contract worth up to $102.5 million to help review incoming filings. Critics worry the AI systems may miss important context and nuance in student discrimination reports.",
-   "read": "This may mean discrimination complaints filed by students and parents are screened by automated systems instead of attorneys.",
-   "url": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
-   "publisher": "The Hechinger Report",
-   "source_title": "Trump administration turns to AI to screen civil rights complaints",
-   "published": "2026-12-11T06:00:00+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
-     "publisher": "The Hechinger Report",
-     "title": "Trump administration turns to AI to screen civil rights complaints"
-    }
-   ],
-   "written": "2026-12-18T00:49:03+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   }

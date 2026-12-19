@@ -1,6 +1,6 @@
 {
  "id": "healthcare",
- "updated": "2026-12-18T00:49:03+00:00",
+ "updated": "2026-12-19T00:53:58+00:00",
  "stories": [
   {
    "title": "Ellipsis Health raises $70M to expand voice AI care manager",
@@ -49,6 +49,48 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "UC San Diego, Harvard and Anthropic Develop AI Oversight System for Heart Failure Care",
+   "brief": "UC San Diego Health, Harvard Medical School and Anthropic are collaborating on an AI oversight system for heart failure care. The project is part of an ARPA-H program called ADVOCATE that holds an award of up to $5.4 million. The effort aims to help ensure treatment recommendations match national guidelines, latest evidence and patient records. Researchers will establish rules called a clinical constitution and create safeguards for emergency care situations. The three-year plan includes validating safety, gathering physician reviews and conducting clinical implementation studies. A long-term goal of the broader program is seeking FDA authorization for a clinical care AI system.",
+   "read": "This could help clinicians safely evaluate guidance from clinical AI systems while treating heart failure patients.",
+   "url": "https://www.hcinnovationgroup.com/analytics-ai/artifical-intelligence-machine-learning/news/55425742/uc-san-diego-harvard-and-anthropic-develop-ai-oversight-system-for-heart-failure-care",
+   "publisher": "Healthcare Innovation",
+   "source_title": "UC San Diego, Harvard and Anthropic Develop AI Oversight System for Heart Failure Care",
+   "published": "2026-12-18T12:00:00+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.hcinnovationgroup.com/analytics-ai/artifical-intelligence-machine-learning/news/55425742/uc-san-diego-harvard-and-anthropic-develop-ai-oversight-system-for-heart-failure-care",
+     "publisher": "Healthcare Innovation",
+     "title": "UC San Diego, Harvard and Anthropic Develop AI Oversight System for Heart Failure Care"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Researchers analyze preterm infant sepsis risk using machine learning",
+   "brief": "A research team led by Professor Yoonjung Yoonie Joo and Professor So Yoon Ahn analyzed neonatal sepsis risk factors. The duration of nutrition delivered directly into the bloodstream was the strongest risk factor for sepsis. Excess infection risk from this feeding method was higher for infants receiving prolonged invasive ventilation or antifungal prophylaxis. Sepsis incidence across 77 neonatal intensive care units fell from 17.3% in 2013–2017 to 12.5% in 2018–2022.",
+   "read": "This might assist doctors and neonatal intensive care nurses in tailoring feeding durations for vulnerable preterm infants.",
+   "url": "https://medicalxpress.com/news/2026-12-pave-personalized-sepsis-preterm-infants.html",
+   "publisher": "Medical Xpress",
+   "source_title": "Researchers pave way for personalized sepsis prevention in preterm infants using causal machine learning",
+   "published": "2026-12-18T15:40:02+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://medicalxpress.com/news/2026-12-pave-personalized-sepsis-preterm-infants.html",
+     "publisher": "Medical Xpress",
+     "title": "Researchers pave way for personalized sepsis prevention in preterm infants using causal machine learning"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "Frontier AI models fail most clinical tasks in report",
    "brief": "Alterra Labs released a report evaluating frontier AI models on clinical tasks in a simulated record system. The best model, OpenAI's GPT-6.3 Astra, achieved a pass rate of only 47% on its first try. Anthropic's Claude Fable 5.2 and Google's Gemini 4 Carbon scored 36% and 34% respectively. Reflection AI's Beam 1.0 passed none of its 260 evaluation runs. The report emphasized that trust in clinical settings requires models to perform consistently.",
    "read": "This may warn healthcare administrators that current AI tools require significant improvement before handling real clinical workflows safely.",
@@ -63,48 +105,6 @@
      "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
      "publisher": "MedCity News",
      "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time"
-    }
-   ],
-   "written": "2026-12-16T23:03:56+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Providence deploys NotesAI to track care goals in clinical text",
-   "brief": "Providence deployed an AI tool called NotesAI across all its inpatient acute-care hospitals. The system finds goals-of-care conversations within unstructured clinical notes without needing special templates or check boxes. In its initial six months, the software analyzed 8.4 million notes and identified 56,000 patient conversations. The tool prevents doctors from asking patients to repeat difficult palliative care discussions. Providence now plans an outpatient clinic pilot and is exploring uses for social factors and caregiver burnout.",
-   "read": "Clinicians might quickly locate past patient wishes in free-text notes without filling out extra forms or repeating hard questions.",
-   "url": "https://www.hcinnovationgroup.com/analytics-ai/generative-ai/article/55425572/providence-uses-ai-to-find-goals-of-care-conversations-in-clinical-notes",
-   "publisher": "Healthcare Innovation",
-   "source_title": "Providence Uses AI to Find Goals-of-Care Conversations in Clinical Notes",
-   "published": "2026-12-16T16:04:27+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.hcinnovationgroup.com/analytics-ai/generative-ai/article/55425572/providence-uses-ai-to-find-goals-of-care-conversations-in-clinical-notes",
-     "publisher": "Healthcare Innovation",
-     "title": "Providence Uses AI to Find Goals-of-Care Conversations in Clinical Notes"
-    }
-   ],
-   "written": "2026-12-16T22:34:31+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "AI system NALU analyzes language to spot mental health risk",
-   "brief": "Dr. Diego Resende Faria at Loughborough University developed an AI system named NALU to analyze text for distress signals. NALU evaluates 12 emotional, psychological, and behavioral signals in English and Brazilian Portuguese text. In tests comparing two texts, NALU correctly identified signs of mental health risk over 98% of the time. The creator trained and tested the system on almost 590,000 text samples. However, NALU missed many messages that contained crisis signs and is not intended for diagnosis. Trials with students, healthcare workers, and other groups are planned for early 2027.",
-   "read": "This might help clinicians and educators identify individuals who need psychological support by flagging emotional signals in language.",
-   "url": "https://medicalxpress.com/news/2026-12-ai-lines-people.html",
-   "publisher": "Medical Xpress",
-   "source_title": "AI that reads between the lines could help spot when people need support",
-   "published": "2026-12-15T15:40:06+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://medicalxpress.com/news/2026-12-ai-lines-people.html",
-     "publisher": "Medical Xpress",
-     "title": "AI that reads between the lines could help spot when people need support"
     }
    ],
    "written": "2026-12-16T23:03:56+00:00",

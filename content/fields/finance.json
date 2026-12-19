@@ -1,7 +1,28 @@
 {
  "id": "finance",
- "updated": "2026-12-18T00:49:03+00:00",
+ "updated": "2026-12-19T00:53:58+00:00",
  "stories": [
+  {
+   "title": "New York Fed leader sees higher rates from AI spending",
+   "brief": "New York Federal Reserve President John Williams said AI-related spending drives up prices and will likely require higher interest rates. He described a significant demand shock from investments in the technology that increases costs for consumers and businesses. Williams expects these pressures to persist over the next couple of years. His stance differs from the White House view that fading supply shocks should allow rate cuts. Williams still expects inflation to cool eventually as monetary policy stays restrictive.",
+   "read": "This may mean lenders and investors face higher borrowing costs for longer as central bankers counter spending linked to AI.",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "publisher": "CNBC",
+   "source_title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "published": "2026-12-18T19:54:20+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+     "publisher": "CNBC",
+     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "Chicago Fed President warns AI buildout poses inflation threat",
    "brief": "Chicago Federal Reserve President Austan Goolsbee warned that AI data center construction is driving overheating inflation. Speaking in a CNBC interview, Goolsbee noted price pressures from AI are jumping out of focused sectors into the broader economy. He declined to commit to future interest rate decisions, saying the core problem remains on the inflation side. The Federal Open Market Committee raised rates by a quarter percentage point to a range of 4%-4.25% eight days prior. Goolsbee said he will monitor consumer electronics prices to evaluate the impact of AI.",
@@ -24,25 +45,25 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "JPMorgan deploys AI agents to 11,000 wealth management advisors",
-   "brief": "JPMorgan Chase is rolling out a platform with more than 25 specialized AI agents to nearly 11,000 wealth management advisors. The tool assists with loan underwriting, portfolio analysis, trust administration and tax strategies. It features an AI coordinator that selects specific models based on task complexity. The system is designed to replicate practices of top bankers and help junior advisors develop faster. JPMorgan oversaw $5.01 trillion in client assets across its private bank and wealth operations as of September.",
-   "read": "This could increase productivity and change operational workflows for wealth management professionals.",
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "publisher": "CNBC",
-   "source_title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "published": "2026-12-17T14:30:01+00:00",
-   "weight": 1.2,
+   "title": "Warner Bros. Discovery uses seven AI agents for invoice errors",
+   "brief": "Warner Bros. Discovery deployed seven AI agents to resolve invoice errors across three enterprise software systems. The media company previously handled about 17,600 problem invoices manually each year. Since July 31, the tool has examined 563 invoices, and staff accepted 95% of its suggested fixes. A separate group of six agents analyzes failed transaction postings during the month-end accounting close. Human workers still must approve all modifications before the company changes records or pays suppliers.",
+   "read": "This may show accounting teams how specialized software agents can resolve routine billing exceptions without removing human review.",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/",
+   "publisher": "PYMNTS",
+   "source_title": "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents",
+   "published": "2026-12-18T22:03:52+00:00",
+   "weight": 0.9,
    "also": [],
    "links": [
     {
-     "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-     "publisher": "CNBC",
-     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents"
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/",
+     "publisher": "PYMNTS",
+     "title": "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents"
     }
    ],
-   "written": "2026-12-18T00:49:03+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.5-flash"
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   },
   {
    "title": "McKinsey warns AI adoption could reduce bank profit pools by 10 percent",
@@ -80,27 +101,6 @@
      "url": "https://www.thehindubusinessline.com/money-and-banking/growthcap-ventures-targets-1000-crore-for-second-fund-focuses-on-deeptech-and-ai/article71821056.ece",
      "publisher": "BusinessLine",
      "title": "GrowthCap Ventures targets ₹1,000 crore for second fund, focuses on deeptech and AI"
-    }
-   ],
-   "written": "2026-12-16T23:03:56+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "UK Prime Minister warns AI cyberattacks could target financial sector",
-   "brief": "UK Prime Minister Andy Burnham warned that banks could face AI-enabled cyberattacks that stop people from withdrawing money. Burnham stated that a dangerous AI-related cyber incident could potentially occur within months or weeks. He did not share specific intelligence but urged international leaders to establish a global accord on AI safety.",
-   "read": "This might signal heightened operational and cyber risks for banks that could disrupt customer access to funds.",
-   "url": "https://www.insurancejournal.com/news/international/2026/12/16/896063.htm",
-   "publisher": "Insurance Journal",
-   "source_title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
-   "published": "2026-12-16T11:21:48+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.insurancejournal.com/news/international/2026/12/16/896063.htm",
-     "publisher": "Insurance Journal",
-     "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns"
     }
    ],
    "written": "2026-12-16T23:03:56+00:00",

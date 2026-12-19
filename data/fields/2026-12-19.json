@@ -1,0 +1,363 @@
+{
+ "at": "2026-12-19T00:53:58+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:1",
+    "fierce-health": "ok:4",
+    "medcity": "ok:4",
+    "kff": "ok:1",
+    "npr-health": "ok:1",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:6",
+    "medicalxpress-ai": "ok:6",
+    "hitconsultant": "ok:7"
+   },
+   "candidates": 30,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app",
+     "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+     "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "section title",
+     "text": "Partners develop oversight system for AI heart failure recommendations",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Partners' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "Investigators used AI causal machine learning to examine records from 16,239 preterm infants in South Korea.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Investigators' not in cited source",
+      "name 'South' not in cited source"
+     ]
+    }
+   ],
+   "checked": 22,
+   "dropped": 2
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:2",
+    "krebs": "ok:1",
+    "securityweek": "ok:2",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:4",
+    "register-sec": "ok:10"
+   },
+   "candidates": 19,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+     "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "why": "same event as a brief already shown"
+    },
+    {
+     "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+     "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "section title",
+     "text": "OpenAI tests AI-driven exploits that adapt during execution",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-driven' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5 our read",
+     "text": "This may require IT staff to enforce longer passcodes or PIN-scrambling policies to protect mobile devices from video inference.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'PIN-scrambling' not in cited source"
+     ]
+    }
+   ],
+   "checked": 24,
+   "dropped": 2
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:6",
+    "businessline": "ok:3",
+    "insurancejournal": "ok:4",
+    "pymnts": "ok:4",
+    "bbc-business": "ok:0",
+    "fortune": "ok:0",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:1"
+   },
+   "candidates": 18,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/18/896451.htm",
+     "why": "same event as a brief already shown"
+    },
+    {
+     "title": "New York Times Signs Expanded AI Content Deal with Google",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/18/896166.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+     "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "Organizers staged the test because they believe leaders remain unprepared for major incidents caused by autonomous software.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Organizers' not in cited source"
+     ]
+    }
+   ],
+   "checked": 22,
+   "dropped": 1
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:1",
+    "edsurge": "ok:5",
+    "hechinger": "ok:1",
+    "chalkbeat": "ok:3",
+    "the74": "ok:2",
+    "hindu-edu": "ok:2"
+   },
+   "candidates": 14,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+     "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+     "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+     "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1",
+     "text": "Spokesperson Anna Davlantes stated the scholarships will support non-Alpha providers as well as affiliated schools.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'non-Alpha' not in cited source"
+     ]
+    }
+   ],
+   "checked": 16,
+   "dropped": 1
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:11",
+    "eff": "ok:4",
+    "lawnext": "ok:5",
+    "politico-eu": "ok:5",
+    "medianama": "ok:4",
+    "fedscoop": "ok:4",
+    "statescoop": "ok:5",
+    "verge-policy": "ok:3",
+    "ars-policy": "ok:4",
+    "tc-policy": "ok:4"
+   },
+   "candidates": 49,
+   "written": 5,
+   "rejected": [],
+   "entries": [
+    {
+     "where": "story 5",
+     "text": "Landowners alleged the official used AI to write the land ownership decisions.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Landowners' not in cited source"
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "This could show how gaming firms adapt their business models to comply with strict AI and online gaming regulations.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source mentions a ban on online real-money gaming, not AI regulations."
+     ]
+    }
+   ],
+   "checked": 36,
+   "dropped": 2
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:4",
+    "fastcompany": "ok:5",
+    "hrkatha": "ok:7",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:0",
+    "cio": "ok:3",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:3",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 25,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Scaling AI agents for the enterprise",
+     "url": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html",
+     "why": "only 3 checked sentences (41 words)"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 5",
+     "text": "Managers track daily usage and switch routine tasks to cheaper models to lower total expenditure.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source notes that 'One of our teams built a report' for that team, not that managers across Salesforce track daily usage and switch routine tasks to cheaper models to lower total expenditure as a generalized practice, but wait: the text also says 'For most routine engineering work, mid-tier models held their own... so we keep premium models for work that depends on deep context'. However, does it say managers switch routine tasks to cheaper models to lower total expenditure? The source says: 'The model mix is often where those conversations land... For most routine engineering work, mid-tier models held their own against far pricier frontier models... we keep premium models for work that depends on deep context'. 'One of our teams built a report showing each person’s daily spend... After working with their heaviest users to adjust those patterns, the team’s AI usage dropped significantly.' The claim generalizes one team's report ('One of our teams built a report showing each person’s daily spend') to 'Managers track daily usage', and asserts 'switch routine tasks to cheaper models to lower total expenditure' as an established fact of what managers do rather than engineering benchmarking / selective use. Therefore, this overstates/generalizes beyond the source."
+     ]
+    }
+   ],
+   "checked": 30,
+   "dropped": 1
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "ok:7",
+    "sciencedaily": "ok:3",
+    "mit-ai": "ok:2",
+    "quanta": "ok:1",
+    "techxplore-ml": "error:SSLError",
+    "physorg": "ok:3"
+   },
+   "candidates": 16,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Briefing Chat: What's in store for AI in 2027?",
+     "url": "https://www.nature.com/articles/d41586-026-04172-y",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+     "url": "https://www.nature.com/articles/d41586-026-04106-8",
+     "why": "its title failed the check"
+    },
+    {
+     "title": "AI companion uses digital art to ease loneliness in older adults",
+     "url": "https://phys.org/news/2026-12-ai-companion-digital-art-ease.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+     "url": "https://www.nature.com/articles/d41586-026-04044-5",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "Studies reveal patterns and flaws in scientific uses of AI",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: checker's evidence quote is not in the source: \"Studies reveal patterns and flaws in scientific uses of AI\""
+     ]
+    }
+   ],
+   "checked": 14,
+   "dropped": 1
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:1",
+    "tc-transport": "ok:7",
+    "verge-transport": "ok:3",
+    "techxplore-robots": "error:SSLError",
+    "freightwaves": "ok:7",
+    "robot-news": "ok:13",
+    "electrek": "ok:8",
+    "dronelife": "ok:1",
+    "robohub": "ok:2"
+   },
+   "candidates": 42,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Hai Robotics marks 10 years in warehouse automation",
+     "url": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 31,
+   "dropped": 0
+  }
+ ]
+}

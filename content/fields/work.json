@@ -1,7 +1,28 @@
 {
  "id": "work",
- "updated": "2026-12-18T00:49:03+00:00",
+ "updated": "2026-12-19T00:53:58+00:00",
  "stories": [
+  {
+   "title": "Vianai Systems CEO highlights global AI skills shortage",
+   "brief": "Vianai Systems CEO Vishal Sikka says under two million people globally can build AI applications. Only around 5,000 individuals have the skills to develop frontier AI models. Fewer than 800 experts work at the top three laboratories developing closed-source frontier AI models. Sikka called for urgent educational efforts to democratize AI development capabilities.",
+   "read": "This could mean managers and HR teams must invest in internal training to build rare AI development skills.",
+   "url": "https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html",
+   "publisher": "Mint",
+   "source_title": "Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka",
+   "published": "2026-12-18T14:00:05+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html",
+     "publisher": "Mint",
+     "title": "Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "US workers use AI to cheat mandatory training",
    "brief": "US organizations with 100 or more employees spent an estimated $108.5 billion on training in 2026, according to Training magazine. A survey by edtech company Moodle found that 52% of American employees used AI to complete assigned work training. A survey of 1,000 people by Early Studies showed 13% expect peers to use AI tools like ChatGPT for training quizzes today, rising to 46% by 2028. Workers face fines or termination if caught cheating, including a KPMG Australia partner who paid an equivalent of $7,000 after uploading a manual to an AI tool.",
@@ -24,6 +45,48 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "Foresight Cyber founder outlines framework for managing AI agents",
+   "brief": "Foresight Cyber founder Vladimir Jirasek says businesses should manage AI agents like human employees. Organizations must define processes, write clear instructions, and grant minimal necessary access privileges. Human supervision or supervisory agents should monitor AI agents and enforce kill switches. Jirasek notes that written guardrails inside agent skills might be ignored by the underlying model.",
+   "read": "This may mean managers need to establish strict monitoring routines and credential controls when delegating tasks to AI agents.",
+   "url": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
+   "publisher": "Computer Weekly",
+   "source_title": "Hire AI agents like you hire staff members",
+   "published": "2026-12-18T08:30:00+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
+     "publisher": "Computer Weekly",
+     "title": "Hire AI agents like you hire staff members"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "SCC Middle East CEO identifies talent gap in regional AI expansion",
+   "brief": "SCC Middle East CEO Daniel Valle states that lack of specialized talent blocks large-scale AI adoption. Valle explains that deploying domain-specific AI applications requires industry experts alongside computing infrastructure. He emphasizes that organizations must maintain full data sovereignty over their sensitive workloads. Security challenges are increasing as AI agents access larger amounts of corporate data.",
+   "read": "This might mean job seekers with both deep domain knowledge and AI technical understanding will face high demand.",
+   "url": "https://www.computerweekly.com/news/366656004/UAE-AI-adoption-puts-specialist-skills-and-data-sovereignty-in-focus",
+   "publisher": "Computer Weekly",
+   "source_title": "UAE AI adoption puts specialist skills and data sovereignty in focus",
+   "published": "2026-12-18T05:53:00+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.computerweekly.com/news/366656004/UAE-AI-adoption-puts-specialist-skills-and-data-sovereignty-in-focus",
+     "publisher": "Computer Weekly",
+     "title": "UAE AI adoption puts specialist skills and data sovereignty in focus"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "US Department of Labour launches SI Workforce Hub to monitor AI",
    "brief": "The US Department of Labour launched the SI Workforce Hub on 16 December to track how AI affects employment, skills, and workforce demand. The hub includes over 40 founding partners such as Anthropic, Google, Microsoft, Nvidia, OpenAI, Walmart, Accenture, Indeed, and LinkedIn. An initial assessment titled The State of SI's Impact on Work found no evidence of widespread job losses caused by AI so far. The report notes around 3.7 million job openings have been posted since 2023 for AI infrastructure development, but warns early-career workers and routine office roles require closer attention.",
    "read": "This may help job seekers and employees identify growing fields like AI infrastructure while highlighting roles that require skill shifts.",
@@ -38,27 +101,6 @@
      "url": "https://www.hrkatha.com/global-hr-news/us-launches-si-workforce-hub-to-track-ais-impact-on-jobs-and-skills/",
      "publisher": "HRKatha",
      "title": "US launches SI Workforce Hub to track AI’s impact on jobs and skills"
-    }
-   ],
-   "written": "2026-12-18T00:49:03+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Meta plans monthly AI token allowances for employees starting January",
-   "brief": "Meta is preparing to set monthly limits on internal AI usage for staff starting in January. About 12,000 employees have begun testing the system, which assigns token allowances across five job categories. The framework follows a surge in internal AI usage where staff competed on leaderboards to consume tokens. Token consumption will not be part of performance reviews, and Meta joins companies like Uber, Tesla, Salesforce, and Accenture in controlling AI spending.",
-   "read": "This could force employees and managers to plan their daily reliance on AI tools within fixed monthly computing limits.",
-   "url": "https://www.hrkatha.com/news/meta-to-introduce-monthly-ai-token-budgets-for-staff-from-january/",
-   "publisher": "HRKatha",
-   "source_title": "Meta to introduce monthly AI token budgets for staff from January",
-   "published": "2026-12-17T10:00:58+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.hrkatha.com/news/meta-to-introduce-monthly-ai-token-budgets-for-staff-from-january/",
-     "publisher": "HRKatha",
-     "title": "Meta to introduce monthly AI token budgets for staff from January"
     }
    ],
    "written": "2026-12-18T00:49:03+00:00",

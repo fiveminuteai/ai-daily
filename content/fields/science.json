@@ -1,6 +1,6 @@
 {
  "id": "science",
- "updated": "2026-12-18T00:49:03+00:00",
+ "updated": "2026-12-19T00:53:58+00:00",
  "stories": [
   {
    "title": "New method reduces memory use for AI model training on small devices",
@@ -66,6 +66,27 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
+   "title": "Penn State researchers design AI framework to detect dementia from speech",
+   "brief": "Hui Yang and Kevin Mekulu designed an AI framework to spot early signs of dementia from speech transcripts. The system analyzes patterns in word choices and fluency to identify cognitive decline in under a minute. Traditional screening methods require 10 to 15 minutes of staff time and can produce inconsistent results. The researchers are also testing agentic AI, which can adapt screening prompts to individual patient responses. The authors suggest the tool could help address a shortage where one geriatrician serves about 10,000 patients.",
+   "read": "This may help researchers create rapid, non-invasive speech screening tests to spot signs of cognitive decline earlier.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "publisher": "ScienceDaily",
+   "source_title": "AI could spot early signs of Alzheimer’s in under a minute",
+   "published": "2026-12-18T12:53:19+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+     "publisher": "ScienceDaily",
+     "title": "AI could spot early signs of Alzheimer’s in under a minute"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "ProteinChat AI answers natural language queries about protein functions",
    "brief": "Engineers at the University of California San Diego built ProteinChat to describe protein functions in conversational text. The chatbot accepts amino acid sequences and answers specific questions without requiring users to navigate complex databases. In tests, it described known functions and suggested unlisted roles, such as fungal regulation of fusaric acid. The authors caution that predictions can sound convincing while being incorrect, making physical experimental validation necessary.",
    "read": "This could enable students and researchers to explore protein functions and form new hypotheses using simple natural language prompts.",
@@ -85,27 +106,6 @@
    "written": "2026-12-18T00:49:03+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Researchers developed AI system to sharpen high dynamic range photos",
-   "brief": "Jingjing Wen created an AI system named HDR-ReconNet to improve high dynamic range imaging. The system combines deep learning with a mathematical model of camera sensor responses to light. It aligns exposures across multiple spatial scales to reduce color distortion and motion ghosting. In tests, HDR-ReconNet improved peak signal-to-noise ratio by 45% over existing methods. The system also reduced perceptual visual error by nearly 30%. This approach aims to preserve detail in both brightly illuminated and shadowed areas.",
-   "read": "",
-   "url": "https://techxplore.com/news/2026-12-ai-sharpens-hdr-photos-accounting.html",
-   "publisher": "Tech Xplore",
-   "source_title": "AI sharpens HDR photos by accounting for how cameras respond to light",
-   "published": "2026-12-16T17:50:02+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://techxplore.com/news/2026-12-ai-sharpens-hdr-photos-accounting.html",
-     "publisher": "Tech Xplore",
-     "title": "AI sharpens HDR photos by accounting for how cameras respond to light"
-    }
-   ],
-   "written": "2026-12-16T22:34:31+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
   }
  ],
  "removed": []

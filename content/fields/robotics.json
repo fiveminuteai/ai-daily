@@ -1,29 +1,29 @@
 {
  "id": "robotics",
- "updated": "2026-12-18T00:49:03+00:00",
+ "updated": "2026-12-19T00:53:58+00:00",
  "stories": [
   {
-   "title": "Slip Robotics raises $60 million to scale trailer-loading robots",
-   "brief": "Slip Robotics raised $60 million in a Series C funding round led by Event Horizon Capital. The company builds autonomous loading robots designed to fill trailers in about five minutes. Its SlipLift robot moves carriers holding up to 20,000 pounds into trailers without requiring workers inside. Current customers include John Deere, GE Appliances, Nissan, and Valeo. Slip did not disclose its valuation, revenue, or exact number of deployed robots.",
-   "read": "The expanded supply of autonomous trailer loaders could reduce capital barriers for warehouse operators through a service model.",
-   "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
-   "publisher": "FreightWaves",
-   "source_title": "Slip Robotics raises $60M to fill trailers without forklifts",
-   "published": "2026-12-16T12:30:00+00:00",
+   "title": "Tesla Cybercab hits barrier during Texas robotaxi rollout",
+   "brief": "A driverless Tesla Cybercab crashed into a road barrier north of Austin. Police reported the vehicle took evasive action to avoid an apparent collision. The single-vehicle incident caused no injuries. The National Highway Traffic Safety Administration contacted Tesla but has not started an investigation. Social media posts and tracking tools suggest Cybercab service stopped in Round Rock after the event. Tesla did not reply to an emailed request for comment.",
+   "read": "This could remind fleet operators and test engineers that sudden evasive maneuvers by driverless vehicles still pose operational and regulatory risks.",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "publisher": "TechCrunch",
+   "source_title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "published": "2026-12-17T22:55:45+00:00",
    "weight": 1.1,
    "also": [
-    "Robotics & Automation News"
+    "Electrek"
    ],
    "links": [
     {
-     "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
-     "publisher": "FreightWaves",
-     "title": "Slip Robotics raises $60M to fill trailers without forklifts"
+     "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+     "publisher": "TechCrunch",
+     "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion"
     }
    ],
-   "written": "2026-12-16T22:34:31+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   },
   {
    "title": "Tuesday Labs tests home robot ahead of planned 2028 deliveries",
@@ -49,22 +49,22 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Kodiak AI starts driverless freight service on Texas highway",
-   "brief": "Kodiak AI launched a commercial driverless truck service carrying goods daily for Ikea on Interstate 45. The autonomous big rig operates between Dallas and Houston without a human safety driver in the cab. Kodiak plans to have five driverless trucks operating on highways by the end of 2026. The company also signed a binding deal to deliver 75 self-driving trucks to DTL Transport starting in 2028. Its founder noted that validating safety for non-deterministic situations remains a major hurdle.",
-   "read": "Truck drivers and logistics managers could see more commercial freight routes operating without human safety drivers in Texas.",
-   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-   "publisher": "TechCrunch",
-   "source_title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-   "published": "2026-12-14T23:13:28+00:00",
+   "title": "Slip Robotics raises $60 million to scale trailer-loading robots",
+   "brief": "Slip Robotics raised $60 million in a Series C funding round led by Event Horizon Capital. The company builds autonomous loading robots designed to fill trailers in about five minutes. Its SlipLift robot moves carriers holding up to 20,000 pounds into trailers without requiring workers inside. Current customers include John Deere, GE Appliances, Nissan, and Valeo. Slip did not disclose its valuation, revenue, or exact number of deployed robots.",
+   "read": "The expanded supply of autonomous trailer loaders could reduce capital barriers for warehouse operators through a service model.",
+   "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
+   "publisher": "FreightWaves",
+   "source_title": "Slip Robotics raises $60M to fill trailers without forklifts",
+   "published": "2026-12-16T12:30:00+00:00",
    "weight": 1.1,
    "also": [
-    "FreightWaves"
+    "Robotics & Automation News"
    ],
    "links": [
     {
-     "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-     "publisher": "TechCrunch",
-     "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways"
+     "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
+     "publisher": "FreightWaves",
+     "title": "Slip Robotics raises $60M to fill trailers without forklifts"
     }
    ],
    "written": "2026-12-16T22:34:31+00:00",
@@ -72,44 +72,44 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Lytx adds custom video detections and assistant to fleet software",
-   "brief": "Lytx introduced the Lytx Intelligence Suite to help fleet managers build custom video safety detections. Users describe target events as yes-or-no queries, attaching them to vehicle triggers like ignition activity or geofences. The software package also includes a coaching agent, a conversational data assistant, and links to external AI assistants. Lytx built these tools using 341 billion miles of driving data and 126 billion minutes of video. The company did not state how the system checks for false detections beyond a test on a single vehicle.",
-   "read": "This could let logistics managers and drivers track unique operating risks without waiting for vendors to train new vision models.",
-   "url": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections",
-   "publisher": "FreightWaves",
-   "source_title": "Lytx launches AI suite that lets fleets build custom video safety detections",
-   "published": "2026-12-17T21:20:13+00:00",
+   "title": "Rivian outlines plan to rival Tesla in autonomous driving",
+   "brief": "Rivian outlined plans to narrow Tesla's lead by adding lidar and partnering with Uber. The carmaker plans a Point to Point supervised driving assistant by mid-2027. It also plans a D2 robotaxi with Uber by 2028. Rivian aims to install lidar starting on R2 vehicles in 2027. Tesla has logged over 19 billion miles of driving data from more than 1 million subscribers. Rivian must execute these plans with a smaller fleet and tighter capital.",
+   "read": "This might provide logistics and ride-hailing fleets with an alternative autonomous platform based on lidar rather than vision-only systems.",
+   "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+   "publisher": "The Verge",
+   "source_title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+   "published": "2026-12-18T12:00:00+00:00",
    "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections",
-     "publisher": "FreightWaves",
-     "title": "Lytx launches AI suite that lets fleets build custom video safety detections"
+     "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+     "publisher": "The Verge",
+     "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how"
     }
    ],
-   "written": "2026-12-18T00:49:03+00:00",
+   "written": "2026-12-19T00:53:58+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "China mandates export licenses for high-performance legged robots",
-   "brief": "China's Ministry of Commerce announced export licensing requirements for certain legged robots and associated components. The rule takes effect on Dec. 29 and targets technologies that have potential military applications. Controls apply to footed robots meeting specific limits, such as weighing at least 80 kilograms under rated load. Listed items also include high-torque integrated joints, specialized simulation software, and training systems for legged machines. The measure is a licensing framework rather than a complete export ban, and it excludes two-legged robots that cannot be combined into controlled items.",
-   "read": "This may require robotics engineers and logistics teams to obtain government permits before shipping qualified legged systems or components outside China.",
-   "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+   "title": "Beta Infinity to show companion robot at CES",
+   "brief": "Beta Infinity Intelligence Technology plans to show an embodied AI system at CES 2027. The demonstration will feature the Doomi Home Companion Robot, which has a wheel-legged base. The company says a single model can sustain 10 minutes of autonomous operation. It will also show data collection tools that track task views and hand movements. Beta Infinity has not provided details on task success rates or performance under varying conditions.",
+   "read": "This might show factory and automation engineers how multi-sensor tools record physical manipulation data to train robotic manipulation systems.",
+   "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
    "publisher": "Robotics & Automation News",
-   "source_title": "China to impose export controls on certain legged robot items",
-   "published": "2026-12-17T18:04:35+00:00",
+   "source_title": "Beta Infinity to demonstrate embodied AI systems at CES",
+   "published": "2026-12-18T23:01:31+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+     "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
      "publisher": "Robotics & Automation News",
-     "title": "China to impose export controls on certain legged robot items"
+     "title": "Beta Infinity to demonstrate embodied AI systems at CES"
     }
    ],
-   "written": "2026-12-18T00:49:03+00:00",
+   "written": "2026-12-19T00:53:58+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   }
