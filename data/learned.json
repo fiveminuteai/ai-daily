@@ -1,34 +1,34 @@
 {
  "reels_counted": 125,
- "checked": "2026-12-19T18:01:56+00:00",
+ "checked": "2026-12-19T21:06:49+00:00",
  "lessons": [
   {
-   "lesson": "Prioritize reels that score 7 or higher on the desk rating, as they show a strong positive effect on outcome.",
+   "lesson": "Prioritize reels that score 7 or higher on the desk score metric, as they show a strong positive effect on outcome.",
    "evidence": [
-    "desk score = 7+: n 67, mean outcome 0.19, effect 0.44 (se 0.18) CONFIDENT"
+    "desk score = 7+: n 85, effect 0.35"
    ],
-   "added": "2026-12-13T18:01:53+00:00"
+   "added": "2026-12-19T21:06:49+00:00"
   },
   {
-   "lesson": "Use a brisk pacing style in the reel; fast-paced content is linked to higher outcomes.",
+   "lesson": "Write reels with a brisk pacing; this style is linked to the highest positive effect among pacing categories.",
    "evidence": [
-    "pace = brisk: n 32, mean outcome 0.38, effect 0.44 (se 0.18) CONFIDENT"
+    "pace = brisk: n 42, effect 0.43"
    ],
-   "added": "2026-12-13T18:01:53+00:00"
+   "added": "2026-12-19T21:06:49+00:00"
   },
   {
-   "lesson": "Avoid a 'no duo' pacing approach, which is associated with a large negative effect on outcome.",
+   "lesson": "Avoid using a 'no duo' pacing style, which is associated with a large negative effect on outcome.",
    "evidence": [
-    "pace = no duo: n 29, mean outcome -0.68, effect -0.75 (se 0.19) CONFIDENT"
+    "pace = no duo: n 30, effect -0.61"
    ],
-   "added": "2026-12-13T18:01:53+00:00"
+   "added": "2026-12-19T21:06:49+00:00"
   },
   {
-   "lesson": "Do not rely on untagged hook types, as they correlate with a significant negative effect.",
+   "lesson": "Do not rely on untagged hook types, as they correlate with a substantial negative effect.",
    "evidence": [
-    "hook type = untagged: n 26, mean outcome -0.52, effect -0.53 (se 0.2) CONFIDENT"
+    "hook type = untagged: n 26, effect -0.44"
    ],
-   "added": "2026-12-13T18:01:53+00:00"
+   "added": "2026-12-19T21:06:49+00:00"
   }
  ],
  "youtube": {

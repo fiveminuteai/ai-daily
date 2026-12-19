@@ -4,7 +4,7 @@ Followers: **16**. Reels this week: 26 (last week 26).
 
 | Gate | This week | Last week | Target | |
 |---|---|---|---|---|
-| % leave in the first 3 s | 49.7 | 54.8 | at most 45 | **not yet** |
+| % leave in the first 3 s | 50.6 | 54.8 | at most 45 | **not yet** |
 | s watched on average | 5.7 | 7.2 | at least 15 | **not yet** |
 | sends per 1,000 reached | 0 | 0 | at least 5 | **not yet** |
 | likes per 1,000 reached | 0 | 0 | at least 30 | **not yet** |

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:01:56+00:00",
+ "updated": "2026-12-19T21:06:49+00:00",
  "window_days": 90,
  "judged_at_days": 11,
  "medians": {
@@ -2056,27 +2056,6 @@
    "arm": "short-close"
   },
   {
-   "id": "2026-12-13-reel-2",
-   "date": "2026-12-13",
-   "kind": "duo",
-   "hook": "OpenAI insider Jasmine Wang pushes California AI bill.",
-   "judged": "early",
-   "x": {
-    "reach": 0.23,
-    "watch_s": 0.52,
-    "held": 1.08,
-    "sent_saved": null
-   },
-   "overall": 0.51,
-   "category": "policy",
-   "player": "giant",
-   "hook_type": "stakes",
-   "pain": "job",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "13:00"
-  },
-  {
    "id": "2026-12-05-reel-2",
    "date": "2026-12-05",
    "kind": "duo",
@@ -2096,6 +2075,27 @@
    "pace": "slow",
    "hook_number": false,
    "time": "18:00"
+  },
+  {
+   "id": "2026-12-13-reel-2",
+   "date": "2026-12-13",
+   "kind": "duo",
+   "hook": "OpenAI insider Jasmine Wang pushes California AI bill.",
+   "judged": "early",
+   "x": {
+    "reach": 0.23,
+    "watch_s": 0.5,
+    "held": 1.08,
+    "sent_saved": null
+   },
+   "overall": 0.5,
+   "category": "policy",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "job",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "13:00"
   },
   {
    "id": "2026-11-05-reel-1",
@@ -2285,6 +2285,27 @@
    "time": "20:00"
   },
   {
+   "id": "2026-12-12-reel-4",
+   "date": "2026-12-12",
+   "kind": "duo",
+   "hook": "Google adds visual answers to voice search, keeping you moving.",
+   "judged": "early",
+   "x": {
+    "reach": 0.1,
+    "watch_s": 0.5,
+    "held": 0.87,
+    "sent_saved": null
+   },
+   "overall": 0.35,
+   "category": "products",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "tools",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "19:00"
+  },
+  {
    "id": "2026-11-01-reel-1",
    "date": "2026-11-01",
    "kind": "plain",
@@ -2303,27 +2324,6 @@
    "pain": "untagged",
    "pace": "no duo",
    "hook_number": false
-  },
-  {
-   "id": "2026-12-12-reel-4",
-   "date": "2026-12-12",
-   "kind": "duo",
-   "hook": "Google adds visual answers to voice search, keeping you moving.",
-   "judged": "early",
-   "x": {
-    "reach": 0.1,
-    "watch_s": 0.47,
-    "held": 0.87,
-    "sent_saved": null
-   },
-   "overall": 0.34,
-   "category": "products",
-   "player": "giant",
-   "hook_type": "stakes",
-   "pain": "tools",
-   "pace": "slow",
-   "hook_number": false,
-   "time": "19:00"
   },
   {
    "id": "2026-12-08-reel-4",
