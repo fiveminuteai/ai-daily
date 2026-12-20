@@ -1,42 +1,42 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "window": [
-  "2026-12-13",
-  "2026-12-19"
+  "2026-12-14",
+  "2026-12-20"
  ],
  "this_week": {
   "reels": 26,
-  "reach": 29.5,
-  "skip_rate": 50.6,
-  "avg_watch_s": 5.7,
+  "reach": 100.5,
+  "skip_rate": 47.2,
+  "avg_watch_s": 7.8,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0,
-  "follows_per_week": 1
+  "follows_per_week": 2
  },
  "last_week": {
-  "reels": 26,
-  "reach": 97.0,
-  "skip_rate": 54.8,
-  "avg_watch_s": 7.2,
+  "reels": 28,
+  "reach": 38.0,
+  "skip_rate": 59.6,
+  "avg_watch_s": 6.2,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0
  },
- "followers": 16,
+ "followers": 17,
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 50.6,
+   "value": 47.2,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 5.7,
+   "value": 7.8,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -57,7 +57,7 @@
   },
   {
    "metric": "follows_per_week",
-   "value": 1,
+   "value": 2,
    "target": "at least 15",
    "what": "new followers a week",
    "met": false

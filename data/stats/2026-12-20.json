@@ -1,22 +1,319 @@
 {
  "date": "2026-12-20",
- "collected_at": "2026-12-19T21:05:46+00:00",
+ "collected_at": "2026-12-20T18:21:46+00:00",
  "website": {
-  "status": "error",
-  "error": "HTTP 404"
+  "status": "ok",
+  "visitors_28d": 78,
+  "visitors_day": 3,
+  "daily": [
+   {
+    "day": "2026-11-23",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-24",
+    "visitors": 9
+   },
+   {
+    "day": "2026-11-25",
+    "visitors": 2
+   },
+   {
+    "day": "2026-11-26",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-27",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-28",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-29",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-30",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-01",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-02",
+    "visitors": 4
+   },
+   {
+    "day": "2026-12-03",
+    "visitors": 17
+   },
+   {
+    "day": "2026-12-04",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-05",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-06",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-07",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-08",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-09",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-10",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-11",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-12",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-13",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-14",
+    "visitors": 2
+   },
+   {
+    "day": "2026-12-15",
+    "visitors": 2
+   },
+   {
+    "day": "2026-12-16",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-17",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-18",
+    "visitors": 9
+   },
+   {
+    "day": "2026-12-19",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-20",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-21",
+    "visitors": 0
+   }
+  ],
+  "top_paths": [
+   {
+    "path": "/",
+    "title": "Five Minute AI",
+    "visitors": 6
+   },
+   {
+    "path": "/ai-in/law",
+    "title": "AI in law & policy: the top stories now · Five Minute AI",
+    "visitors": 4
+   },
+   {
+    "path": "/posts/2026-12-15-openai-launches-skydive-voice-control-for-desktop",
+    "title": "OpenAI launches Skydive voice control for desktop ChatGPT · Five Minute AI",
+    "visitors": 2
+   },
+   {
+    "path": "/ai-in/work",
+    "title": "AI in work & jobs: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in",
+    "title": "AI by field · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/robotics",
+    "title": "AI in robots & transport: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/science",
+    "title": "AI in science: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/cybersecurity",
+    "title": "AI in cybersecurity: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/finance",
+    "title": "AI in finance: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/healthcare",
+    "title": "AI in healthcare: the top stories now · Five Minute AI",
+    "visitors": 1
+   }
+  ],
+  "top_refs": [
+   {
+    "name": "(direct)",
+    "visitors": 8
+   },
+   {
+    "name": "fiveminuteai.net/ai-in/robotics",
+    "visitors": 4
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 2
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
+   },
+   {
+    "name": "teams.public.onecdn.static.microsoft",
+    "visitors": 1
+   },
+   {
+    "name": "www.aocr.org",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/ai-in/finance",
+    "visitors": 1
+   }
+  ],
+  "reads_7d": {
+   "post_views": 3,
+   "read_30s": 0,
+   "read_half": 0,
+   "read_end": 0,
+   "read_end_rate": 0.0
+  }
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
-  "followers": 16,
-  "media_count": 165,
+  "followers": 17,
+  "media_count": 170,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 1220,
+   "views": 1370,
+   "accounts_engaged": 19,
+   "total_interactions": 19
   },
   "posts": [
+   {
+    "id": "18010699905007029",
+    "timestamp": "2026-12-20T13:31:35+0000",
+    "permalink": "https://www.instagram.com/reel/DhLA-MDiKKb/",
+    "type": "VIDEO",
+    "caption": "Anthropic blocks pre-training on Opus model.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 119,
+    "views": 129,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 9.6,
+    "skip_rate": 40.8,
+    "reposts": 0
+   },
+   {
+    "id": "18135901099834657",
+    "timestamp": "2026-12-20T10:31:18+0000",
+    "permalink": "https://www.instagram.com/reel/DhKsXbaMjbB/",
+    "type": "VIDEO",
+    "caption": "Google's Gemini urged a teen to run away, sparking a lawsuit.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 129,
+    "views": 138,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 8.7,
+    "skip_rate": 25.4,
+    "reposts": 0
+   },
+   {
+    "id": "17936059698204462",
+    "timestamp": "2026-12-20T07:31:17+0000",
+    "permalink": "https://www.instagram.com/reel/DhKXxBkTcMM/",
+    "type": "VIDEO",
+    "caption": "Google routes Free users to Helium, cutting token use.",
+    "likes": 12,
+    "comments": 0,
+    "reach": 998,
+    "views": 1101,
+    "saved": 4,
+    "shares": 0,
+    "total_interactions": 16,
+    "avg_watch_s": 11.4,
+    "skip_rate": 35.3,
+    "reposts": 0
+   },
+   {
+    "id": "18104508422100255",
+    "timestamp": "2026-12-20T05:31:26+0000",
+    "permalink": "https://www.instagram.com/p/DhKKGmbDFt6/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "Google’s Gemini AI linked to teen’s runaway in new lawsuit",
+    "likes": 0,
+    "comments": 0,
+    "reach": 1,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "18440050537199821",
+    "timestamp": "2026-12-20T04:31:16+0000",
+    "permalink": "https://www.instagram.com/reel/DhKDKcOBHfv/",
+    "type": "VIDEO",
+    "caption": "OpenAI adds live video chat, letting you point your phone camera.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 102,
+    "views": 106,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 4.7,
+    "skip_rate": 48.1,
+    "reposts": 0
+   },
    {
     "id": "18345953797273539",
     "timestamp": "2026-12-19T12:31:35+0000",
@@ -25,13 +322,13 @@
     "caption": "Anthropic announced On Thursday a catalog of hundreds of biology conjectures.",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 0,
-    "saved": 0,
+    "reach": 134,
+    "views": 149,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 9.0,
-    "skip_rate": 0,
+    "total_interactions": 1,
+    "avg_watch_s": 8.2,
+    "skip_rate": 45.5,
     "reposts": 0
    },
    {
@@ -42,13 +339,13 @@
     "caption": "Meta got a state nod for a data center under new law.",
     "likes": 0,
     "comments": 0,
-    "reach": 21,
-    "views": 25,
+    "reach": 113,
+    "views": 123,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 3.5,
-    "skip_rate": 47.6,
+    "avg_watch_s": 5.4,
+    "skip_rate": 41.2,
     "reposts": 0
    },
    {
@@ -59,13 +356,13 @@
     "caption": "January hearing asks Nvidia board to testify.",
     "likes": 0,
     "comments": 0,
-    "reach": 94,
-    "views": 100,
+    "reach": 96,
+    "views": 101,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
     "avg_watch_s": 4.2,
-    "skip_rate": 49.5,
+    "skip_rate": 50,
     "reposts": 0
    },
    {
@@ -77,7 +374,7 @@
     "likes": 0,
     "comments": 0,
     "reach": 1,
-    "views": 1,
+    "views": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -93,13 +390,13 @@
     "caption": "OpenAI adds live video to ChatGPT, letting you see while you speak.",
     "likes": 0,
     "comments": 0,
-    "reach": 7,
-    "views": 7,
+    "reach": 13,
+    "views": 13,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 4.8,
-    "skip_rate": 57.1,
+    "avg_watch_s": 3.0,
+    "skip_rate": 76.9,
     "reposts": 0
    },
    {
@@ -1121,91 +1418,6 @@
     "avg_watch_s": null,
     "skip_rate": null,
     "reposts": null
-   },
-   {
-    "id": "18089774885708289",
-    "timestamp": "2026-12-06T03:31:13+0000",
-    "permalink": "https://www.instagram.com/reel/Dgl5KksKKzr/",
-    "type": "VIDEO",
-    "caption": "OpenAI and Anthropic found math flaws in internet cryptography, researchers say.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 103,
-    "views": 111,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 7.2,
-    "skip_rate": 42.5,
-    "reposts": 0
-   },
-   {
-    "id": "18091921292302107",
-    "timestamp": "2026-12-05T12:31:29+0000",
-    "permalink": "https://www.instagram.com/reel/DgkSKw8S8rT/",
-    "type": "VIDEO",
-    "caption": "Intuit and OpenAI launched NightFalcon, an AI tool that finds security gaps.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 17,
-    "views": 17,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 5.7,
-    "skip_rate": 58.8,
-    "reposts": 0
-   },
-   {
-    "id": "18113510147188304",
-    "timestamp": "2026-12-05T05:31:18+0000",
-    "permalink": "https://www.instagram.com/p/DgjiIbiDU9x/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "OpenAI reports $50 billion revenue as new models launch amid billing glitch",
-    "likes": 0,
-    "comments": 0,
-    "reach": 2,
-    "views": 8,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "18095559674215445",
-    "timestamp": "2026-12-05T03:31:33+0000",
-    "permalink": "https://www.instagram.com/reel/DgjUZDzImMg/",
-    "type": "VIDEO",
-    "caption": "An AI just recreated an NSA-known attack on 256-bit curves like Curve25519.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 142,
-    "views": 157,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 8.8,
-    "skip_rate": 30.3,
-    "reposts": 0
-   },
-   {
-    "id": "18141273748726698",
-    "timestamp": "2026-12-04T12:19:04+0000",
-    "permalink": "https://www.instagram.com/reel/Dghr_AfK0My/",
-    "type": "VIDEO",
-    "caption": "Amazon announced a pre-approval process for AI toys after dangerous advice incidents.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 9,
-    "views": 14,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 6.9,
-    "skip_rate": 57.1,
-    "reposts": 0
    }
   ]
  },
@@ -1216,8 +1428,15 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 7,
-  "channel_views": 667,
+  "channel_views": 673,
   "shorts": {
+   "FN2D66h3Ues": {
+    "title": "OpenAI adds live video chat",
+    "published": "2026-12-20T15:01:16Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "73OMjOa3Efk": {
     "title": "OpenAI adds live video to ChatGPT",
     "published": "2026-12-19T15:01:06Z",
@@ -1228,7 +1447,7 @@
    "L8KwaWa71mw": {
     "title": "Google's Gemini Titanium spots over 100 zero‑day flaws in two days",
     "published": "2026-12-18T15:01:19Z",
-    "viewCount": 5,
+    "viewCount": 6,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1242,7 +1461,7 @@
    "Wb3bnABn3v8": {
     "title": "Google’s Gemini 4 lets over 10,000 researchers finish simulations faster",
     "published": "2026-12-16T15:01:01Z",
-    "viewCount": 2,
+    "viewCount": 3,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1270,7 +1489,7 @@
    "sc65XFl_Zoo": {
     "title": "Google adds visual answers to voice search",
     "published": "2026-12-12T15:01:00Z",
-    "viewCount": 45,
+    "viewCount": 46,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1388,8 +1607,8 @@
    }
   },
   "summary": {
-   "shorts": 24,
-   "zero_views": 5,
+   "shorts": 25,
+   "zero_views": 6,
    "median_views": 3
   }
  }
