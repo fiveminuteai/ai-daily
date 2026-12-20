@@ -1,6 +1,6 @@
 {
  "id": "robotics",
- "updated": "2026-12-19T00:53:58+00:00",
+ "updated": "2026-12-20T00:57:35+00:00",
  "stories": [
   {
    "title": "Tesla Cybercab hits barrier during Texas robotaxi rollout",
@@ -72,46 +72,46 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Rivian outlines plan to rival Tesla in autonomous driving",
-   "brief": "Rivian outlined plans to narrow Tesla's lead by adding lidar and partnering with Uber. The carmaker plans a Point to Point supervised driving assistant by mid-2027. It also plans a D2 robotaxi with Uber by 2028. Rivian aims to install lidar starting on R2 vehicles in 2027. Tesla has logged over 19 billion miles of driving data from more than 1 million subscribers. Rivian must execute these plans with a smaller fleet and tighter capital.",
-   "read": "This might provide logistics and ride-hailing fleets with an alternative autonomous platform based on lidar rather than vision-only systems.",
-   "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-   "publisher": "The Verge",
-   "source_title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-   "published": "2026-12-18T12:00:00+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-     "publisher": "The Verge",
-     "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Beta Infinity to show companion robot at CES",
-   "brief": "Beta Infinity Intelligence Technology plans to show an embodied AI system at CES 2027. The demonstration will feature the Doomi Home Companion Robot, which has a wheel-legged base. The company says a single model can sustain 10 minutes of autonomous operation. It will also show data collection tools that track task views and hand movements. Beta Infinity has not provided details on task success rates or performance under varying conditions.",
-   "read": "This might show factory and automation engineers how multi-sensor tools record physical manipulation data to train robotic manipulation systems.",
-   "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+   "title": "GXO installs 38 Locus Robotics mobile units for Reebok in Roermond",
+   "brief": "GXO Logistics installed 38 autonomous mobile robots from Locus Robotics at its Roermond logistics site in the Netherlands. The automated system supports European operations for Reebok across a 4,800 square meter picking area. The robots work alongside human employees to move inventory and shorten walking time during order fulfillment. Neither GXO nor Locus Robotics disclosed the financial return or measured throughput gains for the project.",
+   "read": "This could help warehouse staff fulfill orders faster while reducing physical walking across large picking zones.",
+   "url": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
    "publisher": "Robotics & Automation News",
-   "source_title": "Beta Infinity to demonstrate embodied AI systems at CES",
-   "published": "2026-12-18T23:01:31+00:00",
+   "source_title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations",
+   "published": "2026-12-19T23:26:13+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+     "url": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
      "publisher": "Robotics & Automation News",
-     "title": "Beta Infinity to demonstrate embodied AI systems at CES"
+     "title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations"
     }
    ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "written": "2026-12-20T00:57:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Festo broadens end-of-arm tooling services for robot gripping",
+   "brief": "Festo expanded its end-of-arm tooling capabilities to assist machine builders and system integrators with robot gripping solutions. The initiative combines application engineering, vacuum systems, pneumatic and electric gripping technologies, controls, and software. Customers can source pre-assembled and tested complete tools or request assistance with specific gripping problems. The company offers software called GripperAI that uses 3D vision and AI to help robots recognize products. Festo says the initiative could lower assembly and engineering costs, though it did not quantify the exact savings.",
+   "read": "This might lower engineering and setup workloads for factory engineers building customized robotic systems.",
+   "url": "https://roboticsandautomationnews.com/2026/12/19/festo-expands-robot-gripping-services-to-include-complete-end-of-arm-tooling/109071/",
+   "publisher": "Robotics & Automation News",
+   "source_title": "Festo expands robot gripping services to include complete end-of-arm tooling",
+   "published": "2026-12-19T22:49:51+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://roboticsandautomationnews.com/2026/12/19/festo-expands-robot-gripping-services-to-include-complete-end-of-arm-tooling/109071/",
+     "publisher": "Robotics & Automation News",
+     "title": "Festo expands robot gripping services to include complete end-of-arm tooling"
+    }
+   ],
+   "written": "2026-12-20T00:57:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
   }
  ],
  "removed": []

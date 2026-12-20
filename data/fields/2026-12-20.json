@@ -1,0 +1,360 @@
+{
+ "at": "2026-12-20T00:57:35+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:1",
+    "fierce-health": "ok:4",
+    "medcity": "ok:4",
+    "kff": "ok:1",
+    "npr-health": "ok:2",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:6",
+    "medicalxpress-ai": "ok:7",
+    "hitconsultant": "ok:7"
+   },
+   "candidates": 32,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+     "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 30,
+   "dropped": 0
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:2",
+    "krebs": "ok:1",
+    "securityweek": "ok:2",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:4",
+    "register-sec": "ok:10"
+   },
+   "candidates": 19,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+     "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "why": "same event as a brief already shown"
+    },
+    {
+     "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+     "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+     "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "section title",
+     "text": "Attackers target GitHub issues with fake fixes pushing malware",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Attackers' not in cited source"
+     ]
+    }
+   ],
+   "checked": 24,
+   "dropped": 1
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:6",
+    "businessline": "ok:2",
+    "insurancejournal": "ok:4",
+    "pymnts": "ok:2",
+    "bbc-business": "ok:0",
+    "fortune": "ok:1",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:1"
+   },
+   "candidates": 16,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "An office in Berkeley incubated several AI safety groups now trying to hold labs to account. Under intense scrutiny, they are having to grow up fast",
+     "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "New York Times Signs Expanded AI Content Deal with Google",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/18/896166.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+     "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "However, the exercise was only a simulation run by an unpaid group and funded by BlueDot Impact.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source says participants were unpaid ('Participants — who weren’t paid — also included...'), not that the group running the simulation was an 'unpaid group'."
+     ]
+    }
+   ],
+   "checked": 14,
+   "dropped": 1
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:1",
+    "edsurge": "ok:5",
+    "hechinger": "ok:1",
+    "chalkbeat": "ok:3",
+    "the74": "ok:2",
+    "hindu-edu": "ok:2"
+   },
+   "candidates": 14,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+     "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+     "url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+     "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Tackling EdTech’s engagement problem",
+     "url": "https://www.thehindu.com/opinion/op-ed/tackling-edtechs-engagement-problem/article71815332.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 8,
+   "dropped": 0
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:11",
+    "eff": "ok:4",
+    "lawnext": "ok:5",
+    "politico-eu": "ok:6",
+    "medianama": "ok:4",
+    "fedscoop": "ok:4",
+    "statescoop": "ok:5",
+    "verge-policy": "ok:4",
+    "ars-policy": "ok:4",
+    "tc-policy": "ok:5"
+   },
+   "candidates": 52,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+     "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "why": "only 3 checked sentences (41 words)"
+    },
+    {
+     "title": "Frontier AI Needs Independent Scrutiny from Both Inside and Out",
+     "url": "https://techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "He argued that the European Union cannot remain uninformed about risks from models developed abroad.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Union' not in cited source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "The EU was previously excluded when Anthropic provided its Mythos model only to American and British entities.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'American' not in cited source",
+      "name 'British' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "Senator Chris Van Hollen noted that the British counterpart receives significantly higher funding.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Senator' not in cited source",
+      "name 'British' not in cited source"
+     ]
+    }
+   ],
+   "checked": 29,
+   "dropped": 3
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:4",
+    "fastcompany": "ok:6",
+    "hrkatha": "ok:7",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:1",
+    "cio": "ok:3",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:3",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 27,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Private equity’s next target is your 401(k). How to keep risky ‘alternative assets’ out of your retirement nest egg",
+     "url": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Scaling AI agents for the enterprise",
+     "url": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "ok:7",
+    "sciencedaily": "ok:3",
+    "mit-ai": "ok:2",
+    "quanta": "ok:1",
+    "techxplore-ml": "ok:29",
+    "physorg": "ok:2"
+   },
+   "candidates": 44,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+     "url": "https://www.nature.com/articles/d41586-026-04044-5",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Briefing Chat: What's in store for AI in 2027?",
+     "url": "https://www.nature.com/articles/d41586-026-04172-y",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI amplifies injustice already embedded in policing, study argues",
+     "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:1",
+    "tc-transport": "ok:6",
+    "verge-transport": "ok:3",
+    "techxplore-robots": "ok:10",
+    "freightwaves": "ok:7",
+    "robot-news": "ok:6",
+    "electrek": "ok:9",
+    "dronelife": "ok:1",
+    "robohub": "ok:2"
+   },
+   "candidates": 45,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
+     "url": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1",
+     "text": "Thirty robots handle individual item picking, while eight robots support put-away and replenishment tasks.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Thirty' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "Oxa claims the system allows continuous operation, though site managers must maintain overall digital fleet oversight.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source presents digital fleet oversight as a feature provided to fleet managers, not a mandatory requirement that site managers must maintain."
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "This might enable drivers and terminal staff to operate alongside autonomous heavy trucks that meet European safety rules.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: checker returned no verdict"
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 3
+  }
+ ]
+}

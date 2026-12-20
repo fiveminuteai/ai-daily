@@ -1,28 +1,7 @@
 {
  "id": "work",
- "updated": "2026-12-19T00:53:58+00:00",
+ "updated": "2026-12-20T00:57:35+00:00",
  "stories": [
-  {
-   "title": "Vianai Systems CEO highlights global AI skills shortage",
-   "brief": "Vianai Systems CEO Vishal Sikka says under two million people globally can build AI applications. Only around 5,000 individuals have the skills to develop frontier AI models. Fewer than 800 experts work at the top three laboratories developing closed-source frontier AI models. Sikka called for urgent educational efforts to democratize AI development capabilities.",
-   "read": "This could mean managers and HR teams must invest in internal training to build rare AI development skills.",
-   "url": "https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html",
-   "publisher": "Mint",
-   "source_title": "Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka",
-   "published": "2026-12-18T14:00:05+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html",
-     "publisher": "Mint",
-     "title": "Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
   {
    "title": "US workers use AI to cheat mandatory training",
    "brief": "US organizations with 100 or more employees spent an estimated $108.5 billion on training in 2026, according to Training magazine. A survey by edtech company Moodle found that 52% of American employees used AI to complete assigned work training. A survey of 1,000 people by Early Studies showed 13% expect peers to use AI tools like ChatGPT for training quizzes today, rising to 46% by 2028. Workers face fines or termination if caught cheating, including a KPMG Australia partner who paid an equivalent of $7,000 after uploading a manual to an AI tool.",
@@ -43,6 +22,27 @@
    "written": "2026-12-18T00:49:03+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Vianai Systems CEO highlights global AI skills shortage",
+   "brief": "Vianai Systems CEO Vishal Sikka says under two million people globally can build AI applications. Only around 5,000 individuals have the skills to develop frontier AI models. Fewer than 800 experts work at the top three laboratories developing closed-source frontier AI models. Sikka called for urgent educational efforts to democratize AI development capabilities.",
+   "read": "This could mean managers and HR teams must invest in internal training to build rare AI development skills.",
+   "url": "https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html",
+   "publisher": "Mint",
+   "source_title": "Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka",
+   "published": "2026-12-18T14:00:05+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html",
+     "publisher": "Mint",
+     "title": "Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka"
+    }
+   ],
+   "written": "2026-12-19T00:53:58+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.8-flash"
   },
   {
    "title": "Foresight Cyber founder outlines framework for managing AI agents",

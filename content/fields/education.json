@@ -1,7 +1,31 @@
 {
  "id": "education",
- "updated": "2026-12-19T00:53:58+00:00",
+ "updated": "2026-12-20T00:57:35+00:00",
  "stories": [
+  {
+   "title": "Google agrees to settle FTC claims and let schools opt out of AI search",
+   "brief": "Google agreed to pay $1 billion to settle claims with the U.S. Federal Trade Commission. The federal agency claimed Google forced its Gemini chatbot onto children without permission from parents. Under the settlement, Google will let schools use search without AI overview and related AI features. Educators worried that instant AI answers would hurt media literacy and research skills. Google maintains that responsibly designed AI search features can benefit learners. The company will give schools controls to select search experiences by groups like grade level.",
+   "read": "This could give teachers and school leaders control over whether students see AI summaries during web searches.",
+   "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
+   "publisher": "Chalkbeat",
+   "source_title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features",
+   "published": "2026-12-16T19:24:10+00:00",
+   "weight": 1.2,
+   "also": [
+    "EdSurge",
+    "The 74"
+   ],
+   "links": [
+    {
+     "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
+     "publisher": "Chalkbeat",
+     "title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features"
+    }
+   ],
+   "written": "2026-12-20T00:57:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "Alpha School affiliates form scholarship network for federal tax credits",
    "brief": "Andrew Price, Jack McDonald, and Jeffrey Jumonville registered scholarship-granting organizations in 49 states and the District of Columbia. The founders hold ties to Alpha School, a private school chain that charges up to $75,000 in tuition. The groups plan to use federal scholarship tax credits signed by President Donald Trump in 2025. Families could receive funds for tuition, tutoring, or AI learning tools. However, critics argue the Alpha model is impersonal and falls short of accelerated learning claims.",
@@ -22,27 +46,6 @@
     }
    ],
    "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "NYC high schools start required AI literacy sessions",
-   "brief": "New York City high schools began holding the first of two required 45-minute AI literacy sessions for students. A study by the Research Alliance for New York City Schools suggests that 90 minutes might not be enough. Even with trained teachers, about 30% of surveyed students still lacked confidence in judging whether AI tools were safe. Over half of participating students reported using generative AI daily or several times a week. However, students reported deep anxieties about privacy, false information, and losing valuable skills.",
-   "read": "This could mean high school students need more instructional time to learn how to use AI tools safely.",
-   "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
-   "publisher": "Chalkbeat",
-   "source_title": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
-   "published": "2026-12-17T18:38:37+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
-     "publisher": "Chalkbeat",
-     "title": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?"
-    }
-   ],
-   "written": "2026-12-18T00:49:03+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   },

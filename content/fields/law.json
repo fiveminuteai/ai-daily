@@ -1,6 +1,6 @@
 {
  "id": "law",
- "updated": "2026-12-19T00:53:58+00:00",
+ "updated": "2026-12-20T00:57:35+00:00",
  "stories": [
   {
    "title": "Former researchers allege OpenAI and Anthropic weakened safety checks",
@@ -22,6 +22,27 @@
     }
    ],
    "written": "2026-12-18T00:49:03+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "FAA air traffic controller files whistleblower complaint over AI tool",
+   "brief": "An air traffic controller filed a whistleblower disclosure to Congress criticizing the SMART system. Michael Rejent reported that the integration of the AI tool caused confusion among staff. His disclosure described several incidents where system recommendations contradicted advice from local experts. Lawyers for Rejent stated that the hurried rollout created additional work and increased risks. Meanwhile, FAA Administrator Bryan Bedford has pushed for AI to handle some aircraft supervision duties.",
+   "read": "This could lead compliance officers to review safety risks and employee concerns before adopting automated tools in critical operations.",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "publisher": "TechCrunch",
+   "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "published": "2026-12-19T20:43:28+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "publisher": "TechCrunch",
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+    }
+   ],
+   "written": "2026-12-20T00:57:35+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   },
@@ -82,27 +103,6 @@
      "url": "https://www.medianama.com/2026/12/223-india-rmg-ban-dream11-ai-sports-platform/",
      "publisher": "MediaNama",
      "title": "One year after India’s real-money gaming ban, Dream11 pivots to AI sports platform"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.5-flash",
-   "checker": "gemini:gemini-3.5-flash"
-  },
-  {
-   "title": "Whistleblower warns FAA air traffic AI platform creates safety risks",
-   "brief": "An FAA whistleblower submitted a disclosure to Congress regarding the SMART AI platform. Whistleblower Michael Rejent alleges the platform's integration leaves controllers confused and creates safety risks. The platform suggests flight routes to cut down on delays and weather constraints. The disclosure states that controllers spend time correcting the system's errors. The maker of SMART stated human operators review and accept or decline every route.",
-   "read": "This may influence federal oversight and safety compliance requirements for deploying operational AI in critical public infrastructure.",
-   "url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/",
-   "publisher": "FedScoop",
-   "source_title": "FAA whistleblower says SMART AI platform created safety risks",
-   "published": "2026-12-18T21:24:48+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/",
-     "publisher": "FedScoop",
-     "title": "FAA whistleblower says SMART AI platform created safety risks"
     }
    ],
    "written": "2026-12-19T00:53:58+00:00",
