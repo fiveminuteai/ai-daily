@@ -1,0 +1,89 @@
+=== STORY 1 (suggested section: models) ===
+
+[S1] paul.koeck.dev (via Hacker News) — "I got a live feed of everyone's Gemini chat titles" (20 December 2026)
+Say I know the ID of one of your Gemini chats. Can I do anything with it?
+That’s roughly what I was trying to figure out. I was poking around gemini.google.com , Google’s AI chat app, doing some pretty standard IDOR checks.
+Turns out I could skip the whole “say I know the ID” bit.
+Gemini would happily send it to me. And it would throw in the title of the chat while the task was still running.
+Why is my user ID in there?
+Some things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update.
+Google has a service for that called Punctual . The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch .
+What caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID.
+Which got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for?
+Well, that worked
+I left out the filter for my account. I figured I’d get an error.
+The watch opened just fine. Then updates started coming in for chats that weren’t mine.
+Okay, so how much of this was tied to my Google account? I tried the same thing signed out. No cookies, no OAuth token.
+There were four HTTP requests in my proof of concept. The first two set up a Punctual session and opened a WebChannel. I got a session token and a channel ID back, which sounds a lot more reassuring than it was. All I’d established at that point was that I was the same client across requests. I was still signed out.
+The interesting bit was the watch registration. That’s where the scope of the subscription changed. The actual chat titles came back on a separate request that read from the channel.
+And that distinction ended up being pretty useful when I went back to check the fix.
+So where was the access check?
+It was there. I got to see it work.
+Punctual gives each object an owner. When I asked for private objects while signed out, I got exactly what I’d expected earlier.
+But Gemini’s per-user notifications had their owner set to is_public . My user ID was part of the path Punctual used to match events. It didn’t make those events private.
+I also wanted to rule out the service just echoing something I’d sent it. Here’s how the controls in my report played out.
+Private objects
+Rejected
+No stream
+A topic with a typo in it
+
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: products) ===
+
+[S2] The Verge — "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics" (20 December 2026)
+OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.
+OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.
+In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a “millennial update” to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered some of the most formidable open challenges in the field. The Birch and Swinnerton-Dyer conjecture has stood for roughly 60 years and concerns the solutions to equations describing elliptic curves.
+As with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to be independently verified. It includes a 900 page manuscript that credits an unnamed internal OpenAI model and computational proof written in the Lean programming language, which allows results to be checked without following the underlying mathematical reasoning.
+Related
+‘Pure insanity’: Mathematicians will need years to make sense of OpenAI’s latest drop
+The AI takeover of mathematics has begun
+The result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved. Under the institute’s rules , a proposed solution must be published and withstand at least two years of scrutiny before it can be considered for the prize, during which time it must have “received general acceptance in the global mathematics community.”
+The conjecture could be the third Millennium Prize Problem to fall with the help of an unreleased frontier AI model in nearly as many months. In September, OpenAI claimed to have cracked the Navier-Stokes problem, which concerns the flow of fluids. In November, Anthropic mathematician Levent Alpöge claimed to have solved the Riemann hypothesis with the help of Claude. The Riemann hypothesis , which was first proposed in 1859, concerns the distribution of prime numbers , was widely regarded as one of the most important and difficult unsolved problems in mathematics.
+The consensus among mathematicians I’ve spoken to, and 
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: impact) ===
+
+[S3] WIRED — "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up" (20 December 2026)
+I distinctly remember watching OpenAI ’s ChatGPT Agent, in the summer of 2025, attempting to play an online chess match in my web browser. The generative AI tool’s stumbling block wasn’t following my prompt correctly or even choosing the right strategy. ChatGPT Agent struggled to move the pieces, clicking errantly on random spots on the page.
+Autonomous computer use is hard. It’s difficult to build AI tools that operate a computer and all the software on it, clicking around like a human sitting with a keyboard and mouse. OpenAI had already tried another agent, called Operator , earlier in 2025. This year, those agents moved beyond browsers and virtual computers. ChatGPT Work could fully operate desktop computers by examining screenshots. This approach was interesting but didn’t feel revolutionary.
+Skydive, OpenAI’s newest computer-use tool , does feel revolutionary. Talking to Skydive on my MacBook and seeing it complete multistep tasks almost instantly shocks my system like a kid licking a battery. I just talk and watch as the AI uses my computer. The voice input feels seamless, but it’s the speed that really hits me with whiplash. Skydive silently nails each click and moves on to the next task.
+Curious to see how well Skydive would work navigating another operating system, I used Apple’s iPhone Mirroring to beam my device onto the Mac. I picked four different tests to see how well Skydive would operate my smartphone with minimal prompting.
+Skydive is available on macOS or Windows for subscribers to OpenAI’s $100-a-month tier. However, subscribers to the $20-a-month plan can temporarily test it out, for one hour a week, until the new year.
+It’s also not a tool I’d feel comfortable recommending you try. The sheer number of MacBook access requests I approved during the initial setup process would surely have given WIRED’s security editor a heart attack.
+“Skydive is designed to work alongside you. We recommend staying nearby so you can watch what it’s doing. You can ask Skydive to share what it’s done, or undo what it just did if the action is reversible, at any time,” OpenAI spokesperson Shaokyi Amdo tells WIRED. “We’ll continue testing and improving safeguards as we learn from real-world use.”
+In a year dominated by AI releases that largely felt quite derivative, Skydive feels distinct, as well as dangerous, with its live video feed of your computer influencing each automated click as soon as the words leave your lips. (OpenAI does not store this video feed , screen images, or your microphone’s audio.)
+Much like the cerulean sweater from The Devil Wears 
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: products) ===
+
+[S4] Engadget — "3 cool AI features you can try on your Apple Watch" (20 December 2026)
+3 cool AI features you can try on your Apple Watch
+These AI features make the Apple Watch feel more like a companion.
+AI seems to be everywhere these days, including your wrist. Increasingly, the Apple Watch can use AI features that make it feel more like a companion device. The latest models, the Apple Watch Series 12 and Apple Watch Ultra 4, add Audio Intelligence, a set of features that rely on the watch listening to you throughout the day. They can recognize sounds like doorbells and sirens, identify songs and show a transcript of the last 15 seconds of conversation in case you missed something.
+Another feature, Siri Recap, takes notes on your conversations throughout the day and creates summaries you can set to delete automatically. Apple has also tried to ease privacy concerns about a watch that may be listening much of the time, saying no recordings are created. Each feature needs a compatible iPhone. If you want to see how Apple Intelligence works on either watch, here are three AI features to try.
+Sound and music recognition
+Apple introduced Audio Intelligence in September and describes it as a class of Apple Intelligence features that use on-device and cloud AI models to detect sounds and identify music. Two of those features are sound recognition and music recognition. Sound recognition can pick up on sirens, doorbells or alarms and alert you. Apple said it could be especially useful for people who are deaf or hard of hearing. Your iPhone doesn't need to be nearby for it to work.
+Music recognition uses Shazam, which Apple bought in 2018. Unlike the Shazam iPhone app, which you have to open and tap, this feature works automatically when it detects a song playing in the background. You'll see the song title and artist name in the Smart Stack. Both features are available on the Apple Watch Series 12 and Apple Watch Ultra 4. You'll also need an iPhone 11 or later, or an iPhone SE (second generation or later), running iOS 27.
+Live Rewind and Siri Recap
+Sound and music recognition aren't the only features that come with Audio Intelligence. Live Rewind shows a transcript of the last 15 seconds of whatever was said when you double-press the Digital Crown. Apple said it's meant for catching something you missed. Audio Intelligence also includes Siri Recap, which takes notes on your conversations throughout the day and creates high-level summaries you can read later. You can set the summaries to delete automatically after up to seven days unless you save them.
+Some privacy advocates have raised concerns about features that seem to be always listening. A
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: impact) ===
+
+[S5] WIRED — "Celebrities Aren’t the Worst Part of the Border Control Data Exposures" (19 December 2026)
+Last week, WIRED broke the news that independent researcher Eaton Zveare had uncovered flaws in the border control and visa-issuing systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—exposing troves of extremely sensitive personal data as well as travel documents like passports. In many cases, the weaknesses, which have all been fixed, also could have made it possible for an attacker to approve or deny visas or extend the duration of a traveler’s stay in a country.
+While the situation is most significant because of its sheer scale—impacting millions of travelers around the world—it also has geopolitical and corporate security implications: Some people included in the data are leaders and officials from numerous governments, well-known members of royal families, celebrities, and top executives. Recognizable names include French President Emmanuel Macron, India’s Prime Minister Narendra Modi, former British prime ministers Boris Johnson and Tony Blair, Bill Gates, Prince Harry and Megan Markle, as well as Queen Mary of Denmark and Victoria Désirée, the Crown Princess of Sweden.
+Most of the countries initially did not respond to our requests for comment ahead of publishing the scoop, but have since acknowledged the findings and emphasized that the flaws have all been mitigated. With millions of people’s personal information exposed and potentially breached as a result of the vulnerabilities, though, the situation raises broader questions about what should be done to protect impacted individuals who could be more vulnerable to targeted scamming, identity theft, or impersonation as a result of the exposures.
+Some of the six countries have announced expanded investigations , as have some other countries, including the United Kingdom and India. But for now at least, none of this amounts to actionable protections for people whose data was exposed. Some preliminary guidance even says that travelers do not need to take steps to protect themselves.
+“This breach to international databases is understandably concerning but British passport holders who have travelled to these countries do not need to replace their passports,” a British government official said in the immediate fallout from the exposures. “A range of safeguards are in place to prevent a passport being obtained or used to establish a false identity.”
+But Zveare notes that while countries have fixed the issues, some faster than others, there has been little notification for millions of people who could have had their data exposed. He says: “They have all put out their statement
