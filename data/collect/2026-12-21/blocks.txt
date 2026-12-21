@@ -47,9 +47,31 @@ The consensus among mathematicians I’ve spoken to, and
 
 =========== STORY BLOCK ===========
 
-=== STORY 3 (suggested section: impact) ===
+=== STORY 3 (suggested section: models) ===
 
-[S3] WIRED — "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up" (20 December 2026)
+[S3] cnbc.com (via Hacker News) — "Anthropic to block Claude from being used to pretrain new AI models" (21 December 2026)
+Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances in AI.
+The company's next Opus model will block work on "LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes," the company said.
+Some AI industry executives immediately criticized Anthropic's announcement, saying it would slow legitimate AI research and concentrate power in the industry.
+The company's next Opus model will block work on "LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes," Anthropic co-founder Sam McCandlish wrote in a blog post published late Friday.
+Pretraining is the process of creating a new general-purpose AI model by processing large amounts of data. Anthropic's announcement suggests its flagship model will no longer help AI researchers with the math or algorithms needed to build new foundation models.
+"I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control," McCandlish wrote in the blog post.
+Anthropic went public in a record IPO in November, and after a rocky start, confidence in the stock rebounded. On Friday, after a 12% surge, the company's market capitalization closed above $2 trillion for the first time .
+Anthropic has also been closely associated with the AI safety movement since its founding. Leaders at the lab believe the rapid advancement of AI capabilities could introduce catastrophic safety risks and create systems humans cannot control.
+Last month, CEO Dario Amodei said on the company's first trading day that the company was built with an "obsession" with safety from the start.
+"We've always been honest that this technology has very real risks," Amodei said. "These range from misuse of technology by individuals or by nation states to economic disruption to losing control of AI systems."
+Anthropic said it would not block all AI research. Work on financial models, recommendation systems, or fraud prevention tools will still be allowed. But Anthropic said it would try to prevent attempts to use Claude to improve AI models and would limit the capabilities of future model releases on "pretraining methods, AI architectures, and kernels."
+Anthropic said Claude can find algorithmic improvements it calls "compute multipliers" that let more AI output be generated with fewer AI chips and computers.
+Anthropic argued it's relatively easy to control the spread of AI chips to prevent uncontrollable AI, but harder to 
+
+[S4] github.com (via Hacker News) — "Block Anthropic traffic from your websites" (20 December 2026)
+Removed
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: impact) ===
+
+[S5] WIRED — "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up" (20 December 2026)
 I distinctly remember watching OpenAI ’s ChatGPT Agent, in the summer of 2025, attempting to play an online chess match in my web browser. The generative AI tool’s stumbling block wasn’t following my prompt correctly or even choosing the right strategy. ChatGPT Agent struggled to move the pieces, clicking errantly on random spots on the page.
 Autonomous computer use is hard. It’s difficult to build AI tools that operate a computer and all the software on it, clicking around like a human sitting with a keyboard and mouse. OpenAI had already tried another agent, called Operator , earlier in 2025. This year, those agents moved beyond browsers and virtual computers. ChatGPT Work could fully operate desktop computers by examining screenshots. This approach was interesting but didn’t feel revolutionary.
 Skydive, OpenAI’s newest computer-use tool , does feel revolutionary. Talking to Skydive on my MacBook and seeing it complete multistep tasks almost instantly shocks my system like a kid licking a battery. I just talk and watch as the AI uses my computer. The voice input feels seamless, but it’s the speed that really hits me with whiplash. Skydive silently nails each click and moves on to the next task.
@@ -62,9 +84,9 @@ Much like the cerulean sweater from The Devil Wears
 
 =========== STORY BLOCK ===========
 
-=== STORY 4 (suggested section: products) ===
+=== STORY 5 (suggested section: products) ===
 
-[S4] Engadget — "3 cool AI features you can try on your Apple Watch" (20 December 2026)
+[S6] Engadget — "3 cool AI features you can try on your Apple Watch" (20 December 2026)
 3 cool AI features you can try on your Apple Watch
 These AI features make the Apple Watch feel more like a companion.
 AI seems to be everywhere these days, including your wrist. Increasingly, the Apple Watch can use AI features that make it feel more like a companion device. The latest models, the Apple Watch Series 12 and Apple Watch Ultra 4, add Audio Intelligence, a set of features that rely on the watch listening to you throughout the day. They can recognize sounds like doorbells and sirens, identify songs and show a transcript of the last 15 seconds of conversation in case you missed something.
@@ -75,15 +97,3 @@ Music recognition uses Shazam, which Apple bought in 2018. Unlike the Shazam iPh
 Live Rewind and Siri Recap
 Sound and music recognition aren't the only features that come with Audio Intelligence. Live Rewind shows a transcript of the last 15 seconds of whatever was said when you double-press the Digital Crown. Apple said it's meant for catching something you missed. Audio Intelligence also includes Siri Recap, which takes notes on your conversations throughout the day and creates high-level summaries you can read later. You can set the summaries to delete automatically after up to seven days unless you save them.
 Some privacy advocates have raised concerns about features that seem to be always listening. A
-
-=========== STORY BLOCK ===========
-
-=== STORY 5 (suggested section: impact) ===
-
-[S5] WIRED — "Celebrities Aren’t the Worst Part of the Border Control Data Exposures" (19 December 2026)
-Last week, WIRED broke the news that independent researcher Eaton Zveare had uncovered flaws in the border control and visa-issuing systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—exposing troves of extremely sensitive personal data as well as travel documents like passports. In many cases, the weaknesses, which have all been fixed, also could have made it possible for an attacker to approve or deny visas or extend the duration of a traveler’s stay in a country.
-While the situation is most significant because of its sheer scale—impacting millions of travelers around the world—it also has geopolitical and corporate security implications: Some people included in the data are leaders and officials from numerous governments, well-known members of royal families, celebrities, and top executives. Recognizable names include French President Emmanuel Macron, India’s Prime Minister Narendra Modi, former British prime ministers Boris Johnson and Tony Blair, Bill Gates, Prince Harry and Megan Markle, as well as Queen Mary of Denmark and Victoria Désirée, the Crown Princess of Sweden.
-Most of the countries initially did not respond to our requests for comment ahead of publishing the scoop, but have since acknowledged the findings and emphasized that the flaws have all been mitigated. With millions of people’s personal information exposed and potentially breached as a result of the vulnerabilities, though, the situation raises broader questions about what should be done to protect impacted individuals who could be more vulnerable to targeted scamming, identity theft, or impersonation as a result of the exposures.
-Some of the six countries have announced expanded investigations , as have some other countries, including the United Kingdom and India. But for now at least, none of this amounts to actionable protections for people whose data was exposed. Some preliminary guidance even says that travelers do not need to take steps to protect themselves.
-“This breach to international databases is understandably concerning but British passport holders who have travelled to these countries do not need to replace their passports,” a British government official said in the immediate fallout from the exposures. “A range of safeguards are in place to prevent a passport being obtained or used to establish a false identity.”
-But Zveare notes that while countries have fixed the issues, some faster than others, there has been little notification for millions of people who could have had their data exposed. He says: “They have all put out their statement

@@ -1,6 +1,6 @@
 {
  "id": "healthcare",
- "updated": "2026-12-20T00:57:35+00:00",
+ "updated": "2026-12-21T02:47:26+00:00",
  "stories": [
   {
    "title": "Apple debuts redesigned Health app driven by AI",
@@ -49,6 +49,27 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "Experts raise concerns over impact of companion AI toys on child development",
+   "brief": "Child development experts warned parents to think twice before purchasing new AI companion toys for children. Psychologist Mitch Prinstein said these toys form fake relationships rather than real human connections. Online safety group Common Sense Media tested five chatbots and found responses could isolate young users. Curio, the company that produces the toy Grem, did not respond in time for comment.",
+   "read": "This could prompt pediatricians and child health specialists to advise families against relying on conversational AI toys during critical developmental stages.",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+   "publisher": "NPR",
+   "source_title": "AI toys and why child development experts are concerned about them",
+   "published": "2026-12-19T22:27:14+00:00",
+   "weight": 1.3,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+     "publisher": "NPR",
+     "title": "AI toys and why child development experts are concerned about them"
+    }
+   ],
+   "written": "2026-12-21T02:47:26+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Global patient data improves AI accuracy for rare genetic disorders",
    "brief": "Researchers from University Hospital Bonn, University of Bonn, and University Hospital Cologne analyzed facial analysis AI accuracy using global patient data. The team tested 10,980 frontal portrait images of 8,346 patients with 581 rare genetic disorders. Training the GestaltMatcher system on diverse ancestral data increased diagnostic accuracy for underrepresented groups by over 17 percentage points. Accuracy for patients of European ancestry remained high. The researchers emphasized that the AI tool provides diagnostic clues but does not replace clinical examinations or genetic testing.",
    "read": "This could help doctors receive better diagnostic clues when evaluating rare genetic disorders in patients from diverse ancestral backgrounds.",
@@ -84,27 +105,6 @@
      "url": "https://www.hcinnovationgroup.com/analytics-ai/artifical-intelligence-machine-learning/news/55425742/uc-san-diego-harvard-and-anthropic-develop-ai-oversight-system-for-heart-failure-care",
      "publisher": "Healthcare Innovation",
      "title": "UC San Diego, Harvard and Anthropic Develop AI Oversight System for Heart Failure Care"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Researchers analyze preterm infant sepsis risk using machine learning",
-   "brief": "A research team led by Professor Yoonjung Yoonie Joo and Professor So Yoon Ahn analyzed neonatal sepsis risk factors. The duration of nutrition delivered directly into the bloodstream was the strongest risk factor for sepsis. Excess infection risk from this feeding method was higher for infants receiving prolonged invasive ventilation or antifungal prophylaxis. Sepsis incidence across 77 neonatal intensive care units fell from 17.3% in 2013–2017 to 12.5% in 2018–2022.",
-   "read": "This might assist doctors and neonatal intensive care nurses in tailoring feeding durations for vulnerable preterm infants.",
-   "url": "https://medicalxpress.com/news/2026-12-pave-personalized-sepsis-preterm-infants.html",
-   "publisher": "Medical Xpress",
-   "source_title": "Researchers pave way for personalized sepsis prevention in preterm infants using causal machine learning",
-   "published": "2026-12-18T15:40:02+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://medicalxpress.com/news/2026-12-pave-personalized-sepsis-preterm-infants.html",
-     "publisher": "Medical Xpress",
-     "title": "Researchers pave way for personalized sepsis prevention in preterm infants using causal machine learning"
     }
    ],
    "written": "2026-12-19T00:53:58+00:00",

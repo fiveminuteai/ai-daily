@@ -1,0 +1,1503 @@
+{
+  "checked": 112,
+  "ok": 49,
+  "repaired": 34,
+  "dropped": 29,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI claims solution to Birch and Swinnerton-Dyer conjecture",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "I got a live feed of everyone's Gemini chat titles",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "OpenAI announced it believes it solved a Millennium Prize problem, while Anthropic restricted Claude from pretraining new models and Apple added audio intelligence to its watches.",
+      "sources": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "A crafted Punctual watch can retrieve other users' Gemini chat titles even when signed out.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "OpenAI says an internal model produced a 900‑page Lean proof for the Birch and Swinnerton‑Dyer conjecture, pending verification.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Anthropic will stop Claude from being used to pretrain any new AI models, citing safety concerns.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "OpenAI’s Skydive allows voice-controlled computer use with instant execution on Mac and Windows.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Apple Watch Series 12 and Ultra 4 now feature Audio Intelligence for sound and music recognition.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "A researcher discovered that Google Gemini's Punctual service can return chat titles for any user when a watch subscription is crafted without proper filtering.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The test involved creating a Punctual session while signed out of a Google account, then registering a watch that omitted the user‑ID filter.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The watch opened successfully and began streaming titles from chats that did not belong to the researcher.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The proof of concept made four HTTP requests: two to start a Punctual session and open a WebChannel, receiving a session token and channel ID, and two more to register the watch and retrieve chat titles.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The watch’s object path included the researcher’s user ID, but because Gemini marked per‑user notifications as public, the service returned titles from other users as well.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "When the researcher signed out and removed all authentication cookies and OAuth tokens, the same behavior persisted, confirming the lack of an access check on the watch registration step.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The issue was traced to Gemini assigning an is_public owner to notification objects, allowing any client to match and receive them.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google Gemini uses a background service called Punctual to push updates to the browser for long‑running tasks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Clients subscribe by specifying a watch that matches object paths, and the service streams matching events back over a WebChannel.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Normally, private objects are protected, but the per‑user notification objects were mistakenly marked public, exposing data across accounts.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "This demonstrates how subtle permission settings in real‑time APIs can lead to unintended data leakage.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source is a technical report on a specific vulnerability. It does not contain the general conclusion or lesson that 'subtle permission settings in real-time APIs can lead to unintended data leakage' as a stated fact or demonstration; this is an interpretive summary not present in the text."
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Google Gemini leaked your chat titles.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "A researcher streamed other users' titles.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Your private chats are exposed.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source explicitly states that full prompts and replies were NOT exposed, only titles. The claim that 'private chats' (implying content) are exposed is too broad and contradicted by the limitation stated."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "The bug stems from public tags.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Your Gemini data may be visible to others.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Do you trust your AI privacy?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Gemini leaked chat titles.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Gemini chat titles exposed via Punctual watch",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "OpenAI announced on X that it believes it has solved the Birch and Swinnerton‑Dyer conjecture, one of the seven Millennium Prize problems, in a post by researcher Dan Roberts on 20 December 2026.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The claim follows earlier AI‑driven attempts on other prize problems, including OpenAI’s Navier‑Stokes claim in September and Anthropic’s Riemann hypothesis claim in November.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The announcement notes that verification by the Clay Mathematics Institute is still pending.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The purported solution is documented in a 900‑page manuscript that attributes the core reasoning to an unnamed internal OpenAI model and a computational proof written in the Lean programming language, which enables formal checking without exposing the underlying steps.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The Birch and Swinnerton‑Dyer conjecture has been open for roughly 60 years and concerns the number of rational points on elliptic curves.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "If the proof withstands the Institute’s two‑year scrutiny period, it could earn the $1 million prize associated with each Millennium problem.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Millennium Prize problems are a set of seven famously difficult mathematical questions, each offering a $1 million reward for a verified solution.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "AI systems have recently entered this arena, first with OpenAI’s fluid dynamics claim and then with Anthropic’s prime‑number work, signaling a shift where large language models assist in formal mathematics.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Formal proof assistants like Lean are increasingly used to encode proofs so that computers can verify correctness, reducing reliance on human peer review alone.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "OpenAI claims it solved a 60-year math puzzle.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name '60-year' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "The 900-page proof uses an unnamed internal model.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name '900-page' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "It could earn a $1 million prize if verified.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Clay Institute scrutiny takes up to two years.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Watch for the official verification before trusting the claim.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Can you trust AI math proofs?",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "OpenAI solved math puzzle.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI claims Birch and Swinnerton‑Dyer solution",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Anthropic announced that its upcoming Opus model will prevent Claude from being used to pretrain other large language models, a policy it said aims to curb unsafe AI development.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The restriction covers all model sizes and includes data, tokenizers, architectures, optimizers, and scaling methods.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The company made the announcement in a blog post by co‑founder Sam McCandlish late on Friday, 21 December 2026.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes,\" according to the blog post.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Anthropic clarified that it will still permit research on financial models, recommendation systems, and fraud‑prevention tools.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The firm noted Claude can still discover \"compute multipliers\" that improve efficiency, but it will limit future releases from being used for pretraining methods, AI architectures, and kernels.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Pretraining involves feeding massive datasets into a model to create a general‑purpose AI, a step that can be repurposed to build new foundation models.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'massive' is not in the source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Anthropic, which went public in November 2026 and briefly reached a market cap above $2 trillion, has long emphasized AI safety and has been linked to the safety movement since its founding.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "CEO Dario Amodei has described the company’s focus as an \"obsession\" with safety, citing risks from misuse to loss of control.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Anthropic's Opus will block AI pretraining.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "It bans use for new LLMs, tokenizers, and architectures.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Claude can still help with fraud prevention and finance.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Anthropic, valued over $2 trillion, cites safety.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "AI giants are now restricting how their tools can be reused.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Is this safety or monopoly?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Opus blocks AI pretraining.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Anthropic will stop Claude from helping build new AI models.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "CEO Dario Amodei calls safety the company's main obsession.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Sam McCandlish said this blocks pretraining data and code.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states that Sam McCandlish wrote that the model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling,\" but it does not mention \"code\" as a blocked item. The claim adds \"code\" which is not supported by the specific list provided in the evidence."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Anthropic blocks Claude from pretraining new models",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI released Skydive, a new computer-use tool that operates devices via voice commands.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The author tested it on a MacBook using iPhone Mirroring to control an iPhone.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "This marks a shift from earlier agents that struggled with basic browser clicks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Skydive is available on macOS and Windows for the $100-a-month tier.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Users on the $20-a-month plan get one hour of weekly access until the new year.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The tool uses a live video feed of the screen to guide each automated click instantly.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Previous agents like Operator and ChatGPT Work had limitations in speed and accuracy.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Skydive processes voice input and executes multistep tasks almost instantly.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI states it does not store video feeds, screen images, or microphone audio.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "OpenAI's Skydive controls your phone via voice.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Skydive runs on Mac and Windows for $100 a month.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Cheaper $20 plans get just one hour of weekly access.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Cheaper' not in cited source"
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "OpenAI says it does not store your screen video.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Check if your plan includes Skydive before relying on it.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Would you let AI drive your phone?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Skydive controls your phone.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "OpenAI released Skydive, a tool that operates devices via voice commands.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "It is available on macOS and Windows for the $100-a-month tier.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "OpenAI states it does not store video feeds, screen images, or microphone audio.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Openai’s Skydive controls your phone via mac",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Apple added Audio Intelligence to the Apple Watch Series 12 and Apple Watch Ultra 4.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "These models use AI to listen to sounds throughout the day.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The features include sound recognition, music identification, and conversation summaries.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Apple introduced this class of features in September.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "They rely on both on-device and cloud AI models to process audio data.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The goal is to make the watch feel more like a companion device.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Users can now interact with their environment through the watch without holding a phone.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This update targets people who want hands-free awareness of their surroundings.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It also serves those who need alerts for specific environmental sounds.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The system works in the background to provide useful information.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It aims to reduce the need to constantly check a smartphone screen.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The integration is part of the broader Apple Intelligence ecosystem.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Sound recognition picks up sirens, doorbells, or alarms to alert the user.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Apple noted this is useful for people who are deaf or hard of hearing.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Music recognition uses Shazam, which Apple bought in 2018, to identify songs automatically.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "You will see the song title and artist name in the Smart Stack.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Live Rewind shows a transcript of the last 15 seconds of conversation.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "You access this by double-pressing the Digital Crown.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Siri Recap takes notes on conversations and creates high-level summaries.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "You can set these summaries to delete automatically after up to seven days.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Each feature requires a compatible iPhone running iOS 27.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states 'Each feature needs a compatible iPhone' but does not specify that they all require iOS 27. Specifically, Live Rewind and Siri Recap require an iPhone 16+ with Apple Intelligence, while Sound/Music recognition requires iPhone 11+ running iOS 27. The claim generalizes iOS 27 for 'each feature', which is not fully supported as the specific OS requirement for the beta features is not explicitly stated as iOS 27 in the same way, and the Health app section mentions iOS 27 separately. More critically, the source distinguishes requirements: Sound/Music needs iOS 27, but Live Rewind/Siri Recap needs iPhone 16+ with Apple Intelligence (which implies a specific OS but the text doesn't explicitly link 'iOS 27' to *each* feature in a single sentence covering all). However, looking closely, the Health app section says 'running iOS 27'. The Audio Intelligence section says 'running iOS 27' for Sound/Music. It does *not* say iOS 27 for Live Rewind/Siri Recap, only 'iPhone 16 or later... with Apple Intelligence'. Therefore, stating *each* feature requires iOS 27 is not strictly supported by the text provided for the Live Rewind/Siri Recap section."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Supported phones include the iPhone 11 or later, or the iPhone SE (second generation or later).",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: This requirement applies specifically to Sound and music recognition. Live Rewind and Siri Recap require an 'iPhone 16 or later (excluding the iPhone 16e)'. The claim implies this is the general requirement for the features discussed, but it is only true for a subset."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "No recordings are created, according to Apple.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This design choice addresses privacy concerns about constant listening.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The features work even if your iPhone is not nearby for sound recognition.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Apple Intelligence is a suite of AI features across Apple products.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source describes Audio Intelligence as a class of Apple Intelligence features, not Apple Intelligence itself as a suite across all products. The claim misidentifies the subject."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "It uses a mix of on-device processing and cloud services.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "On-device processing keeps some data private and fast.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Cloud processing handles more complex tasks that need more power.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker returned no verdict"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "This hybrid approach balances privacy with capability.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source does not mention a hybrid approach or balancing privacy with capability."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The Apple Watch has traditionally focused on health and notifications.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions tracking health data for fitness fans, but does not state that the watch traditionally focused on notifications."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Adding audio intelligence expands its role into environmental awareness.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This shift makes the watch a more active participant in daily life.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states that features make the watch feel more like a companion device, not an active participant in daily life."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "It moves beyond simple alerts to contextual understanding.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check:  The source does not state that the watch moves beyond simple alerts to contextual understanding."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The technology relies on the watch’s microphone and nearby iPhone.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source explicitly states that your iPhone does not need to be nearby for sound recognition to work."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Users must enable these features to use them.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source does not mention that users must enable these features to use them."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The automatic nature of music recognition removes manual steps.",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This reduces friction for the user.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source does not mention reducing friction for the user."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "It makes the experience feel seamless and integrated.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source does not mention making the experience feel seamless and integrated."
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Apple Watch now listens to your sounds.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source provided discusses Apple Watch listening to sounds."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "It recognizes sirens, doorbells, and alarms.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source provided discusses recognition of sirens, doorbells, or alarms."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Siri summarizes conversations, auto-deleting after up to seven days.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source provided discusses Siri summarizing conversations or auto-deleting data."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Requires iPhone 11 or later running iOS 27.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] take",
+      "text": "Check if your iPhone supports iOS 27 to enable these features.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Would you trust your watch to listen?",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Apple Watch listens to you.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source provided discusses Apple Watch listening to users."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "New audio features land on Apple Watch",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "If the proof withstands scrutiny, it validates AI's role in formal mathematics, potentially reducing reliance on human peer review for complex scientific verification.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Anthropic's policy prevents Claude from being used to pretrain other large language models, aiming to curb unsafe AI development by restricting access to core architectural and data components.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[2]",
+      "text": "Apple Watch audio features provide hands-free environmental awareness, such as sound recognition for alerts and conversation summaries, enhancing accessibility for users who are deaf or hard of hearing.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source discusses Skydive on iPhone/Mac, not Apple Watch audio features, sound recognition, or accessibility for deaf users."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "OpenAI announced it believes it solved a Millennium Prize problem, while Anthropic restricted Claude from pretraining new models and Apple added Audio Intelligence to its watches.",
+      "sources": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The sources do not mention Apple adding Audio Intelligence to its watches."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Adding Audio Intelligence expands its role into environmental awareness.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source mentions detecting sounds like doorbells and sirens, but does not state that Audio Intelligence expands its role into environmental awareness."
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "OpenAI claims it solved a Millennium Prize problem.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Researcher Dan Roberts posted the claim on X.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Verification by the Clay Mathematics Institute is still pending.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "If verified, it could earn the $1 million prize.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Watch for the Clay Institute's verification result.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Should AI solve hard math problems?",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "OpenAI claims math prize.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "OpenAI's Skydive controls your phone via voice.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Skydive operates devices via voice commands on macOS.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "The $20 plan gets one hour of weekly access.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "OpenAI states it does not store video feeds.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Check if your OpenAI tier includes Skydive access.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Would you let AI control your phone?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "Skydive controls your phone.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Apple Watch Series 12 uses AI to listen to sounds.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "It recognizes sirens, doorbells, and alarms for alerts.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Siri Recap summarizes conversations, deleting notes after up to seven days.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "No recordings are created, according to Apple.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "Check if your Apple Watch model supports these new Audio Intelligence features.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Would you use AI sound alerts?",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Apple Watch listens to sounds.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 22,
+  "cards_repaired": 2,
+  "cards_fallback": 1,
+  "unused": 24,
+  "date": "2026-12-21",
+  "slug": "2026-12-21-openai-claims-solution-to-birch-and-swinnerton",
+  "model": "groq:qwen/qwen3.8-27b"
+}

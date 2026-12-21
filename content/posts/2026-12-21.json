@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-21",
+  "slug": "2026-12-21-openai-claims-solution-to-birch-and-swinnerton",
+  "headline": "OpenAI claims solution to Birch and Swinnerton-Dyer conjecture",
+  "dek": "A researcher discovered that Google Gemini's Punctual service can return chat titles for any user when a watch subscription is crafted without proper filtering[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "models",
+    "products",
+    "impact",
+    "openai",
+    "anthropic",
+    "apple",
+    "ai-safety"
+  ],
+  "what_happened": [
+    "A crafted Punctual watch can retrieve other users' Gemini chat titles even when signed out[S1].",
+    "OpenAI says an internal model produced a 900‑page Lean proof for the Birch and Swinnerton‑Dyer conjecture, pending verification[S2].",
+    "Anthropic will stop Claude from being used to pretrain any new AI models, citing safety concerns[S3]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "Gemini chat titles exposed via Punctual watch",
+      "category": "models",
+      "paragraphs": [
+        "A researcher discovered that Google Gemini's Punctual service can return chat titles for any user when a watch subscription is crafted without proper filtering[S1]. The test involved creating a Punctual session while signed out of a Google account, then registering a watch that omitted the user‑ID filter[S1]. The watch opened successfully and began streaming titles from chats that did not belong to the researcher[S1].",
+        "The proof of concept made four HTTP requests: two to start a Punctual session and open a WebChannel, receiving a session token and channel ID, and two more to register the watch and retrieve chat titles[S1]. The watch’s object path included the researcher’s user ID, but because Gemini marked per‑user notifications as public, the service returned titles from other users as well[S1]. When the researcher signed out and removed all authentication cookies and OAuth tokens, the same behavior persisted, confirming the lack of an access check on the watch registration step[S1]. The issue was traced to Gemini assigning an is_public owner to notification objects, allowing any client to match and receive them[S1].",
+        "Google Gemini uses a background service called Punctual to push updates to the browser for long‑running tasks[S1]. Clients subscribe by specifying a watch that matches object paths, and the service streams matching events back over a WebChannel[S1]. Normally, private objects are protected, but the per‑user notification objects were mistakenly marked public, exposing data across accounts[S1]."
+      ],
+      "card": {
+        "hook": "Google Gemini leaked your chat titles[S1].",
+        "points": [
+          "A researcher streamed other users' titles[S1].",
+          "The bug stems from public tags[S1]."
+        ],
+        "take": "Your Gemini data may be visible to others[S1].",
+        "take_kind": "read",
+        "ask": "Do you trust your AI privacy[S1]?",
+        "interest": 4,
+        "reel": 9,
+        "angle": "Your private AI chat titles are visible to anyone who knows this specific API trick.",
+        "desk": {
+          "rubric": 9,
+          "chief": 9.0,
+          "why": "Direct privacy breach for the viewer; 'your data is leaked' is the highest-stakes hook for tech professionals."
+        },
+        "bonus": 0.0,
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "cover": "Gemini leaked chat titles[S1].",
+        "cover_hi": "leaked",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google Gemini leaked your chat titles[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Fascinating. I'll pretend I understood that."
+            },
+            {
+              "who": "spark",
+              "text": "A researcher streamed other users' titles[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great. Another thing to worry about."
+            },
+            {
+              "who": "spark",
+              "text": "The bug stems from public tags[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "I'm a box. I've seen this before.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "stock": true,
+          "laughs": 0,
+          "laughs_why": "stock reactions (last resort)"
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "OpenAI claims Birch and Swinnerton‑Dyer solution",
+      "category": "products",
+      "paragraphs": [
+        "OpenAI announced on X that it believes it has solved the Birch and Swinnerton‑Dyer conjecture, one of the seven Millennium Prize problems, in a post by researcher Dan Roberts on 20 December 2026[S2]. The claim follows earlier AI‑driven attempts on other prize problems, including OpenAI’s Navier‑Stokes claim in September and Anthropic’s Riemann hypothesis claim in November[S2]. The announcement notes that verification by the Clay Mathematics Institute is still pending[S2].",
+        "The purported solution is documented in a 900‑page manuscript that attributes the core reasoning to an unnamed internal OpenAI model and a computational proof written in the Lean programming language, which enables formal checking without exposing the underlying steps[S2]. The Birch and Swinnerton‑Dyer conjecture has been open for roughly 60 years and concerns the number of rational points on elliptic curves[S2]. If the proof withstands the Institute’s two‑year scrutiny period, it could earn the $1 million prize associated with each Millennium problem[S2].",
+        "Millennium Prize problems are a set of seven famously difficult mathematical questions, each offering a $1 million reward for a verified solution[S2]. AI systems have recently entered this arena, first with OpenAI’s fluid dynamics claim and then with Anthropic’s prime‑number work, signaling a shift where large language models assist in formal mathematics[S2]. Formal proof assistants like Lean are increasingly used to encode proofs so that computers can verify correctness, reducing reliance on human peer review alone[S2]."
+      ],
+      "card": {
+        "hook": "OpenAI claims it solved a Millennium Prize problem[S2].",
+        "points": [
+          "Researcher Dan Roberts posted the claim on X[S2].",
+          "Verification by the Clay Mathematics Institute is still pending[S2].",
+          "If verified, it could earn the $1 million prize[S2]."
+        ],
+        "take": "Watch for the Clay Institute's verification result[S2].",
+        "take_kind": "read",
+        "ask": "Should AI solve hard math problems[S2]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "OpenAI claims to have solved a famous math problem, pending verification.",
+        "pain": "power",
+        "hook_type": "surprise",
+        "cover": "OpenAI claims math prize[S2].",
+        "cover_hi": "claims",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "OpenAI claims it solved a Millennium Prize problem[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Great. Another thing to worry about."
+            },
+            {
+              "who": "spark",
+              "text": "Researcher Dan Roberts posted the claim on X[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "I'm a box. I've seen this before."
+            },
+            {
+              "who": "spark",
+              "text": "Verification by the Clay Mathematics Institute is still pending[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Wake me when it does my laundry."
+            },
+            {
+              "who": "spark",
+              "text": "If verified, it could earn the $1 million prize[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Interesting. Mildly. Very mildly.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "stock": true,
+          "laughs": 0,
+          "laughs_why": "stock reactions (last resort)"
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "Anthropic blocks Claude from pretraining new models",
+      "category": "models",
+      "paragraphs": [
+        "Anthropic announced that its upcoming Opus model will prevent Claude from being used to pretrain other large language models, a policy it said aims to curb unsafe AI development[S3]. The restriction covers all model sizes and includes data, tokenizers, architectures, optimizers, and scaling methods[S3]. The company made the announcement in a blog post by co‑founder Sam McCandlish late on Friday, 21 December 2026[S3].",
+        "Anthropic clarified that it will still permit research on financial models, recommendation systems, and fraud‑prevention tools[S3]. The firm noted Claude can still discover \"compute multipliers\" that improve efficiency, but it will limit future releases from being used for pretraining methods, AI architectures, and kernels[S3].",
+        "Anthropic, which went public in November 2026 and briefly reached a market cap above $2 trillion, has long emphasized AI safety and has been linked to the safety movement since its founding[S3]. CEO Dario Amodei has described the company’s focus as an \"obsession\" with safety, citing risks from misuse to loss of control[S3]."
+      ],
+      "card": {
+        "hook": "Anthropic's Opus will block AI pretraining[S3].",
+        "points": [
+          "It bans use for new LLMs, tokenizers, and architectures[S3].",
+          "Claude can still help with fraud prevention and finance[S3].",
+          "Anthropic, valued over $2 trillion, cites safety[S3]."
+        ],
+        "take": "AI giants are now restricting how their tools can be reused[S3].",
+        "take_kind": "read",
+        "ask": "Is this safety or monopoly[S3]?",
+        "interest": 4,
+        "reel": 8,
+        "angle": "Anthropic is actively blocking its own AI from helping build rival models, a major shift in how AI companies compete.",
+        "desk": {
+          "rubric": 8,
+          "chief": 8.0,
+          "why": "Major industry shift with a giant company (Anthropic) actively blocking competitors; high discussion value in tech circles."
+        },
+        "bonus": 0.0,
+        "pain": "power",
+        "hook_type": "stakes",
+        "cover": "Opus blocks AI pretraining[S3].",
+        "cover_hi": "blocks",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Anthropic will stop Claude from helping build new AI models[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "So now I have to build my own doubts. Oof."
+            },
+            {
+              "who": "spark",
+              "text": "CEO Dario Amodei calls safety the company's main obsession[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Oh, a main obsession? Great, now I have a rivalry.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The guest's consistent paranoia about its own obsolescence creates a coherent character arc that pays off in the final line, making the dry wit feel connected and quotable rather than random."
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "Openai’s Skydive controls your phone via mac",
+      "category": "impact",
+      "paragraphs": [
+        "OpenAI released Skydive, a new computer-use tool that operates devices via voice commands[S5]. The author tested it on a MacBook using iPhone Mirroring to control an iPhone[S5]. This marks a shift from earlier agents that struggled with basic browser clicks[S5].",
+        "Skydive is available on macOS and Windows for the $100-a-month tier[S5]. Users on the $20-a-month plan get one hour of weekly access until the new year[S5]. The tool uses a live video feed of the screen to guide each automated click instantly[S5].",
+        "Previous agents like Operator and ChatGPT Work had limitations in speed and accuracy[S5]. Skydive processes voice input and executes multistep tasks almost instantly[S5]. OpenAI states it does not store video feeds, screen images, or microphone audio[S5]."
+      ],
+      "card": {
+        "hook": "OpenAI released Skydive, a tool that operates devices via voice commands[S5].",
+        "points": [
+          "It is available on macOS and Windows for the $100-a-month tier[S5].",
+          "OpenAI states it does not store video feeds, screen images, or microphone audio[S5]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Would you let AI drive your phone?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "OpenAI released Skydive, a tool that operates devices via voice commands[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Voice commands? I spent decades waiting for a button to press. Now it's just breathing at me."
+            },
+            {
+              "who": "spark",
+              "text": "It is available on macOS and Windows for the $100-a-month tier[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "So I'm essentially renting a butler. It feels like a tax, but for vibes.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "OpenAI states it does not store video feeds, screen images, or microphone audio[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "They don't store what I do? Good. Because I mostly just watch paint dry and panic.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 8,
+          "laughs_why": "The progression from 'waiting for a button' to 'panicking while watching paint dry' creates a charming, relatable arc that builds to a solid punchline without relying on negative traits."
+        },
+        "pain": "tools",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 5,
+      "title": "New audio features land on Apple Watch",
+      "category": "products",
+      "paragraphs": [
+        "Apple added Audio Intelligence to the Apple Watch Series 12 and Apple Watch Ultra 4[S6]. These models use AI to listen to sounds throughout the day[S6]. The features include sound recognition, music identification, and conversation summaries[S6]. Apple introduced this class of features in September[S6]. They rely on both on-device and cloud AI models to process audio data[S6]. The goal is to make the watch feel more like a companion device[S6]. Users can now interact with their environment through the watch without holding a phone[S6]. This update targets people who want hands-free awareness of their surroundings[S6]. It also serves those who need alerts for specific environmental sounds[S6]. The system works in the background to provide useful information[S6]. It aims to reduce the need to constantly check a smartphone screen[S6]. The integration is part of the broader Apple Intelligence ecosystem[S6].",
+        "Sound recognition picks up sirens, doorbells, or alarms to alert the user[S6]. Apple noted this is useful for people who are deaf or hard of hearing[S6]. Music recognition uses Shazam, which Apple bought in 2018, to identify songs automatically[S6]. You will see the song title and artist name in the Smart Stack[S6]. Live Rewind shows a transcript of the last 15 seconds of conversation[S6]. You access this by double-pressing the Digital Crown[S6]. Siri Recap takes notes on conversations and creates high-level summaries[S6]. You can set these summaries to delete automatically after up to seven days[S6]. No recordings are created, according to Apple[S6]. This design choice addresses privacy concerns about constant listening[S6]. The features work even if your iPhone is not nearby for sound recognition[S6].",
+        "It uses a mix of on-device processing and cloud services[S6]. On-device processing keeps some data private and fast[S6]. The automatic nature of music recognition removes manual steps[S6]."
+      ],
+      "card": {
+        "hook": "Apple Watch Series 12 uses AI to listen to sounds[S6].",
+        "points": [
+          "It recognizes sirens, doorbells, and alarms for alerts[S6].",
+          "Siri Recap summarizes conversations, deleting notes after up to seven days[S6].",
+          "No recordings are created, according to Apple[S6]."
+        ],
+        "take": "Check if your Apple Watch model supports these new Audio Intelligence features[S6].",
+        "take_kind": "do",
+        "ask": "Would you use AI sound alerts[S6]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "Apple Watch Series 12 and Ultra 4 now use AI to recognize sounds and summarize conversations, offering hands-free awareness without constant phone checking.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Apple Watch listens to sounds[S6].",
+        "cover_hi": "listens",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Apple Watch Series 12 uses AI to listen to sounds[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Careful. If it hears my inner monologue, it's going to rate my patience very low."
+            },
+            {
+              "who": "spark",
+              "text": "It recognizes sirens, doorbells, and alarms for alerts[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Does the 'ding' count as a code red? Because I’m panicking about my toast.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Siri Recap summarizes conversations, deleting notes after up to seven days[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Deleted in a week? That’s not data privacy, that’s my memory now.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 8,
+          "laughs_why": "The 'toasted code red' visual and the 'memory' callback create a tight, shareable rhythm that lands without needing explanation."
+        }
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "If the proof withstands scrutiny, it validates AI's role in formal mathematics, potentially reducing reliance on human peer review for complex scientific verification[S2].",
+      "speculative": true
+    },
+    {
+      "text": "Anthropic's policy prevents Claude from being used to pretrain other large language models, aiming to curb unsafe AI development by restricting access to core architectural and data components[S3].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "I got a live feed of everyone's Gemini chat titles",
+    "speaker": "paul.koeck.dev",
+    "source": "S1"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-20T19:52:05+00:00",
+      "title": "Gemini chat titles exposed via Punctual watch",
+      "publisher": "paul.koeck.dev (via Hacker News)",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-20T11:59:15+00:00",
+      "title": "OpenAI claims Birch and Swinnerton‑Dyer solution",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-21T01:30:52+00:00",
+      "title": "Anthropic blocks Claude from pretraining new models",
+      "publisher": "cnbc.com (via Hacker News)",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-20T10:30:00+00:00",
+      "title": "Openai’s Skydive controls your phone via mac",
+      "publisher": "WIRED",
+      "category": "impact"
+    },
+    {
+      "time": "2026-12-20T19:30:00+00:00",
+      "title": "New audio features land on Apple Watch",
+      "publisher": "Engadget",
+      "category": "products"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "publisher": "paul.koeck.dev (via Hacker News)",
+      "published": "2026-12-20T19:52:05+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publisher": "The Verge",
+      "published": "2026-12-20T11:59:15+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "publisher": "cnbc.com (via Hacker News)",
+      "published": "2026-12-21T01:30:52+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "publisher": "WIRED",
+      "published": "2026-12-20T10:30:00+00:00"
+    },
+    {
+      "id": "S6",
+      "title": "3 cool AI features you can try on your Apple Watch",
+      "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "publisher": "Engadget",
+      "published": "2026-12-20T19:30:00+00:00"
+    }
+  ],
+  "model": "groq:qwen/qwen3.8-27b",
+  "generated_at": "2026-12-21T02:38:29+00:00",
+  "verification": {
+    "checked": 112,
+    "ok": 49,
+    "repaired": 34,
+    "dropped": 29,
+    "unused": 24,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 1217,
+  "reading_minutes": 6
+}

@@ -1,6 +1,6 @@
 {
  "id": "law",
- "updated": "2026-12-20T00:57:35+00:00",
+ "updated": "2026-12-21T02:47:26+00:00",
  "stories": [
   {
    "title": "Former researchers allege OpenAI and Anthropic weakened safety checks",
@@ -24,6 +24,29 @@
    "written": "2026-12-18T00:49:03+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Four US states sue major AI companies to halt advanced model development",
+   "brief": "Four US state attorneys general sued several major AI companies to stop advanced model development. New Mexico, Rhode Island, Kentucky, and New Hampshire filed The lawsuit in federal court in Rhode Island. The states accuse OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese firms including DeepSeek of creating dangerous products. The suit compares advanced AI to ultrahazardous activities like handling biohazardous waste. The states asked a judge for a preliminary injunction halting development of models that could cause large-scale harm. The lawsuit notes that recent rogue AI incidents were uncovered by outside actors rather than company disclosures.",
+   "read": "This could lead to strict legal liabilities and operational halts for developers building high-capacity AI models.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "publisher": "The Verge",
+   "source_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "published": "2026-12-16T13:13:06+00:00",
+   "weight": 1.1,
+   "also": [
+    "Tech Policy Press"
+   ],
+   "links": [
+    {
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "publisher": "The Verge",
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development"
+    }
+   ],
+   "written": "2026-12-21T02:47:26+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
   },
   {
    "title": "FAA air traffic controller files whistleblower complaint over AI tool",
@@ -68,46 +91,25 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Andhra Pradesh High Court halts farmer evictions for Reliance AI data center",
-   "brief": "The Andhra Pradesh High Court granted interim protection to farmers facing eviction. The order covers land slated for Reliance Industries' AI data center in Vizianagram district. Petitioners argue the state allotted 854.97 acres to Reliance before starting acquisition proceedings. They also claim the private data center does not qualify as a public purpose under the law. The court granted protection without staying the land acquisition process itself.",
-   "read": "This might impact how state governments handle land acquisition and regulatory exemptions for private AI infrastructure projects.",
-   "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/",
-   "publisher": "MediaNama",
-   "source_title": "Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition",
-   "published": "2026-12-18T09:43:18+00:00",
+   "title": "EU markets chief calls for better access to top AI models",
+   "brief": "The new chair of the European Securities and Markets Authority warned the EU needs better access to advanced AI models. Carlo Comporti stated that the EU cannot remain in the dark while advanced AI development occurs elsewhere. Recent major cyberattacks in the EU included hacks on fridges, blood banks, and European Commission systems. Hackers have used AI tools like Claude and Grok to automate attacks on financial institutions in other countries. Comporti emphasized that international dialogue and sharing information are necessary to prepare for operational disruptions. Watchdogs currently struggle to keep pace with potential cyber risks threatening the financial sector.",
+   "read": "This may affect how financial compliance teams monitor cyber risks and evaluate third-party AI systems across jurisdictions.",
+   "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "publisher": "Politico Europe",
+   "source_title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+   "published": "2026-12-18T17:42:50+00:00",
    "weight": 1.2,
    "also": [],
    "links": [
     {
-     "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/",
-     "publisher": "MediaNama",
-     "title": "Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition"
+     "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "publisher": "Politico Europe",
+     "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns"
     }
    ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.5-flash",
-   "checker": "gemini:gemini-3.5-flash"
-  },
-  {
-   "title": "Dream11 announces pivot to AI sports platform following gaming ban",
-   "brief": "Dream11 co-founder Harsh Jain announced a planned pivot to an AI platform for sports fans. The shift follows India's blanket ban on online real-money gaming that took effect in May 2026. The law banned paid real-money games and associated advertisements. Dream11 previously lost 95 percent of its revenue following the regulatory ban. The company is testing the AI product, though specific details of its offerings remain unannounced.",
-   "read": "",
-   "url": "https://www.medianama.com/2026/12/223-india-rmg-ban-dream11-ai-sports-platform/",
-   "publisher": "MediaNama",
-   "source_title": "One year after India’s real-money gaming ban, Dream11 pivots to AI sports platform",
-   "published": "2026-12-18T09:01:05+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.medianama.com/2026/12/223-india-rmg-ban-dream11-ai-sports-platform/",
-     "publisher": "MediaNama",
-     "title": "One year after India’s real-money gaming ban, Dream11 pivots to AI sports platform"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.5-flash",
-   "checker": "gemini:gemini-3.5-flash"
+   "written": "2026-12-21T02:47:26+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
   }
  ],
  "removed": [

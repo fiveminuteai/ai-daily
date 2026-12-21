@@ -1,0 +1,466 @@
+{
+ "at": "2026-12-21T02:47:26+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:1",
+    "fierce-health": "error:HTTPError",
+    "medcity": "ok:5",
+    "kff": "ok:1",
+    "npr-health": "ok:2",
+    "bbc-health": "ok:0",
+    "hc-innovation": "error:HTTPError",
+    "medicalxpress-ai": "ok:7",
+    "hitconsultant": "ok:7"
+   },
+   "candidates": 23,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+     "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "How Can Mayo Clinic Solutions Studio Help Unlock Your Clinical AI Breakthrough?",
+     "url": "https://medcitynews.com/2026/12/how-can-mayo-clinic-solutions-studio-help-unlock-your-clinical-ai-breakthrough/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 3",
+     "text": "Common failures included missing chart information, incorrect evidence weighting, and generating false medical details.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Common' not in cited source"
+     ]
+    },
+    {
+     "where": "section title",
+     "text": "Top AI models fail most clinical tasks in Alterra Labs evaluation",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Top' not in cited source"
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "California and New York have placed moratoriums on sales due to worries about social development and attachment.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that the moratoriums were driven by concerns over child development and socializing, not attachment."
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "Practicing clinicians evaluated the tools across 100 clinical tasks spanning 20 medical specialties.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: Practicing clinicians created the evaluation rubric, rather than evaluating the tools across the tasks directly."
+     ]
+    }
+   ],
+   "checked": 21,
+   "dropped": 4
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:2",
+    "krebs": "ok:1",
+    "securityweek": "ok:2",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:4",
+    "register-sec": "ok:0"
+   },
+   "candidates": 9,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+     "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "why": "same event as a brief already shown"
+    },
+    {
+     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+     "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "Researchers spotted the AI-assisted work panel exposed on a public server.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-assisted' not in cited source"
+     ]
+    }
+   ],
+   "checked": 32,
+   "dropped": 1
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:6",
+    "businessline": "ok:2",
+    "insurancejournal": "ok:4",
+    "pymnts": "ok:3",
+    "bbc-business": "ok:0",
+    "fortune": "ok:1",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:1"
+   },
+   "candidates": 17,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
+     "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
+     "why": "its title failed the check"
+    },
+    {
+     "title": "Credit Card Skimmer Attacks Make AI-Powered Comeback",
+     "url": "https://www.pymnts.com/cybersecurity/2026/credit-card-skimmer-attacks-make-ai-powered-comeback/",
+     "why": "only 0 checked sentences (0 words)"
+    },
+    {
+     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+     "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1",
+     "text": "OpenAI's chief executive Sam Altman confirmed in September that the firm will not go public this year.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Sam' not in cited source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Security firm InfoHawk reported a surge in eCommerce credit card skimmer attacks across more than 100 popular sites.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Attackers altered payment processing files on sites including lowes.com, spectrum.com, and vevor.com to steal card details.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "InfoHawk stated attackers can likely use AI to run searches for checkout vulnerabilities at scale.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Separately, research from PYMNTS Intelligence shows 63% of eCommerce merchants plan to increase spending on fraud-management tools.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "However, 85% of merchants struggle to stop fraud without degrading customer experience.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "OpenAI delays IPO as lenders tighten financing terms",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: OpenAI delayed its IPO due to safety concerns rather than lenders tightening financing terms; lenders tightened terms afterwards on private financing."
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "OpenAI delayed its initial public offering while lenders placed stricter terms on its financing.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The delay of the IPO happened earlier in September, whereas lenders began imposing stricter terms later when OpenAI sought private capital."
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "Meanwhile, rival Anthropic raised over $100 billion in an October public market debut.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states Anthropic's IPO occurred 'last month' (November 2026), not in October."
+     ]
+    },
+    {
+     "where": "story 4",
+     "text": "J.P.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: This is an incomplete sentence fragment containing no factual claim."
+     ]
+    },
+    {
+     "where": "story 4",
+     "text": "This could boost advisor productivity and streamline operational workflows across wealth management and private banking teams.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: checker returned no verdict"
+     ]
+    }
+   ],
+   "checked": 29,
+   "dropped": 11
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:1",
+    "edsurge": "ok:3",
+    "hechinger": "ok:1",
+    "chalkbeat": "ok:3",
+    "the74": "ok:2",
+    "hindu-edu": "ok:1"
+   },
+   "candidates": 11,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+     "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+     "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Tackling EdTech’s engagement problem",
+     "url": "https://www.thehindu.com/opinion/op-ed/tackling-edtechs-engagement-problem/article71815332.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 7,
+   "dropped": 0
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:10",
+    "eff": "ok:4",
+    "lawnext": "ok:5",
+    "politico-eu": "ok:6",
+    "medianama": "ok:4",
+    "fedscoop": "ok:4",
+    "statescoop": "ok:5",
+    "verge-policy": "ok:4",
+    "ars-policy": "ok:4",
+    "tc-policy": "ok:5"
+   },
+   "candidates": 51,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Frontier AI Needs Independent Scrutiny from Both Inside and Out",
+     "url": "https://techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 3",
+     "text": "Justice N.V.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The claim is an incomplete sentence fragment."
+     ]
+    },
+    {
+     "where": "story 4",
+     "text": "The Department of Transportation introduced SMART under an $876 million contract with Air Space Intelligence.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states the contract was 'nearly $876 million', not an exact '$876 million'."
+     ]
+    }
+   ],
+   "checked": 15,
+   "dropped": 2
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:4",
+    "fastcompany": "ok:6",
+    "hrkatha": "ok:7",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:1",
+    "cio": "ok:4",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:2",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 27,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 3",
+     "text": "Roughly 500 warehouse workers in Coventry, England, are taking legal action regarding alleged union-busting activities.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'England' not in cited source"
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 1
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "ok:7",
+    "sciencedaily": "ok:3",
+    "mit-ai": "ok:2",
+    "quanta": "ok:1",
+    "techxplore-ml": "ok:29",
+    "physorg": "ok:2"
+   },
+   "candidates": 44,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+     "url": "https://www.nature.com/articles/d41586-026-04044-5",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI amplifies injustice already embedded in policing, study argues",
+     "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Briefing Chat: What's in store for AI in 2027?",
+     "url": "https://www.nature.com/articles/d41586-026-04172-y",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:1",
+    "tc-transport": "ok:6",
+    "verge-transport": "ok:3",
+    "techxplore-robots": "ok:10",
+    "freightwaves": "ok:7",
+    "robot-news": "ok:8",
+    "electrek": "ok:7",
+    "dronelife": "ok:1",
+    "robohub": "ok:2"
+   },
+   "candidates": 45,
+   "written": 5,
+   "rejected": [],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "ICONS reported a 20 percent rise in perceived safety at an Italian motorway trial.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Italian' not in cited source"
+     ]
+    }
+   ],
+   "checked": 35,
+   "dropped": 1
+  }
+ ]
+}

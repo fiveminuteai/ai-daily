@@ -1,6 +1,6 @@
 {
  "id": "robotics",
- "updated": "2026-12-20T00:57:35+00:00",
+ "updated": "2026-12-21T02:47:26+00:00",
  "stories": [
   {
    "title": "Tesla Cybercab hits barrier during Texas robotaxi rollout",
@@ -72,46 +72,46 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "GXO installs 38 Locus Robotics mobile units for Reebok in Roermond",
-   "brief": "GXO Logistics installed 38 autonomous mobile robots from Locus Robotics at its Roermond logistics site in the Netherlands. The automated system supports European operations for Reebok across a 4,800 square meter picking area. The robots work alongside human employees to move inventory and shorten walking time during order fulfillment. Neither GXO nor Locus Robotics disclosed the financial return or measured throughput gains for the project.",
-   "read": "This could help warehouse staff fulfill orders faster while reducing physical walking across large picking zones.",
-   "url": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
+   "title": "Nexxis raises A$10.5 million to expand inspection robotics",
+   "brief": "Nexxis raised A$10.5 million to expand its fleet of inspection and maintenance robots. The Australian company plans to increase manufacturing capacity and accelerate international expansion. Perennial Value led the financing, while founder Jason De Silveira contributed A$3.68 million. The funds will also support research into physical AI and dexterous machines. Nexxis intends to develop robots that maintain industrial assets alongside gathering inspection data.",
+   "read": "This could give factory and maintenance engineers access to robots capable of performing physical repairs in hazardous areas.",
+   "url": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
    "publisher": "Robotics & Automation News",
-   "source_title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations",
-   "published": "2026-12-19T23:26:13+00:00",
+   "source_title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+   "published": "2026-12-20T20:50:19+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
+     "url": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
      "publisher": "Robotics & Automation News",
-     "title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations"
+     "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business"
     }
    ],
-   "written": "2026-12-20T00:57:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-21T02:47:26+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Festo broadens end-of-arm tooling services for robot gripping",
-   "brief": "Festo expanded its end-of-arm tooling capabilities to assist machine builders and system integrators with robot gripping solutions. The initiative combines application engineering, vacuum systems, pneumatic and electric gripping technologies, controls, and software. Customers can source pre-assembled and tested complete tools or request assistance with specific gripping problems. The company offers software called GripperAI that uses 3D vision and AI to help robots recognize products. Festo says the initiative could lower assembly and engineering costs, though it did not quantify the exact savings.",
-   "read": "This might lower engineering and setup workloads for factory engineers building customized robotic systems.",
-   "url": "https://roboticsandautomationnews.com/2026/12/19/festo-expands-robot-gripping-services-to-include-complete-end-of-arm-tooling/109071/",
+   "title": "Locus Robotics predicts specialized robots will lead warehouses",
+   "brief": "Locus Robotics expects specialized mobile robots to outperform humanoid robots in warehouses in 2027. The company argues that order fulfillment economics will continue favoring machines designed for specific tasks. Its strategy chief anticipates foundation models and manipulation research will aid specialized robots first. Locus estimates suction grippers currently handle 60 to 70 percent of warehouse items. However, these expectations reflect the view of a supplier that sells purpose-built automation systems.",
+   "read": "This may help logistics staff prioritize coordinated fleets over humanoid machines when choosing warehouse automation investments.",
+   "url": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/",
    "publisher": "Robotics & Automation News",
-   "source_title": "Festo expands robot gripping services to include complete end-of-arm tooling",
-   "published": "2026-12-19T22:49:51+00:00",
+   "source_title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027",
+   "published": "2026-12-20T20:48:23+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/19/festo-expands-robot-gripping-services-to-include-complete-end-of-arm-tooling/109071/",
+     "url": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/",
      "publisher": "Robotics & Automation News",
-     "title": "Festo expands robot gripping services to include complete end-of-arm tooling"
+     "title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027"
     }
    ],
-   "written": "2026-12-20T00:57:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-21T02:47:26+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

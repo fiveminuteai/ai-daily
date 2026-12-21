@@ -1,7 +1,49 @@
 {
  "id": "work",
- "updated": "2026-12-20T00:57:35+00:00",
+ "updated": "2026-12-21T02:47:26+00:00",
  "stories": [
+  {
+   "title": "Salesforce executive outlines steps to rescue stranded AI returns",
+   "brief": "Salesforce executive Shibani Ahuja recommends that leaders measure process performance alongside task performance to find stranded AI value. Stranded return on investment happens when an AI agent speeds up a single task without improving the broader business outcome. Ahuja notes that faster contract drafting fails to help if legal teams still delay final approvals. Salesforce advises companies to allow agents to evolve over time and connect them across siloed business systems. CIOs are urged to create process ownership across teams to ensure shared accountability for overall results.",
+   "read": "This could help managers restructure workflows to ensure AI tools deliver measurable business outcomes.",
+   "url": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+   "publisher": "CIO",
+   "source_title": "How CIOs can rescue ‘stranded’ agentic ROI",
+   "published": "2026-12-20T21:52:20+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+     "publisher": "CIO",
+     "title": "How CIOs can rescue ‘stranded’ agentic ROI"
+    }
+   ],
+   "written": "2026-12-21T02:47:26+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Microsoft AI chief advocates taxes and basic income to handle job displacement",
+   "brief": "Microsoft AI chief executive officer Mustafa Suleyman stated that AI will cause massive job displacement in coming years. Speaking on the podcast The Amol Rajan Connection, Suleyman argued that higher taxes and wealth redistribution are the only viable answers. He noted that people with capital remain best positioned to benefit from technological shifts. Suleyman called for expanding public investments to fund basic income structures for nurses, teachers, and park wardens. However, he identified generating higher tax revenue as the central challenge facing countries.",
+   "read": "This may mean employees faced with automation could rely more heavily on state support and expanded public services.",
+   "url": "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
+   "publisher": "Mint",
+   "source_title": "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman",
+   "published": "2026-12-20T03:29:39+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
+     "publisher": "Mint",
+     "title": "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman"
+    }
+   ],
+   "written": "2026-12-21T02:47:26+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "US workers use AI to cheat mandatory training",
    "brief": "US organizations with 100 or more employees spent an estimated $108.5 billion on training in 2026, according to Training magazine. A survey by edtech company Moodle found that 52% of American employees used AI to complete assigned work training. A survey of 1,000 people by Early Studies showed 13% expect peers to use AI tools like ChatGPT for training quizzes today, rising to 46% by 2028. Workers face fines or termination if caught cheating, including a KPMG Australia partner who paid an equivalent of $7,000 after uploading a manual to an AI tool.",
@@ -64,48 +106,6 @@
    "written": "2026-12-19T00:53:58+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "SCC Middle East CEO identifies talent gap in regional AI expansion",
-   "brief": "SCC Middle East CEO Daniel Valle states that lack of specialized talent blocks large-scale AI adoption. Valle explains that deploying domain-specific AI applications requires industry experts alongside computing infrastructure. He emphasizes that organizations must maintain full data sovereignty over their sensitive workloads. Security challenges are increasing as AI agents access larger amounts of corporate data.",
-   "read": "This might mean job seekers with both deep domain knowledge and AI technical understanding will face high demand.",
-   "url": "https://www.computerweekly.com/news/366656004/UAE-AI-adoption-puts-specialist-skills-and-data-sovereignty-in-focus",
-   "publisher": "Computer Weekly",
-   "source_title": "UAE AI adoption puts specialist skills and data sovereignty in focus",
-   "published": "2026-12-18T05:53:00+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.computerweekly.com/news/366656004/UAE-AI-adoption-puts-specialist-skills-and-data-sovereignty-in-focus",
-     "publisher": "Computer Weekly",
-     "title": "UAE AI adoption puts specialist skills and data sovereignty in focus"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "US Department of Labour launches SI Workforce Hub to monitor AI",
-   "brief": "The US Department of Labour launched the SI Workforce Hub on 16 December to track how AI affects employment, skills, and workforce demand. The hub includes over 40 founding partners such as Anthropic, Google, Microsoft, Nvidia, OpenAI, Walmart, Accenture, Indeed, and LinkedIn. An initial assessment titled The State of SI's Impact on Work found no evidence of widespread job losses caused by AI so far. The report notes around 3.7 million job openings have been posted since 2023 for AI infrastructure development, but warns early-career workers and routine office roles require closer attention.",
-   "read": "This may help job seekers and employees identify growing fields like AI infrastructure while highlighting roles that require skill shifts.",
-   "url": "https://www.hrkatha.com/global-hr-news/us-launches-si-workforce-hub-to-track-ais-impact-on-jobs-and-skills/",
-   "publisher": "HRKatha",
-   "source_title": "US launches SI Workforce Hub to track AI’s impact on jobs and skills",
-   "published": "2026-12-17T10:30:59+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.hrkatha.com/global-hr-news/us-launches-si-workforce-hub-to-track-ais-impact-on-jobs-and-skills/",
-     "publisher": "HRKatha",
-     "title": "US launches SI Workforce Hub to track AI’s impact on jobs and skills"
-    }
-   ],
-   "written": "2026-12-18T00:49:03+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
   }
  ],
  "removed": []
