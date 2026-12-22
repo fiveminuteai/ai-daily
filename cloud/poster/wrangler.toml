@@ -1,0 +1,26 @@
+# Five Minute AI poster (22 Dec 2026). NOT deployed: deploying, setting secrets and LIVE=yes all wait for Pavan.
+# Secrets (Pavan types them: npx wrangler secret put NAME): INSTAGRAM_TOKEN, YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET,
+# YOUTUBE_REFRESH_TOKEN, QUEUE_KEY (32+ random characters; the laptop keeps the same one in Credential Manager).
+name = "fma-poster"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+LIVE = "no"                      # "yes" only after the rehearsal week and Pavan's OK
+INSTAGRAM_ID = "17841454265938310"   # config/site.yaml instagram_id
+
+[[durable_objects.bindings]]
+name = "CLOCK"
+class_name = "Clock"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Clock"]
+
+[triggers]
+crons = []                       # the account's 5 free cron triggers are taken; the Clock's alarm is the timer
+
+[observability]
+enabled = true
