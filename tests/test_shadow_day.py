@@ -78,3 +78,14 @@ def test_comparing_the_laptop_render_with_live():
     assert not sd.compare_media(live, None)["ok"]
     assert sd.compare_media(None, {"reels": [reel]})["ok"]
     assert "1 Reels on the laptop, 2 live" in sd.compare_media({"reels": [reel, reel]}, live)["why"]
+
+
+def test_video_sizes_and_routes_for_the_range_function(tmp_path):
+    import json
+    (tmp_path / "share" / "2026-12-22" / "reels").mkdir(parents=True)
+    (tmp_path / "share" / "2026-12-22" / "reels" / "01.mp4").write_bytes(b"x" * 1234)
+    (tmp_path / "share" / "2026-12-22" / "reel.mp4").write_bytes(b"y" * 7)
+    sizes = sd.range_ready(tmp_path)
+    assert sizes == {"/share/2026-12-22/reels/01.mp4": 1234, "/share/2026-12-22/reel.mp4": 7}
+    assert json.loads((tmp_path / "share" / "sizes.json").read_text()) == sizes
+    assert json.loads((tmp_path / "_routes.json").read_text())["include"] == ["/share/*"]    # never the whole site

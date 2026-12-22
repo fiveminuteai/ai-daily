@@ -75,6 +75,18 @@ def make_shadow(out: Path) -> int:
     return n
 
 
+def range_ready(out: Path) -> dict:
+    """For the range Function (cloud/shadow-pages, 22 Dec 2026): Pages answers a Range request with the whole file,
+    and iPhone Safari needs 206 to play video. Only /share/* runs the Function (pages elsewhere stay free static
+    files); it reads each video's size from share/sizes.json because Pages gives a Function no Content-Length."""
+    sizes = {"/" + f.relative_to(out).as_posix(): f.stat().st_size for f in (out / "share").rglob("*.mp4")} \
+        if (out / "share").is_dir() else {}
+    (out / "share").mkdir(exist_ok=True)
+    (out / "share" / "sizes.json").write_text(json.dumps(sizes, indent=0), encoding="utf-8")
+    (out / "_routes.json").write_text(json.dumps({"version": 1, "include": ["/share/*"], "exclude": []}), encoding="utf-8")
+    return sizes
+
+
 def keep_media(out: Path, media: Path, day: str, keep: int = KEEP_DAYS) -> list[str]:
     """Save today's rendered media, put back the other kept days' media, forget days older than `keep`.
     Returns the days now in the copy."""
@@ -143,10 +155,10 @@ def fetch_json(url: str) -> dict | None:
         return None
 
 
-def run(cmd: list[str], env: dict, log) -> int:
+def run(cmd: list[str], env: dict, log, cwd: Path | None = None) -> int:
     log.write(f"\n$ {' '.join(cmd)}\n")
     log.flush()
-    return subprocess.run(cmd, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT).returncode
+    return subprocess.run(cmd, cwd=cwd or ROOT, env=env, stdout=log, stderr=subprocess.STDOUT).returncode
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -175,6 +187,7 @@ def main(argv: list[str] | None = None) -> int:
                 mine = fetch_json((out / "share" / day / "media.json").resolve().as_uri())
                 report["days"] = keep_media(out, MEDIA, day)
                 report["pages_changed"] = make_shadow(out)
+                report["videos_with_ranges"] = len(range_ready(out))
                 report["limits"] = limits(out)
                 report["vs_live"] = compare_media(fetch_json(f"{LIVE}/share/{day}/media.json"), mine)
                 if not report["limits"]["ok"]:
@@ -183,7 +196,8 @@ def main(argv: list[str] | None = None) -> int:
                     report["result"] = "built, not deployed (--no-deploy)"
                 else:
                     code = run(["npx.cmd" if os.name == "nt" else "npx", "--yes", WRANGLER, "pages", "deploy", str(out),
-                                "--project-name", PROJECT, "--branch", "main", "--commit-dirty=true"], env, log)
+                                "--project-name", PROJECT, "--branch", "main", "--commit-dirty=true"], env, log,
+                               cwd=ROOT / "cloud" / "shadow-pages")      # wrangler takes functions/ from here
                     report["result"] = "deployed" if code == 0 else f"deploy failed (exit {code})"
                     if code == 0:
                         report["shadow_media"] = bool(fetch_json(f"{SHADOW}/share/{day}/media.json"))
