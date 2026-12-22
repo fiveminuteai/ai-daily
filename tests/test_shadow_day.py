@@ -9,8 +9,9 @@ spec.loader.exec_module(sd)
 
 def test_no_posting_or_writing_key_reaches_the_job():
     env = sd.job_env({"GEMINI_API_KEY": "g", "GROQ_API_KEY": "q", "INSTAGRAM_TOKEN": "i", "YOUTUBE_REFRESH_TOKEN": "y",
-                      "GOATCOUNTER_TOKEN": "c", "PATH": "p"})
-    assert set(env) >= {"PATH"} and not set(env) & set(sd.DROP)
+                      "GOATCOUNTER_TOKEN": "c", "PATH": "p", "TRADEDESK_TG_TOKEN": "t", "HF_TOKEN": "h", "SOME_API_KEY": "k",
+                      "DB_PASSWORD": "x", "FMA_KOKORO_DIR": "d"})
+    assert set(env) == {"PATH", "FMA_KOKORO_DIR", "PYTHONIOENCODING"}
 
 
 def test_the_copy_has_no_analytics_and_is_never_indexed(tmp_path):

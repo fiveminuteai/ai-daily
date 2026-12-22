@@ -36,6 +36,7 @@ MEDIA_EXT = (".mp4", ".jpg", ".png", ".zip", ".json")
 DROP = ("GEMINI_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "ANTHROPIC_API_KEY", "INSTAGRAM_TOKEN",
         "YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN", "YOUTUBE_API_KEY", "GOATCOUNTER_TOKEN",
         "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "X_API_KEY", "X_API_SECRET")
+SECRETISH = re.compile(r"KEY|TOKEN|SECRET|PASSWORD|PASSWD|CREDENTIAL", re.I)
 ANALYTICS = re.compile(r'\s*<script data-goatcounter="[^"]*" async src="https://gc\.zgo\.at/count\.js"></script>')
 ROBOTS_META = re.compile(r'<meta name="robots" content="[^"]*">')
 
@@ -45,7 +46,8 @@ def ist_today() -> str:
 
 
 def job_env(base: dict | None = None) -> dict:
-    env = {k: v for k, v in (os.environ if base is None else base).items() if k not in DROP}
+    env = {k: v for k, v in (os.environ if base is None else base).items()
+           if k not in DROP and not SECRETISH.search(k)}             # no other project's keys either
     for kokoro in (ROOT.parent / "faceless-ig" / ".cache" / "kokoro",            # the voice model already on this laptop
                    Path.home() / "Personal" / "Projects" / "AI" / "faceless-ig" / ".cache" / "kokoro"):
         if not env.get("FMA_KOKORO_DIR") and (kokoro / "kokoro-v1.0.onnx").exists():
