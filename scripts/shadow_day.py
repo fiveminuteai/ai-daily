@@ -23,7 +23,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MEDIA = ROOT.parent / "fma-shadow-media"                  # kept between runs: videos, logs, reports
+# kept between runs: videos, logs, reports. On D: (22 Dec 2026: D: is the default drive for content)
+MEDIA = Path(os.environ.get("FMA_SHADOW_MEDIA") or ROOT.parent / "fma-shadow-media")
 LIVE = "https://fiveminuteai.net"
 SHADOW = "https://fma-shadow.pages.dev"
 PROJECT = "fma-shadow"
@@ -45,9 +46,10 @@ def ist_today() -> str:
 
 def job_env(base: dict | None = None) -> dict:
     env = {k: v for k, v in (os.environ if base is None else base).items() if k not in DROP}
-    kokoro = ROOT.parent / "faceless-ig" / ".cache" / "kokoro"   # the voice model already on this laptop
-    if not env.get("FMA_KOKORO_DIR") and (kokoro / "kokoro-v1.0.onnx").exists():
-        env["FMA_KOKORO_DIR"] = str(kokoro)
+    for kokoro in (ROOT.parent / "faceless-ig" / ".cache" / "kokoro",            # the voice model already on this laptop
+                   Path.home() / "Personal" / "Projects" / "AI" / "faceless-ig" / ".cache" / "kokoro"):
+        if not env.get("FMA_KOKORO_DIR") and (kokoro / "kokoro-v1.0.onnx").exists():
+            env["FMA_KOKORO_DIR"] = str(kokoro)
     env["PYTHONIOENCODING"] = "utf-8"
     return env
 
