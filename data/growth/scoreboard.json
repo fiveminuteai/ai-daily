@@ -5,10 +5,10 @@
   "2026-12-22"
  ],
  "this_week": {
-  "reels": 23,
-  "reach": 102,
-  "skip_rate": 41.5,
-  "avg_watch_s": 7.7,
+  "reels": 27,
+  "reach": 103,
+  "skip_rate": 44.6,
+  "avg_watch_s": 7.0,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 41.5,
+   "value": 44.6,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": true
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.7,
+   "value": 7.0,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -96,8 +96,8 @@
    "id": "17936059698204462",
    "day": "2026-12-20",
    "caption": "Google routes Free users to Helium, cutting token use.",
-   "reach": 1023,
-   "skip_rate": 35.6,
+   "reach": 1024,
+   "skip_rate": 35.7,
    "avg_watch_s": 11.4,
    "likes_per_1k": 11.7,
    "sends_per_1k": 0.0,

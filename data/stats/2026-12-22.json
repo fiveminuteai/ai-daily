@@ -1,22 +1,319 @@
 {
  "date": "2026-12-22",
- "collected_at": "2026-12-22T00:18:47+00:00",
+ "collected_at": "2026-12-22T18:00:45+00:00",
  "website": {
-  "status": "error",
-  "error": "HTTP 404"
+  "status": "ok",
+  "visitors_28d": 74,
+  "visitors_day": 0,
+  "daily": [
+   {
+    "day": "2026-11-25",
+    "visitors": 2
+   },
+   {
+    "day": "2026-11-26",
+    "visitors": 1
+   },
+   {
+    "day": "2026-11-27",
+    "visitors": 0
+   },
+   {
+    "day": "2026-11-28",
+    "visitors": 4
+   },
+   {
+    "day": "2026-11-29",
+    "visitors": 3
+   },
+   {
+    "day": "2026-11-30",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-01",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-02",
+    "visitors": 4
+   },
+   {
+    "day": "2026-12-03",
+    "visitors": 17
+   },
+   {
+    "day": "2026-12-04",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-05",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-06",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-07",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-08",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-09",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-10",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-11",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-12",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-13",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-14",
+    "visitors": 2
+   },
+   {
+    "day": "2026-12-15",
+    "visitors": 2
+   },
+   {
+    "day": "2026-12-16",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-17",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-18",
+    "visitors": 9
+   },
+   {
+    "day": "2026-12-19",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-20",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-21",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-22",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-23",
+    "visitors": 0
+   }
+  ],
+  "top_paths": [
+   {
+    "path": "/",
+    "title": "Five Minute AI",
+    "visitors": 10
+   },
+   {
+    "path": "/ai-in/law",
+    "title": "AI in law & policy: the top stories now · Five Minute AI",
+    "visitors": 4
+   },
+   {
+    "path": "/ai-in/work",
+    "title": "AI in work & jobs: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in",
+    "title": "AI by field · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/robotics",
+    "title": "AI in robots & transport: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/science",
+    "title": "AI in science: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/cybersecurity",
+    "title": "AI in cybersecurity: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/finance",
+    "title": "AI in finance: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/healthcare",
+    "title": "AI in healthcare: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/privacy",
+    "title": "Privacy policy · Five Minute AI",
+    "visitors": 1
+   }
+  ],
+  "top_refs": [
+   {
+    "name": "(direct)",
+    "visitors": 13
+   },
+   {
+    "name": "fiveminuteai.net/ai-in/robotics",
+    "visitors": 4
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
+   },
+   {
+    "name": "www.aocr.org",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/ai-in/finance",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/ai-in/cybersecurity",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/ai-in/science",
+    "visitors": 1
+   }
+  ],
+  "reads_7d": {
+   "post_views": 1,
+   "read_30s": 0,
+   "read_half": 0,
+   "read_end": 0,
+   "read_end_rate": 0.0
+  }
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 17,
-  "media_count": 175,
+  "media_count": 180,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 212,
+   "views": 245,
+   "accounts_engaged": 2,
+   "total_interactions": 2
   },
   "posts": [
+   {
+    "id": "18403989568226593",
+    "timestamp": "2026-12-22T13:31:32+0000",
+    "permalink": "https://www.instagram.com/reel/DhQKjUdguBv/",
+    "type": "VIDEO",
+    "caption": "Amazon now lets Instinct browse its catalog, but checkout still needs Alexa.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "views": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "skip_rate": 0,
+    "reposts": 0
+   },
+   {
+    "id": "17998505448060998",
+    "timestamp": "2026-12-22T11:31:33+0000",
+    "permalink": "https://www.instagram.com/reel/DhP82d7zMlf/",
+    "type": "VIDEO",
+    "caption": "OpenAI's Voyager lets engineers build code days.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 103,
+    "views": 114,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 5.4,
+    "skip_rate": 51.9,
+    "reposts": 0
+   },
+   {
+    "id": "18342466981262869",
+    "timestamp": "2026-12-22T07:31:38+0000",
+    "permalink": "https://www.instagram.com/reel/DhPhZUROpdM/",
+    "type": "VIDEO",
+    "caption": "Trump faces unanimous Congress chip export ban.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 106,
+    "views": 111,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 1,
+    "avg_watch_s": 7.7,
+    "skip_rate": 46.2,
+    "reposts": 0
+   },
+   {
+    "id": "18124821488006386",
+    "timestamp": "2026-12-22T05:31:09+0000",
+    "permalink": "https://www.instagram.com/p/DhPTqJPABaj/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "OpenAI launches Voyager program with GPT-Ada model for early partner access",
+    "likes": 0,
+    "comments": 0,
+    "reach": 1,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "18102523721119800",
+    "timestamp": "2026-12-22T04:32:03+0000",
+    "permalink": "https://www.instagram.com/reel/DhPM2SWQY8P/",
+    "type": "VIDEO",
+    "caption": "Anthropic's Claude Opus adds 3D modeling for engineers.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 109,
+    "views": 124,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 5.1,
+    "skip_rate": 48.3,
+    "reposts": 0
+   },
    {
     "id": "18036263708858238",
     "timestamp": "2026-12-21T13:32:25+0000",
@@ -25,13 +322,13 @@
     "caption": "Apple Watch Series 12 uses AI to listen to sounds.",
     "likes": 0,
     "comments": 0,
-    "reach": 6,
-    "views": 6,
+    "reach": 7,
+    "views": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 3.2,
-    "skip_rate": 50,
+    "avg_watch_s": 3.3,
+    "skip_rate": 42.9,
     "reposts": 0
    },
    {
@@ -40,15 +337,15 @@
     "permalink": "https://www.instagram.com/reel/DhNYB6II1N4/",
     "type": "VIDEO",
     "caption": "OpenAI claims it solved a Millennium Prize problem.",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "reach": 43,
-    "views": 50,
+    "reach": 99,
+    "views": 109,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 7.6,
-    "skip_rate": 40.9,
+    "total_interactions": 1,
+    "avg_watch_s": 7.0,
+    "skip_rate": 44.6,
     "reposts": 0
    },
    {
@@ -59,13 +356,13 @@
     "caption": "Anthropic's Opus will block AI pretraining.",
     "likes": 0,
     "comments": 0,
-    "reach": 145,
-    "views": 160,
+    "reach": 147,
+    "views": 162,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
     "avg_watch_s": 9.4,
-    "skip_rate": 35.4,
+    "skip_rate": 34.9,
     "reposts": 0
    },
    {
@@ -76,8 +373,8 @@
     "caption": "OpenAI claims solution to Birch and Swinnerton-Dyer conjecture",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 0,
+    "reach": 1,
+    "views": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -144,13 +441,13 @@
     "caption": "Google routes Free users to Helium, cutting token use.",
     "likes": 12,
     "comments": 0,
-    "reach": 1023,
-    "views": 1127,
+    "reach": 1024,
+    "views": 1129,
     "saved": 4,
     "shares": 0,
     "total_interactions": 16,
     "avg_watch_s": 11.4,
-    "skip_rate": 35.6,
+    "skip_rate": 35.7,
     "reposts": 0
    },
    {
@@ -161,8 +458,8 @@
     "caption": "Google’s Gemini AI linked to teen’s runaway in new lawsuit",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 7,
+    "reach": 2,
+    "views": 11,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -246,8 +543,8 @@
     "caption": "Anthropic releases Claude Conjectures catalog and grant program",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 2,
+    "reach": 2,
+    "views": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -314,8 +611,8 @@
     "caption": "Google launches Gemini Titanium to boost AI-driven cyber defenses",
     "likes": 0,
     "comments": 0,
-    "reach": 2,
-    "views": 4,
+    "reach": 3,
+    "views": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -416,12 +713,12 @@
     "caption": "Mira Murati secures $2 billion to open AI models.",
     "likes": 0,
     "comments": 0,
-    "reach": 3,
-    "views": 4,
+    "reach": 4,
+    "views": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 1.8,
+    "avg_watch_s": 2.1,
     "skip_rate": 100,
     "reposts": 0
    },
@@ -1121,91 +1418,6 @@
     "avg_watch_s": 2.5,
     "skip_rate": 83.3,
     "reposts": 0
-   },
-   {
-    "id": "18125730011061627",
-    "timestamp": "2026-12-08T07:31:48+0000",
-    "permalink": "https://www.instagram.com/reel/DgreTDrOOxB/",
-    "type": "VIDEO",
-    "caption": "Nvidia’s hidden pact lets Chinese labs train models despite export limits.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 125,
-    "views": 135,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 8.8,
-    "skip_rate": 37.1,
-    "reposts": 0
-   },
-   {
-    "id": "18139215958732664",
-    "timestamp": "2026-12-08T05:31:29+0000",
-    "permalink": "https://www.instagram.com/p/DgrQjd3iaUI/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "Nvidia’s hidden pact lets Chinese labs keep networking tech",
-    "likes": 0,
-    "comments": 0,
-    "reach": 2,
-    "views": 14,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "18122934208786116",
-    "timestamp": "2026-12-08T03:32:05+0000",
-    "permalink": "https://www.instagram.com/reel/DgrC2sBhWG1/",
-    "type": "VIDEO",
-    "caption": "OpenAI says it had no duty to warn police about shooter.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 110,
-    "views": 118,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 11.3,
-    "skip_rate": 35.2,
-    "reposts": 0
-   },
-   {
-    "id": "17997044208106552",
-    "timestamp": "2026-12-07T13:31:14+0000",
-    "permalink": "https://www.instagram.com/reel/Dgpin-IM5na/",
-    "type": "VIDEO",
-    "caption": "In late October 2026 a team deployed a decoy network of LiteLLM, Ollama and vLLM servers t",
-    "likes": 1,
-    "comments": 0,
-    "reach": 8,
-    "views": 9,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 14.7,
-    "skip_rate": 75,
-    "reposts": 0
-   },
-   {
-    "id": "17901952428405338",
-    "timestamp": "2026-12-07T10:31:24+0000",
-    "permalink": "https://www.instagram.com/reel/DgpOCyRBhkV/",
-    "type": "VIDEO",
-    "caption": "Attorney General says no evidence Nvidia broke any criminal law.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 105,
-    "views": 112,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 8.0,
-    "skip_rate": 45.7,
-    "reposts": 0
    }
   ]
  },
@@ -1216,19 +1428,26 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 7,
-  "channel_views": 678,
+  "channel_views": 703,
   "shorts": {
+   "sr1E4jlFzmc": {
+    "title": "Amazon now lets Instinct browse its catalog, but checkout still needs Alexa",
+    "published": "2026-12-22T15:01:10Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "4sjAaid62k8": {
     "title": "Gemini leaked chat titles",
     "published": "2026-12-21T15:01:08Z",
-    "viewCount": 1,
-    "likeCount": 0,
+    "viewCount": 13,
+    "likeCount": 1,
     "commentCount": 1
    },
    "FN2D66h3Ues": {
     "title": "OpenAI adds live video chat",
     "published": "2026-12-20T15:01:16Z",
-    "viewCount": 13,
+    "viewCount": 15,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1249,7 +1468,7 @@
    "d9WX-fOwdWI": {
     "title": "Mira Murati secures $2 billion to open AI models",
     "published": "2026-12-17T15:01:17Z",
-    "viewCount": 8,
+    "viewCount": 9,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1388,8 +1607,8 @@
    }
   },
   "summary": {
-   "shorts": 24,
-   "zero_views": 4,
+   "shorts": 25,
+   "zero_views": 5,
    "median_views": 3
   }
  }
