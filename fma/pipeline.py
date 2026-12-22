@@ -15,7 +15,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import config
-from .editor import apply_editor
+from .editor import apply_editor, covered
 from .extract import about_title, extract_item
 from .feeds import fetch_all
 from .gate import SHORT_EDITION, calm_post, check_images, dedupe_sentences, dedupe_stories, rescue_headline, run_gate, soft_only, word_count
@@ -218,7 +218,7 @@ def _run_day(date: str, http, chain, now, skip_links, root: Path, build_fn, summ
     t = time.monotonic()
     history = load_json(data_dir / "history.json", [])
     ranked = rank(items, srcs, pipe, history, now, date)
-    ranked = apply_editor(chain, ranked, site.get("audience", {}))
+    ranked = apply_editor(chain, ranked, site.get("audience", {}), before=covered(posts_dir, date))
     try:                                   # keep the day's ranking, so picks can be explained later
         (root / "logs").mkdir(exist_ok=True)
         (root / "logs" / f"ranking-{date}.json").write_text(json.dumps(

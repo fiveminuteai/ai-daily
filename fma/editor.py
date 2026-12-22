@@ -2,9 +2,13 @@
 and that rating is blended with the importance score before the lineup is picked."""
 from __future__ import annotations
 
+import json
 import logging
+from datetime import date as _date, timedelta
+from pathlib import Path
 
 from .models import Story
+from .rank import stems
 
 log = logging.getLogger(__name__)
 
@@ -30,36 +34,83 @@ Score 0 to 10 with these anchors:
 0-2:  code repositories, model cards, library releases, customer case studies, papers with no plain result"""
 
 
-def editor_prompt(stories: list[Story], audience: dict) -> str:
+# 22 Dec 2026: one OpenAI launch led Reel 1 on 19 and 20 Dec, and one Anthropic rule ran on 20 and 21 Dec. Their headlines
+# shared one or two words, so rank.already_covered (headline words) let them through. A candidate whose title and summary
+# share this much with a story we ran in the last three days is shown to the editor next to it; it is dropped only when
+# the editor also calls it the same event with nothing new. Running stories with real news (a countersuit, a ruling)
+# share as much, so code alone must not decide. Measured on 232 published stories: both repeats scored 0.38 and 0.50.
+REPEAT_OVERLAP = 0.3
+REPEAT_DAYS = 3
+
+
+def covered(posts_dir: Path, today: str, days: int = REPEAT_DAYS) -> list[dict]:
+    """The stories we published in the `days` before `today`: date, title and word roots of title and text."""
+    out = []
+    for k in range(1, days + 1):
+        d = (_date.fromisoformat(today) - timedelta(days=k)).isoformat()
+        try:
+            post = json.loads((posts_dir / f"{d}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for s in post.get("sections", []):
+            out.append({"date": d, "title": s.get("title", ""),
+                        "stems": stems(s.get("title", "") + " " + " ".join(s.get("paragraphs", [])))})
+    return out
+
+
+def possible_repeat(st: Story, before: list[dict]) -> dict | None:
+    """The earlier story this candidate most resembles, when it shares REPEAT_OVERLAP of its words with it."""
+    lead = st.lead
+    mine = stems(f"{lead.title} {(lead.summary or '')[:300]}")
+    if len(mine) < 6:
+        return None
+    best = max(before, key=lambda b: len(mine & b["stems"]), default=None)
+    return best if best and len(mine & best["stems"]) >= REPEAT_OVERLAP * len(mine) else None
+
+
+def editor_prompt(stories: list[Story], audience: dict, repeats: dict[int, dict] | None = None) -> str:
     lines = []
     for n, st in enumerate(stories, 1):
         lead = st.lead
         blurb = " ".join((lead.summary or "").split())[:220]
-        lines.append(f"{n}. {lead.title} | {', '.join(sorted(st.publishers))[:80]} | {blurb}")
+        seen = (repeats or {}).get(n)
+        note = f' | MAYBE COVERED ON {seen["date"]}: "{seen["title"]}"' if seen else ""
+        lines.append(f"{n}. {lead.title} | {', '.join(sorted(st.publishers))[:80]} | {blurb}{note}")
     interests = "\n".join(f"- {i}" for i in audience.get("interests", []))
     return (f"READERS: {audience.get('description', '')}\nThey care most about:\n{interests}\n\n"
             "Rate each candidate story for how much these readers would want it today, as a story they would tell "
             f"a friend.\n{SCALE}\n"
             "Give near-duplicates of the same event the same score.\n"
-            'Reply as {"scores": [{"n": 1, "interest": 7}]} with one entry per candidate.\n\nCANDIDATES\n'
-            + "\n".join(lines))
+            "A candidate marked MAYBE COVERED looks like a story we already ran. Set \"repeat\": true when it reports "
+            "the same announcement or event with nothing new. A real new development is not a repeat: a reply, a "
+            "countersuit, a ruling, a launch date, new numbers or new people involved.\n"
+            'Reply as {"scores": [{"n": 1, "interest": 7, "repeat": false}]} with one entry per candidate.\n\n'
+            "CANDIDATES\n" + "\n".join(lines))
 
 
-def apply_editor(chain, stories: list[Story], audience: dict, top: int = 30) -> list[Story]:
-    """Re-rank the top candidates by importance + interest. Falls back to importance alone on any failure."""
+def apply_editor(chain, stories: list[Story], audience: dict, top: int = 30, before: list[dict] | None = None) -> list[Story]:
+    """Re-rank the top candidates by importance + interest, and drop repeats of recent stories (both code and editor
+    must say so). Falls back to importance alone on any failure."""
     pool = stories[:top]
     if not pool or not audience or not chain:
         return stories
     weight = float(audience.get("editor_weight", 1.5))
+    repeats = {n: r for n, st in enumerate(pool, 1) if (r := possible_repeat(st, before or []))}
     try:
-        reply = chain.ask_json(EDITOR_SYSTEM, editor_prompt(pool, audience), temperature=0.2)
-        scores = {int(x["n"]): float(x["interest"]) for x in reply.get("scores", [])
-                  if isinstance(x, dict) and str(x.get("n", "")).isdigit()}
+        reply = chain.ask_json(EDITOR_SYSTEM, editor_prompt(pool, audience, repeats), temperature=0.2)
+        rows = [x for x in reply.get("scores", []) if isinstance(x, dict) and str(x.get("n", "")).isdigit()]
+        scores = {int(x["n"]): float(x["interest"]) for x in rows}
+        same = {int(x["n"]) for x in rows if x.get("repeat") is True}
     except Exception as exc:  # noqa: BLE001 - the editor is an improvement, never a point of failure
         log.warning("editor pass failed, using importance only: %s", exc)
         return stories
+    kept = []
     for n, st in enumerate(pool, 1):
+        if n in same and n in repeats:
+            log.info("dropped as a repeat of %s \"%s\": %s", repeats[n]["date"], repeats[n]["title"], st.title)
+            continue
         interest = max(0.0, min(10.0, scores.get(n, 5.0)))
         st.interest = interest
         st.score = round(st.score + weight * interest / 10 * 2, 4)   # interest 10 adds up to 2 x weight
-    return sorted(pool, key=lambda s: s.score, reverse=True) + stories[top:]
+        kept.append(st)
+    return sorted(kept, key=lambda s: s.score, reverse=True) + stories[top:]

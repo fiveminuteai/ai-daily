@@ -24,7 +24,9 @@ from PIL import Image, ImageDraw
 
 from . import doubt, hush, readback, rex, spark, timing, voice
 from .carousel import CAT_NAMES, publishers
-from .music import BAR, BEAT, write_wav
+from .music import BAR, BEAT, palette_for, write_wav
+
+MUSIC_PALETTE_FROM = "2026-12-23"     # 22 Dec 2026: each Reel its own music (fma/music.py); earlier days keep theirs
 from .pulse_reel import (BG_TOP, INK, MUTED, SOURCE_Y, WASHES, YELLOW, _background, _bokeh, chunks, draw_caption,
                          draw_logo, fig_size, figure, figure_time, hologram, sfx_track,
                          word_times)
@@ -462,7 +464,9 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
     pl = plan(script, guest, visemes=renderer in ("auto", "remotion") and remotion_ready(), hushed=hushed)
     seconds = pl["seconds"]
     out.parent.mkdir(parents=True, exist_ok=True)
-    music, _ = write_wav(out.with_suffix(".m.wav"), bars=math.ceil(seconds / BAR) + 1, seed=7 + n, varied=varied)
+    day = str(post.get("date", ""))
+    music, _ = write_wav(out.with_suffix(".m.wav"), bars=math.ceil(seconds / BAR) + 1, seed=7 + n, varied=varied,
+                         palette=palette_for(day, n) if day >= MUSIC_PALETTE_FROM else None)
     vo = voice.write_wav(out.with_suffix(".vo.wav"), sum(pl["tracks"].values()))
     pops = []
     for k, ln in enumerate(pl["lines"]):

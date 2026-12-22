@@ -28,6 +28,22 @@ PROGRESSIONS = [(CHORDS, BASS),
                 ([[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 65]], [45, 41, 36, 43])]    # Am7 Fmaj7 Cmaj7 G7
 FORM = (0, 1, 0, 2)
 KEYS = (0, 2, -2, 3)
+# 22 Dec 2026, channel safety (YouTube refuses pay for "the same background music" across many videos): from 23 Dec each
+# Reel gets a palette picked from its date and slot. Same tempo (the Reel's timing hangs on BAR), but its own key, order of
+# progressions, arpeggio, pluck tone, pad brightness and hats. No palette = the music exactly as before, so Reels already
+# posted never change when a deploy re-renders them.
+FORMS = ((0, 1, 0, 2), (1, 0, 2, 0), (2, 1, 0, 1), (0, 2, 1, 2), (1, 2, 1, 0), (2, 0, 1, 0))
+PALETTE_KEYS = (-3, -2, 0, 2, 3, 5)
+ARPS = ((0, 2, 1, 3, 2, 1, 3, 2), (0, 1, 2, 3, 2, 1, 0, 1), (3, 2, 1, 0, 1, 2, 3, 2), (0, 2, 0, 3, 1, 3, 2, 1),
+        (0, 3, 1, 2, 0, 3, 2, 1))
+TONES = ((1.0, 0.35, 0.12), (1.0, 0.15, 0.30), (1.0, 0.55, 0.05), (1.0, 0.0, 0.22))
+
+
+def palette_for(date: str, slot: int) -> int:
+    """A stable number for one Reel (its day and slot): the same Reel re-rendered keeps its music. Key and form rotate, so
+    a day's Reels are all in different keys and a slot never keeps its key from one day to the next."""
+    from datetime import date as _d
+    return _d.fromisoformat(date).toordinal() * 10 + slot % 10
 
 
 def _hz(m: float) -> float:
@@ -95,9 +111,21 @@ def _reverb_ir(seconds: float = 2.2, seed: int = 3) -> np.ndarray:
     return np.vstack([pre, ir]) / np.sqrt((ir ** 2).sum() / 2)
 
 
-def compose(bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[np.ndarray, list[float]]:
-    """Return (stereo float array, beat times in seconds). Bar 1 is an intro, the last bar an outro."""
+def compose(bars: int = 8, seed: int = 7, varied: bool = False, palette: int | None = None) -> tuple[np.ndarray, list[float]]:
+    """Return (stereo float array, beat times in seconds). Bar 1 is an intro, the last bar an outro. `palette` (see
+    palette_for) picks this Reel's own key, form, arpeggio and sound; None keeps the music as it was before 23 Dec."""
     rng = np.random.default_rng(seed)
+    form, up_key, arp, tone, pad_hz, ghosts = FORM, None, (0, 2, 1, 3, 2, 1, 3, 2), (1.0, 0.35, 0.12), 1600, True
+    if palette is not None:
+        p = np.random.default_rng(palette)
+        day, slot = divmod(palette, 10)
+        up_key = PALETTE_KEYS[(day + slot) % len(PALETTE_KEYS)]
+        form = FORMS[(day // len(PALETTE_KEYS) + 2 * slot + day) % len(FORMS)]
+        arp = ARPS[int(p.integers(len(ARPS)))]
+        tone = TONES[int(p.integers(len(TONES)))]
+        pad_hz = int(p.integers(1100, 2300))
+        ghosts = bool(p.integers(2))
+        varied = True
     seconds = bars * BAR + 1.5                       # room for the reverb tail
     mx = Mix(seconds)
     kicks: list[float] = []
@@ -105,8 +133,8 @@ def compose(bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[np.ndar
         t0 = b * BAR
         ch, bs = CHORDS[b % 4], BASS[b % 4]
         if varied:
-            chords, basses = PROGRESSIONS[FORM[b // 4 % 4]]
-            up = KEYS[seed % 4]
+            chords, basses = PROGRESSIONS[form[b // 4 % 4]]
+            up = KEYS[seed % 4] if up_key is None else up_key
             ch, bs = [m + up for m in chords[b % 4]], basses[b % 4] + up
         intro, outro = b == 0, b == bars - 1
         full = not intro and not outro
@@ -114,19 +142,18 @@ def compose(bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[np.ndar
         # pad: detuned saws, low-passed, slow swell
         n = int(BAR * 1.08 * SR)
         pad = sum(_saw(_hz(m) * d, n, phase=rng.uniform(0, 6)) for m in ch for d in (0.996, 1.004))
-        pad = _lp(pad, 900 if intro else 1600, 2) * _adsr(n, 0.25, 1.0, 0.85, 0.35) / len(ch)
+        pad = _lp(pad, 900 if intro else pad_hz, 2) * _adsr(n, 0.25, 1.0, 0.85, 0.35) / len(ch)
         mx.add("music", pad, t0, pan=-0.35, gain=0.20)
         mx.add("music", np.roll(pad, 300), t0, pan=0.35, gain=0.20)
 
         # plucked arpeggio, sixteenth-note feel with a little swing
-        pattern = [0, 2, 1, 3, 2, 1, 3, 2]
-        for k, idx in enumerate(pattern):
+        for k, idx in enumerate(arp):
             note = ch[idx % len(ch)] + 12 + (12 if k in (3, 7) else 0)
             start = t0 + k * BEAT / 2 + (0.035 if k % 2 else 0.0)
             n = int(BEAT * 0.8 * SR)
             f = _hz(note)
             tt = _t(n)
-            pl = np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(4 * np.pi * f * tt) + 0.12 * np.sin(6 * np.pi * f * tt)
+            pl = tone[0] * np.sin(2 * np.pi * f * tt) + tone[1] * np.sin(4 * np.pi * f * tt) + tone[2] * np.sin(6 * np.pi * f * tt)
             pl = _lp(pl * _adsr(n, 0.003, 0.18, 0.0, 0.05), 3800 if full else 1800, 2)
             mx.add("music", pl, start, pan=(-0.4, 0.4)[k % 2], gain=0.16 * (0.75 + 0.25 * rng.random()))
 
@@ -160,7 +187,7 @@ def compose(bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[np.ndar
                         burst[i:] += rng.standard_normal(m) * np.exp(-_t(m) / (0.012 if off < 0.018 else 0.07))
                     mx.add("drums", _bp(burst, 900, 5200), beat, pan=0.05, gain=0.26)
                 # closed hats on the off-beats, softer ghost hats between
-                for h, g in ((0.5, 0.075), (0.25, 0.03), (0.75, 0.03)):
+                for h, g in ((0.5, 0.075), (0.25, 0.03), (0.75, 0.03)) if ghosts else ((0.5, 0.075),):
                     n = int(0.06 * SR)
                     hat = _lp(_hp(rng.standard_normal(n), 7000), 12500) * np.exp(-_t(n) / 0.014)
                     mx.add("drums", hat, beat + h * BEAT + (0.02 if h != 0.5 else 0), pan=0.3, gain=g)
@@ -216,8 +243,9 @@ def compose(bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[np.ndar
     return mix.astype(np.float32), beats
 
 
-def write_wav(path: Path, bars: int = 8, seed: int = 7, varied: bool = False) -> tuple[Path, list[float]]:
-    audio, beats = compose(bars, seed=seed, varied=varied)
+def write_wav(path: Path, bars: int = 8, seed: int = 7, varied: bool = False,
+              palette: int | None = None) -> tuple[Path, list[float]]:
+    audio, beats = compose(bars, seed=seed, varied=varied, palette=palette)
     data = (np.clip(audio, -1, 1) * 32767).astype(np.int16)
     path.parent.mkdir(parents=True, exist_ok=True)
     with wave.open(str(path), "wb") as w:
