@@ -4,7 +4,7 @@ Followers: **17**. Reels this week: 27 (last week 27).
 
 | Gate | This week | Last week | Target | |
 |---|---|---|---|---|
-| % leave in the first 3 s | 44.6 | 60 | at most 45 | met |
+| % leave in the first 3 s | 45.9 | 60 | at most 45 | **not yet** |
 | s watched on average | 7 | 6 | at least 15 | **not yet** |
 | sends per 1,000 reached | 0 | 0 | at least 5 | **not yet** |
 | likes per 1,000 reached | 0 | 0 | at least 30 | **not yet** |
@@ -12,7 +12,7 @@ Followers: **17**. Reels this week: 27 (last week 27).
 
 Median reach per Reel: 103 (last week 34). Comments: 0.
 
-**Bottleneck: s watched on average.** People leave mid-Reel: shorter scripts, the punchline earlier, fewer numbers per line.
+**Bottleneck: % leave in the first 3 s.** People scroll past in the first 3 s: test stronger first lines and covers (the hook, not the facts).
 
 Best Reels this week (by watch time):
 - Meta now forces 15-minute break alerts for teens. (18.2 s, reach 1, skip 0%)
