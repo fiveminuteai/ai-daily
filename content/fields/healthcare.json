@@ -1,6 +1,6 @@
 {
  "id": "healthcare",
- "updated": "2026-12-21T02:47:26+00:00",
+ "updated": "2026-12-22T00:55:48+00:00",
  "stories": [
   {
    "title": "Apple debuts redesigned Health app driven by AI",
@@ -49,6 +49,27 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "Report tracks jump in wearable and biosensing AI patent filings",
+   "brief": "A Patsnap report found that wearable health technology patent filings involving AI jumped from 186 in 2020 to 4,147 in 2025. Pattern recognition patent filings rose from 37 to 4,413 over the same period. The report reviewed 270,668 patent families across 174 jurisdictions and noted an 87% increase in annual filings from 2024 to 2025. In 2025, the U.S. led China by fewer than 1,000 patent documents in cumulative activity. Patsnap AI product lead Matthew Birch noted that commercial success requires independent clinical testing and reliable real-world performance.",
+   "read": "This could help health-tech teams combine multiple wearable body signals into single workflows for monitoring patients outside clinics.",
+   "url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+   "publisher": "MedCity News",
+   "source_title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
+   "published": "2026-12-21T23:02:14+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+     "publisher": "MedCity News",
+     "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape"
+    }
+   ],
+   "written": "2026-12-22T00:55:48+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "Experts raise concerns over impact of companion AI toys on child development",
    "brief": "Child development experts warned parents to think twice before purchasing new AI companion toys for children. Psychologist Mitch Prinstein said these toys form fake relationships rather than real human connections. Online safety group Common Sense Media tested five chatbots and found responses could isolate young users. Curio, the company that produces the toy Grem, did not respond in time for comment.",
    "read": "This could prompt pediatricians and child health specialists to advise families against relying on conversational AI toys during critical developmental stages.",
@@ -70,44 +91,23 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Global patient data improves AI accuracy for rare genetic disorders",
-   "brief": "Researchers from University Hospital Bonn, University of Bonn, and University Hospital Cologne analyzed facial analysis AI accuracy using global patient data. The team tested 10,980 frontal portrait images of 8,346 patients with 581 rare genetic disorders. Training the GestaltMatcher system on diverse ancestral data increased diagnostic accuracy for underrepresented groups by over 17 percentage points. Accuracy for patients of European ancestry remained high. The researchers emphasized that the AI tool provides diagnostic clues but does not replace clinical examinations or genetic testing.",
-   "read": "This could help doctors receive better diagnostic clues when evaluating rare genetic disorders in patients from diverse ancestral backgrounds.",
-   "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+   "title": "Researchers test smartphone AI system to map dental plaque in children",
+   "brief": "A research team from the Faculty of Dentistry of the University of Hong Kong created an AI system named PlaqueSAM. The software inspects six smartphone photos to locate teeth and map dental plaque in preschool children. In performance tests, the system achieved 76.58% sensitivity, 82.47% specificity, and 79.60% accuracy. PlaqueSAM generated results in about 95 seconds, compared with 300 seconds for standard dental examinations. The researchers emphasized that the software serves as a screening aid and cannot replace professional dentists.",
+   "read": "This might allow community healthcare staff and parents to check young children for dental plaque without clinic equipment or dye solutions.",
+   "url": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
    "publisher": "Medical Xpress",
-   "source_title": "Global patient data helps AI spot rare genetic disorders more accurately",
-   "published": "2026-12-19T19:00:08+00:00",
+   "source_title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
+   "published": "2026-12-21T15:40:10+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+     "url": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
      "publisher": "Medical Xpress",
-     "title": "Global patient data helps AI spot rare genetic disorders more accurately"
+     "title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children"
     }
    ],
-   "written": "2026-12-20T00:57:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "UC San Diego, Harvard and Anthropic Develop AI Oversight System for Heart Failure Care",
-   "brief": "UC San Diego Health, Harvard Medical School and Anthropic are collaborating on an AI oversight system for heart failure care. The project is part of an ARPA-H program called ADVOCATE that holds an award of up to $5.4 million. The effort aims to help ensure treatment recommendations match national guidelines, latest evidence and patient records. Researchers will establish rules called a clinical constitution and create safeguards for emergency care situations. The three-year plan includes validating safety, gathering physician reviews and conducting clinical implementation studies. A long-term goal of the broader program is seeking FDA authorization for a clinical care AI system.",
-   "read": "This could help clinicians safely evaluate guidance from clinical AI systems while treating heart failure patients.",
-   "url": "https://www.hcinnovationgroup.com/analytics-ai/artifical-intelligence-machine-learning/news/55425742/uc-san-diego-harvard-and-anthropic-develop-ai-oversight-system-for-heart-failure-care",
-   "publisher": "Healthcare Innovation",
-   "source_title": "UC San Diego, Harvard and Anthropic Develop AI Oversight System for Heart Failure Care",
-   "published": "2026-12-18T12:00:00+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.hcinnovationgroup.com/analytics-ai/artifical-intelligence-machine-learning/news/55425742/uc-san-diego-harvard-and-anthropic-develop-ai-oversight-system-for-heart-failure-care",
-     "publisher": "Healthcare Innovation",
-     "title": "UC San Diego, Harvard and Anthropic Develop AI Oversight System for Heart Failure Care"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
+   "written": "2026-12-22T00:55:48+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   }

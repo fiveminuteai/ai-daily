@@ -1,0 +1,110 @@
+=== STORY 1 (suggested section: models) ===
+
+[S1] OpenAI — "Introducing OpenAI Voyager" (21 December 2026)
+Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.
+Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.
+If your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .
+We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.
+The first model we’re making available through Voyager is GPT-Ada . Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production.
+To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .
+What can Voyager models do?
+Chip design
+Kernel optimization
+03 Animation and game development
+Animation and game development
+Robotics
+Physical engineering
+Forecasting
+Software engineering
+Chip design capability is one of the biggest levers for making AI systems faster and more efficient. We’ve previously shown ⁠ how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch.
+Designing an out-of-order RISC-V CPU core from scratch
+In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relat
+
+[S2] openai.com (via Hacker News) — "OpenAI Voyager" (21 December 2026)
+Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.
+Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.
+If your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .
+We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.
+The first model we’re making available through Voyager is GPT-Ada . Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to me
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S3] AWS Machine Learning — "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS" (21 December 2026)
+Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS
+Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS . Claude Opus 5.6 is the most intelligent Opus model for complex coding and professional work. Claude Sonnet 5.6 is a step up for the coding, agent, and knowledge work teams run on every day.
+AWS provides tools you can use to apply controls to your use of both models hosted on Amazon Bedrock. AWS Identity and Access Management (IAM) governs access, AWS CloudTrail records activity, Amazon CloudWatch reports metrics, and Amazon Bedrock Guardrails provides content safeguards.
+This post covers what is new in each Claude model, how the two work together, and how to start building with them on Amazon Bedrock.
+What is new in Claude Opus 5.6
+For teams already building on Opus, Claude Opus 5.6 is a strong upgrade. It can audit a large codebase or trace an outage to its root cause, working for hours with little steering. In finance and law, where answers depend on long documents, it reads more of the source material before it answers compared to earlier Opus models.
+Claude Opus 5.6 improves on vision and spatial awareness, making it the strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation. In 3D work, it builds interactive simulations and prototypes, creates 3D experiences from photos, and drives creative explorations when asked. It can also reason about how physical parts fit and work together, which helps it turn drawings and specs into designs it can test in simulation. Through computer use, Claude Opus 5.6 can work through websites and desktop apps by reading the screen and using the mouse and keyboard. Its stronger spatial understanding helps it handle precise, visual steps.
+Claude Opus 5.6 also creates short videos and animated explainers through code. Because each video is generated by code, teams can update a number, label, or scene and render it again in your own environment. Examples include an AWS Lambda function and the Amazon Bedrock AgentCore code interpreter , a capability of Amazon Bedrock AgentCore. In computational research fields like physics and materials science, it is a step up from Claude Opus 5.5. Scientists can ask it to build a simulation or fit a model to their data, then check its work through the figures and animations it produces.
+What is new in Claude Sonnet 5.6
+Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks. Given a bug, a new feature, or a pull request
+
+[S4] TechCrunch — "Anthropic releases new Sonnet and Opus models with enhanced 3D skills" (21 December 2026)
+On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September.
+Focused on business skills like coding and legal work, the two models achieved significantly higher benchmark scores than their predecessors on related tasks. Enhanced safeguards are also in place for tasks related to cybersecurity, biology, cryptography research, and LLM pretraining. Pricing will remain the same for both models.
+The new versions of Sonnet and Opus will also come with new 3D-modeling capabilities, driven around a new kind of artifact called a “3D build.” Similar to existing artifacts for spreadsheets or slide decks, the new 3D Build artifact allows Claude to generate a 3D model of an object that can be edited, shared, or exported to a stand-alone CAD program.
+While not strictly a new capability, the artifact establishes a formal framework for requests that might previously have caused problems.
+Some of that new facility was on display in early testing with the game engine developer Unity T
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: policy) ===
+
+[S5] The Verge — "Nvidia scandal propels Congress to crack down on chip exports" (21 December 2026)
+Nvidia scandal propels Congress to crack down on chip exports
+Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.
+Congress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.
+The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate’s passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.
+Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export. The legislation codifies stricter requirements and protective mechanisms to prevent US chips from making their way to foreign adversaries. Nvidia said late last month that it would require neocloud customers outside the US to use a tracking tool to keep tabs on where its products end up.
+It’s not yet clear whether Trump will sign the package, and the White House did not immediately respond to a request for comment, but Congress appears to have the votes to override a veto.
+The export control bills’ passage signals lawmakers’ determination to place stronger enforcement guardrails over the sale of AI chips like those sold by Nvidia. Many lawmakers blame members of the Trump administration for failing to adequately act to prevent advanced US technology from reaching foreign adversaries like China.
+“This is just the first step of many we will take against Nvidia…”
+The bills gained momentum after news that Nvidia CEO Jensen Huang had an affair with a Singaporean data center executive suspected by US officials of being linked to chip smuggling and Chinese intelligence, though she has not yet been indicted. The scandal set off a brief period of resignation for Huang, followed by his return to Nvidia and hours of public and private sworn testimony in front of federal lawmakers. Last week, Commerce Secretary Howard Lutnick testified before the Senate Banking Committee, and was rebuked by lawmakers on both sides of the aisle for his suggestion that it was irrelevant that his the agency didn’t put Megaspeed on its official export blacklist until November because Nvidia had already placed it on an internal “no sell” list over a year earlier.
+Democr
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: products) ===
+
+[S6] TechCrunch — "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out" (21 December 2026)
+Amazon is signaling it’s open to agentic commerce, at least to some extent. The company on Monday said that it has signed a deal with AI agent developer Instinct to allow the company’s AI assistant to browse its online inventory.
+The deal comes with a caveat, however: When it’s time to check out, Instinct will shift the conversation over to Alexa.
+The experience is initially open to Instinct users in the U.S., via iMessage and RCS on iOS and Android devices.
+The company says in a blog post that Instinct users will be able to get “shopping assistance” — meaning the AI agent will be able to make personalized shopping recommendations by combining its understanding of a user’s needs and preferences with Amazon’s catalog of hundreds of millions of products.
+While this is arguably better than just blocking Instinct from Amazon, users of the AI agent will likely be disappointed that they’ll have to switch to a different agent to actually do anything on the site, like find related products or make a purchase.
+Essentially, Amazon is using Instinct for lead generation — getting access to potential customers who might later buy from its site. The retailer will provide Instinct users with a link that will allow them to continue their conversation with Alexa for Shopping on Amazon’s website or app.
+The experience is enabled by Amazon’s Shopping Model Context Protocol (MCP) and won’t require users to log in or link their Amazon account.
+The decision to let third-party agents some access to its catalog suggests that Amazon is not opposed to agentic commerce, but that it only wants to engage on its terms. That could be why the company hasn’t yet landed on a deal with Meta for Muse, which it blocked from its e-commerce platform in September .
+The social networking giant has said that Muse may eventually generate revenue by taking a percentage of the transaction for online purchases its agent enables. Clearly, Amazon doesn’t want to give that revenue away without a negotiation, if at all.
+Terms of Amazon’s deal with Instinct weren’t disclosed, but the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in the Amazon experience on Instinct.
+“Customers love Amazon’s broad selection, everyday low prices, and fast delivery, and we’re excited for Alexa for Shopping and Instinct to work together to help customers find what they need quickly and easily,” said Ed Banti, Amazon vice president of AI Commerce, in a statement. “Instinct users can now enjoy a simple, fast way to find specific products or explore product categ
+
+[S7] The Verge — "Instinct is the first AI agent given access to Amazon listings" (21 December 2026)
+Instinct is the first AI agent given access to Amazon listings
+Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself.
+Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta’s Muse .
+Related
+Instinct was the buzziest AI agent around — can it survive Muse?
+It’s a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns , Instinct appears to have circumvented some of those issues by not automating the entire shopping process. Instead of making purchases for you, Instinct says Amazon listings may now be included when you ask the AI agent to recommend products “with no setup or account lin
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: products) ===
+
+[S8] TechCrunch — "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it" (21 December 2026)
+Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security offers who fear the worst is yet to come.
+A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella.
+In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
+“Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?”
+Nadella went even further: he wants the labs to stop treating the world’s cybersecurity like a mafia-esque protection racket.
+“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote. “We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.”
+Nadella pointed out the consequences the current fast pace.
+“As offensive capability grows, more defenders are pulled onto the front lines, leaving fewer people to do the fundamental work: building new primitives from the ground up on a digital stack that is verifiable by design, operates at machine speed, and is self-healing. We need to invent them, invest in them, and make them the new standard for how software is built,” the CEO wrote.
+He presented a couple of ideas for fixes including calling on those who provide the infrastructure these models run on, Microsoft included, to work together to detect and disrupt attacks originating from that infrastructure.
+“Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt attacks originating from that infrastructure,” Nadella wrote.
+Most of the rest of Nadella’s solutions in this essay are of the wouldn’t-it-be-nice variety. For instance, he would like to see expensive tokens be replaced with cheap cloud-like billing while defenders still get access to the frontier models.
+“Just imagine if we had a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy!” Nadella wrote. But h

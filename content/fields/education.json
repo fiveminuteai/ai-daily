@@ -1,6 +1,6 @@
 {
  "id": "education",
- "updated": "2026-12-21T02:47:26+00:00",
+ "updated": "2026-12-22T00:55:48+00:00",
  "stories": [
   {
    "title": "Google agrees to settle FTC claims and let schools opt out of AI search",
@@ -50,6 +50,27 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
+   "title": "Students report little change from New York City AI rules",
+   "brief": "New York City Public Schools released AI guidance in September to restrict use for younger grades. The policy bars students in 2-K through eighth grade from using generative AI. High school students get limited access and must finish two 45-minute literacy modules. However, students report they still use AI tools for studying inside and outside class. Several students said their teachers had never discussed the policy with them. One administrator noted school periods are shorter than the mandated module length.",
+   "read": "This could mean high school teachers must find extra class time to fulfill mandated training modules.",
+   "url": "https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/",
+   "publisher": "Chalkbeat",
+   "source_title": "NYC AI policy has made little change in high schools, students say",
+   "published": "2026-12-21T19:00:00+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/",
+     "publisher": "Chalkbeat",
+     "title": "NYC AI policy has made little change in high schools, students say"
+    }
+   ],
+   "written": "2026-12-22T00:55:48+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "AI agent passes online college courses undetected",
    "brief": "Software engineer Riley Walz built an AI agent that completed an associate degree undetected at Newlane University. Walz used the AI agent to write coursework, including an anthropology essay for adjunct professor Amiee Flynn-Curran. Flynn-Curran had praised the text for informal phrasing that felt human. Walz later admitted to consulting chatbot answers during an oral exam. Flynn-Curran called the undisclosed interview conduct unethical after Walz revealed the experiment. She noted oral exams served as the school safeguard against automated essay writing.",
    "read": "This may prompt university staff to reconsider oral exams and writing assessments when detecting AI work.",
@@ -85,27 +106,6 @@
      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
      "publisher": "Inside Higher Ed",
      "title": "SUNY Moves to Protect Learning in the AI Era"
-    }
-   ],
-   "written": "2026-12-16T22:05:05+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Study links teacher AI tools to modest gains in student test scores",
-   "brief": "A study released by the National Bureau of Economic Research found higher test scores in districts that bought AI tools for teachers. Economists evaluated grades 3 through 8 across 36 states two years after districts adopted teacher-facing software. Math and reading achievement improved by nearly 0.07 standard deviations on average, with middle school math rising 0.15 standard deviations. Records showed teachers mainly used the tools to generate lessons, quizzes, and differentiated worksheets for varying student ability levels. The study only tracked district purchases rather than individual teacher usage, and adopting districts were generally wealthier and suburban.",
-   "read": "Teachers and school administrators may see slight academic gains when using specialized AI tools to create differentiated classroom materials.",
-   "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
-   "publisher": "The Hechinger Report",
-   "source_title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
-   "published": "2026-12-14T11:00:00+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
-     "publisher": "The Hechinger Report",
-     "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them"
     }
    ],
    "written": "2026-12-16T22:05:05+00:00",

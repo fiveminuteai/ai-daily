@@ -1,0 +1,1347 @@
+{
+  "checked": 95,
+  "ok": 61,
+  "repaired": 5,
+  "dropped": 29,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "OpenAI launches Voyager program with GPT‑Ada model for early partner access",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "Customers love Amazon’s broad selection, everyday low prices, and fast delivery, and we’re excited for Alexa for Shopping and Instinct to work together to help customers find what they need quickly and easily.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "quotation not verbatim in source"
+      ]
+    },
+    {
+      "where": "dek",
+      "text": "OpenAI’s invitation‑only Voyager program debuted GPT‑Ada, a model that can generate full‑animation video from a prompt and helped an engineer build a JavaScript engine in two days, aiming to accelerate AI use in high‑impact domains while maintaining safety",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "OpenAI's Voyager program gives partners early use of GPT‑Ada, a model that can rapidly build software and design complex chips.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Anthropic’s Claude Opus 5.6 and Sonnet 5.6 add 3D modeling and stronger coding assistance on AWS Bedrock.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Congress unanimously passed three AI chip export bills, sending them to the president for signature.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Instinct can recommend Amazon products but users must switch to Alexa to complete checkout.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Nadella urges AI labs to stop profiting from cyber threats and to prioritize defensive, verifiable software solutions.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI announced the Voyager program on 21 December 2026, offering partner companies early access to emerging AI capabilities.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The first model released through Voyager is called GPT‑Ada, which OpenAI says can improve heavily‑optimized software and enable rapid development of large codebases.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Participation is invitation‑only and interested organizations must contact OpenAI directly.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source invites contact but does not state participation is invitation‑only; the claim adds an unsupported restriction."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "GPT‑Ada generated an entire animation video from a single prompt, demonstrating its ability to produce complex visual output in one run.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "OpenAI reports that the model helped a single engineer create a JavaScript engine in two days, now slated for internal production use.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The model has also been used for chip design, kernel optimization, robotics, and forecasting, with OpenAI noting an inflection point in AI‑driven chip design from scratch.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Voyager builds on OpenAI's iterative deployment approach, where learnings from partner projects feed back into model improvements for broader release.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "This mirrors earlier efforts where OpenAI models contributed to the design of the Jalapeño inference chip and influenced AMD GPU and CPU designs.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The program aims to accelerate AI adoption in high‑impact domains while maintaining safety and speed of rollout.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions speed and safety but does not explicitly state the program’s aim to accelerate AI adoption in high‑impact domains."
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "OpenAI's Voyager lets engineers build JavaScript engines in two days.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Voyager launched with GPT‑Ada, generating a full animation from a single prompt.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "If you code, the model could cut weeks of work to days.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source does not provide evidence that the model can reduce weeks of work to days; it only mentions a two‑day engine build, not a general weeks‑to‑days reduction."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "OpenAI says more partners will join as the program expands.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No statement in the source indicates OpenAI says more partners will join as the program expands."
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Watch OpenAI’s Voyager updates; they may reshape your development workflow soon.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will AI speed up your coding projects?",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "OpenAI Voyager builds JS engine in two days.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'JS' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "GPT‑Ada generated a full Animation video from a single prompt.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "OpenAI reports it helped an engineer build a JavaScript engine in two days.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "OpenAI says the model is used for chip design, robotics, and forecasting.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Chip design\nRobotics\nForecasting\""
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI Voyager launches with GPT‑Ada model",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock on 21 December 2026, announced by AWS Machine Learning and reported by TechCrunch.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The two models target professional tasks such as coding, legal analysis, and engineering design.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "They are available through the Claude Platform on AWS and can be accessed with existing Bedrock tools.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Claude Opus 5.6 improves vision and spatial awareness, enabling physical simulations, 3D development, and video creation through code.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "It can read screens, use mouse and keyboard, and reason about how parts fit together, supporting interactive prototypes and animated explainers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The combined excerpt exceeds the 40‑word limit; no single contiguous phrase under 40 words covers both screen‑reading/mouse‑keyboard use and reasoning about parts, so the claim lacks a compliant supporting excerpt."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Claude Sonnet 5.6 builds on version 5.5 with higher benchmark scores for coding, agentic, and professional tasks, and introduces a “3D build” artifact that produces editable 3D models for CAD export.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Both models retain the same pricing as their 5.5 predecessors and add enhanced safeguards for cybersecurity, biology, and cryptography research.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Anthropic’s Opus and Sonnet families are large language models designed for complex reasoning and tool use.",
+      "sources": [
+        "S4",
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source text describes the Opus and Sonnet families as large language models designed for complex reasoning and tool use."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The 5.6 updates arrive three months after the 5.5 versions released in September, reflecting rapid iteration to meet enterprise needs.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "By integrating with AWS services like IAM, CloudTrail, and Bedrock Guardrails, the models can be governed and monitored in regulated environments, a key requirement for finance, law, and scientific research.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms integration with IAM, CloudTrail, Guardrails and mentions finance and law, but does not provide evidence that scientific research is a regulated‑environment requirement."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The new 3D capabilities extend the models beyond text, allowing them to generate and manipulate visual artifacts directly.",
+      "sources": [
+        "S4",
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Anthropic’s new Claude Opus 5.6 can build 3D models with code.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Evidence mentions 3D modeling but does not say it is done with code."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Claude Opus 5.6 adds vision, mouse, keyboard control for interactive prototypes.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "If you use AI for design, you can now generate editable CAD files directly.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for Anthropic’s rollout on AWS Bedrock starting today.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source announces availability but does not specify a rollout starting today."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Try the new 3D build feature via your existing Bedrock tools.",
+      "sources": [
+        "S4",
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will 3D AI change your workflow?",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Claude Opus 5.6 creates 3D models.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "AWS says Claude Opus can see screens and build 3D prototypes.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Anthropic says the new models help coders, lawyers, and engineers, TechCrunch reports.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions coding and legal work but does not mention engineers"
+      ]
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Claude Sonnet adds a ‘3D build’ artifact that creates editable CAD models.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Claude op 5.6 and Sonnet 5.6 add 3d and coding power",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "In late December 2026 the U.S. Congress approved three bills that tighten export rules for advanced AI chips.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'U.S' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The House voted 331‑0 and the Senate passed the measures by unanimous consent before the year ended.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The package, sent to President Donald Trump, includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The legislation gives Congress stronger oversight of chip exports and adds new limits on equipment used to manufacture chips.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "It requires advanced chips to embed location‑checking mechanisms before they can be shipped abroad.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Nvidia announced it will require its neocloud customers outside the United States to use a tracking tool to monitor product destinations.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'States' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Lawmakers also criticized the Trump administration for not placing the Megaspeed chip on the official export blacklist until after Nvidia’s internal “no‑sell” list was created over a year earlier.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Export controls on semiconductor technology have been a recurring tool for U.S. national security policy, but the recent Nvidia scandal heightened urgency.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'U.S' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The scandal involved CEO Jensen Huang’s alleged affair with a Singaporean data‑center executive suspected of links to Chinese intelligence and chip smuggling, prompting intense congressional scrutiny.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "This context explains why lawmakers moved quickly to codify stricter safeguards for AI‑enabled hardware.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Trump signs AI chip export crackdown, 331‑0 vote.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not indicate Trump signed; it states uncertainty."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Congress unanimously approved three AI chip export bills, 331‑0 in the House.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "If you use AI tools, future hardware may carry location checks, limiting overseas features.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for the AI OVERWATCH Act rollout later this year.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions the act being sent to the president, not a rollout later this year."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Stay aware that AI hardware you rely on could be tracked abroad under new export rules.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will this hurt AI tool availability?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Trump backs AI chip export crackdown.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state Trump backs the crackdown; his stance is uncertain."
+      ]
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Congress passed three AI chip export bills with unanimous votes.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "The law requires advanced chips to embed location‑checking tools before export.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "The move followed a scandal where Nvidia’s CEO had an affair linked to Chinese intelligence.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Congress passes AI chip export controls",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Amazon announced a partnership with Instinct that lets the AI agent browse its catalog of hundreds of millions of items and give personalized recommendations to users in the United States via iMessage and RCS on iOS and Android devices.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'United' not in cited source",
+        "name 'States' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "When a user wants to complete a purchase, Instinct hands the conversation off to Alexa, Amazon’s own voice assistant, to finish checkout.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions Alexa but does not specify it as \"Amazon’s own voice assistant\"."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The deal does not require users to log in or link an Amazon account, and it is enabled by Amazon’s Shopping Model Context Protocol.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Instinct is the first third‑party AI assistant to receive approved access to Amazon listings, after Amazon blocked other agents such as Meta’s Muse from its platform.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The integration shows product listings but does not automate the final transaction; shoppers must switch to Alexa to place the order.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Instinct does not automate the final transaction; shoppers must switch to Alexa to place the order.\""
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Sellers who pay for promoted placements on Amazon can also have those ads appear within the Instinct experience, extending Amazon’s advertising reach.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Ed Banti, Amazon vice president of AI Commerce, said the collaboration offers a “simple, fast way to find specific products or explore product categories”.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Agentic commerce lets AI assistants act as shopping guides, surfacing items from a retailer’s catalog without handling payment.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Amazon has been cautious about granting full checkout capabilities to external agents, citing privacy and revenue concerns, which is why it only permits listing access and requires a handoff to its own Alexa service.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "This approach allows Amazon to test third‑party AI integrations while retaining control over the final purchase step.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Amazon now lets Instinct browse its catalog, but checkout still needs Alexa.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Instinct can show Amazon’s hundreds of millions of items in iMessage chats.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "You get product suggestions without logging in, yet must switch to Alexa to purchase.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch if Amazon later lets third‑party agents handle full checkout, pending future updates.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources do not mention Amazon planning to let third‑party agents handle full checkout in the future."
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "Know you’ll need Alexa to finish purchases when using Instinct’s AI shopping guide.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will you trust AI to pick your next purchase?",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Amazon gives Instinct AI catalog access, checkout stays with Alexa",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "10 words, card limit is 8"
+      ]
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Amazon announced Instinct as first third‑party AI to see its product catalog.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "Instinct can browse hundreds of millions of items and suggest choices via iMessage.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": [],
+      "before_voice": "Instinct can browse hundreds of millions of items and suggest picks via iMessage."
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "When you buy, Instinct hands the chat to Alexa to complete checkout.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Instinct gains Amazon product access",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Satya Nadella wrote an essay on his personal blog on Sunday, 21 December 2026, condemning frontier AI labs for creating a cybersecurity crisis and then profiting from it.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "He compared paying these labs for defense to buying a fire extinguisher from arsonists, echoing Jamie Dimon's earlier comment.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Nadella urged labs to focus on defensive advances rather than discovering exploits in binaries.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Nadella highlighted that each new, more powerful AI model forces businesses to spend more to stay as secure as before, creating a protection‑racket dynamic.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "He argued that offensive AI capabilities pull defenders away from building verifiable, self‑healing software primitives, slowing fundamental innovation.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "As a remedy, he called on infrastructure providers, including Microsoft, to collaborate on detecting and disrupting attacks that originate from the hardware and cloud platforms that host these models.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "He also suggested replacing expensive token‑based pricing with compute‑based billing so defenders can access frontier models affordably.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "AI large language models (LLMs) have become powerful tools for both creation and exploitation, making them attractive to malicious actors.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This dual use has strained chief security officers, who now face a rising tide of AI‑generated threats.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Nadella's essay reflects growing concern in the industry that the rapid pace of AI development outpaces existing defensive measures, prompting calls for systemic changes in how AI infrastructure is secured and priced.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Microsoft CEO warns AI labs profiting from cybercrime crisis.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Satya Nadella says frontier AI labs create a cybersecurity crisis and cash in on it.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Your company's security budget may rise as AI tools boost attack costs.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for Microsoft’s push to shift from token to compute billing.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] take",
+      "text": "Read Nadella’s call for cheaper, defensive AI models to protect your work data.",
+      "sources": [
+        "S8"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Should AI labs be taxed for cyber threats?",
+      "sources": [
+        "S8"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Microsoft CEO calls AI labs cybercrime profiteers.",
+      "sources": [
+        "S8"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Microsoft CEO calls AI labs cybercrime profiteers.",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Microsoft CEO warns AI labs over cybercrime profits",
+      "sources": [
+        "S8"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source article title is different; it does not contain the exact phrase \"Microsoft CEO warns AI labs over cybercrime profits\"."
+      ]
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Companies that join Voyager can prototype complex software, chip designs, and robotics faster, potentially shortening development cycles and reducing costs for products that reach consumers sooner",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The early‑access model may give participating firms a competitive edge, but the invitation‑only approach could widen the gap between large enterprises and smaller innovators lacking direct OpenAI ties",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "diagram",
+      "text": "Read screen content → Reason about spatial layout → Generate code for 3D simulation → Render video or animation",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "OpenAI’s invitation‑only Voyager program debuted GPT‑Ada, a model that can generate full‑Animation video from a prompt and helped an engineer build a JavaScript engine in two days, aiming to accelerate AI use in high‑impact domains while maintaining safety.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state the program is invitation‑only nor mention the safety‑focused acceleration goal, so the claim adds unsupported details."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "Companies that join Voyager can prototype complex software, chip designs, and robotics faster, potentially shortening development cycles and reducing costs for products that reach consumers sooner.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not provide evidence that Voyager participants can prototype faster or that it shortens cycles and reduces costs for consumer products."
+      ]
+    },
+    {
+      "where": "layer2",
+      "text": "The early‑access model may give participating firms a competitive edge, but the invitation‑only approach could widen the gap between large enterprises and smaller innovators lacking direct OpenAI ties.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source does not mention competitive advantage for participants or that the invitation‑only approach widens gaps; these are speculative statements not found in the text."
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "OpenAI's Voyager lets engineers build code days.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Voyager released GPT‑Ada, which generated a full animation from one prompt.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "An engineer used it to write a JavaScript engine in two days, now for internal use.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "OpenAI says the model also aids chip design and may shape future hardware.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "If you develop software, GPT‑Ada could speed prototype builds, so watch OpenAI’s partner program.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will AI code tools change your workflow?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "OpenAI Voyager builds code in days.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Anthropic's Claude Opus adds 3D modeling for engineers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Claude Opus 5.6 improves vision and spatial awareness, enabling physical simulations and video creation through code.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Claude Sonnet 5.6 raises coding benchmarks and produces editable 3D models for CAD export.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Both models retain 5.5 pricing while adding stronger cybersecurity, biology, and cryptography safeguards.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms same pricing but does not specify it is the 5.5 pricing; the claim adds a detail not present in the source."
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Read the update to see if the new 3D features fit your workflow.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Will 3D AI change your daily tools?",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Anthropic's Claude adds 3D modeling.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Trump faces unanimous Congress chip export ban.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Congress voted 331‑0 to block AI chip exports.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "If your company uses advanced chips, future shipments may need location checks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Watch for the AI OVERWATCH, MATCH and Chip Security Acts to take effect.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Read the bill details to see how it may affect your hardware projects.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will this slow AI development?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Trump faces 331‑0 chip export ban.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 21,
+  "cards_repaired": 3,
+  "unused": 22,
+  "date": "2026-12-22",
+  "slug": "2026-12-22-openai-launches-voyager-program-with-gpt-ada",
+  "model": "groq:openai/gpt-oss-120b"
+}
