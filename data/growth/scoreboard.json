@@ -1,14 +1,14 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "window": [
-  "2026-12-15",
-  "2026-12-21"
+  "2026-12-16",
+  "2026-12-22"
  ],
  "this_week": {
-  "reels": 27,
-  "reach": 101,
-  "skip_rate": 45.9,
-  "avg_watch_s": 7.3,
+  "reels": 23,
+  "reach": 102,
+  "skip_rate": 41.5,
+  "avg_watch_s": 7.7,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -19,7 +19,7 @@
   "reels": 27,
   "reach": 34,
   "skip_rate": 60,
-  "avg_watch_s": 6.5,
+  "avg_watch_s": 6.0,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 45.9,
+   "value": 41.5,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
-   "met": false
+   "met": true
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.3,
+   "value": 7.7,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -65,20 +65,6 @@
  ],
  "best": [
   {
-   "id": "18001088241060874",
-   "day": "2026-12-15",
-   "caption": "Nvidia's chips to China sparked a scandal involving the Trump administration.",
-   "reach": 101,
-   "skip_rate": 55.4,
-   "avg_watch_s": 18.9,
-   "likes_per_1k": 9.9,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-15-reel-4",
-   "youtube": null
-  },
-  {
    "id": "18127894124512324",
    "day": "2026-12-17",
    "caption": "Meta now forces 15-minute break alerts for teens.",
@@ -104,6 +90,20 @@
    "saves_per_1k": 0.0,
    "comments": 0,
    "ours": "2026-12-17-reel-2",
+   "youtube": null
+  },
+  {
+   "id": "17936059698204462",
+   "day": "2026-12-20",
+   "caption": "Google routes Free users to Helium, cutting token use.",
+   "reach": 1023,
+   "skip_rate": 35.6,
+   "avg_watch_s": 11.4,
+   "likes_per_1k": 11.7,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 3.9,
+   "comments": 0,
+   "ours": "2026-12-20-reel-2",
    "youtube": null
   }
  ]
