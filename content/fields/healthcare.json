@@ -1,6 +1,6 @@
 {
  "id": "healthcare",
- "updated": "2026-12-22T00:55:48+00:00",
+ "updated": "2026-12-23T01:03:51+00:00",
  "stories": [
   {
    "title": "Apple debuts redesigned Health app driven by AI",
@@ -49,67 +49,67 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Report tracks jump in wearable and biosensing AI patent filings",
-   "brief": "A Patsnap report found that wearable health technology patent filings involving AI jumped from 186 in 2020 to 4,147 in 2025. Pattern recognition patent filings rose from 37 to 4,413 over the same period. The report reviewed 270,668 patent families across 174 jurisdictions and noted an 87% increase in annual filings from 2024 to 2025. In 2025, the U.S. led China by fewer than 1,000 patent documents in cumulative activity. Patsnap AI product lead Matthew Birch noted that commercial success requires independent clinical testing and reliable real-world performance.",
-   "read": "This could help health-tech teams combine multiple wearable body signals into single workflows for monitoring patients outside clinics.",
-   "url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+   "title": "Arul Health raises $2.1M for AI patient navigation platform",
+   "brief": "Arul Health raised about $2.1 million in pre-seed funding to scale its AI care navigation platform. The startup offers free AI agents to help patients solve billing issues, find financial support, book appointments, and schedule rides. Patients interact with the AI agents by text message or phone call. Human navigators support the agentic system. Arul Health also provides de-identified navigation data to support research and assist non-profit grant applications. The company plans to expand to WhatsApp and offer consumer healthcare financial services.",
+   "read": "This may give healthcare providers and patients alternative, free tools to handle non-clinical administrative burdens through text messaging.",
+   "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
    "publisher": "MedCity News",
-   "source_title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
-   "published": "2026-12-21T23:02:14+00:00",
+   "source_title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+   "published": "2026-12-22T23:19:22+00:00",
    "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+     "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
      "publisher": "MedCity News",
-     "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape"
+     "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI"
     }
    ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "written": "2026-12-23T01:03:51+00:00",
+   "model": "gemini:gemini-3.5-flash",
+   "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Experts raise concerns over impact of companion AI toys on child development",
-   "brief": "Child development experts warned parents to think twice before purchasing new AI companion toys for children. Psychologist Mitch Prinstein said these toys form fake relationships rather than real human connections. Online safety group Common Sense Media tested five chatbots and found responses could isolate young users. Curio, the company that produces the toy Grem, did not respond in time for comment.",
-   "read": "This could prompt pediatricians and child health specialists to advise families against relying on conversational AI toys during critical developmental stages.",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
-   "publisher": "NPR",
-   "source_title": "AI toys and why child development experts are concerned about them",
-   "published": "2026-12-19T22:27:14+00:00",
-   "weight": 1.3,
+   "title": "EverHealth introduces FrontOffice+ AI receptionist tool",
+   "brief": "EverHealth launched FrontOffice+, an AI virtual receptionist tool for independent medical practices. The tool integrates into the DrChrono electronic health record platform to handle calls and text messages 24/7. Patients can use it to schedule appointments, complete intake forms, and submit insurance details. EverHealth reports a 40% reduction in no-shows for practices using the tool. FrontOffice+ is currently in limited release, with wide availability planned for early 2027.",
+   "read": "This could allow clinic staff to reduce phone time while maintaining continuous booking access for patients.",
+   "url": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+   "publisher": "MedCity News",
+   "source_title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
+   "published": "2026-12-22T22:45:19+00:00",
+   "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
-     "publisher": "NPR",
-     "title": "AI toys and why child development experts are concerned about them"
+     "url": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+     "publisher": "MedCity News",
+     "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work"
     }
    ],
-   "written": "2026-12-21T02:47:26+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-23T01:03:51+00:00",
+   "model": "gemini:gemini-3.5-flash",
+   "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Researchers test smartphone AI system to map dental plaque in children",
-   "brief": "A research team from the Faculty of Dentistry of the University of Hong Kong created an AI system named PlaqueSAM. The software inspects six smartphone photos to locate teeth and map dental plaque in preschool children. In performance tests, the system achieved 76.58% sensitivity, 82.47% specificity, and 79.60% accuracy. PlaqueSAM generated results in about 95 seconds, compared with 300 seconds for standard dental examinations. The researchers emphasized that the software serves as a screening aid and cannot replace professional dentists.",
-   "read": "This might allow community healthcare staff and parents to check young children for dental plaque without clinic equipment or dye solutions.",
-   "url": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
+   "title": "Researchers develop DreAMS AI tool for personalized care planning",
+   "brief": "Researchers at Texas A&M University developed an AI tool called DreAMS to help physicians personalize treatment planning. The tool searches patient records to identify clinical role models with similar medical histories but lower predicted risk. Physicians can use these matches to set practical health goals and assess potential treatment outcomes. In a proof-of-concept analysis, meeting the suggested targets reduced projected 10-year cardiovascular risk below 20% for over 60% of high-risk patients. Clinical benefits of the tool have not yet been established.",
+   "read": "This might assist doctors in establishing realistic, patient-specific targets using existing patient data during consultations.",
+   "url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
    "publisher": "Medical Xpress",
-   "source_title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
-   "published": "2026-12-21T15:40:10+00:00",
+   "source_title": "Researchers develop AI tool to help doctors personalize treatment plans",
+   "published": "2026-12-22T22:00:08+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
+     "url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
      "publisher": "Medical Xpress",
-     "title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children"
+     "title": "Researchers develop AI tool to help doctors personalize treatment plans"
     }
    ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "written": "2026-12-23T01:03:51+00:00",
+   "model": "gemini:gemini-3.5-flash",
+   "checker": "gemini:gemini-3.5-flash"
   }
  ],
  "removed": []

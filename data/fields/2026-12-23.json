@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-23T01:03:51+00:00",
+ "fields": [
+  {
+   "field": "robotics",
+   "error": "LLMError: all providers failed: gemini: gemini daily limit reached (HTTP 429) | gemini: gemini daily limit reached (HTTP 429) | gemini: gemini daily limit reached (HTTP 429)"
+  },
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:0",
+    "fierce-health": "ok:5",
+    "medcity": "ok:7",
+    "kff": "ok:1",
+    "npr-health": "ok:1",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:6",
+    "medicalxpress-ai": "ok:7",
+    "hitconsultant": "ok:2"
+   },
+   "candidates": 29,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "2027 Outlook: Women’s health could see increased investment, research amid new federal attention",
+     "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 5",
+     "text": "Demands include worker liability protections, data protections, and the ability for nurses to opt out of AI use.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Demands' not in cited source"
+     ]
+    }
+   ],
+   "checked": 29,
+   "dropped": 1
+  },
+  {
+   "field": "cybersecurity",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "finance",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "education",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "law",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "work",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "science",
+   "error": "LLMError: no provider available"
+  }
+ ]
+}
