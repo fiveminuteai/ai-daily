@@ -23,7 +23,11 @@ ACE = Path("D:/ace-step")
 MODEL = "ACE-Step 1.5 turbo (MIT)"
 SECONDS = 60
 STEADY = "steady continuous bassline and beat from start to end, no breakdown, no silence, instrumental, no vocals"
-MOODS = {
+MOODS = {                       # 24 Dec 2026: comedy, folk, devotional and suspense first (asked for by the faceless pages)
+    "comedy": (120, "playful quirky cartoon comedy music, pizzicato strings, bassoon, woodblock, bouncy bass"),
+    "folk": (104, "lively Indian folk groove, dholak, bansuri flute, acoustic strings, steady bass"),
+    "devotional": (80, "calm Indian devotional instrumental, bansuri flute, soft tabla, warm tanpura drone, low drone bass"),
+    "suspense": (90, "dark suspense underscore, ticking pulse, low strings, soft taiko, deep sustained bass"),
     "lofi": (88, "warm lo-fi hip hop, soft electric piano, dusty drums, mellow bass"),
     "pop": (112, "bright upbeat modern pop, plucky synths, clean claps, warm bass"),
     "house": (118, "chill deep house, airy pads, smooth four-on-the-floor kick, rolling bass"),
@@ -44,7 +48,8 @@ def name(mood: str, take: int) -> str:
     return f"{mood}-{take}"
 
 
-def make(out: Path, only: str | None) -> None:
+def make(out: Path, only: str | None, limit: int | None = None) -> None:
+    made = 0
     sys.path.insert(0, str(ACE))
     from acestep.handler import AceStepHandler
     from acestep.inference import GenerationConfig, GenerationParams, generate_music
@@ -57,12 +62,13 @@ def make(out: Path, only: str | None) -> None:
     if not ok:
         raise SystemExit(1)
     for mood, (bpm, style) in MOODS.items():
-        if only and mood != only:
+        if only and mood not in only.split(","):
             continue
         for take in TAKES:
             dst = raw / f"{name(mood, take)}.wav"
-            if dst.exists():
+            if dst.exists() or (limit is not None and made >= limit):
                 continue
+            made += 1
             t0, seed = time.time(), 5000 + take * 100 + list(MOODS).index(mood)
             p = GenerationParams(caption=f"{style}, {STEADY}", lyrics="[Instrumental]", instrumental=True, bpm=bpm,
                                  duration=SECONDS, timesignature="4", seed=seed)
@@ -116,6 +122,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["make", "check"])
     ap.add_argument("--out", default="D:/studio-music")
-    ap.add_argument("--only")
+    ap.add_argument("--only", help="moods, comma separated")
+    ap.add_argument("--limit", type=int, help="make at most this many takes")
     a = ap.parse_args()
-    (make if a.step == "make" else check)(*((Path(a.out), a.only) if a.step == "make" else (Path(a.out),)))
+    make(Path(a.out), a.only, a.limit) if a.step == "make" else check(Path(a.out))
