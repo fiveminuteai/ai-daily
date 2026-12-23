@@ -3,6 +3,7 @@ Copy of D:\fma-shadow-media\run_shadow_day.py (the task runs that copy). Started
 before its first line when the laptop was short of memory, and Python starts far lighter.
 Brings the shadow checkout to origin/main, then runs scripts/shadow_day.py (build, deploy to fma-shadow, compare)."""
 import json
+import os
 import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
@@ -11,6 +12,7 @@ from pathlib import Path
 RUN = Path(r"D:\fma-shadow-run")
 MEDIA = Path(r"D:\fma-shadow-media")
 LOG = MEDIA / "logs" / "launcher.log"
+MUSIC = Path(r"D:\studio-music")     # 24 Dec 2026: the screened ACE-Step library (fma/music_library.py), laptop only
 
 
 def note(text: str) -> None:
@@ -38,8 +40,9 @@ def main() -> int:
     note(f"start at {head}")
     python = Path(sys.executable).with_name("python.exe")              # the job's own logs need a console-less child
     with open(MEDIA / "logs" / f"{today}.out", "a", encoding="utf-8") as out:
+        env = {**os.environ, "FMA_MUSIC_DIR": str(MUSIC)} if (MUSIC / "manifest.json").is_file() else None
         code = subprocess.run([str(python), "scripts/shadow_day.py"], cwd=RUN, stdout=out, stderr=subprocess.STDOUT,
-                              timeout=2 * 3600, **quiet).returncode
+                              timeout=2 * 3600, env=env, **quiet).returncode
     note(f"exit {code}")
     return code
 

@@ -13,6 +13,7 @@ speaker's colour under a name tag. The end is a logo card: the clock mark's five
 says the name, the guest says the slogan."""
 from __future__ import annotations
 
+import json
 import math
 import os
 import subprocess
@@ -465,8 +466,12 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
     seconds = pl["seconds"]
     out.parent.mkdir(parents=True, exist_ok=True)
     day = str(post.get("date", ""))
-    music, _ = write_wav(out.with_suffix(".m.wav"), bars=math.ceil(seconds / BAR) + 1, seed=7 + n, varied=varied,
-                         palette=palette_for(day, n) if day >= MUSIC_PALETTE_FROM else None)
+    music = out.with_suffix(".m.wav")
+    from . import music_library    # 24 Dec 2026: a screened ACE-Step library where FMA_MUSIC_DIR is set (laptop only)
+    source = music_library.pick(day, n, seconds + BAR, music) or {"source": "synth"}
+    if source["source"] == "synth":
+        write_wav(music, bars=math.ceil(seconds / BAR) + 1, seed=7 + n, varied=varied,
+                  palette=palette_for(day, n) if day >= MUSIC_PALETTE_FROM else None)
     vo = voice.write_wav(out.with_suffix(".vo.wav"), sum(pl["tracks"].values()))
     pops = []
     for k, ln in enumerate(pl["lines"]):
@@ -484,6 +489,8 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
     fx = voice.write_wav(out.with_suffix(".fx.wav"), track)
     from . import bgm      # 10 Dec 2026, Pavan: "bgm is dominating character voices"
     bgm.duck(music, vo, 1.6, bgm.record_for(out))
+    rec = bgm.record_for(out)                  # which music this Reel used, for media.json
+    rec.write_text(json.dumps({**json.loads(rec.read_text(encoding="utf-8")), "music": source}), encoding="utf-8")
     mix = bgm.mix_filter()
     readback.write(readback.record_for(out), pl["readback"])   # 10 Dec 2026: every line listened back to
     if renderer in ("auto", "remotion") and remotion_ready():
