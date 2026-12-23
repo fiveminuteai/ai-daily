@@ -210,7 +210,10 @@ export const allowed = (req, env) =>
 
 export class Clock {
   constructor(state, env, f = (...a) => fetch(...a)) { this.state = state; this.env = env; this.f = f; }
-  async alarm(now = Date.now()) {
+  // Cloudflare calls alarm() with an info object ({ retryCount, isRetry }), never a time. Taking it as `now` (with a
+  // default that never applied) is what stopped the India page's timer on 23 Dec 2026; tests drive tick(now).
+  async alarm() { return this.tick(Date.now()); }
+  async tick(now) {
     const st = this.state.storage;
     await st.setAlarm(now + RETRY);                     // first, so a crash below can't stop the clock
     const log = [];
