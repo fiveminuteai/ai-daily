@@ -155,6 +155,18 @@ def fetch_json(url: str) -> dict | None:
         return None
 
 
+def appears(url: str, tries: int = 6, gap: float = 10.0, fetch=None) -> bool:
+    """Whether a just-deployed file is served yet. 23 Dec 2026: the check right after the deploy said no, yet the file was
+    there minutes later: Cloudflare takes a few seconds to serve a new deployment everywhere."""
+    fetch = fetch or fetch_json
+    for k in range(tries):
+        if fetch(url):
+            return True
+        if k < tries - 1:
+            time.sleep(gap)
+    return False
+
+
 def run(cmd: list[str], env: dict, log, cwd: Path | None = None) -> int:
     log.write(f"\n$ {' '.join(cmd)}\n")
     log.flush()
@@ -200,7 +212,7 @@ def main(argv: list[str] | None = None) -> int:
                                cwd=ROOT / "cloud" / "shadow-pages")      # wrangler takes functions/ from here
                     report["result"] = "deployed" if code == 0 else f"deploy failed (exit {code})"
                     if code == 0:
-                        report["shadow_media"] = bool(fetch_json(f"{SHADOW}/share/{day}/media.json"))
+                        report["shadow_media"] = appears(f"{SHADOW}/share/{day}/media.json")
     report["finished"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     (MEDIA / f"report-{day}.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     vs = report.get("vs_live") or {}

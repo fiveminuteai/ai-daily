@@ -89,3 +89,10 @@ def test_video_sizes_and_routes_for_the_range_function(tmp_path):
     assert sizes == {"/share/2026-12-22/reels/01.mp4": 1234, "/share/2026-12-22/reel.mp4": 7}
     assert json.loads((tmp_path / "share" / "sizes.json").read_text()) == sizes
     assert json.loads((tmp_path / "_routes.json").read_text())["include"] == ["/share/*"]    # never the whole site
+
+
+def test_a_new_deployment_is_given_time_to_appear():
+    """23 Dec 2026: the media check ran the moment the deploy ended and said the day's videos were missing."""
+    answers = iter([None, None, {"reels": []}])
+    assert sd.appears("u", tries=4, gap=0, fetch=lambda u: next(answers))
+    assert not sd.appears("u", tries=3, gap=0, fetch=lambda u: None)
