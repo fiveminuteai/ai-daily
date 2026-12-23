@@ -83,7 +83,9 @@ def editor_prompt(stories: list[Story], audience: dict, repeats: dict[int, dict]
             "Give near-duplicates of the same event the same score.\n"
             "A candidate marked MAYBE COVERED looks like a story we already ran. Set \"repeat\": true when it reports "
             "the same announcement or event with nothing new. A real new development is not a repeat: a reply, a "
-            "countersuit, a ruling, a launch date, new numbers or new people involved.\n"
+            "countersuit, a ruling, a launch date, new numbers or new people involved. A different product, feature, model "
+            "or deal from the same company is a new story, not a repeat: \"ChatGPT for banks\" is not a repeat of "
+            "\"ChatGPT adds video chat\".\n"   # 23 Dec 2026: a Financial Services launch was dropped as a repeat of video chat
             'Reply as {"scores": [{"n": 1, "interest": 7, "repeat": false}]} with one entry per candidate.\n\n'
             "CANDIDATES\n" + "\n".join(lines))
 

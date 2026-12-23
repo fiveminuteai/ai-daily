@@ -17,15 +17,15 @@ rate neither platform pays within a year, so growth work comes first. Keeping th
 that growth count once it arrives.
 
 ## Safety: what YouTube's reviewers look at (CHANNEL-SAFETY-RULES.md), and our state
-| Risk | State 22 Dec | Done / next |
+| Risk | State | Done / next |
 |---|---|---|
-| Same background music across videos | **Fixed 22 Dec (ef8f629)**: each Reel from 23 Dec gets its own palette (key rotates by date and slot, plus form, arpeggio and tone) | Watch the 23 Dec Reels |
-| Same story on more than one day | **Fixed 22 Dec (ef8f629)**: code flags, editor confirms, repeat dropped | Check 23-25 Dec lineups |
+| Same background music across videos | **Fixed 22 Dec (ef8f629)**: each Reel from 23 Dec gets its own palette (key rotates by date and slot, plus form, arpeggio and tone) | **Checked 23 Dec**: each Reel's sound was matched against every composed track. Reels 1 and 3 hold different tracks (each matched its own palette, 0.067 and 0.059 against at most 0.041 for any other track), and neither is the music the same slot had on 22 Dec |
+| Same story on more than one day | **Fixed 22 Dec (ef8f629)**: code flags, editor confirms, repeat dropped | **23 Dec**: 2 dropped. One was right (a second Opus 5.6 launch story). One was wrong: ChatGPT for Financial Services was dropped as a repeat of ChatGPT video chat, so the editor rule now says another product from the same company is new. One follow-up slipped through: a Hacker News thread on Opus 5.6 guardrails, title too short for the check. Check 24-25 Dec |
 | Same layout and opening every day (all "Doubt" duo, same caption pattern) | Open | Next: rotate the opening shot and caption shape by date, as the music does; ask Pavan before changing the cast |
 | AI labels | On for Instagram and YouTube | Keep |
 | Sources in description (facts page) | Post links on the site; Short descriptions | Check every Short description carries its source links |
 | Hundred Roots logo | Not used at the start | Keep (end sting only, if ever) |
-| Hosting on GitHub (sister repo blocked 21 Dec) | Plan: Projects/AI/FMA-MOVE-OFF-GITHUB.md | Waiting on Pavan for Cloudflare sign-in and DNS |
+| Hosting on GitHub (sister repo blocked 21 Dec) | Plan: Projects/AI/FMA-MOVE-OFF-GITHUB.md | Test copy live at fma-shadow.pages.dev. Laptop shadow week runs daily from 23 Dec (task FMA-Shadow-Day, posts nothing). The posting Worker is built but not deployed. DNS and live posting wait for Pavan |
 
 ## Routine (this session, daily while the app is open)
 - Check the day's Reels: music and voice records, health check, and whether any story repeats.
