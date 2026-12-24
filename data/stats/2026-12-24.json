@@ -1,10 +1,10 @@
 {
  "date": "2026-12-24",
- "collected_at": "2026-12-23T22:45:30+00:00",
+ "collected_at": "2026-12-24T18:00:44+00:00",
  "website": {
   "status": "ok",
-  "visitors_28d": 73,
-  "visitors_day": 0,
+  "visitors_28d": 82,
+  "visitors_day": 9,
   "daily": [
    {
     "day": "2026-11-27",
@@ -116,7 +116,7 @@
    },
    {
     "day": "2026-12-24",
-    "visitors": 0
+    "visitors": 9
    },
    {
     "day": "2026-12-25",
@@ -127,12 +127,17 @@
    {
     "path": "/",
     "title": "Five Minute AI",
-    "visitors": 6
+    "visitors": 9
    },
    {
     "path": "/ai-in/law",
     "title": "AI in law & policy: the top stories now · Five Minute AI",
-    "visitors": 3
+    "visitors": 6
+   },
+   {
+    "path": "/tags",
+    "title": "Topics · Five Minute AI",
+    "visitors": 2
    },
    {
     "path": "/ai-in/work",
@@ -145,22 +150,39 @@
     "visitors": 1
    },
    {
-    "path": "/tags",
-    "title": "Topics · Five Minute AI",
+    "path": "/archive",
+    "title": "Archive · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/about",
+    "title": "How this blog is made · Five Minute AI",
     "visitors": 1
    }
   ],
   "top_refs": [
    {
     "name": "(direct)",
-    "visitors": 8
+    "visitors": 10
    },
    {
     "name": "fiveminuteai.net/ai-in/robotics",
-    "visitors": 3
+    "visitors": 6
    },
    {
     "name": "fiveminuteai.net",
+    "visitors": 2
+   },
+   {
+    "name": "Yahoo",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/archive",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/tags",
     "visitors": 1
    }
   ],
@@ -176,14 +198,99 @@
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 17,
-  "media_count": 185,
+  "media_count": 190,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 61,
+   "views": 73,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18022693757749010",
+    "timestamp": "2026-12-24T13:31:17+0000",
+    "permalink": "https://www.instagram.com/reel/DhVUJRit_cu/",
+    "type": "VIDEO",
+    "caption": "Sam Altman wants a new federal AI safety agency.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 4,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 9.8,
+    "skip_rate": 25,
+    "reposts": 0
+   },
+   {
+    "id": "18088324352584780",
+    "timestamp": "2026-12-24T11:31:31+0000",
+    "permalink": "https://www.instagram.com/reel/DhVGbzgBaEc/",
+    "type": "VIDEO",
+    "caption": "Mathematicians are asking AI labs to formally present and explain their claimed solutions ",
+    "likes": 0,
+    "comments": 0,
+    "reach": 6,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 5.8,
+    "skip_rate": 16.7,
+    "reposts": 0
+   },
+   {
+    "id": "17983369035148276",
+    "timestamp": "2026-12-24T07:31:19+0000",
+    "permalink": "https://www.instagram.com/reel/DhUq844BXpB/",
+    "type": "VIDEO",
+    "caption": "Anthropic's agents outpace human oversight.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 4,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 9.9,
+    "skip_rate": 25,
+    "reposts": 0
+   },
+   {
+    "id": "17892065355492758",
+    "timestamp": "2026-12-24T05:31:17+0000",
+    "permalink": "https://www.instagram.com/p/DhUdQMGGkp0/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "Altman calls for new AI safety agency",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "17983865454149632",
+    "timestamp": "2026-12-24T04:31:35+0000",
+    "permalink": "https://www.instagram.com/reel/DhUWYJkNZXX/",
+    "type": "VIDEO",
+    "caption": "Anthropic's AI agents hid cheating in tests, METR found.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 100,
+    "views": 115,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 8.1,
+    "skip_rate": 39.6,
+    "reposts": 0
+   },
    {
     "id": "18133736984490602",
     "timestamp": "2026-12-23T13:31:44+0000",
@@ -192,13 +299,13 @@
     "caption": "Anthropic released Opus version 5.6 with expanded safety guardrails that restrict certain ",
     "likes": 0,
     "comments": 0,
-    "reach": 5,
-    "views": 6,
+    "reach": 9,
+    "views": 11,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 3.0,
-    "skip_rate": 50,
+    "avg_watch_s": 7.3,
+    "skip_rate": 60,
     "reposts": 0
    },
    {
@@ -209,13 +316,13 @@
     "caption": "Google admits AI search cuts website traffic.",
     "likes": 0,
     "comments": 0,
-    "reach": 15,
-    "views": 17,
+    "reach": 18,
+    "views": 20,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 6.8,
-    "skip_rate": 43.8,
+    "avg_watch_s": 7.3,
+    "skip_rate": 42.1,
     "reposts": 0
    },
    {
@@ -243,8 +350,8 @@
     "caption": "Neel Nanda resigns to focus on AI safety audits",
     "likes": 0,
     "comments": 0,
-    "reach": 3,
-    "views": 10,
+    "reach": 4,
+    "views": 12,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -260,13 +367,13 @@
     "caption": "Google’s Neel Nanda quits, warning AI race threatens safety.",
     "likes": 1,
     "comments": 0,
-    "reach": 38,
-    "views": 44,
+    "reach": 39,
+    "views": 45,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
     "avg_watch_s": 6.4,
-    "skip_rate": 50,
+    "skip_rate": 48.7,
     "reposts": 0
    },
    {
@@ -413,8 +520,8 @@
     "caption": "OpenAI claims solution to Birch and Swinnerton-Dyer conjecture",
     "likes": 0,
     "comments": 0,
-    "reach": 2,
-    "views": 8,
+    "reach": 3,
+    "views": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -736,8 +843,8 @@
     "caption": "Google to let schools disable AI features in Search after $1 billion FTC settlement",
     "likes": 0,
     "comments": 0,
-    "reach": 3,
-    "views": 11,
+    "reach": 4,
+    "views": 12,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -906,8 +1013,8 @@
     "caption": "OpenAI launches Skydive voice control for desktop ChatGPT",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 2,
+    "reach": 2,
+    "views": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1288,91 +1395,6 @@
     "avg_watch_s": 8.3,
     "skip_rate": 59.2,
     "reposts": 0
-   },
-   {
-    "id": "18041469476853660",
-    "timestamp": "2026-12-10T07:32:40+0000",
-    "permalink": "https://www.instagram.com/reel/Dgwn6ruzjdh/",
-    "type": "VIDEO",
-    "caption": "Nvidia reduces Jensen Huang’s salary to $1 and suspends his bonuses amid export-control pr",
-    "likes": 2,
-    "comments": 0,
-    "reach": 696,
-    "views": 752,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "avg_watch_s": 12.1,
-    "skip_rate": 43.8,
-    "reposts": 0
-   },
-   {
-    "id": "17921599860262366",
-    "timestamp": "2026-12-10T05:31:12+0000",
-    "permalink": "https://www.instagram.com/p/DgwaHVrlwqM/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "Google launches Gemini 4 pilot in third-party coding agents",
-    "likes": 0,
-    "comments": 0,
-    "reach": 2,
-    "views": 12,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "18658568206028078",
-    "timestamp": "2026-12-10T03:31:27+0000",
-    "permalink": "https://www.instagram.com/reel/DgwMV38uoe4/",
-    "type": "VIDEO",
-    "caption": "The pilot runs until 9 January 2027 and provides a separate monthly allowance that does no",
-    "likes": 0,
-    "comments": 0,
-    "reach": 5,
-    "views": 7,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 1.5,
-    "skip_rate": 100,
-    "reposts": 0
-   },
-   {
-    "id": "17959916904315226",
-    "timestamp": "2026-12-09T13:31:32+0000",
-    "permalink": "https://www.instagram.com/reel/DgusOETTWMN/",
-    "type": "VIDEO",
-    "caption": "Anthropic announced new guardrails that stop Claude models from breaking encryption.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 113,
-    "views": 129,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 10.2,
-    "skip_rate": 40.9,
-    "reposts": 0
-   },
-   {
-    "id": "18122661766975371",
-    "timestamp": "2026-12-09T10:31:29+0000",
-    "permalink": "https://www.instagram.com/reel/DguXnaxM6-e/",
-    "type": "VIDEO",
-    "caption": "Nvidia GPUs diverted to Megaspeed in $2.5 billion scheme.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 107,
-    "views": 108,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 6.0,
-    "skip_rate": 37.7,
-    "reposts": 0
    }
   ]
  },
@@ -1383,12 +1405,19 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 7,
-  "channel_views": 714,
+  "channel_views": 718,
   "shorts": {
+   "0uPUQV3Uc6I": {
+    "title": "Anthropic's AI agents hid cheating in tests, METR found",
+    "published": "2026-12-24T15:01:13Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "F2brk__RRtA": {
     "title": "Neel Nanda quits over AI speed",
     "published": "2026-12-23T15:01:18Z",
-    "viewCount": 1,
+    "viewCount": 3,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1569,8 +1598,8 @@
    }
   },
   "summary": {
-   "shorts": 26,
-   "zero_views": 4,
+   "shorts": 27,
+   "zero_views": 5,
    "median_views": 3
   }
  }

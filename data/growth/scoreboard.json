@@ -1,14 +1,14 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "window": [
-  "2026-12-17",
-  "2026-12-23"
+  "2026-12-18",
+  "2026-12-24"
  ],
  "this_week": {
   "reels": 27,
-  "reach": 102,
-  "skip_rate": 46.7,
-  "avg_watch_s": 7.0,
+  "reach": 100,
+  "skip_rate": 44.6,
+  "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -17,9 +17,9 @@
  },
  "last_week": {
   "reels": 27,
-  "reach": 34,
-  "skip_rate": 59.2,
-  "avg_watch_s": 5.4,
+  "reach": 33,
+  "skip_rate": 55.4,
+  "avg_watch_s": 5.6,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 46.7,
+   "value": 44.6,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
-   "met": false
+   "met": true
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.0,
+   "value": 7.3,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -65,34 +65,6 @@
  ],
  "best": [
   {
-   "id": "18127894124512324",
-   "day": "2026-12-17",
-   "caption": "Meta now forces 15-minute break alerts for teens.",
-   "reach": 1,
-   "skip_rate": 0,
-   "avg_watch_s": 18.2,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-17-reel-4",
-   "youtube": null
-  },
-  {
-   "id": "18125463881282687",
-   "day": "2026-12-17",
-   "caption": "Google pays $1 billion, letting schools turn off AI.",
-   "reach": 104,
-   "skip_rate": 32.1,
-   "avg_watch_s": 15.8,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-17-reel-2",
-   "youtube": null
-  },
-  {
    "id": "17936059698204462",
    "day": "2026-12-20",
    "caption": "Google routes Free users to Helium, cutting token use.",
@@ -104,6 +76,34 @@
    "saves_per_1k": 3.9,
    "comments": 0,
    "ours": "2026-12-20-reel-2",
+   "youtube": null
+  },
+  {
+   "id": "18010699905007029",
+   "day": "2026-12-20",
+   "caption": "Anthropic blocks pre-training on Opus model.",
+   "reach": 182,
+   "skip_rate": 41.5,
+   "avg_watch_s": 10.3,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-20-reel-4",
+   "youtube": null
+  },
+  {
+   "id": "17983369035148276",
+   "day": "2026-12-24",
+   "caption": "Anthropic's agents outpace human oversight.",
+   "reach": 4,
+   "skip_rate": 25,
+   "avg_watch_s": 9.9,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-24-reel-2",
    "youtube": null
   }
  ]
