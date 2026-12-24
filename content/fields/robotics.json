@@ -1,7 +1,54 @@
 {
  "id": "robotics",
- "updated": "2026-12-21T02:47:26+00:00",
+ "updated": "2026-12-24T02:52:13+00:00",
  "stories": [
+  {
+   "title": "Tesla delivers first Cybercab to private customer",
+   "brief": "Tesla delivered its first Cybercab to Matt Holm, the founder of the Tesla Owners Club of Austin, Texas. The two-seater robotaxi has no steering wheel or pedals. Tesla sells the Cybercab to selected private buyers for $29,990 plus a monthly subscription of $299. The vehicles can only be used in approved areas, including Austin, Dallas, and Miami. The delivery comes while federal regulators investigate whether the vehicle meets safety standards. Elon Musk previously stated the vehicle is designed for ride-hailing rather than private ownership.",
+   "read": "This might mean new challenges for logistics and operations staff managing public and private autonomous vehicle fleets.",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "publisher": "TechCrunch",
+   "source_title": "Tesla delivers its first Cybercab to a private customer",
+   "published": "2026-12-23T19:27:01+00:00",
+   "weight": 0.7500000000000001,
+   "also": [
+    "Electrek",
+    "The Verge"
+   ],
+   "links": [
+    {
+     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+     "publisher": "TechCrunch",
+     "title": "Tesla delivers its first Cybercab to a private customer"
+    }
+   ],
+   "written": "2026-12-24T02:52:13+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Uber and WeRide expand autonomous vehicle testing to London",
+   "brief": "Uber and WeRide plan to begin mapping and testing self-driving GXR vehicles in London in the coming weeks. The pilot is part of a U.K. government plan to test self-driving vehicles. London currently lacks a commercial robotaxi service. Uber and WeRide intend to expand robotaxi services to 15 cities by 2030. The companies also agreed to deploy at least 1,200 robotaxis across the Middle East by as early as 2027. Uber aims to become the world's largest facilitator of autonomous vehicle trips by 2029.",
+   "read": "This could signal future opportunities for fleet operators and drivers as autonomous vehicle tests expand into new cities.",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "publisher": "TechCrunch",
+   "source_title": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "published": "2026-12-22T17:21:13+00:00",
+   "weight": 1.1,
+   "also": [
+    "Robotics & Automation News"
+   ],
+   "links": [
+    {
+     "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+     "publisher": "TechCrunch",
+     "title": "Uber and WeRide expand self-driving vehicle partnership to London"
+    }
+   ],
+   "written": "2026-12-24T02:52:13+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Tesla Cybercab hits barrier during Texas robotaxi rollout",
    "brief": "A driverless Tesla Cybercab crashed into a road barrier north of Austin. Police reported the vehicle took evasive action to avoid an apparent collision. The single-vehicle incident caused no injuries. The National Highway Traffic Safety Administration contacted Tesla but has not started an investigation. Social media posts and tracking tools suggest Cybercab service stopped in Round Rock after the event. Tesla did not reply to an emailed request for comment.",
@@ -26,48 +73,23 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Tuesday Labs tests home robot ahead of planned 2028 deliveries",
-   "brief": "Tuesday Labs has built a small humanoid robot named Voxel designed to help tidy homes. The robot cannot do domestic chores yet, but it can dance, give fist bumps, and show emotional expressions. However, home robots remain unproven, and rival Figure AI recorded only a 67% success rate when making a bed.",
-   "read": "This might indicate that domestic mobile robots will require substantial testing and external AI models before matching factory arm reliability.",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "publisher": "TechCrunch",
-   "source_title": "Will a cuter robot get physical AI into homes faster?",
-   "published": "2026-12-15T20:28:45+00:00",
-   "weight": 1.2,
-   "also": [
-    "Robotics & Automation News"
-   ],
+   "title": "UK manufacturers explore digital foundations for lights-out factories",
+   "brief": "UK manufacturers are exploring fully automated, lights-out operations to handle production, inspection, and decision-making. Make UK estimated unfilled manufacturing vacancies cost the UK economy about £21 million daily in 2022. PwC found the proportion of manufacturers expecting highly automated processes by 2030 is nearly triple current levels. However, disconnected legacy systems, inconsistent data, and high technology costs prevent many facilities from achieving fully autonomous operations. Manufacturers are taking incremental steps, such as adopting AI and robotics, to build connected digital backbones.",
+   "read": "This could mean factory staff will need to focus on resolving data silos and integrating connected digital systems.",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+   "publisher": "Robotics & Automation News",
+   "source_title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
+   "published": "2026-12-23T15:44:23+00:00",
+   "weight": 1.0,
+   "also": [],
    "links": [
     {
-     "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-     "publisher": "TechCrunch",
-     "title": "Will a cuter robot get physical AI into homes faster?"
+     "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+     "publisher": "Robotics & Automation News",
+     "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?"
     }
    ],
-   "written": "2026-12-18T00:49:03+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Slip Robotics raises $60 million to scale trailer-loading robots",
-   "brief": "Slip Robotics raised $60 million in a Series C funding round led by Event Horizon Capital. The company builds autonomous loading robots designed to fill trailers in about five minutes. Its SlipLift robot moves carriers holding up to 20,000 pounds into trailers without requiring workers inside. Current customers include John Deere, GE Appliances, Nissan, and Valeo. Slip did not disclose its valuation, revenue, or exact number of deployed robots.",
-   "read": "The expanded supply of autonomous trailer loaders could reduce capital barriers for warehouse operators through a service model.",
-   "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
-   "publisher": "FreightWaves",
-   "source_title": "Slip Robotics raises $60M to fill trailers without forklifts",
-   "published": "2026-12-16T12:30:00+00:00",
-   "weight": 1.1,
-   "also": [
-    "Robotics & Automation News"
-   ],
-   "links": [
-    {
-     "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
-     "publisher": "FreightWaves",
-     "title": "Slip Robotics raises $60M to fill trailers without forklifts"
-    }
-   ],
-   "written": "2026-12-16T22:34:31+00:00",
+   "written": "2026-12-24T02:52:13+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
@@ -86,27 +108,6 @@
      "url": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
      "publisher": "Robotics & Automation News",
      "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business"
-    }
-   ],
-   "written": "2026-12-21T02:47:26+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Locus Robotics predicts specialized robots will lead warehouses",
-   "brief": "Locus Robotics expects specialized mobile robots to outperform humanoid robots in warehouses in 2027. The company argues that order fulfillment economics will continue favoring machines designed for specific tasks. Its strategy chief anticipates foundation models and manipulation research will aid specialized robots first. Locus estimates suction grippers currently handle 60 to 70 percent of warehouse items. However, these expectations reflect the view of a supplier that sells purpose-built automation systems.",
-   "read": "This may help logistics staff prioritize coordinated fleets over humanoid machines when choosing warehouse automation investments.",
-   "url": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/",
-   "publisher": "Robotics & Automation News",
-   "source_title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027",
-   "published": "2026-12-20T20:48:23+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/",
-     "publisher": "Robotics & Automation News",
-     "title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027"
     }
    ],
    "written": "2026-12-21T02:47:26+00:00",

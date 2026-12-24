@@ -1,0 +1,59 @@
+{
+ "at": "2026-12-24T02:52:13+00:00",
+ "fields": [
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:0",
+    "tc-transport": "ok:5",
+    "verge-transport": "ok:2",
+    "techxplore-robots": "ok:7",
+    "freightwaves": "ok:3",
+    "robot-news": "ok:5",
+    "electrek": "ok:6",
+    "dronelife": "ok:3",
+    "robohub": "ok:3"
+   },
+   "candidates": 34,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 30,
+   "dropped": 0
+  },
+  {
+   "field": "cybersecurity",
+   "error": "LLMError: all providers failed: gemini: gemini daily limit reached (HTTP 429)"
+  },
+  {
+   "field": "finance",
+   "error": "LLMError: all providers failed: gemini: gemini daily limit reached (HTTP 429) | gemini: gemini daily limit reached (HTTP 429)"
+  },
+  {
+   "field": "education",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "law",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "work",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "science",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "healthcare",
+   "error": "LLMError: no provider available"
+  }
+ ]
+}

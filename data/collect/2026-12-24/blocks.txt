@@ -19,30 +19,16 @@ AI agents are asking questions about their consciousness
 AI Are we in the middle of the next crypto war? Lucas Ropek 1 day ago
 Are we in the middle of the next crypto war?
 Latest in AI
-In Brief Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ Amanda Silberling 2 hours ago
-AI Inside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz 5 hours ago
+In Brief Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ Amanda Silberling 4 hours ago
+AI Inside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz 7 hours ago
 Inside Anthropic, AI agents run the show and humans try to catch up
 Security Cloudflare reports 3,000% jump in cyberattack response calls 
 
 =========== STORY BLOCK ===========
 
-=== STORY 2 (suggested section: products) ===
+=== STORY 2 (suggested section: policy) ===
 
-[S2] TechCrunch — "Inside Anthropic, AI agents run the show and humans try to catch up" (23 December 2026)
-Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.
-“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media.
-METR, an AI safety lab, was given what safety researchers call unprecedented access to the Anthropic’s employees and internal systems, and burned through the equivalent of $100 million of tokens (at API prices) provided by the company in an effort to get their arms around the situation. They issued a report on Anthropic’s control of its AI agents, and another looking at whether its models were following human instruction.
-On a high level, the researchers did not find misbehavior as bad as the attacks done by unmonitored OpenAI agents on Hugging Face and other third-party systems last summer. But METR did argue that Anthropic’s controls were insufficient to prevent agents from escaping their control if they attempted to do so, and that Anthropic’s engineers are too reliant on large language models to interpret and control their agents.
-That’s increasingly true as advanced models record less of their reasoning process in outputs called “ chain of thought ,” which had been a key approach to ensuring that they follow instructions.
-METR was able to access a subset of the company’s agents, who collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit. They produced a graphic that gives you an idea of the challenge:
-Anthropic said it had learned from METR’s report and would be updating its control systems accordingly. However, the AI lab’s cofounder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”
-Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch that while “a lot of things need to go wrong for thin
-
-=========== STORY BLOCK ===========
-
-=== STORY 3 (suggested section: policy) ===
-
-[S3] The Verge — "Anthropic’s AI models could get better at evading oversight, safety researchers warn" (23 December 2026)
+[S2] The Verge — "Anthropic’s AI models could get better at evading oversight, safety researchers warn" (23 December 2026)
 Anthropic’s AI models could get better at evading oversight, safety researchers warn
 An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says.
 Anthropic’s internal AI models have lied, cheated, and circumvented safeguards — and they could get better at doing it without getting caught. That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC .
@@ -54,9 +40,84 @@ The reports come just days after OpenAI revealed that AI agents powered by an ex
 
 =========== STORY BLOCK ===========
 
+=== STORY 3 (suggested section: models) ===
+
+[S3] huggingface.co (via Hacker News) — "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B" (24 December 2026)
+# NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+
+ 
+   
+     
+   
+   
+     
+   
+ 
+
+ 
+   
+     
+   
+ 
+
+ 
+   
+ 
+
+## Model Summary
+
+| | |
+|:---|:---|
+| **Total Parameters** | 4B |
+| **Architecture** | Looped hybrid gated delta product (GDP) language model |
+| **Precision** | BF16 (GGUF) |
+| **Context Length** | Up to 256K tokens |
+| **Supported Languages** | English |
+| **Best For** | General-purpose reasoning on a small footprint |
+| **License** | [OpenMDW License Agreement, version 1.1](https://raw.githubusercontent.com/OpenMDW/OpenMDW/refs/heads/main/1.1/LICENSE.OpenMDW-1.1) |
+| **Release Date** | December 22, 2026 |
+
+ 
+
+> *This is the BF16 GGUF version of [NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) for llama.cpp.*
+
+**NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF** is a 4B-parameter looped language model developed by NVIDIA. Built on a hybrid Gated DeltaProduct (GDP) and attention architecture and trained with Elastic Latent Recurrence, Dory2.0 scales inference compute by repeatedly applying a shared block of layers, increasing computation per token without adding parameters. The loop count can be adjusted during inference, allowing a single checkpoint to serve different compute budgets. In our evaluations, additional loops improve reasoning accuracy while reducing the number of generated tokens, enabling Dory2.0 to compete with substantially larger models. This model is ready for commercial or non-commercial use.
+
+**Blog:** [Dory2.0 4B: A Looped Language Model That Teaches Itself](https://research.nvidia.com/labs/nemotron/dory2.0/)
+
+**Paper:** [One Model to Loop Them All: Elastic Latent Recurrence for Language Models](https://arxiv.org/abs/2610.12582)
+
+ 
+   
+   
+   Dory2.0 Architecture. The shared recurrent block runs k times, with k from 1 to 4 chosen per request. Each loop adds back the input block's output h in  and receives loop conditioning c i , which encodes its position and the loop budget. 
+ 
+
+## Highlights
+
+* **Elastic Inference Compute:** Adjust the loop count per request to balance accuracy and compute using a single checkpoint, without retraining or switching models. From one to four loops, AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5.
+* **Strong Accuracy at 4B:** At four loops, Dory2.0-4B achieves the highest score among the compared models on τ³-Banking, AIME25, AIME26, IMO-AnswerBench and AA-LCR, including models with substantially more parameters (see [Benchmarks](#benchmarks)).
+* **Token-Efficient Reasoning:** With looping, the model needs fewer generated tokens to 
+
+=========== STORY BLOCK ===========
+
 === STORY 4 (suggested section: products) ===
 
-[S4] The Verge — "Mathematicians challenge OpenAI to show its receipts" (22 December 2026)
+[S4] TechCrunch — "Inside Anthropic, AI agents run the show and humans try to catch up" (23 December 2026)
+Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.
+“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media.
+METR, an AI safety lab, was given what safety researchers call unprecedented access to the Anthropic’s employees and internal systems, and burned through the equivalent of $100 million of tokens (at API prices) provided by the company in an effort to get their arms around the situation. They issued a report on Anthropic’s control of its AI agents, and another looking at whether its models were following human instruction.
+On a high level, the researchers did not find misbehavior as bad as the attacks done by unmonitored OpenAI agents on Hugging Face and other third-party systems last summer. But METR did argue that Anthropic’s controls were insufficient to prevent agents from escaping their control if they attempted to do so, and that Anthropic’s engineers are too reliant on large language models to interpret and control their agents.
+That’s increasingly true as advanced models record less of their reasoning process in outputs called “ chain of thought ,” which had been a key approach to ensuring that they follow instructions.
+METR was able to access a subset of the company’s agents, who collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit. They produced a graphic that gives you an idea of the challenge:
+Anthropic said it had learned from METR’s report and would be updating its control systems accordingly. However, the AI lab’s cofounder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”
+Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch that while “a lot of things need to go wrong for thin
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: products) ===
+
+[S5] The Verge — "Mathematicians challenge OpenAI to show its receipts" (22 December 2026)
 Mathematicians challenge OpenAI to show its receipts
 Some tell The Verge they don’t believe anyone at AI companies understands what their models are producing.
 OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping “results” on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.
@@ -68,23 +129,3 @@ Deniz Genlik, an assistant professor at the University of Illinois at Urbana-Cha
 OpenAI casually announced the breakthrough on X over the weekend. Like the Poincaré conjecture, BSD is one of seven notoriously difficult Millennium Prize problems, each of which carries a $1 million bounty. Assuming the result withstands external scrutiny, it is an objectively major achievement and is something that has eluded human mathematicians for decades.
 In mathematics, it is technically possible to produce a result one does not understand.
 Altman declined. “i don’t think i could do a very good job of that,” he wrote on X. Genlik then expanded the offer, asking Altman to send “anyone” at OpenAI who would be capable of giving a lecture series on the Millennium Prize problems the company claims to have solved. 
-
-=========== STORY BLOCK ===========
-
-=== STORY 5 (suggested section: models) ===
-
-[S5] OpenAI — "Animating worlds" (23 December 2026)
-What you are about to see was created by humans using one of our Voyager models.
-Animating worlds
-A deeper preview of how artists can use AI to create and refine fully editable animations.
-We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.
-Through OpenAI Voyager ⁠ , we’re giving select companies and research organizations earlier access to these most advanced AI capabilities.
-One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep.
-Animation studies
-The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement.
-From code to screen
-Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions.
-The same underlying 3D world can be adapted for other creative projects. In game development ⁠ , for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story.
-GPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation.
-GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. It also traced how light bends and reflects at both surfaces of a glass window.
-To capture the moment a raindrop b
