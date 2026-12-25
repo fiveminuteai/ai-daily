@@ -438,7 +438,13 @@ def make_chain(cfg: dict, provider: str | None, minutes: float, turn: int = 0) -
         s = cfg["settings"]
         base = next(p for p in site["providers"] if p["name"] == "gemini")
         providers = [Provider(name="gemini", base_url=base["base_url"], model=m, key_env=base["key_env"], timeout=180,
-                              min_interval_s=float(s["min_interval_s"]), extra=s.get("extra")) for m in [*s["models"][turn:], *s["models"][:turn]]] if cloud_allowed() else []
+                              min_interval_s=float(s["min_interval_s"]), extra=s.get("extra")) for m in [*s["models"][turn:], *s["models"][:turn]]]
+        # 25 Dec 2026: the Flash models' free day (about 20 calls each) was gone before this step on 23-25 Dec; Gemma has
+        # its own, larger free limit, so it writes when they are spent. It takes no thinking setting and no system message.
+        providers += [Provider(name="gemini", base_url=base["base_url"], model=m, key_env=base["key_env"], timeout=180,
+                               min_interval_s=float(s.get("fallback_interval_s", 60)), system_in_user=True)
+                      for m in s.get("fallback_models", [])]
+        providers = providers if cloud_allowed() else []
     chain = Chain(providers)
     chain.ROUND_WAITS = (45,)
     chain.deadline = time.monotonic() + minutes * 60

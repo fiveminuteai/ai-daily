@@ -258,6 +258,10 @@ def test_only_gemini_is_used_in_the_cloud(monkeypatch):
     chain = F.make_chain(F.load_config(), None, 1)
     assert chain.providers and {p.name for p in chain.providers} == {"gemini"}
     assert F.make_chain(F.load_config(), None, 1, turn=1).providers[0].model != chain.providers[0].model
+    # 25 Dec 2026: Gemma writes only once every Flash model is spent, whatever the turn, with no thinking setting
+    for turn in (0, 1):
+        last = F.make_chain(F.load_config(), None, 1, turn=turn).providers[-1]
+        assert last.model.startswith("gemma") and last.system_in_user and not last.extra
 
 
 def test_the_config_is_sound():

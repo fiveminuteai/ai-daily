@@ -71,3 +71,40 @@ def test_the_config_lists_the_35b_first_then_the_7b():
     from fma.llm import providers_from_config
     local = [p for p in providers_from_config(config.site_config()) if p.local]
     assert [(p.model, p.api) for p in local] == [("qwen3.6-35b-a3b", "openai"), ("qwen2.5:7b", "ollama")]
+
+
+def test_a_daily_429_names_the_quota_it_hit(monkeypatch, caplog):
+    """25 Dec 2026: the field pages starved for three days; the log must say which limit (day or minute, model or project)."""
+    import pytest as _p
+    from fma import llm
+
+    class R:
+        status_code, headers, ok = 429, {}, False
+        text = ('{"error": {"code": 429, "message": "You exceeded your current quota", "details": [{"violations": [{'
+                '"quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests", '
+                '"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier", '
+                '"quotaDimensions": {"location": "global", "model": "gemini-3.8-flash"}}]}]}}')
+    monkeypatch.setattr(llm.requests, "post", lambda *a, **k: R())
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    monkeypatch.setenv("FAKE_KEY", "k")
+    p = llm.Provider(name="gemini", base_url="https://x/", model="gemini-3.8-flash", key_env="FAKE_KEY")
+    with caplog.at_level("WARNING"), _p.raises(llm.LLMError, match="daily limit"):
+        p._openai("s", "u", 0.3, True)
+    assert "quotaId=GenerateRequestsPerDayPerProjectPerModel-FreeTier" in caplog.text and "model=gemini-3.8-flash" in caplog.text
+    assert llm.quota_named("plain   busy  text") == "plain busy text"
+
+
+def test_system_in_user_sends_one_user_message(monkeypatch):
+    from fma import llm
+    sent = []
+
+    class R:
+        status_code, headers, ok, text = 200, {}, True, ""
+
+        def json(self):
+            return {"choices": [{"finish_reason": "stop", "message": {"content": "{}"}}], "usage": {}}
+    monkeypatch.setattr(llm.requests, "post", lambda *a, **k: sent.append(k["json"]) or R())
+    monkeypatch.setenv("FAKE_KEY", "k")
+    llm.Provider(name="gemini", base_url="https://x/", model="gemma-4-31b-it", key_env="FAKE_KEY",
+                 system_in_user=True)._openai("RULES", "STORY", 0.3, True)
+    assert sent[0]["messages"] == [{"role": "user", "content": "RULES\n\nSTORY"}] and "reasoning_effort" not in sent[0]

@@ -101,6 +101,9 @@ class Provider:
     # 19 Nov 2026: "local" says the model runs on this machine; "api" says how to talk to it. Ollama has its own API;
     # the 35B on llama.cpp (aicli's start-llama.ps1) speaks the OpenAI one.
     api: str = "ollama"
+    # 25 Dec 2026: Gemma on Google's API refuses a system message ("developer instruction is not enabled"), so its
+    # instructions go at the top of the user message instead
+    system_in_user: bool = False
     _last_call: float = 0.0
     exhausted: bool = False         # hit a daily limit during this run; skipped from then on
 
@@ -136,8 +139,9 @@ class Provider:
         return self._openai(system, user, temperature, want_json, careful)
 
     def _openai(self, system, user, temperature, want_json, careful=False) -> str:
-        body = {"model": self.model, "temperature": temperature,
-                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        messages = ([{"role": "user", "content": f"{system}\n\n{user}"}] if self.system_in_user else
+                    [{"role": "system", "content": system}, {"role": "user", "content": user}])
+        body = {"model": self.model, "temperature": temperature, "messages": messages}
         if want_json:
             body["response_format"] = {"type": "json_object"}
         body.update(self.extra or {})
@@ -171,6 +175,9 @@ class Provider:
                                                   or wait > 600)
                 if daily:                         # a daily cap won't clear in minutes: hand over to the next provider
                     self.exhausted = True
+                    # 25 Dec 2026: say which limit it was (per day or minute, per model or project), so a shared
+                    # quota can be told from our own use. Google's reply names the quota; it never holds the key.
+                    log.warning("%s %s limit: %s", self.name, self.model, quota_named(r.text))
                     raise LLMError(f"{self.name} daily limit reached (HTTP 429)")
                 pause = min(90.0, max(wait + 1, 20 * (attempt + 1)))
                 log.warning("%s HTTP %s, waiting %.0fs before retrying", self.name, r.status_code, pause)
@@ -246,6 +253,12 @@ def parse_json(text: str) -> dict:
         if start >= 0 and end > start:
             return json.loads(text[start : end + 1])
         raise
+
+
+def quota_named(text: str) -> str:
+    """The quota a 429 reply names (Google: quotaMetric, quotaId, quotaDimensions), or the start of the reply."""
+    found = re.findall(r'"(quotaMetric|quotaId|model|location)"\s*:\s*"([^"]{1,120})"', text)
+    return ", ".join(f"{k}={v}" for k, v in dict.fromkeys(found)) or " ".join(text.split())[:300]
 
 
 class Chain:
