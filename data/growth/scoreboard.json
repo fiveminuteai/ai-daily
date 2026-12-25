@@ -1,14 +1,14 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "window": [
-  "2026-12-18",
-  "2026-12-24"
+  "2026-12-19",
+  "2026-12-25"
  ],
  "this_week": {
   "reels": 27,
-  "reach": 100,
+  "reach": 96,
   "skip_rate": 44.6,
-  "avg_watch_s": 7.3,
+  "avg_watch_s": 7.0,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -16,10 +16,10 @@
   "follows_per_week": 2
  },
  "last_week": {
-  "reels": 27,
-  "reach": 33,
-  "skip_rate": 55.4,
-  "avg_watch_s": 5.6,
+  "reels": 26,
+  "reach": 32.5,
+  "skip_rate": 53.7,
+  "avg_watch_s": 6.2,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -36,7 +36,7 @@
   },
   {
    "metric": "avg_watch_s",
-   "value": 7.3,
+   "value": 7.0,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -65,6 +65,34 @@
  ],
  "best": [
   {
+   "id": "18088324352584780",
+   "day": "2026-12-24",
+   "caption": "Mathematicians are asking AI labs to formally present and explain their claimed solutions ",
+   "reach": 11,
+   "skip_rate": 18.2,
+   "avg_watch_s": 14.0,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-24-reel-3",
+   "youtube": null
+  },
+  {
+   "id": "17983369035148276",
+   "day": "2026-12-24",
+   "caption": "Anthropic's agents outpace human oversight.",
+   "reach": 5,
+   "skip_rate": 20,
+   "avg_watch_s": 12.4,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-24-reel-2",
+   "youtube": null
+  },
+  {
    "id": "17936059698204462",
    "day": "2026-12-20",
    "caption": "Google routes Free users to Helium, cutting token use.",
@@ -76,34 +104,6 @@
    "saves_per_1k": 3.9,
    "comments": 0,
    "ours": "2026-12-20-reel-2",
-   "youtube": null
-  },
-  {
-   "id": "18010699905007029",
-   "day": "2026-12-20",
-   "caption": "Anthropic blocks pre-training on Opus model.",
-   "reach": 182,
-   "skip_rate": 41.5,
-   "avg_watch_s": 10.3,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-20-reel-4",
-   "youtube": null
-  },
-  {
-   "id": "17983369035148276",
-   "day": "2026-12-24",
-   "caption": "Anthropic's agents outpace human oversight.",
-   "reach": 4,
-   "skip_rate": 25,
-   "avg_watch_s": 9.9,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-24-reel-2",
    "youtube": null
   }
  ]
