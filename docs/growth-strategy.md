@@ -82,7 +82,7 @@ week's bottleneck, and the week's one change goes there.
 | Visual | Cover headline with lit words, the cast, the number panel | `fma/cover.py`, Remotion |
 | CTA | One action by goal: save a how-to, send to a colleague (job, skills, tools), send to a friend | `cta_for`; the comment question stays |
 | Learn | Which pains and hook formulas hold viewers, by watch time and reach | `fma/learn.py` features `pain`, `hook type` |
-| Market | The week's most-watched AI Shorts in the US and India, as hook ideas only | `fma/market.py` (needs `YOUTUBE_API_KEY`) |
+| Market | OFF since 26 Dec 2026 (terms review: one Google project, no rankings of YouTube numbers); it never ran | `fma/market.py` |
 
 ## 4b-2. Pacing (9 Nov 2026)
 

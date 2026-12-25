@@ -113,3 +113,11 @@ def test_pacing_measures_hook_longest_line_and_length():
 def test_learning_measures_pace():
     from fma import learn
     assert "pace" in learn.FEATURES
+
+
+def test_market_scout_stays_off_even_with_a_key(monkeypatch, capsys):
+    """26 Dec 2026 terms review: one Google project only, and no rankings built from YouTube's numbers."""
+    from fma import market
+    monkeypatch.setenv("YOUTUBE_API_KEY", "x")
+    monkeypatch.setattr(market, "scout", lambda *a, **k: (_ for _ in ()).throw(AssertionError("called YouTube")))
+    assert market.main([]) == 0 and "off" in capsys.readouterr().out

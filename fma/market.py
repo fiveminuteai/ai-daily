@@ -23,6 +23,7 @@ QUERIES = ["AI news", "ChatGPT", "OpenAI", "Google Gemini AI", "AI tools"]
 REGIONS = ["US", "IN"]               # US first: the audience that pays most; India: our home audience
 SHORT_MAX_S = 180
 TOP_N = 20
+OFF = True
 
 
 def _secs(iso: str) -> float:
@@ -69,6 +70,12 @@ def scout(http, key: str, now: datetime | None = None) -> dict:
 def main(argv=None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    # 26 Dec 2026, terms review (CHANNEL-SAFETY-RULES.md section 12): off for good. A ranking of other channels' Shorts
+    # by YouTube's view counts is a score built from YouTube's numbers, and the key would have to come from a second
+    # Google project, while fma-uploader is the only one this program may use. The secret never existed, so it never ran.
+    if OFF:
+        print("market scout off (terms review, 26 Dec 2026)")
+        return 0
     key = os.environ.get("YOUTUBE_API_KEY")
     if not key:
         print("YOUTUBE_API_KEY not set: market scout off")
