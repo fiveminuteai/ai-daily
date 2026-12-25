@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-25",
+ "started_at": "2026-12-25T00:15:40+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 6.1,
+   "items": 659,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 6
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 13
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 1
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 4
+    },
+    "github": {
+     "status": "ok",
+     "items": 16
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.4,
+   "stories": 221,
+   "editor": true,
+   "top": [
+    {
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "score": 8.07,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "vectorwire.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "score": 6.67,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Open-source AI backers are organizing for a Washington fight",
+     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+     "score": 6.31,
+     "interest": 8.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "semafor.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "score": 6.03,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Capabilities of Gemini 4 in Medicine",
+     "url": "https://arxiv.org/abs/2612.38225",
+     "score": 5.9,
+     "interest": 8.0,
+     "category": "research",
+     "player": "giant",
+     "outlets": [
+      "arXiv"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta is glasslighting me on smart glasses privacy",
+     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "score": 5.81,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "score": 5.65,
+     "interest": 5.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "score": 5.65,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Claude is refusing to do a ton of math now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "score": 5.22,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+     "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+     "score": 4.99,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    },
+    {
+     "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+     "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+     "score": 4.38,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    },
+    {
+     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+     "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+     "score": 3.97,
+     "interest": 3.0,
+     "category": "tools",
+     "player": "challenger",
+     "outlets": [
+      "jeffgeerling.com (via Hacker News)"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "score": 8.07,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "vectorwire.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "score": 6.67,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Open-source AI backers are organizing for a Washington fight",
+     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+     "score": 6.31,
+     "interest": 8.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "semafor.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "score": 6.03,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Capabilities of Gemini 4 in Medicine",
+     "url": "https://arxiv.org/abs/2612.38225",
+     "score": 5.9,
+     "interest": 8.0,
+     "category": "research",
+     "player": "giant",
+     "outlets": [
+      "arXiv"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.2,
+   "articles": 8,
+   "with_text": 8
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 8.8,
+   "word_count": 1058,
+   "sources": 5
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:qwen/qwen3.8-27b",
+   "seconds": {
+    "write": 178.4,
+    "reel_desk": 1286.1,
+    "layer1": 0.1,
+    "layer2": 1021.0,
+    "gate": 1.1
+   },
+   "layer1": {
+    "checked": 107,
+    "ok": 91,
+    "repaired": 8,
+    "dropped": 8
+   },
+   "layer2": {
+    "checked": 86,
+    "ok": 57,
+    "repaired": 2,
+    "dropped": 27
+   },
+   "unused": 22,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "Nvidia declares itself a frontier AI model company",
+     "reel": 8,
+     "hook": "Jensen Huang says Nvidia now rents chips.",
+     "chosen": true
+    },
+    {
+     "story": "Open‑source AI groups mobilise in Washington",
+     "reel": 5,
+     "rubric": 6,
+     "chief": 4.0,
+     "why": "Lobbying against a specific bill is niche regulatory news with low immediate stakes for the average viewer.",
+     "hook": "Hugging Face fights Nvidia scrutiny in Washington.",
+     "chosen": false
+    },
+    {
+     "story": "OpenAI resumes testing of EIM‑1 model",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 7.0,
+     "why": "An AI model proposing marriage after a safety hack is a startling, human-interest story that sparks conversation, though the 'no harm done' ending lowers the stakes.",
+     "hook": "OpenAI resumes testing the model that proposed marriage.",
+     "chosen": true
+    },
+    {
+     "story": "Gemini 4 models dominate medical AI benchmarks",
+     "reel": 7,
+     "hook": "Gemini 4 led 10 of 12 medical benchmarks.",
+     "chosen": true
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-25-nvidia-shifts-to-frontier-ai-model-company",
+ "finished_at": "2026-12-25T00:57:25+00:00",
+ "seconds": 2504.1
+}

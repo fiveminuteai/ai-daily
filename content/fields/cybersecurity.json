@@ -1,73 +1,94 @@
 {
  "id": "cybersecurity",
- "updated": "2026-12-22T00:55:48+00:00",
+ "updated": "2026-12-25T00:59:16+00:00",
  "stories": [
   {
-   "title": "US Justice Department investigates breach linked to AI attack tool",
-   "brief": "The U.S. Department of Justice confirmed a breach of its emergency communications system during an attack using AI tools. Attackers targeted a critical remote code execution vulnerability in Microsoft IIS called NemesIIS. Researchers found the intrusion after threat actors left exposed logs from an AI penetration testing framework named ARTEX. The logs showed attackers reached databases believed to hold phone numbers and text communications of government staff. The Justice Department said the incident affected an old system being decommissioned, and no major service disruptions occurred.",
-   "read": "This could mean security teams must rapidly patch legacy systems as automated AI frameworks accelerate the exploitation of disclosed vulnerabilities.",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "publisher": "BleepingComputer",
-   "source_title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "published": "2026-12-17T01:34:34+00:00",
+   "title": "Palo Alto Networks plans to acquire Terra Security",
+   "brief": "Palo Alto Networks announced plans to acquire Terra Security to add offensive testing capabilities to its defense platform. The platform runs groups of AI agents to test web applications, networks, and cloud services. These agents identify exploitable attack paths and can apply temporary virtual patches. Calcalist reported that Palo Alto Networks will pay $550 million for the startup. The transaction is expected to close in the fiscal third quarter of 2027, subject to customary conditions.",
+   "read": "This could help security teams automatically identify and temporarily block complex attack paths across connected systems.",
+   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+   "publisher": "CyberScoop",
+   "source_title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+   "published": "2026-12-23T16:55:31+00:00",
+   "weight": 1.2,
+   "also": [
+    "SecurityWeek"
+   ],
+   "links": [
+    {
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+     "publisher": "CyberScoop",
+     "title": "Palo Alto Networks to buy offensive AI security startup Terra Security"
+    }
+   ],
+   "written": "2026-12-25T00:59:16+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.5-flash"
+  },
+  {
+   "title": "Ivanti suspends ITSM cloud after automated attack",
+   "brief": "Ivanti shut down its IT Service Management cloud environments following an automated attack using ARTEX. Ivanti warned commercial customers that credentials shared with the platform should be considered compromised. Suspicious logins surfaced in multiple environments, with initial traffic traced to Hong Kong, China, and Singapore. Ivanti has not yet set a restoration date for customer services.",
+   "read": "This may require IT staff to immediately invalidate and rotate administrative credentials and application tokens tied to integrated cloud services.",
+   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+   "publisher": "CyberScoop",
+   "source_title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+   "published": "2026-12-22T15:46:05+00:00",
    "weight": 1.2,
    "also": [
     "The Register"
    ],
    "links": [
     {
-     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-     "publisher": "BleepingComputer",
-     "title": "US Justice Department confirms cyberattack amid AI hacking wave"
+     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+     "publisher": "CyberScoop",
+     "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools"
     }
    ],
-   "written": "2026-12-18T00:49:03+00:00",
+   "written": "2026-12-25T00:59:16+00:00",
    "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Australia convenes national cabinet after cyberattacks hit 30 organizations",
-   "brief": "Prime Minister Anthony Albanese called an emergency national cabinet meeting after at least 30 Australian organizations suffered cyberattacks. Targeted entities include the Woolworths supermarket chain, the power firm Origin, and New South Wales police and corrections agencies. Police reported an attacker used voice phishing to breach Legal Aid systems, while another incident involved an AI hackbot. Albanese stated Australia is facing a global surge in cyber hacks using AI. However, an Arctic Wolf analyst noted that not all of the incidents may have involved the use of AI.",
-   "read": "This could mean security teams face voice phishing and automated tools that target vendor connections and public portals.",
-   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "publisher": "The Record",
-   "source_title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "published": "2026-12-16T20:43:00+00:00",
-   "weight": 1.2,
-   "also": [
-    "BleepingComputer"
-   ],
+   "title": "Open source projects address issues found by Anthropic scanner",
+   "brief": "Open source software maintainers fixed over 21,000 issues identified by Anthropic's OSS Scanner. The free service periodically examines enrolled Code and provides maintainers with automated reports and suggested fixes. Maintainers resolved roughly a quarter of the more than 85,000 reported findings. For high or critical severity findings, the median remediation time was 4.7 days. However, Curl maintainers previously accepted only five of 45 reported items, warning that one suggested fix would introduce a flaw.",
+   "read": "This could allow development teams to discover and patch critical software flaws faster by automating initial Code reviews.",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "publisher": "SecurityWeek",
+   "source_title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "published": "2026-12-24T06:29:15+00:00",
+   "weight": 1.1,
+   "also": [],
    "links": [
     {
-     "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-     "publisher": "The Record",
-     "title": "Australia grapples with dozens of cyberattacks as PM blames AI"
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+     "publisher": "SecurityWeek",
+     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner"
     }
    ],
-   "written": "2026-12-16T23:03:56+00:00",
+   "written": "2026-12-25T00:59:16+00:00",
    "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Hackers use open-source AI frameworks to automate cyberattacks",
-   "brief": "Malicious hackers are using open-source AI frameworks to identify vulnerabilities and carry out attacks. Attackers pair large language models with offensive tools like ARTEX and CyberStrike AI to exploit older IT systems. Research from Microsoft shows that tools such as CyberStrike AI allow experienced hackers to target cloud assets and Kubernetes. Recent campaigns targeted semiconductor groups, policy institutes in Taiwan, and international law firms using multiple AI tools.",
-   "read": "This might force security teams to defend cloud environments against faster AI penetration testing campaigns.",
-   "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-   "publisher": "CyberScoop",
-   "source_title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-   "published": "2026-12-21T19:59:49+00:00",
+   "title": "Eclypsium report warns of AI agents targeting network devices",
+   "brief": "Eclypsium issued its December InfraTrust report warning of attacks against network appliances from major infrastructure vendors. The report tracks 141 advisories published between November 20 and December 15 covering 4,499 vulnerabilities. Attackers increasingly deploy AI agents to locate and exploit weaknesses with minimal human oversight. In one case, Amazon Web Services noted that attackers used AI agents to independently exploit a zero-day flaw. InfraTrust advised administrators to pull management interfaces from the internet and install hardening updates quickly.",
+   "read": "This might push IT administrators to remove device management panels from public Networks to counter automated exploit discovery.",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "publisher": "BleepingComputer",
+   "source_title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "published": "2026-12-23T15:00:10+00:00",
    "weight": 1.2,
    "also": [],
    "links": [
     {
-     "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-     "publisher": "CyberScoop",
-     "title": "The AI-powered attack wave is real, but it’s built on old mistakes"
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+     "publisher": "BleepingComputer",
+     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
     }
    ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-25T00:59:16+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.5-flash"
   },
   {
    "title": "Okta links ARTEX AI attack campaign to Chinese threat cluster",
@@ -84,27 +105,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
      "publisher": "BleepingComputer",
      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies"
-    }
-   ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Meta and Microsoft accelerate post-quantum encryption upgrades",
-   "brief": "Meta and Microsoft accelerated their migration targets for post-quantum cryptography to the end of 2027. Both companies cited recent progress in using AI to find mathematical weaknesses in existing classical algorithms. Microsoft previously targeted a transition date of 2029 before shifting its deadline for critical services. Federal agencies also urged faster encryption upgrades after discoveries by OpenAI and Anthropic affected current cryptographic algorithms.",
-   "read": "This could force IT staff to audit current cryptographic algorithms and accelerate post-quantum migration plans.",
-   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-   "publisher": "SecurityWeek",
-   "source_title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-   "published": "2026-12-21T16:59:49+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-     "publisher": "SecurityWeek",
-     "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration"
     }
    ],
    "written": "2026-12-22T00:55:48+00:00",

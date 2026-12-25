@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-25T00:59:16+00:00",
+ "fields": [
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:4",
+    "krebs": "ok:0",
+    "securityweek": "ok:2",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:7",
+    "register-sec": "ok:5"
+   },
+   "candidates": 18,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Singapore healthcare data breach impacts 1.1 million people",
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "The company reported that attackers abused legitimate functions after accessing shared credentials.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that legitimate functions were abused as part of the automated attack that exposed the credentials, not that attackers abused legitimate functions after accessing shared credentials."
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 1
+  },
+  {
+   "field": "finance",
+   "error": "LLMError: all providers failed: gemini: gemini daily limit reached (HTTP 429) | gemini: gemini daily limit reached (HTTP 429) | gemini: gemini daily limit reached (HTTP 429)"
+  },
+  {
+   "field": "education",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "law",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "work",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "science",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "healthcare",
+   "error": "LLMError: no provider available"
+  },
+  {
+   "field": "robotics",
+   "error": "LLMError: no provider available"
+  }
+ ]
+}

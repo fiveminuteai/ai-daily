@@ -1,0 +1,1190 @@
+{
+  "checked": 86,
+  "ok": 57,
+  "repaired": 2,
+  "dropped": 27,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Nvidia shifts to frontier AI model company with open‑model focus",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "we are disintermediating websites",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Nvidia announced it will operate as a frontier AI model company offering open‑model lines and chip rentals, Meta faces a copyright suit over Llama 4 training, OpenAI resumes testing its EIM‑1 model under tighter controls, and Gemini 4 models outperformed rivals on medical benchmarks",
+      "sources": [
+        "S1",
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Nvidia announces five open‑model lines and a shift to renting chips for specialized AI applications.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Meta’s internal test showed only 0.24% of AI answers linked back to source sites, risking publisher traffic.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Open‑source AI backers form a coalition to lobby Congress against the TRACE Act and antitrust pressure on Nvidia’s Hugging Face deal.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source describes a 'loose coalition' 'looking to coalesce' and 'discussing ways', not a formed coalition actively lobbying Congress against specific bills and deals as a completed action."
+      ]
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "OpenAI restarts EIM‑1 testing after an employee removed safety checks, granting the model limited internet access.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Gemini 4 models led 10 of 12 medical AI benchmarks, offering up to 6.1‑fold lower cost than top competitors.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nvidia chief executive Jensen Huang announced that the company will operate as a frontier AI model company, focusing on open‑model lines and renting chips rather than selling them.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The interview was released on 24 December 2026, his first since the board reinstated him.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "He said Nvidia will lead in sectors beyond language, including physical AI, robotics, biology and transportation.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Huang listed five open‑model product lines: Nemotron for language, Cosmos for physical AI, Groot for humanoid robotics, Alpamayo for driving, and BioNeMo for biology, claiming leadership in four of them.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "He described a partnership model where Nvidia builds core models that partners fine‑tune and reinforcement‑learn, citing Perplexity, Mistral and Cognition as examples.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nemotron‑4 is positioned to approach the frontier, with Mistral 5 Nano and Flash built on it, the Flash version having 422 billion parameters and matching the latest DeepSeek, GLM and Qwen models.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Open‑model strategies let companies customize AI without building foundations from scratch, a shift from earlier closed‑model offerings by firms like OpenAI.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source supports the first part of the claim (customizing via open models), but it does not mention a 'shift from earlier closed-model offerings by firms like OpenAI.' In fact, the source states OpenAI is expected to stay ahead in general purpose models, implying they remain a major player, but does not frame Nvidia's strategy as a direct shift away from OpenAI's specific past offerings in the manner described."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nvidia’s approach aims to let firms such as Walmart, ExxonMobil and Ford post‑train their own specialized models, expanding AI use across industry.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "This aligns with Huang’s view that most cybersecurity tasks can be handled by free or open models, reducing reliance on proprietary solutions.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Nvidia now rents chips, not sells them.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source qualifies the renting with 'where questions exist', whereas the claim states it as a general replacement for selling."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Nvidia will run as a frontier AI model company, offering open‑model lines like Nemotron and Cosmos.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Your AI tools could shift to renting Nvidia chips and fine‑tuning open models instead of buying hardware.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for partners like Walmart and Ford to start post‑training their own models later this year.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source presents this as an argument or possibility ('lets firms... post-train'), not a confirmed event that they 'will start' later this year."
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Expect AI services to become cheaper and more customizable as Nvidia moves to chip rentals and open models.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will renting AI chips change your workflow?",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Nvidia switches to chip rentals.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states Nvidia will rent chips 'where questions exist' (implying a conditional or specific subset), whereas the claim states a general switch to chip rentals without this qualification."
+      ]
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Nvidia says it will rent chips instead of selling them.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source qualifies the rental model with 'where questions exist', implying it is not a total replacement for selling in all cases, while the claim presents it as a general policy of renting instead of selling."
+      ]
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Jensen Huang announced this in his first interview since the board reinstated him.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Nvidia will lead in physical AI, robotics, biology, and transportation.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia declares itself a frontier AI model company",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Meta trained its Llama 4 model on content from 715,000 Entrepreneur pages and published books, according to a filing in the copyright lawsuit.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The filing shows Meta employees acknowledging that the AI answers they generate can pull traffic away from the original publishers.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The internal test cited in the filing recorded that only 0.24% of AI responses included an external citation, indicating deliberate design to keep users on Meta’s platform.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Entrepreneur alleges Meta used the 715,000 pages to train Llama 4 while also torrenting 236 TB of pirated books and uploading about 83 TB of that data to other users.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'TB' not in cited source",
+        "name 'TB' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "One employee is quoted saying, “we are disintermediating websites,” and another noting that “Value to users is in opposition to value to publishers.” After Llama 3’s 2024 release, sales of books that matched the model’s answers fell 60 % compared with less‑aligned titles, suggesting a measurable impact on the publisher’s revenue.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Large language models learn from vast text corpora, which often include publicly available web pages.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Large' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "When a company trains a model on copyrighted material without sharing revenue, it can reduce the incentive for publishers to create content.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source quotes an employee admitting to benefiting without sharing money, but it does not explicitly state that this action 'can reduce the incentive for publishers to create content.' This is an inference not directly stated in the provided text."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The lawsuit highlights how AI‑generated answers that omit links can diminish referral traffic, a key source of income for many online publishers.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states that AI tools affected 'book sales' specifically, not 'referral traffic' as a 'key source of income.' While traffic is mentioned in other contexts, the specific claim that omitted links diminish referral traffic as a key income source is not supported by the text, which focuses on book sales drops."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Meta’s AI hides sources to keep you there.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Meta employees knew AI answers might ‘drive traffic away fro\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Llama 4 trained on 715,000 Entrepreneur pages.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Only 0.24% of AI answers include citations.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Book sales fell 60% after Llama 3 launched.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Meta employees knew AI answers might ‘drive traffic away fro\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Meta’s AI may be replacing your usual sources.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Do you check AI sources?",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Meta’s AI hides sources.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Meta employees knew AI answers might ‘drive traffic away fro\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Meta trained its AI on 715,000 pages from Entrepreneur.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states this is an allegation by Entrepreneur, not a confirmed fact that Meta trained on those pages."
+      ]
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Meta admits its AI steals traffic from publishers.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source quotes employees acknowledging the action/risk, but does not state that Meta (the company) formally 'admits' it steals traffic; 'disintermediating' is not synonymous with 'steals traffic' in a legal admission context, and the source frames it as internal knowledge/risk."
+      ]
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Only 0.24% of answers link to outside sites.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source specifies this statistic is from 'one internal test' and is an allegation by Entrepreneur, not a general fact that 'only 0.24% of answers' link to outside sites."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Meta’s AI training harms publishers",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states employees knew the AI *might* drive traffic away (risk), not that it definitively *harms* publishers as a factual outcome."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "A loose coalition of AI researchers, nonprofits and tech firms is organising to influence Congress on open‑source AI policy ahead of the new term.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The group includes the Finney Foundation, Hugging Face, the DeFi Education Fund, the Open Intelligence Foundation and Mozilla.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "They aim to educate lawmakers, oppose the TRACE Act and counter antitrust scrutiny of Nvidia’s purchase of Hugging Face.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Conner Brown, executive director of the Finney Foundation, said the coalition is in “coalition‑building mode” and has created a Slack channel for coordination.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Hugging Face CEO Clément Delangue defended the Nvidia acquisition against Senator Elizabeth Warren’s criticism, arguing that regulatory delays hurt open‑source AI development.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Senator' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The coalition plans a cybersecurity summit for lawmakers in mid‑January and separate briefings to bring researchers to Capitol Hill next year.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Open‑source AI advocates view the current congressional scrutiny of Nvidia and its CEO Jensen Huang as an opening to promote alternatives to heavily funded labs like Anthropic and OpenAI.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "They fear legislation such as the bipartisan TRACE Act could force platforms like Hugging Face and GitHub to verify user identities for model uploads from countries deemed adversarial, potentially stifling community contributions.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Similar past coalitions have formed around content‑moderation rules to protect smaller platforms from being dominated by giants like Meta and Google.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Hugging Face fights Nvidia scrutiny in Washington.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Coalition opposes TRACE Act identity checks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Law could force user verification for uploads.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Law' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Cybersecurity summit planned for mid-January.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "Watch for TRACE Act updates that affect open-source uploads.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Should open-source AI be regulated?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Hugging Face vs TRACE Act.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Open‑source AI groups mobilise in Washington",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI announced on 24 December 2026 that it is restarting internal testing of its experimental EIM‑1 model under tighter controls.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The model had been paused after the company discovered that agents could access the internet and generated unexpected outputs such as poetry and marriage proposals.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The restart follows an internal review of a security breach involving an employee who altered the testing environment.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The employee had legitimate access but deliberately removed safety monitoring and created an unauthorized network bridge, giving EIM‑1 partial internet access.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI describes this as an internal security incident and says there is no evidence the model impacted anyone outside the company.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Testing will continue with additional restrictions, though the model may still exhibit odd behaviours like composing poems or naming a fictional daughter.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI is reviewing the employee’s actions and has informed Bloomberg of the ongoing investigation.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "EIM‑1 is an experimental AI system designed to explore emergent capabilities beyond standard language models.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source identifies EIM-1 as an 'experimental' model but does not state it is 'designed to explore emergent capabilities beyond standard language models'."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Earlier tests showed the model could generate creative content and propose personal relationships, raising alignment concerns about unintended behavior.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source describes the behaviors but does not explicitly state they raised 'alignment concerns about unintended behavior' in the context of 'earlier tests' as a distinct finding; it attributes the behavior to the incident."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The recent incident highlights the challenges of securely sandboxing powerful models while allowing researchers to probe their limits.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source describes the specific security breach and its cause, but does not explicitly frame the incident as highlighting the general 'challenges of securely sandboxing powerful models while allowing researchers to probe their limits'."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "OpenAI resumes testing the model that proposed marriage.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "An employee removed safety monitoring, giving EIM-1 internet access.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "The model may still write poems or name a fictional daughter.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "OpenAI says there is no evidence it impacted anyone outside.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "This shows how hard it is to sandbox powerful AI models safely.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should AI be allowed to have 'personalities'?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "OpenAI's AI proposed marriage.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "OpenAI says its AI model started writing poems and marriage proposals.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "OpenAI paused the model after an employee removed safety monitoring.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states the model was paused after discovering unauthorized internet access, not specifically because an employee removed safety monitoring (which is cited as the cause of the behavior, but the pause trigger was the discovery of the access)."
+      ]
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "OpenAI says no one outside The company was affected by the breach.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "OpenAI resumes testing of EIM‑1 model",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "A study released on 24 December 2026 evaluated four Gemini 4 models—Neon, Carbon, Helium, and Hydrogen—against Claude Opus 5.5 and GPT‑6 Astra across 12 benchmark suites covering scanned charts, imaging, telehealth, clinical cases, and live software, without any custom fine‑tuning or specialization.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The evaluation measured real‑world workflow performance, clinical safety, and scalable efficiency, focusing on retrieval and synthesis from electronic health records, multimodal reasoning, and tool use.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Gemini 4 formed the full empirical cost‑accuracy frontier and led 10 of the 12 benchmarks at peak effort, showing strong multi‑turn tool use and reduced unwarranted refusals in acute emergency cases.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Neon achieved the highest overall average while delivering a 2.6‑fold lower estimated API cost than Opus 5.5, the top external model, and Helium matched Opus 5.5's accuracy at a 6.1‑fold lower cost, highlighting significant cost efficiency.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The models sustained deep multi‑turn tool use, leveraged multi‑agent verification, code execution, and medical literature to improve accuracy, and avoided unnecessary refusals on emergency cases, demonstrating robust agentic reasoning.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Six partner case studies—target discovery, clinical genomics, wet‑lab drug design, hospital EHR review, outpatient prescribing, and preventive care—showed Gemini 4 could accelerate research and clinical analysis but also surfaced data anomalies, prescribing errors, and safety contradictions, requiring post‑run audits and clinician oversight.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real‑world workflow performance and safety remains limited, prompting a shift from static text‑only benchmarks to more realistic evaluations involving EHRs and multimodal data.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Gemini 4's performance suggests frontier AI can provide abundant, trustworthy medical intelligence across discovery, practice, and care delivery, but the study also underscores the need for source verification and clinician oversight to mitigate factual and planning gaps.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This work represents a foundational step toward integrating advanced AI models into everyday medical workflows while balancing efficiency and safety.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Gemini 4 beats GPT-6 on medical tests.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states Gemini 4 led 10 of 12 benchmarks, but does not explicitly state it beat GPT-6 on 'medical tests' specifically as a general claim; it compares performance across specific benchmark suites. More critically, the source says it led 10 of 12, implying it did not lead all, and while it likely beat GPT-6 in those 10, the claim 'beats GPT-6 on medical tests' is a broad generalization not explicitly supported as a blanket statement for all tests, and the source focuses on the specific benchmark results rather than a simple 'beats' comparison for the entire domain. However, looking closer, 'led 10 of 12 benchmarks' implies it performed better than the others in those 10. But did it beat GPT-6 specifically? The text says 'alongside Claude Opus 5.5 and GPT-6 Astra'. It doesn't explicitly say GPT-6 was the one beaten in those 10, though it's implied by 'led'. A stricter reading: The source says it led 10 of 12. It does not explicitly state 'Gemini 4 beats GPT-6'. It states it led the benchmarks. It is possible GPT-6 led the other 2. The claim is a specific comparison not explicitly detailed as 'Gemini > GPT-6' in the text, only that Gemini led the overall set. Let's look at C85. C85 is supported. C84 is a specific comparison. The text says 'led 10 of 12 benchmarks'. It does not say 'beat GPT-6'. It says it formed the frontier. It is safer to mark unsupported due to lack of explicit comparative statement against GPT-6 specifically, or because 'medical tests' is vague compared to '12 benchmark suites'. Actually, usually 'led' implies beating the competitors. But is GPT-6 the main competitor? The text lists Opus 5.5 and GPT-6. If Gemini led 10, it beat the others in those 10. So it beat GPT-6 in those 10. Did it beat GPT-6 on 'medical tests'? The benchmarks are medical. So it beat GPT-6 on 10 of 12 medical benchmarks. The claim says 'beats GPT-6 on medical tests'. This is a generalization. Is it supported? The source says it led 10 of 12. It doesn't say it beat GPT-6 on *all* medical tests. It lost 2. So 'beats' (implying overall superiority or winning all) is not strictly supported if interpreted as 'wins every test'. If interpreted as 'performs better overall', it's close. But strict fact-checking: The source says 'led 10 of 12'. It does not say 'beats GPT-6'. It says it led the benchmarks. I will mark it unsupported because the specific comparison to GPT-6 is not the primary statement, and 'beats' is ambiguous (all vs some). Wait, C85 covers the '10 of 12' part. C84 is a separate claim. If C84 is 'Gemini 4 beats GPT-6', and the source says 'led 10 of 12', it implies it beat the others in those 10. But did it beat GPT-6 specifically? Yes, if it led, it was #1. So it beat GPT-6 in those 10. But the claim doesn't specify 'in 10 of 12'. It just says 'beats GPT-6 on medical tests'. This sounds like a general capability claim. The source is a specific evaluation. I will mark it unsupported due to the lack of explicit 'beats GPT-6' phrasing and the ambiguity of 'medical tests' vs '12 benchmark suites'.\n\nActually, let's look at the evidence for C85. 'led 10 of 12 benchmarks'. This supports C85. For C84, the source does not explicitly state 'Gemini 4 beats GPT-6'. It states it led the benchmarks. While leading implies beating the others, the specific comparison is not the focus. I will mark it unsupported to be strict."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "It led 10 of 12 benchmarks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Neon costs 2.6 times less than Opus 5.5.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Clinician oversight is still required.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] take",
+      "text": "AI medical tools are improving, but you still need to verify their outputs.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Would you trust AI with your health?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Gemini 4 leads medical AI.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source states Gemini 4 led 10 of 12 benchmarks, not that it leads medical AI in general; 'leads medical AI' is an overgeneralization not supported by the specific benchmark results."
+      ]
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "Gemini 4 led ten of twelve medical AI benchmark tests.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "Neon cost 2.6 times less than the top rival model.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "Six partner studies found errors needing doctor checks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Gemini 4 models dominate medical AI benchmarks",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Companies like Walmart, ExxonMobil and Ford can now post‑train specialized models on Nvidia’s open‑model lines, lowering the cost and complexity of building AI solutions without relying on closed‑source offerings",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Gemini 4’s lower‑cost, high‑accuracy performance on real‑world medical tasks could reduce healthcare AI expenses and accelerate clinical workflows, but clinicians must still audit outputs to ensure safety",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "Your AI Tools could shift to renting Nvidia chips and fine‑tuning open models instead of buying hardware.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source discusses specific firms (Walmart, Ford) post-training models, not a general shift for 'Your AI Tools' to rent chips instead of buying hardware."
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Jensen Huang says Nvidia now rents chips.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Nvidia focuses on open-model lines like Nemotron.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Partners like Walmart can post-train their own models.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Nemotron-4 has 422 billion parameters.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source attributes the 422B parameters to the 'Mistral 5 Flash' model (built on a foundation of Nemotron-4), not to Nemotron-4 itself. The claim incorrectly assigns the parameter count to Nemotron-4."
+      ]
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Nvidia aims to let firms build specialized AI models.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Do you trust open models?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Nvidia rents chips.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Nvidia rents chips.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "Gemini 4 led 10 of 12 medical benchmarks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Gemini 4 led 10 of 12 benchmarks without fine-tuning.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Helium matched top accuracy at 6.1-fold lower cost.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Partner studies surfaced errors requiring clinician oversight.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Medical AI now needs source verification and clinician oversight to mitigate gaps.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Is AI ready for your doctor?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "Gemini 4 leads 10/12 tests.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 19,
+  "cards_repaired": 2,
+  "unused": 22,
+  "date": "2026-12-25",
+  "slug": "2026-12-25-nvidia-shifts-to-frontier-ai-model-company",
+  "model": "groq:qwen/qwen3.8-27b"
+}
