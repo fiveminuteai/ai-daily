@@ -243,6 +243,21 @@ def analytics(http, access: str, ids: list[str], start: str, end: str) -> dict:
     return out
 
 
+def still_there(http, ids: list[str], env: dict | None = None) -> set[str] | None:
+    """Which of our own videos still exist (videos.list, 1 unit per 50). None when it can't be told: never guess gone."""
+    env = os.environ if env is None else env
+    if not configured(env):
+        return None
+    try:
+        access = _token(http, env)
+        found: set[str] = set()
+        for k in range(0, len(ids), 50):
+            found |= {v["id"] for v in _call(http, "get", f"videos?part=id&id={','.join(ids[k:k + 50])}", access).get("items", [])}
+        return found
+    except Exception:  # noqa: BLE001 - a failed check deletes nothing
+        return None
+
+
 def shorts_stats(http, urls: list[str], env: dict | None = None) -> dict:
     """Each Short's public numbers and the channel's subscribers (videos.list / channels.list, 1 unit each call)."""
     env = os.environ if env is None else env

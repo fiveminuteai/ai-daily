@@ -221,6 +221,40 @@ def write_snapshot(root: Path, snap: dict) -> Path:
     return path
 
 
+def prune_gone(http, root: Path, env: dict | None = None) -> list[str]:
+    """26 Dec 2026, terms review (CHANNEL-SAFETY-RULES.md section 12): our own videos' numbers may be kept only while the
+    video exists. Every day, each video id held in data/stats is checked; a video that is gone loses its numbers in
+    every snapshot. If the check can't run, nothing is deleted. data/learning is rebuilt from these files."""
+    from .youtube import still_there
+    files = sorted((root / "data" / "stats").glob("*.json"))
+    snaps = {}
+    for f in files:
+        try:
+            snaps[f] = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+    def held(y: dict) -> set[str]:
+        return set(y.get("shorts") or {}) | set(((y.get("analytics") or {}).get("per_short")) or {})
+    ids = sorted(set().union(*[held(d.get("youtube") or {}) for d in snaps.values()]) if snaps else set())
+    if not ids:
+        return []
+    there = still_there(http, ids, env)
+    if there is None:
+        return []
+    gone = [i for i in ids if i not in there]
+    for f, d in snaps.items():
+        y = d.get("youtube") or {}
+        if not held(y) & set(gone):
+            continue
+        for i in gone:
+            (y.get("shorts") or {}).pop(i, None)
+            ((y.get("analytics") or {}).get("per_short") or {}).pop(i, None)
+        f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    if gone:
+        log.info("deleted the numbers of %d videos no longer on YouTube: %s", len(gone), ", ".join(gone))
+    return gone
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="fma.stats")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -234,6 +268,7 @@ def main(argv=None) -> int:
     day = args.date or today_in(site["timezone"])
     snap = collect(Http(), day, site)
     path = write_snapshot(config.ROOT, snap)
+    prune_gone(Http(), config.ROOT, os.environ)
     print(f"wrote {path}: " + ", ".join(f"{k} {snap[k]['status']}" for k in ("website", "instagram", "youtube")))
     return 0       # a platform that failed is recorded in the file, not a failed run
 

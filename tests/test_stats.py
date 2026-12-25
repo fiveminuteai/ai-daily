@@ -120,3 +120,29 @@ def test_metas_reason_is_kept_without_tokens_or_links():
     why = meta_reason({"code": 200, "error_subcode": 2207050, "message": "Permissions error: the token "
                        "EAAGm0PX4ZCpsBAKZB3xyzxyzxyzxyzxyz12 lost access, see https://developers.facebook.com/x?y=1"})
     assert why.startswith("subcode 2207050, Permissions error") and "EAAG" not in why and "http" not in why
+
+
+def test_numbers_of_a_deleted_video_are_removed_everywhere(tmp_path, monkeypatch):
+    """26 Dec 2026 terms review: our own numbers stay only while the video exists; a failed check deletes nothing."""
+    import json
+    from fma import stats, youtube
+    d = tmp_path / "data" / "stats"
+    d.mkdir(parents=True)
+    for day in ("2026-11-01", "2026-12-25"):
+        (d / f"{day}.json").write_text(json.dumps({"date": day, "youtube": {"status": "ok",
+            "shorts": {"keepAAAAAAA": {"viewCount": 3}, "goneBBBBBBB": {"viewCount": 1}},
+            "analytics": {"status": "ok", "per_short": {"goneBBBBBBB": {"views": 1}}}}}), encoding="utf-8")
+    (d / "2026-10-01.json").write_text(json.dumps({"date": "2026-10-01", "youtube": {"status": "off"}}), encoding="utf-8")
+    monkeypatch.setattr(youtube, "still_there", lambda http, ids, env=None: None)
+    assert stats.prune_gone(None, tmp_path, {}) == []
+    assert "goneBBBBBBB" in (d / "2026-11-01.json").read_text(encoding="utf-8")
+    monkeypatch.setattr(youtube, "still_there", lambda http, ids, env=None: {"keepAAAAAAA"})
+    assert stats.prune_gone(None, tmp_path, {}) == ["goneBBBBBBB"]
+    for day in ("2026-11-01", "2026-12-25"):
+        y = json.loads((d / f"{day}.json").read_text(encoding="utf-8"))["youtube"]
+        assert list(y["shorts"]) == ["keepAAAAAAA"] and y["analytics"]["per_short"] == {}
+
+
+def test_still_there_never_guesses_gone():
+    from fma import youtube
+    assert youtube.still_there(None, ["x"], env={}) is None
