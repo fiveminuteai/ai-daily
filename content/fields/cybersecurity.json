@@ -1,6 +1,6 @@
 {
  "id": "cybersecurity",
- "updated": "2026-12-25T00:59:16+00:00",
+ "updated": "2026-12-26T01:00:05+00:00",
  "stories": [
   {
    "title": "Palo Alto Networks plans to acquire Terra Security",
@@ -49,27 +49,6 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Open source projects address issues found by Anthropic scanner",
-   "brief": "Open source software maintainers fixed over 21,000 issues identified by Anthropic's OSS Scanner. The free service periodically examines enrolled Code and provides maintainers with automated reports and suggested fixes. Maintainers resolved roughly a quarter of the more than 85,000 reported findings. For high or critical severity findings, the median remediation time was 4.7 days. However, Curl maintainers previously accepted only five of 45 reported items, warning that one suggested fix would introduce a flaw.",
-   "read": "This could allow development teams to discover and patch critical software flaws faster by automating initial Code reviews.",
-   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "publisher": "SecurityWeek",
-   "source_title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "published": "2026-12-24T06:29:15+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-     "publisher": "SecurityWeek",
-     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner"
-    }
-   ],
-   "written": "2026-12-25T00:59:16+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.5-flash"
-  },
-  {
    "title": "Eclypsium report warns of AI agents targeting network devices",
    "brief": "Eclypsium issued its December InfraTrust report warning of attacks against network appliances from major infrastructure vendors. The report tracks 141 advisories published between November 20 and December 15 covering 4,499 vulnerabilities. Attackers increasingly deploy AI agents to locate and exploit weaknesses with minimal human oversight. In one case, Amazon Web Services noted that attackers used AI agents to independently exploit a zero-day flaw. InfraTrust advised administrators to pull management interfaces from the internet and install hardening updates quickly.",
    "read": "This might push IT administrators to remove device management panels from public Networks to counter automated exploit discovery.",
@@ -91,25 +70,46 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Okta links ARTEX AI attack campaign to Chinese threat cluster",
-   "brief": "Okta Threat Intelligence identified an attack cluster using the ARTEX AI framework against U.S. chipmakers and media organizations. The threat actor, tracked as O-UNC-103, launched attacks starting in early November using compromised account credentials. Attackers exploited common identity misconfigurations to bypass multi-factor authentication and reset administrative passwords. Deployed AI agents created new accounts for persistence and probed web applications for OAuth misconfigurations. The campaign targeted Microsoft 365, developer tools, cloud management consoles, databases, and corporate virtual private networks.",
-   "read": "This may require security teams to enforce strict multi-factor authentication policies and monitor rapidly shifting user sessions.",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "publisher": "BleepingComputer",
-   "source_title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "published": "2026-12-21T19:02:59+00:00",
-   "weight": 1.2,
+   "title": "Open source projects address issues found by Anthropic scanner",
+   "brief": "Open source software maintainers fixed over 21,000 issues identified by Anthropic's OSS Scanner. The free service periodically examines enrolled Code and provides maintainers with automated reports and suggested fixes. Maintainers resolved roughly a quarter of the more than 85,000 reported findings. For high or critical severity findings, the median remediation time was 4.7 days. However, Curl maintainers previously accepted only five of 45 reported items, warning that one suggested fix would introduce a flaw.",
+   "read": "This could allow development teams to discover and patch critical software flaws faster by automating initial Code reviews.",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "publisher": "SecurityWeek",
+   "source_title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "published": "2026-12-24T06:29:15+00:00",
+   "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-     "publisher": "BleepingComputer",
-     "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies"
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+     "publisher": "SecurityWeek",
+     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner"
     }
    ],
-   "written": "2026-12-22T00:55:48+00:00",
+   "written": "2026-12-25T00:59:16+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.5-flash"
+  },
+  {
+   "title": "Singapore healthcare breach impacts 1.1 million people",
+   "brief": "NHG Health disclosed a data breach affecting approximately 1.1 million people. IT teams discovered the breach on December 22 after detecting unusual access. Attackers breached a customer relationship management system three times in August and September 2026. Singapore Health Minister Ong Ye Kung said attackers may have used AI tools. Personal information including National Registration Identity Card numbers was exposed.",
+   "read": "This could mean IT teams must secure external cloud systems and monitor for automated vulnerability exploits.",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "publisher": "BleepingComputer",
+   "source_title": "Singapore healthcare data breach impacts 1.1 million people",
+   "published": "2026-12-24T20:35:45+00:00",
+   "weight": 0.85,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "publisher": "BleepingComputer",
+     "title": "Singapore healthcare data breach impacts 1.1 million people"
+    }
+   ],
+   "written": "2026-12-26T01:00:05+00:00",
    "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

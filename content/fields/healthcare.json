@@ -1,50 +1,25 @@
 {
  "id": "healthcare",
- "updated": "2026-12-23T01:03:51+00:00",
+ "updated": "2026-12-26T01:00:05+00:00",
  "stories": [
   {
-   "title": "Apple debuts redesigned Health app driven by AI",
-   "brief": "Apple debuted a redesigned Health app powered by Apple Intelligence. The app gives users long-term health metrics alongside daily insights. Its Insights tab outlines timely health information for users. It creates personalized summaries across heart, sleep, readiness, fitness, vitals and cycle tracking data. Apple notes that the app design is responsive to time of day and data shifts. Users can also purchase laboratory panels covering over 50 biomarkers for $119.",
-   "read": "This might help patients view personalized health summaries and track long-term health metrics directly on their devices.",
-   "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership",
-   "publisher": "Fierce Healthcare",
-   "source_title": "Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app",
-   "published": "2026-12-17T19:00:00+00:00",
-   "weight": 1.2,
-   "also": [
-    "HIT Consultant"
-   ],
+   "title": "Kaiser nurses dispute AI use in staffing and call centers",
+   "brief": "Nurses at Kaiser Permanente in California are disputing management over the use of AI in hospital units and call centers. Intensive care nurse Angela Karanja-Schmid says an Epic AI scheduling tool chronically understaffs hospital units. Karanja-Schmid claims this understaffing delays pain medicine treatments and increases patient falls. Call center nurse Pa Vue states a Nexidia application secretly collects nurse tone and sentiment data. Vue adds that Kaiser uses low-quality AI scores to counsel nurses during performance reviews.",
+   "read": "This may lead healthcare staff to challenge AI scheduling and monitoring systems that affect patient safety and performance evaluations.",
+   "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
+   "publisher": "MedCity News",
+   "source_title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
+   "published": "2026-12-24T02:18:22+00:00",
+   "weight": 1.1,
+   "also": [],
    "links": [
     {
-     "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership",
-     "publisher": "Fierce Healthcare",
-     "title": "Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app"
+     "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
+     "publisher": "MedCity News",
+     "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety"
     }
    ],
-   "written": "2026-12-20T00:57:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Ellipsis Health raises $70M to expand voice AI care manager",
-   "brief": "Ellipsis Health secured $70 million in series B funding to build out its clinical operating system. CVS Health Ventures and Salesforce co-led the financing round. The capital will expand the startup's AI care manager, Sage, across post-discharge follow-up and chronic condition support. The funding will also support new AI agents designed to help clinicians identify at-risk patients. Ellipsis Health acquired startup Kouper Health in November to embed Sage deeper into electronic health records. Clinicians retain their own judgment while using the platform.",
-   "read": "This could help care teams track patient data across multiple health settings to spot health changes sooner.",
-   "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
-   "publisher": "Fierce Healthcare",
-   "source_title": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager",
-   "published": "2026-12-17T11:31:00+00:00",
-   "weight": 1.2,
-   "also": [
-    "HIT Consultant"
-   ],
-   "links": [
-    {
-     "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
-     "publisher": "Fierce Healthcare",
-     "title": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager"
-    }
-   ],
-   "written": "2026-12-18T00:49:03+00:00",
+   "written": "2026-12-26T01:00:05+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },

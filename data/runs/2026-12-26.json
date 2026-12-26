@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-26",
+ "started_at": "2026-12-26T00:15:45+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.3,
+   "items": 657,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 7
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 12
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 1
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 5
+    },
+    "github": {
+     "status": "ok",
+     "items": 15
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.4,
+   "stories": 196,
+   "editor": true,
+   "top": [
+    {
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "score": 6.65,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "5 ways Apple's accessibility features have updated with iOS 27",
+     "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+     "score": 5.83,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "score": 5.51,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+     "url": "https://github.com/italianconcerto/roguelm",
+     "score": 4.92,
+     "interest": 6.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+     "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+     "score": 4.62,
+     "interest": 5.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "developers.googleblog.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+     "score": 4.14,
+     "interest": 6.0,
+     "category": "impact",
+     "player": "",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "score": 4.09,
+     "interest": 4.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "score": 4.08,
+     "interest": 5.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The night sky is not your server farm",
+     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "score": 3.6,
+     "interest": 5.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Inference Cooperative",
+     "url": "https://docs.inference.coop/",
+     "score": 3.32,
+     "interest": 3.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "docs.inference.coop (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "AI is giving people an extreme case of future shock",
+     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "score": 3.04,
+     "interest": 4.0,
+     "category": "impact",
+     "player": "",
+     "outlets": [
+      "MIT Technology Review"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+     "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+     "score": 2.92,
+     "interest": 4.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "score": 6.65,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "5 ways Apple's accessibility features have updated with iOS 27",
+     "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+     "score": 5.83,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "score": 5.51,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+     "url": "https://github.com/italianconcerto/roguelm",
+     "score": 4.92,
+     "interest": 6.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+     "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+     "score": 4.62,
+     "interest": 5.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "developers.googleblog.com (via Hacker News)"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.2,
+   "articles": 7,
+   "with_text": 7
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 9.9,
+   "word_count": 886,
+   "sources": 5
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.3,
+    "reel_desk": 1081.3,
+    "layer1": 0.1,
+    "layer2": 899.0,
+    "gate": 243.8
+   },
+   "layer1": {
+    "checked": 107,
+    "ok": 89,
+    "repaired": 12,
+    "dropped": 6
+   },
+   "layer2": {
+    "checked": 90,
+    "ok": 51,
+    "repaired": 8,
+    "dropped": 31
+   },
+   "unused": 17,
+   "fails": [
+    "no 'why it matters'"
+   ],
+   "reel_desk": [
+    {
+     "story": "Nvidia reinstates Jensen Huang as CEO",
+     "reel": 6,
+     "hook": "Jensen Huang returns, sparking staff cheers.",
+     "chosen": true
+    },
+    {
+     "story": "Apple adds AI‑driven accessibility tools in iOS 27",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 6.0,
+     "why": "Apple accessibility move is notable but less office buzz",
+     "hook": "Apple's Live Recognition helps blind parents now.",
+     "chosen": true
+    },
+    {
+     "story": "Things adds AI assistant support via MCP",
+     "reel": 6,
+     "hook": "ChatGPT now writes Things tasks via new MCP support.",
+     "chosen": true
+    },
+    {
+     "story": "Rogue edits language models without a refusal vector",
+     "reel": 4,
+     "hook": "Rogue edits language models to drop refusal safeguards, risking unchecked outputs.",
+     "chosen": false
+    },
+    {
+     "story": "Google builds internal supply chain AI platform",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 4.0,
+     "why": "Internal supply‑chain AI fix is niche operational news",
+     "hook": "Google flagged chiller shortfall, averting delay.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-26-nvidia-reinstates-jensen-huang-as-ceo-after",
+ "finished_at": "2026-12-26T00:56:06+00:00",
+ "seconds": 2420.4
+}

@@ -1,0 +1,594 @@
+{
+ "at": "2026-12-26T01:00:05+00:00",
+ "fields": [
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:2",
+    "businessline": "ok:2",
+    "insurancejournal": "ok:3",
+    "pymnts": "ok:1",
+    "bbc-business": "ok:0",
+    "fortune": "ok:1",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:2"
+   },
+   "candidates": 11,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "why": "its title failed the check"
+    },
+    {
+     "title": "Indian banks seek to expand cyber insurance as AI risks mount",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+     "why": "only 3 checked sentences (43 words)"
+    },
+    {
+     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+     "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    },
+    {
+     "title": "AI Power Boom Fuels Eminent-Domain Battles as Utilities Target Private Land",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/23/897014.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "The push follows a global surge in AI-enabled cyberattacks targeting major financial institutions.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-enabled' not in cited source",
+      "overstates: 'surge' is not in the source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Insurers are expanding coverage to include AI-related risks, supply chain issues, and system failures.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-related' not in cited source"
+     ]
+    },
+    {
+     "where": "story 2 our read",
+     "text": "This may lead to higher insurance expenses for financial institutions seeking to mitigate AI-enabled attack risks.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-enabled' not in cited source"
+     ]
+    },
+    {
+     "where": "story 4 our read",
+     "text": "This could affect digital asset valuations and risk models as crypto networks evaluate AI-driven threats.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-driven' not in cited source"
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "Cybersecurity becomes top investment play for 2027",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that cybersecurity is Rick Heitzmann's personal top play, not a general trend or market fact for 2027."
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "Smaller cybersecurity companies are developing specialized tools to block AI-driven attacks.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The claim presents Ramzan's observation as factual consensus and incorrectly specifies tools for 'AI-driven attacks' instead of solutions for business-critical software breaches."
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "Cyberattacks over the last 24 to 36 months have created significant financial impacts for businesses.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The claim states Ramzan's personal quotation as an established general fact."
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 7
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:0",
+    "edsurge": "ok:2",
+    "hechinger": "ok:3",
+    "chalkbeat": "ok:1",
+    "the74": "ok:1",
+    "hindu-edu": "ok:1"
+   },
+   "candidates": 8,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "ADHD, grade inflation, school shootings and AI: What the research reveals",
+     "url": "https://hechingerreport.org/top-proof-points-2026/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Is AI changing how you’re thinking about research? Scientists answer",
+     "url": "https://www.thehindu.com/sci-tech/science/ai-changing-india-scientists-thinking-chemistry-ecology-mathematics/article71840176.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+     "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "‘Don’t look at us’: Schools are grappling with AI policies. Nobody has it figured out",
+     "url": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 5",
+     "text": "School districts across the United States are managing varied policies regarding student use of AI tools.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'United' not in cited source",
+      "name 'States' not in cited source"
+     ]
+    }
+   ],
+   "checked": 14,
+   "dropped": 1
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:5",
+    "eff": "ok:1",
+    "lawnext": "ok:1",
+    "politico-eu": "error:HTTPError",
+    "medianama": "ok:2",
+    "fedscoop": "ok:3",
+    "statescoop": "ok:1",
+    "verge-policy": "ok:2",
+    "ars-policy": "ok:3",
+    "tc-policy": "ok:4"
+   },
+   "candidates": 22,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "why": "only 0 checked sentences (0 words)"
+    },
+    {
+     "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+     "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "An unredacted court filing in a copyright lawsuit by Entrepreneur magazine quotes Meta employees acknowledging AI risks to publisher websites.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Staff noted that Meta AI features could drive traffic away from publishers and benefit from their content without sharing revenue.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Entrepreneur alleges Meta used 715,000 of its web pages and published books to train Llama 4.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "The publisher reported a 60 percent drop in sales for certain books following the 2024 release of Llama 3.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "The filing also claims Meta uploaded nearly 83TB of data to others while torrenting pirated books.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "cites another story's source"
+     ]
+    },
+    {
+     "where": "section title",
+     "text": "Court filing shows Meta employees discussed AI risks to publishers",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Court' not in cited source"
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "The guidance follows a surge in AI-generated filings, including interim relief applications increasing to dozens each week.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-generated' not in cited source"
+     ]
+    },
+    {
+     "where": "story 3 our read",
+     "text": "This could change procedural expectations for legal representatives and litigants submitting AI-assisted documents to court systems.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-assisted' not in cited source"
+     ]
+    },
+    {
+     "where": "section title",
+     "text": "UK judge issues guidance to address surge in AI-written tribunal filings",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-written' not in cited source"
+     ]
+    },
+    {
+     "where": "story 4",
+     "text": "It highlights existing FTC consumer protection rules, DOJ fraud statutes, and Defense Department acquisition authorities.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'FTC' not in cited source",
+      "name 'DOJ' not in cited source"
+     ]
+    },
+    {
+     "where": "story 4 our read",
+     "text": "This might signal to regulatory and compliance teams that federal enforcement will rely on established statutes rather than new AI-specific rules.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-specific' not in cited source"
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "Clarke stated that AI filings often invent legal authorities, misstate laws, wrongly describe documents, and contain Americanisms.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: Clarke noted that AIs invent authorities, misstate the law, and describe documents wrongly, but he did not state that AI filings contain Americanisms; 'avoid Americanisms' was a suggested instruction in the sample prompts."
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 12
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:1",
+    "fastcompany": "ok:7",
+    "hrkatha": "ok:7",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:1",
+    "cio": "ok:5",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:2",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 26,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "7 ways AI actually changed work for the better in 2026",
+     "url": "https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "section title",
+     "text": "Indian government launches public consultation on deepfakes and cyber safety",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Indian' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "However, only 30 percent reacted negatively to AI used for brainstorming, research, and production support.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The claim presents an exact figure (\"30 percent\"), whereas the source states it was \"roughly 30%\"."
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "This might lead managers to restrict AI use to background research rather than replacing creative staff.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: checker returned no verdict"
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 3
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "error:HTTPError",
+    "sciencedaily": "ok:2",
+    "mit-ai": "ok:1",
+    "quanta": "ok:1",
+    "techxplore-ml": "ok:22",
+    "physorg": "ok:1"
+   },
+   "candidates": 27,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+     "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+     "why": "only 3 checked sentences (44 words)"
+    },
+    {
+     "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI reveals details on virtual wedding arranged by agents",
+     "url": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "The statistical framework compares AI-extracted sky records against modern astronomical calculations to catch transcription errors.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-extracted' not in cited source"
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "The reinforcement learning setup is designed to control electrochemical hardware, though performance under all real-world conditions requires further testing.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source does not mention that performance under all real-world conditions requires further testing."
+     ]
+    }
+   ],
+   "checked": 12,
+   "dropped": 2
+  },
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:0",
+    "fierce-health": "ok:4",
+    "medcity": "ok:9",
+    "kff": "ok:0",
+    "npr-health": "ok:1",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:3",
+    "medicalxpress-ai": "ok:6",
+    "hitconsultant": "ok:3"
+   },
+   "candidates": 26,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "2027 Outlook: Women’s health could see increased investment, research amid new federal attention",
+     "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Clinical AI in 2027: What Will Scale & What Will Stall",
+     "url": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI is already part of your health care, often without you knowing",
+     "url": "https://medicalxpress.com/news/2026-12-ai-health.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 7,
+   "dropped": 0
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:0",
+    "tc-transport": "ok:4",
+    "verge-transport": "ok:1",
+    "techxplore-robots": "ok:3",
+    "freightwaves": "ok:3",
+    "robot-news": "ok:5",
+    "electrek": "ok:5",
+    "dronelife": "ok:3",
+    "robohub": "ok:3"
+   },
+   "candidates": 27,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "RoboSense to unveil 3D spatial perception camera for robot learning at CES 2027",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/109329/",
+     "why": "its title failed the check"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "RoboSense plans CES 2027 debut for Space Camera and Safety Airy lidar",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: Safety Airy was already launched on December 22, so CES 2027 is not its debut/unveiling."
+     ]
+    },
+    {
+     "where": "story 4",
+     "text": "RoboSense plans to unveil its Space Camera and Safety Airy 3D lidar at CES 2027.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: Only the Space Camera is being unveiled at CES 2027; Safety Airy was already launched on December 22."
+     ]
+    }
+   ],
+   "checked": 31,
+   "dropped": 2
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:4",
+    "krebs": "ok:0",
+    "securityweek": "ok:2",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:7",
+    "register-sec": "ok:4"
+   },
+   "candidates": 17,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Beijing is recruiting the engineers behind American AI",
+     "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "Human operators selected targets while ARTEX AI agents performed scanning, exploitation, and documentation.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Human' not in cited source"
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 1
+  }
+ ]
+}

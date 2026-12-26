@@ -1,0 +1,1239 @@
+{
+  "checked": 90,
+  "ok": 51,
+  "repaired": 8,
+  "dropped": 31,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Nvidia reinstates Jensen Huang as CEO after brief resignation",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Nvidia announced on 25 December 2026 that founder‑CEO Jensen Huang is returning to the chief executive role after resigning earlier in the year, a move approved by the board despite analyst concerns about key‑man risk.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Analyst concerns are not mentioned in the source."
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Nvidia reinstated Jensen Huang as CEO on 25 December 2026 after his resignation over personal scandals, sparking board and industry debate.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "iOS 27 adds AI‑driven Live Recognition and Name Recognition to help blind and deaf users navigate daily life.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Things adds local and cloud MCP servers so ChatGPT, Claude, and other assistants can create and edit to‑dos directly.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Rogue rotates refusal neurons 90° to silence them without fine‑tuning, released 25 Dec 2026.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Google's AI platform unified 100+ supply‑chain sources and flagged a chiller shortage within weeks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nvidia announced on 25 December 2026 that Jensen Huang is returning to the chief executive role after resigning earlier in the year.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"The Verge article published 25 December 2026 reports Jensen Huang returning to the chief executive role after resigning earlier in the year.\""
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The board approved the move despite criticism from analysts who called it a key‑man risk.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No analyst criticism is present in the source."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Huang posted a message expressing regret for his earlier resignation and was welcomed by employees on his first day back.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Huang’s return follows a turbulent period that included two publicized affairs, one involving a businesswoman linked to Chinese intelligence and another with a subordinate, which led to his initial resignation.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Co‑founders Chris Malachowsky remains on Nvidia’s executive staff while Curtis Priem retired in 2003 and sold all his shares.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Prominent Silicon Valley leaders such as Elon Musk, Tim Sweeney and Travis Kalanick publicly supported Huang’s reinstatement.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Nvidia, founded in 1993, has long been associated with its charismatic founder‑CEO, a pattern common in Silicon Valley where founders are often treated as quasi‑mythical figures.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The company’s deep ties to the U.S. defense sector are frequently downplayed in this narrative, even as public policy has shaped the region’s tech ecosystem.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'U.S' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Huang’s personal controversies contrast with the typical founder‑hero storyline, raising governance concerns for investors.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions controversies but does not state they raise governance concerns for investors"
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Jensen Huang returns as Nvidia CEO, sparking investor worries.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions his return but does not mention investor worries."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Board reinstated Jensen Huang as CEO on Dec 25, 2026 despite key‑man risk concerns.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms board reinstated him but gives no date (Dec 25, 2026) nor mentions key‑man risk concerns."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Investors may see stock volatility as his leadership style returns to Nvidia.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Claim predicts investor reaction; source provides no evidence of such stock volatility."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for upcoming earnings report to gauge market reaction to his comeback.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"\""
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Read the board’s statement to understand how Huang’s return could affect Nvidia’s stock and governance.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will founder comebacks stabilize or destabilize tech firms?",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Jensen Huang back as Nvidia CEO.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Jensen Huang is back as Nvidia CEO after resigning earlier this year.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms resignation but does not specify it occurred \"earlier this year\"."
+      ]
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "The board approved his return even though analysts warned of key‑man risk.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source shows board approved his return but contains no mention of analysts warning about key‑man risk."
+      ]
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "His comeback follows two public affairs, one with a businesswoman linked to Chinese intelligence.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia reinstates Jensen Huang as CEO",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Apple released iOS 27 on 25 December 2026, adding new AI‑based accessibility features for iPhone, iPad, Mac and Vision Pro.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms platform coverage but does not explicitly state that iOS 27 was released on 25 December 2026; only the article's publication date is given."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The update includes Live Recognition that uses the camera and Apple Intelligence to describe surroundings in real time.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "It also adds Name Recognition on Apple Watch to alert deaf and hard‑of‑hearing users when their name is spoken.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Live Recognition can be activated by pressing the Action button and asking Siri to describe what the camera sees, with follow‑up natural‑language questions allowed.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The feature works with or without VoiceOver, Apple’s screen‑reader technology, and now supports Image Explorer to describe photos, scanned bills and other visual content across apps.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Apple highlighted a video of a blind parent using Live Recognition to monitor two misbehaving children, illustrating practical daily use.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Name Recognition on Apple Watch notifies users when their name is called, providing a previously unavailable cue for deaf users.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Accessibility has been a core part of Apple’s software strategy, with each major iOS release adding tools for users with disabilities. iOS 27 builds on Apple Intelligence, the company’s on‑device AI platform, to power more sophisticated real‑time visual descriptions.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "These updates were showcased during International Day of Persons with Disabilities 2026, underscoring Apple’s focus on inclusive design.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Apple's Live Recognition helps blind parents now.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "iOS 27 adds Live Recognition that describes what the camera sees in real time.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "If you rely on sight, you can ask Siri to narrate surroundings or photos instantly.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for more AI cues as Apple expands accessibility in upcoming releases.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source evidence about future AI cues or upcoming releases."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Your iPhone can now speak what’s in front of you, boosting independence for visual impairments.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will AI tools level the playing field for disabilities?",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Apple adds Live Recognition for blind.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Apple's Live Recognition helps blind parents now.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "iOS 27 adds Live Recognition that describes what the camera sees in real time.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "If you rely on sight, you can ask Siri to narrate surroundings or photos instantly.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Apple adds AI‑driven accessibility tools in iOS 27",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Things, the to‑do app named Apple’s 2026 Mac App of the Year, announced public beta support for the Model Context Protocol (MCP) this week, enabling AI assistants to interact with the app.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The update adds two MCP servers – one running locally on Macs and one hosted in the cloud – that AI apps can connect to.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Users must upgrade to Things 3.26 to enable the feature.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The local MCP server gives AI assistants full read‑write access to a user’s Things data on the Mac, allowing them to create, edit, and organize to‑dos, headings, and notes directly.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The cloud MCP server only writes data; it cannot read existing items, so it can add tasks from mobile AI apps like ChatGPT, Claude, or Grok while preserving privacy.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Both servers are compatible with AI agents such as ChatGPT’s Dot, which can add items in the background across devices.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source only says the cloud server works with Dot; it does not state that both servers are compatible with Dot."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "MCP is a protocol that lets third‑party AI agents communicate with productivity software, a trend seen in apps like Todoist, Notion, Asana, and ClickUp.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Prior to this, Things only integrated with Apple’s Siri AI since September, limiting AI interaction to Apple’s ecosystem.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Prior' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "By opening to multiple assistants, Things follows a broader move toward AI‑augmented task management in everyday tools.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "ChatGPT adds AI to Things, boosting workflow.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says Things enables ChatGPT, not that ChatGPT adds AI to Things; claim reverses the relationship."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Things 3.26 now supports MCP, letting ChatGPT read‑write your tasks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source states ChatGPT can write but not read tasks; claim of read‑write capability is inaccurate."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Your to‑dos can be auto‑filled from AI, saving time across Mac and phone.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms AI can create to-dos on Mac and phone, but does not state that this \"saves time\"."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for future AI agents adding features as the cloud server stays read‑only.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes the cloud server as read‑only for reading data, but does not mention future AI agents adding features; the claim is speculative."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "You could let AI draft your task list, but keep an eye on privacy.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will AI assistants manage your day?",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "ChatGPT adds AI to Things app.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Things now lets AI assistants read and write your to‑do list.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "Things says you must upgrade to version 3.26 to enable AI help.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Things says the cloud server only writes data and cannot read existing items, preserving privacy.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Things adds AI assistant support via MCP",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The open‑source project Rogue modifies the weights of large language models to suppress refusal behavior without fine‑tuning or gradient updates.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "It works by locating the MLP neurons that generate refusal outputs and rotating each pair of columns in the down‑projection matrix by 90°.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The tool was released on 25 December 2026 and is distributed under an Apache‑2.0 license.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Show HN: Rogue … (published 25 December 2026). <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache--2.0-0b7285\" alt=\"License\"></a>\""
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Rogue applies a Givens rotation to two columns of the down_proj matrix, preserving all singular values of the edited matrix.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The method supports checkpoints such as Qwen4‑35B‑A3B and Gemma‑4‑26B‑A4B, with community GGUF downloads provided.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'A3' not in cited source",
+        "name 'A4' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Installation requires Python 3.10+, the roguelm PyPI package, and optional vLLM extras for GPU inference; the Qwen4 model needs a compatible runtime beyond vLLM 0.35.0.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Users are warned that weight edits may weaken safeguards and lower accuracy, so evaluation should be done in isolation with a judge endpoint like OpenRouter.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Large language models often refuse harmful prompts by using a dedicated refusal vector in their output layer.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Large' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Traditional mitigation involves fine‑tuning or adding safety layers, which can be costly and alter model performance.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention traditional mitigation such as fine‑tuning or safety layers."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Rogue offers a lightweight alternative by directly rotating the offending neurons, keeping the overall matrix structure intact while removing the refusal direction.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Qwen4 model drops refusal vector, letting any prompt run unchecked.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that the Qwen4 model itself drops the refusal vector and lets any prompt run unchecked; it only describes Rogue’s edits to Qwen4."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Rogue rotates specific neurons to suppress refusal behavior without fine‑tuning, supporting Qwen4‑35B‑A3B and Gemma‑4‑26B‑A4B.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'A3' not in cited source",
+        "name 'A4' not in cited source"
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "That means edited models may answer harmful queries, but safeguards could be weaker and accuracy lower.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "You should evaluate any edited model in isolation using a judge endpoint like OpenRouter.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Read the repo, but test any edited model in isolation before use.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should we trust edited AI outputs?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Qwen4 model loses refusal guard.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Qwen4 ... Rogue study arm ... Refused (H + S) 6.4%\""
+      ]
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "The open‑source project Rogue says it can erase refusal behavior without fine‑tuning.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "Rogue warns users the weight edits may weaken safeguards and lower accuracy.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Rogue rotates specific MLP neurons 90° in the down‑projection matrix.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Rogue edits language models without a refusal vector",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Google created an internal AI platform to manage data‑center supply chains, using its own cloud services and custom agents.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The system integrates more than 100 data sources from ERP, supplier portals, and engineering BOMs. It was launched in December 2026 and within weeks identified a multi‑unit chiller shortfall that could have delayed a campus build.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source gives source count and data types but does not state a December 2026 launch date."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The platform combines the Agent Development Kit (ADK), Gemini 4 Hydrogen, BigQuery, Spanner, agent search, and the Model Context Protocol (MCP).",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "A governed semantic layer routes both chat requests from operations teams and code generation requests from developers through a two‑tier IAM guardrail.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Concept‑first semantic routing uses versioned contracts that embed mandatory filters such as purchasing‑org codes and snapshot flags, reducing hallucinated joins and brittle code.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Data‑center construction relies on long‑lead assets like chillers and transformers that can take 9‑12+ months to manufacture.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Missing a single batch can stall server‑hall readiness, so teams must reconcile information across dozens of disconnected systems.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Traditional methods required manual data hunting and custom dashboard building, which slowed response times and introduced errors.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes manual data hunting and custom dashboard building but does not state that this slowed response times or introduced errors."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The new AI platform automates schema resolution and workflow generation, speeding up decision‑making.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Google flagged chiller shortfall, averting delay.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "The AI platform pulls over 100 data sources to monitor supply chains.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "It spotted a multi‑unit chiller shortage that could have stalled a new data‑center build.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "The system launched in December 2026 and is now operational.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not specify a December 2026 launch date; only the article publication date is given."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "If you rely on cloud infrastructure, expect faster issue detection from Google’s AI supply chain.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will AI improve your project timelines?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Google’s AI catches chiller shortage",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google builds internal supply chain AI platform",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Investors see Huang’s return as a stabilising signal for Nvidia’s strategic direction, but analysts warn the concentration of decision‑making in one founder raises governance risks that could affect stock valuation and shareholder confidence.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source evidence for investors’ view or analysts’ warning about governance risks and stock valuation"
+      ]
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The leadership change may influence Nvidia’s AI hardware roadmap and its deep ties to the U.S. defense sector, potentially impacting supply‑chain contracts and partner expectations across the AI ecosystem.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'U.S' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Jensen Huang returns, sparking staff cheers.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Huang posted regret and was welcomed by employees on day one.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Silicon Valley leaders like Elon Musk backed his reinstatement.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "The founder‑CEO myth remains central to Nvidia’s identity.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source does not explicitly state that the founder‑CEO myth is central to Nvidia’s identity"
+      ]
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Read how Nvidia’s founder myth shapes its culture and leadership decisions.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Do founder myths help or hurt companies?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Jensen Huang back at Nvidia.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "ChatGPT now writes Things tasks via new MCP support.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Things 3.26 adds local and cloud MCP servers for AI assistants.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "The local server lets AI read‑write your to‑dos; the cloud server only adds new tasks, preserving privacy.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "MCP also powers AI links in apps such as Todoist, Notion, Asana, and ClickUp.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Upgrade to Things 3.26 to let ChatGPT or Claude add tasks automatically.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will AI assistants improve your task list?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "ChatGPT adds tasks in Things.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "Rogue edits language models to drop refusal safeguards, risking unchecked outputs.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Rogue rotates specific neurons in the down‑projection matrix, removing refusal direction.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "The edit may weaken safeguards and lower accuracy, so test it isolated.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Watch for updates on compatible runtimes like vLLM 0.35.0 and future model support.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "If you tweak open‑source models, consider that Rogue’s edits could reduce safety and accuracy.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Should we trust edited AI outputs?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "Rogue removes AI refusal safeguards.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 25,
+  "cards_repaired": 3,
+  "unused": 17,
+  "date": "2026-12-26",
+  "slug": "2026-12-26-nvidia-reinstates-jensen-huang-as-ceo-after",
+  "model": "groq:openai/gpt-oss-120b"
+}

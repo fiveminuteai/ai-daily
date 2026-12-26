@@ -1,53 +1,27 @@
 {
  "id": "education",
- "updated": "2026-12-22T00:55:48+00:00",
+ "updated": "2026-12-26T01:00:05+00:00",
  "stories": [
   {
-   "title": "Google agrees to settle FTC claims and let schools opt out of AI search",
-   "brief": "Google agreed to pay $1 billion to settle claims with the U.S. Federal Trade Commission. The federal agency claimed Google forced its Gemini chatbot onto children without permission from parents. Under the settlement, Google will let schools use search without AI overview and related AI features. Educators worried that instant AI answers would hurt media literacy and research skills. Google maintains that responsibly designed AI search features can benefit learners. The company will give schools controls to select search experiences by groups like grade level.",
-   "read": "This could give teachers and school leaders control over whether students see AI summaries during web searches.",
-   "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
-   "publisher": "Chalkbeat",
-   "source_title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features",
-   "published": "2026-12-16T19:24:10+00:00",
+   "title": "Schools offer AI literacy lessons to teach students critical thinking on tools",
+   "brief": "Champlain Valley Union High School humanities teacher Molly Tonino uses art to spark discussion about technology consequences. A growing number of school districts are embedding lessons on AI cheating, deepfakes, hallucinations, misinformation, privacy and safety into courses. The Vermont AI Literacy Initiative at the University of Vermont is piloting a K-12 AI literacy curriculum emphasizing that AI is a machine. Stanford Graduate School of Education professor Victor Lee noted that defining AI literacy remains tricky. Westport Public Schools superintendent Thomas Scarice stated the district proceeds cautiously and limits student AI access to content uploaded by teachers.",
+   "read": "This could help teachers guide students to recognize the technical limits and non-human nature of AI tools.",
+   "url": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
+   "publisher": "The Hechinger Report",
+   "source_title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks",
+   "published": "2026-12-22T06:00:00+00:00",
    "weight": 1.2,
-   "also": [
-    "EdSurge",
-    "The 74"
-   ],
+   "also": [],
    "links": [
     {
-     "url": "https://www.chalkbeat.org/2026/12/16/google-settles-ftc-probe-lets-schools-opt-out-of-ai-search/",
-     "publisher": "Chalkbeat",
-     "title": "Google agrees to $1 billion settlement, will let schools opt out of AI search features"
+     "url": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
+     "publisher": "The Hechinger Report",
+     "title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks"
     }
    ],
-   "written": "2026-12-20T00:57:35+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Alpha School affiliates form scholarship network for federal tax credits",
-   "brief": "Andrew Price, Jack McDonald, and Jeffrey Jumonville registered scholarship-granting organizations in 49 states and the District of Columbia. The founders hold ties to Alpha School, a private school chain that charges up to $75,000 in tuition. The groups plan to use federal scholarship tax credits signed by President Donald Trump in 2025. Families could receive funds for tuition, tutoring, or AI learning tools. However, critics argue the Alpha model is impersonal and falls short of accelerated learning claims.",
-   "read": "This could help families use tax credits to buy Alpha's software or other AI learning tools.",
-   "url": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
-   "publisher": "Chalkbeat",
-   "source_title": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits",
-   "published": "2026-12-16T00:43:46+00:00",
-   "weight": 1.2,
-   "also": [
-    "The 74"
-   ],
-   "links": [
-    {
-     "url": "https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/",
-     "publisher": "Chalkbeat",
-     "title": "Leaders linked to AI-powered Alpha School plan expansion using Trump-backed education tax credits"
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "written": "2026-12-26T01:00:05+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
   },
   {
    "title": "Students report little change from New York City AI rules",
@@ -67,48 +41,6 @@
     }
    ],
    "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "AI agent passes online college courses undetected",
-   "brief": "Software engineer Riley Walz built an AI agent that completed an associate degree undetected at Newlane University. Walz used the AI agent to write coursework, including an anthropology essay for adjunct professor Amiee Flynn-Curran. Flynn-Curran had praised the text for informal phrasing that felt human. Walz later admitted to consulting chatbot answers during an oral exam. Flynn-Curran called the undisclosed interview conduct unethical after Walz revealed the experiment. She noted oral exams served as the school safeguard against automated essay writing.",
-   "read": "This may prompt university staff to reconsider oral exams and writing assessments when detecting AI work.",
-   "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
-   "publisher": "Inside Higher Ed",
-   "source_title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
-   "published": "2026-12-18T08:00:00+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
-     "publisher": "Inside Higher Ed",
-     "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access."
-    }
-   ],
-   "written": "2026-12-19T00:53:58+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "SUNY Trustees advance systemwide expectations for learning in AI era",
-   "brief": "The State University of New York Board of Trustees advanced new systemwide standards to protect student learning integrity alongside AI use. The policy requires campuses to update student learning outcomes to match employer expectations regarding discipline-specific AI. Faculty will need to redesign assessments to separate what students can do with AI from what they do without it. Asynchronous courses must add at least one element showing learning, such as proctored exams, live presentations, or progressive assignments. The proposal faces a 45-day campus comment period before final approval, with full implementation required by fall 2027.",
-   "read": "",
-   "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
-   "publisher": "Inside Higher Ed",
-   "source_title": "SUNY Moves to Protect Learning in the AI Era",
-   "published": "2026-12-16T08:00:00+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
-     "publisher": "Inside Higher Ed",
-     "title": "SUNY Moves to Protect Learning in the AI Era"
-    }
-   ],
-   "written": "2026-12-16T22:05:05+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
   }
