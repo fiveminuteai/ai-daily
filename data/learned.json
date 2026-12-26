@@ -1,27 +1,41 @@
 {
  "reels_counted": 152,
- "checked": "2026-12-26T18:01:58+00:00",
+ "checked": "2026-12-26T21:38:26+00:00",
  "lessons": [
   {
-   "lesson": "Use a brisk pacing style in the reel; brisk pace reels have the highest positive effect.",
+   "lesson": "Prioritize reels that score 7 or higher on the desk rating, as they show a strong positive effect.",
    "evidence": [
-    "pace = brisk: n 43, mean outcome 0.34, effect 0.43 (se 0.16) CONFIDENT"
+    "desk score = 7+: n 104, effect 0.33"
    ],
-   "added": "2026-12-20T18:23:11+00:00"
+   "added": "2026-12-26T21:38:26+00:00"
   },
   {
-   "lesson": "Avoid a no‑duo pacing format; reels without a duo have a large negative effect.",
+   "lesson": "Use a brisk pacing style, which is linked to a large positive effect on outcomes.",
    "evidence": [
-    "pace = no duo: n 30, mean outcome -0.61, effect -0.63 (se 0.18) CONFIDENT"
+    "pace = brisk: n 56, effect 0.47"
    ],
-   "added": "2026-12-20T18:23:11+00:00"
+   "added": "2026-12-26T21:38:26+00:00"
   },
   {
-   "lesson": "When the hook type is untagged, outcomes tend to be strongly negative; aim to tag hooks with clearer categories.",
+   "lesson": "Avoid using a duo format; reels without a duo have a significantly negative effect.",
    "evidence": [
-    "hook type = untagged: n 26, mean outcome -0.48, effect -0.46 (se 0.19) CONFIDENT"
+    "pace = no duo: n 30, effect -0.66"
    ],
-   "added": "2026-12-20T18:23:11+00:00"
+   "added": "2026-12-26T21:38:26+00:00"
+  },
+  {
+   "lesson": "When the hook type is untagged, outcomes tend to be strongly negative; aim to tag hooks clearly.",
+   "evidence": [
+    "hook type = untagged: n 26, effect -0.49"
+   ],
+   "added": "2026-12-26T21:38:26+00:00"
+  },
+  {
+   "lesson": "Content focusing on untagged pain topics shows a large negative effect; ensure pain points are properly categorized.",
+   "evidence": [
+    "pain = untagged: n 26, effect -0.49"
+   ],
+   "added": "2026-12-26T21:38:26+00:00"
   }
  ],
  "youtube": {
