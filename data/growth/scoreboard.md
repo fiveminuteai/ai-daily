@@ -1,18 +1,18 @@
-# Growth scoreboard, 2026-12-25
+# Growth scoreboard, 2026-12-26
 
 Followers: **17**. Reels this week: 27 (last week 26).
 
 | Gate | This week | Last week | Target | |
 |---|---|---|---|---|
-| % leave in the first 3 s | 44.6 | 53.7 | at most 45 | met |
-| s watched on average | 7 | 6.2 | at least 15 | **not yet** |
+| % leave in the first 3 s | 46.7 | 50.9 | at most 45 | **not yet** |
+| s watched on average | 7 | 5.7 | at least 15 | **not yet** |
 | sends per 1,000 reached | 0 | 0 | at least 5 | **not yet** |
 | likes per 1,000 reached | 0 | 0 | at least 30 | **not yet** |
-| new followers a week | 2 | n/a | at least 15 | **not yet** |
+| new followers a week | 1 | n/a | at least 15 | **not yet** |
 
-Median reach per Reel: 96 (last week 32.5). Comments: 0.
+Median reach per Reel: 28 (last week 63.5). Comments: 0.
 
-**Bottleneck: s watched on average.** People leave mid-Reel: shorter scripts, the punchline earlier, fewer numbers per line.
+**Bottleneck: % leave in the first 3 s.** People scroll past in the first 3 s: test stronger first lines and covers (the hook, not the facts).
 
 Best Reels this week (by watch time):
 - Mathematicians are asking AI labs to formally present and explain thei (14 s, reach 11, skip 18.2%)

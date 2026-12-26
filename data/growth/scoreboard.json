@@ -1,25 +1,25 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "window": [
-  "2026-12-19",
-  "2026-12-25"
+  "2026-12-20",
+  "2026-12-26"
  ],
  "this_week": {
   "reels": 27,
-  "reach": 96,
-  "skip_rate": 44.6,
+  "reach": 28,
+  "skip_rate": 46.7,
   "avg_watch_s": 7.0,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
   "comments": 0,
-  "follows_per_week": 2
+  "follows_per_week": 1
  },
  "last_week": {
   "reels": 26,
-  "reach": 32.5,
-  "skip_rate": 53.7,
-  "avg_watch_s": 6.2,
+  "reach": 63.5,
+  "skip_rate": 50.9,
+  "avg_watch_s": 5.7,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,10 +29,10 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 44.6,
+   "value": 46.7,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
-   "met": true
+   "met": false
   },
   {
    "metric": "avg_watch_s",
@@ -57,7 +57,7 @@
   },
   {
    "metric": "follows_per_week",
-   "value": 2,
+   "value": 1,
    "target": "at least 15",
    "what": "new followers a week",
    "met": false

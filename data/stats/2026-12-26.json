@@ -1,206 +1,107 @@
 {
  "date": "2026-12-26",
- "collected_at": "2026-12-25T22:40:28+00:00",
+ "collected_at": "2026-12-26T18:00:44+00:00",
  "website": {
-  "status": "ok",
-  "visitors_28d": 80,
-  "visitors_day": 2,
-  "daily": [
-   {
-    "day": "2026-11-29",
-    "visitors": 2
-   },
-   {
-    "day": "2026-11-30",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-01",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-02",
-    "visitors": 4
-   },
-   {
-    "day": "2026-12-03",
-    "visitors": 17
-   },
-   {
-    "day": "2026-12-04",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-05",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-06",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-07",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-08",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-09",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-10",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-11",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-12",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-13",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-14",
-    "visitors": 2
-   },
-   {
-    "day": "2026-12-15",
-    "visitors": 2
-   },
-   {
-    "day": "2026-12-16",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-17",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-18",
-    "visitors": 9
-   },
-   {
-    "day": "2026-12-19",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-20",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-21",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-22",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-23",
-    "visitors": 2
-   },
-   {
-    "day": "2026-12-24",
-    "visitors": 9
-   },
-   {
-    "day": "2026-12-25",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-26",
-    "visitors": 2
-   },
-   {
-    "day": "2026-12-27",
-    "visitors": 0
-   }
-  ],
-  "top_paths": [
-   {
-    "path": "/",
-    "title": "Five Minute AI",
-    "visitors": 9
-   },
-   {
-    "path": "/ai-in/law",
-    "title": "AI in law & policy: the top stories now · Five Minute AI",
-    "visitors": 6
-   },
-   {
-    "path": "/posts/2026-12-25-nvidia-shifts-to-frontier-ai-model-company",
-    "title": "Nvidia shifts to frontier AI model company with open‑model focus · Five Minute AI",
-    "visitors": 3
-   },
-   {
-    "path": "/tags",
-    "title": "Topics · Five Minute AI",
-    "visitors": 2
-   },
-   {
-    "path": "/archive",
-    "title": "Archive · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/about",
-    "title": "How this blog is made · Five Minute AI",
-    "visitors": 1
-   }
-  ],
-  "top_refs": [
-   {
-    "name": "(direct)",
-    "visitors": 10
-   },
-   {
-    "name": "fiveminuteai.net/ai-in/robotics",
-    "visitors": 6
-   },
-   {
-    "name": "fiveminuteai.net",
-    "visitors": 3
-   },
-   {
-    "name": "Yahoo",
-    "visitors": 1
-   },
-   {
-    "name": "fiveminuteai.net/archive",
-    "visitors": 1
-   },
-   {
-    "name": "fiveminuteai.net/tags",
-    "visitors": 1
-   }
-  ],
-  "reads_7d": {
-   "post_views": 3,
-   "read_30s": 0,
-   "read_half": 0,
-   "read_end": 0,
-   "read_end_rate": 0.0
-  }
+  "status": "error",
+  "error": "HTTP 404"
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 17,
-  "media_count": 194,
+  "media_count": 199,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 34,
+   "views": 41,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18105604175390769",
+    "timestamp": "2026-12-26T12:32:17+0000",
+    "permalink": "https://www.instagram.com/reel/DhaW9qAhayw/",
+    "type": "VIDEO",
+    "caption": "Google flagged chiller shortfall, averting delay.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 15,
+    "views": 16,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 2.6,
+    "skip_rate": 68.8,
+    "reposts": 0
+   },
+   {
+    "id": "17880578469638440",
+    "timestamp": "2026-12-26T11:31:37+0000",
+    "permalink": "https://www.instagram.com/reel/DhaQAkThowO/",
+    "type": "VIDEO",
+    "caption": "ChatGPT now writes Things tasks via new MCP support.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 0.0,
+    "skip_rate": 0,
+    "reposts": 0
+   },
+   {
+    "id": "17921935287497479",
+    "timestamp": "2026-12-26T07:31:54+0000",
+    "permalink": "https://www.instagram.com/reel/DhZ0mkuITCK/",
+    "type": "VIDEO",
+    "caption": "Apple's Live Recognition helps blind parents now.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 18,
+    "views": 22,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 7.8,
+    "skip_rate": 52.6,
+    "reposts": 0
+   },
+   {
+    "id": "17980244166168094",
+    "timestamp": "2026-12-26T05:31:21+0000",
+    "permalink": "https://www.instagram.com/p/DhZm2YPEXR1/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "Nvidia reinstates Jensen Huang as CEO after brief resignation",
+    "likes": 0,
+    "comments": 0,
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "18099236309687641",
+    "timestamp": "2026-12-26T04:31:39+0000",
+    "permalink": "https://www.instagram.com/reel/DhZf_X4pfgZ/",
+    "type": "VIDEO",
+    "caption": "Jensen Huang returns, sparking staff cheers.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 5,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 3.9,
+    "skip_rate": 60,
+    "reposts": 0
+   },
    {
     "id": "18349615747258350",
     "timestamp": "2026-12-25T10:32:07+0000",
@@ -209,13 +110,13 @@
     "caption": "OpenAI resumes testing the model that proposed marriage.",
     "likes": 0,
     "comments": 0,
-    "reach": 26,
-    "views": 27,
+    "reach": 28,
+    "views": 29,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 5.0,
-    "skip_rate": 65.4,
+    "avg_watch_s": 4.9,
+    "skip_rate": 64.3,
     "reposts": 0
    },
    {
@@ -226,13 +127,13 @@
     "caption": "Gemini 4 led 10 of 12 medical benchmarks.",
     "likes": 0,
     "comments": 0,
-    "reach": 86,
-    "views": 93,
+    "reach": 99,
+    "views": 106,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 5.5,
-    "skip_rate": 47.7,
+    "avg_watch_s": 5.6,
+    "skip_rate": 50,
     "reposts": 0
    },
    {
@@ -243,8 +144,8 @@
     "caption": "Nvidia shifts to frontier AI model company with open-model focus",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 0,
+    "reach": 2,
+    "views": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -260,13 +161,13 @@
     "caption": "Jensen Huang says Nvidia now rents chips.",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 0,
+    "reach": 1,
+    "views": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "skip_rate": 0,
+    "avg_watch_s": 0.5,
+    "skip_rate": 100,
     "reposts": 0
    },
    {
@@ -753,8 +654,8 @@
     "caption": "Anthropic releases Claude Conjectures catalog and grant program",
     "likes": 0,
     "comments": 0,
-    "reach": 2,
-    "views": 4,
+    "reach": 3,
+    "views": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1305,91 +1206,6 @@
     "avg_watch_s": 6.5,
     "skip_rate": 60,
     "reposts": 0
-   },
-   {
-    "id": "18104262362548114",
-    "timestamp": "2026-12-12T05:31:18+0000",
-    "permalink": "https://www.instagram.com/p/Dg1juarn1G2/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "OpenAI launches GPT-6.3 Astra with native video, audio and motion perception",
-    "likes": 0,
-    "comments": 0,
-    "reach": 3,
-    "views": 10,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "18120652313153227",
-    "timestamp": "2026-12-12T04:31:29+0000",
-    "permalink": "https://www.instagram.com/reel/Dg1czUqOELl/",
-    "type": "VIDEO",
-    "caption": "OpenAI boosts work with GPT-6.3 Astra, delivering faster AI for you.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 33,
-    "views": 34,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 4.3,
-    "skip_rate": 62.5,
-    "reposts": 0
-   },
-   {
-    "id": "18105856544642379",
-    "timestamp": "2026-12-11T13:31:27+0000",
-    "permalink": "https://www.instagram.com/reel/Dgz11kJqtLu/",
-    "type": "VIDEO",
-    "caption": "Apple adds ChatGPT to HomeView, unlocking voice control.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 99,
-    "views": 111,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 5.6,
-    "skip_rate": 49.5,
-    "reposts": 0
-   },
-   {
-    "id": "18393247858228828",
-    "timestamp": "2026-12-11T10:31:23+0000",
-    "permalink": "https://www.instagram.com/reel/DgzhOLOtju4/",
-    "type": "VIDEO",
-    "caption": "OpenAI now halts violent chats, protecting users.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 34,
-    "views": 38,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 4.6,
-    "skip_rate": 67.6,
-    "reposts": 0
-   },
-   {
-    "id": "18066991463558073",
-    "timestamp": "2026-12-11T07:32:01+0000",
-    "permalink": "https://www.instagram.com/reel/DgzMsjjvEGb/",
-    "type": "VIDEO",
-    "caption": "Jensen Huang angered House intel panel in four-hour hearing.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 102,
-    "views": 113,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 8.2,
-    "skip_rate": 46.6,
-    "reposts": 0
    }
   ]
  },
@@ -1400,12 +1216,19 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 7,
-  "channel_views": 724,
+  "channel_views": 740,
   "shorts": {
+   "41eezjqEaEw": {
+    "title": "ChatGPT adds tasks in Things",
+    "published": "2026-12-26T15:01:13Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "HS-UFW0x198": {
     "title": "Gemini 4 leads 10/12 tests",
     "published": "2026-12-25T15:01:01Z",
-    "viewCount": 7,
+    "viewCount": 12,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1440,7 +1263,7 @@
    "FN2D66h3Ues": {
     "title": "OpenAI adds live video chat",
     "published": "2026-12-20T15:01:16Z",
-    "viewCount": 16,
+    "viewCount": 17,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1600,8 +1423,8 @@
    }
   },
   "summary": {
-   "shorts": 28,
-   "zero_views": 5,
+   "shorts": 29,
+   "zero_views": 6,
    "median_views": 3
   }
  }
