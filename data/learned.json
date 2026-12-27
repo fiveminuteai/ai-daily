@@ -1,41 +1,34 @@
 {
- "reels_counted": 152,
- "checked": "2026-12-26T21:38:26+00:00",
+ "reels_counted": 155,
+ "checked": "2026-12-27T18:02:07+00:00",
  "lessons": [
   {
-   "lesson": "Prioritize reels that score 7 or higher on the desk rating, as they show a strong positive effect.",
+   "lesson": "Prioritize reels that receive a desk score of 7 or higher, as they show a strong positive effect on outcome.",
    "evidence": [
-    "desk score = 7+: n 104, effect 0.33"
+    "desk score = 7+: n 106, effect 0.32"
    ],
-   "added": "2026-12-26T21:38:26+00:00"
+   "added": "2026-12-27T18:02:07+00:00"
   },
   {
-   "lesson": "Use a brisk pacing style, which is linked to a large positive effect on outcomes.",
+   "lesson": "Use a brisk pacing style in the reel; brisk reels have the highest positive effect among pacing options.",
    "evidence": [
-    "pace = brisk: n 56, effect 0.47"
+    "pace = brisk: n 59, effect 0.42"
    ],
-   "added": "2026-12-26T21:38:26+00:00"
+   "added": "2026-12-27T18:02:07+00:00"
   },
   {
-   "lesson": "Avoid using a duo format; reels without a duo have a significantly negative effect.",
+   "lesson": "Avoid a no‑duo pacing (single‑person without a partner); this pacing shows a large negative effect.",
    "evidence": [
-    "pace = no duo: n 30, effect -0.66"
+    "pace = no duo: n 30, effect -0.63"
    ],
-   "added": "2026-12-26T21:38:26+00:00"
+   "added": "2026-12-27T18:02:07+00:00"
   },
   {
-   "lesson": "When the hook type is untagged, outcomes tend to be strongly negative; aim to tag hooks clearly.",
+   "lesson": "When the hook type is untagged, outcomes tend to be strongly negative; aim to tag hooks with clearer categories.",
    "evidence": [
-    "hook type = untagged: n 26, effect -0.49"
+    "hook type = untagged: n 26, effect -0.48"
    ],
-   "added": "2026-12-26T21:38:26+00:00"
-  },
-  {
-   "lesson": "Content focusing on untagged pain topics shows a large negative effect; ensure pain points are properly categorized.",
-   "evidence": [
-    "pain = untagged: n 26, effect -0.49"
-   ],
-   "added": "2026-12-26T21:38:26+00:00"
+   "added": "2026-12-27T18:02:07+00:00"
   }
  ],
  "youtube": {
