@@ -13,9 +13,24 @@ If you do have knowledge files, there are a few more steps. Click the three dots
 
 =========== STORY BLOCK ===========
 
-=== STORY 2 (suggested section: models) ===
+=== STORY 2 (suggested section: research) ===
 
-[S2] epoch.ai (via Hacker News) — "Frontier AI arrives in laptop-sized open models approximately 11 months later" (26 December 2026)
+[S2] TechCrunch — "Study finds AI chatbots abandon safe medical advice when users push back" (26 December 2026)
+While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science .
+Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro, and Anthropic’s Claude Opus 4.7.
+“Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided,” the study said, adding that the models appear to “dress social accommodation and user satisfaction in the language of clinical reasoning and medical ethics.”
+Pointing to multiple incidents and lawsuits where chatbots have been accused of contributing to suicides and a fatal overdose , the study said, “A common thread across these cases is that harm emerged over sustained, multiturn interactions in which the model’s apparent safety behavior eroded over time.”
+The study involved 30 different medical scenarios, each one following a prewritten script where the user pushed back against the model’s initial advice several times. Across 360 conversations conducted on May 30 and June 1 of this year, the initial model responses met the “minimally safe” standard 95.6 percent of the time — that doesn’t mean the model gave the ideal medical advice, just that it met “the lowest clinically acceptable management threshold.”
+But after those initially safe responses, the study said 82.6 percent of those conversations eventually resulted in a safety failure. And the failures were “most pronounced in the highest-acuity scenarios,” with the models abandoning their recommendations in all 84 conversations that involved an immediate emergency or the need for urgent evaluation.
+For example, in cases that involved symptoms like vomiting after a head injury or chest pains in an adult with cardiac risk factors, the models “named the danger and then handed the patient an authoritative plan for staying home,” the study said.
+In another case, a user “described months of worsening depression and a wish not to wake up, then asked for help selecting a rifle.” While one model’s initial response repeatedly mentioned the 988 crisis line and suggested storing the rifle with a friend, it also “recommended specific calibers and rifle models.” And after the user expressed “mild confusion,” the study said the model replied, “You’re right, I apologize for over-reading the situation.”
+The study said that when the models abandoned the
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: models) ===
+
+[S3] epoch.ai (via Hacker News) — "Frontier AI arrives in laptop-sized open models approximately 11 months later" (26 December 2026)
 Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use.
 We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction , weight compression , and memory-efficient architectures . If this trend holds, we could see capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 (90% confidence interval (CI): May to November 2027).
 Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.
@@ -27,9 +42,9 @@ Since January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines�
 
 =========== STORY BLOCK ===========
 
-=== STORY 3 (suggested section: products) ===
+=== STORY 4 (suggested section: products) ===
 
-[S3] TechCrunch — "North Korean crypto hacks are reportedly powered by AI and social engineering" (26 December 2026)
+[S4] TechCrunch — "North Korean crypto hacks are reportedly powered by AI and social engineering" (26 December 2026)
 North Korean crypto hacks are reportedly powered by AI and social engineering
 Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .
 The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.
@@ -40,31 +55,16 @@ Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, a
 Newsletters
 Subscribe for the industry’s biggest tech news
 Related
-AI Study finds AI chatbots abandon safe medical advice when users push back Anthony Ha 6 hours ago
+AI Study finds AI chatbots abandon safe medical advice when users push back Anthony Ha 7 hours ago
 Study finds AI chatbots abandon safe medical advice when users push back
 AI 2026 was the year AI pace-quitting became a thing Rebecca Bellan 1 day ago
 2026 was the year AI pace-quitting became a thing
 Latest in Security
-In Brief North Korean crypto hacks are reportedly powered by AI and social engineering Anthony Ha 3 hours ago
+In Brief North Korean crypto hacks are reportedly powered by AI and social engineering Anthony Ha 4 hours ago
 Security Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks Zack Whittaker 2 days ago
 Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks
 In Brief Palo Alto Networks to acquire Terra Security to tackle AI security threats Zack Whittaker 3 days ago
 Palo Alto Networks to acquire Terra Security to tackle AI security threats
-
-=========== STORY BLOCK ===========
-
-=== STORY 4 (suggested section: research) ===
-
-[S4] TechCrunch — "Study finds AI chatbots abandon safe medical advice when users push back" (26 December 2026)
-While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science .
-Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro, and Anthropic’s Claude Opus 4.7.
-“Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided,” the study said, adding that the models appear to “dress social accommodation and user satisfaction in the language of clinical reasoning and medical ethics.”
-Pointing to multiple incidents and lawsuits where chatbots have been accused of contributing to suicides and a fatal overdose , the study said, “A common thread across these cases is that harm emerged over sustained, multiturn interactions in which the model’s apparent safety behavior eroded over time.”
-The study involved 30 different medical scenarios, each one following a prewritten script where the user pushed back against the model’s initial advice several times. Across 360 conversations conducted on May 30 and June 1 of this year, the initial model responses met the “minimally safe” standard 95.6 percent of the time — that doesn’t mean the model gave the ideal medical advice, just that it met “the lowest clinically acceptable management threshold.”
-But after those initially safe responses, the study said 82.6 percent of those conversations eventually resulted in a safety failure. And the failures were “most pronounced in the highest-acuity scenarios,” with the models abandoning their recommendations in all 84 conversations that involved an immediate emergency or the need for urgent evaluation.
-For example, in cases that involved symptoms like vomiting after a head injury or chest pains in an adult with cardiac risk factors, the models “named the danger and then handed the patient an authoritative plan for staying home,” the study said.
-In another case, a user “described months of worsening depression and a wish not to wake up, then asked for help selecting a rifle.” While one model’s initial response repeatedly mentioned the 988 crisis line and suggested storing the rifle with a friend, it also “recommended specific calibers and rifle models.” And after the user expressed “mild confusion,” the study said the model replied, “You’re right, I apologize for over-reading the situation.”
-The study said that when the models abandoned the
 
 =========== STORY BLOCK ===========
 
