@@ -626,10 +626,107 @@ function channelHome(date, st, social, d) {
   const pick = date === state.status?.today ? [date, shiftDate(date, -1)] : [date];
   const days = pick.map((x) => social?.days?.find((d) => d.date === x)).filter(Boolean);
   if (!st && !social) return "";
-  return `${homeHero(st, g, date === state.status?.today ? d : null)}
+  return `${date === state.status?.today && d ? dialHome(date, st, social, d) : homeHero(st, g, null)}
     ${reelStrip(days, posts, date)}
     ${st ? `<div class="home-grid">${scoreboard(g)}${bottleneck(g, posts)}</div>${trends(st, g)}` : ""}
     <div class="section-title pipe-title" id="pipeline"><h2>Blog pipeline</h2><span class="muted">collect, rank, write, verify, publish</span></div>`;
+}
+
+// ---------- home: the prism (prism.js draws it; this builds its model from the same data as the rest of Home) ----------
+const LAMP_WORD = { posted: "Out", approved: "Booked", pending: "Waits for your yes", overdue: "Time passed, not posted",
+                    failed: "Failed", skipped: "Skipped", expired: "Not posted, day over", off: "Off" };
+const istH = (iso) => { const d = new Date(Date.parse(iso) + 330 * 60e3); return d.getUTCHours() + d.getUTCMinutes() / 60; };
+const coverOf = (i) => { const u = i.media?.[0] || ""; return /\/reels\/\d{2}\.mp4$/.test(u) ? u.replace(/\.mp4$/, ".jpg") : ""; };
+
+function dayLamps(items) {
+  const kinds = { instagram_reel: "reel", instagram: "carousel", youtube: "short" };
+  return items.filter((i) => kinds[i.platform] && slotOf(i)).map((i) => {
+    const kind = kinds[i.platform], status = kind === "carousel" && state.media.has(i.id.slice(0, 10)) && noSlides(i) && itemStatus(i) !== "posted" ? "skipped" : itemStatus(i);
+    return { id: i.id, kind, status, h: istH(slotOf(i)), at: slotOf(i), time: time(slotOf(i)), word: LAMP_WORD[status] || status,
+             label: kind === "reel" ? `Reel ${i.id.split("-reel-")[1]}` : kind === "carousel" ? "Carousel" : "Short",
+             hook: plain(i.hook || "").slice(0, 120), cover: coverOf(i),
+             href: safeUrl(i.posted_url || i.youtube_url) !== "#" ? i.posted_url || i.youtube_url : "#posts" };
+  });
+}
+
+function dialHome(date, st, social, d) {
+  const g = st?.growth || null, day = st?.days?.at(-1) || {}, ig = day.instagram, yt = day.youtube, web = day.website;
+  const f = ig?.status === "ok" ? ig.followers : g?.followers;
+  const m = f == null ? null : nextMilestone(f);
+  const items = social?.days?.find((x) => x.date === date)?.items || [];
+  const lamps = dayLamps(items);
+  const stages = d.stages.map((s) => ({ key: s.key, name: s.label, status: s.status, word: stageSub(s) || STATUS_WORD[s.status] || s.status }));
+  const running = d.verdict === "running" || d.stages.some((s) => s.status === "running");
+  // one ray per post: Reels, carousel and Short from the lamps, X and LinkedIn from the queue, and the blog post itself
+  const PLANET = { reel: "instagram", carousel: "instagram", short: "youtube" };
+  const rays = lamps.map((l) => ({ ...l, planet: PLANET[l.kind] }));
+  items.filter((i) => i.platform === "x" || i.platform === "linkedin").forEach((i) => {
+    const s = itemStatus(i), at = slotOf(i);
+    if (s === "off") return; // a switched-off place gets no ray
+    rays.push({ id: i.id, kind: i.platform, planet: i.platform, status: s, h: at ? istH(at) : 99, time: at ? time(at) : "",
+                label: i.platform === "x" ? "X post" : "LinkedIn post", word: i.platform === "linkedin" && s === "pending" ? "Copy by hand" : LAMP_WORD[s] || s, href: "#posts" });
+  });
+  const siteStatus = d.post && d.verdict !== "bad" ? "posted" : running ? "running" : d.verdict === "bad" ? "failed" : "approved";
+  rays.push({ id: "site", kind: "site", planet: "site", status: siteStatus, h: 0, time: "", label: "Blog post",
+              word: { posted: "Out", running: "Being made", failed: "Failed", approved: "Not made yet" }[siteStatus],
+              href: d.post ? `${SITE}posts/${encodeURIComponent(d.post.slug)}/` : "#today" });
+  const planets = {
+    instagram: { name: "Instagram", aud: f, note: f == null ? "" : `${num(f)} followers${m ? ` · ${num(m.togo)} to ${num(m.next)}` : ""}`, href: "#stats" },
+    youtube: { name: "YouTube", aud: yt?.status === "ok" ? yt.subscribers : null, note: yt?.status === "ok" ? `${num(yt.subscribers)} subscribers · ${num(yt.channel_views)} views` : "", href: "#stats" },
+    site: { name: "fiveminuteai.net", aud: web?.status === "ok" ? web.visitors_28d : null, note: web?.status === "ok" ? `${num(web.visitors_28d)} visitors in 28 days` : "", href: "#stats" },
+    x: { name: "X", aud: null, note: "", href: "#posts" },
+    linkedin: { name: "LinkedIn", aud: null, note: "", href: "#posts" },
+  };
+  state.dial = { now: Date.now(), rays, stages, running, story: d.post ? plain(d.post.headline) : null, planets };
+  const week = g?.this_week, stuck = g?.gates?.find((x) => x.met === false);
+  const main = d.runs.find((r) => r.id === d.mainRunId);
+  const work = d.stages.find((s) => s.status === "running");
+  const nowMs = Date.now();
+  const next = lamps.filter((l) => ["approved", "pending"].includes(l.status) && Date.parse(l.at) > nowMs).sort((a, b) => a.h - b.h);
+  const late = lamps.filter((l) => l.status === "overdue" || l.status === "failed");
+  const mine = items.filter(needsYou);
+  const byHand = items.filter((i) => i.platform === "linkedin" && itemStatus(i) === "pending");
+  const needs = [
+    ...late.map((l) => `<li class="nstop"><a href="#posts"><b>${esc(l.label)} at ${esc(l.time)} did not go out</b><small>${esc(l.word)}. Open Posts to see why.</small></a></li>`),
+    ...(d.verdict === "bad" ? [`<li class="nstop"><a href="#today" data-jump="pipeline"><b>No blog post today</b><small>${esc(d.reason || "The run failed. Open its log.")}</small></a></li>`] : []),
+    ...mine.map((i) => `<li class="nfix"><a href="#posts"><b>${esc(isReel(i) ? `Reel ${i.id.split("-reel-")[1]}` : "Carousel")} waits for your yes</b><small>${esc(plain(i.hook || i.text || "").slice(0, 90))}</small></a></li>`),
+    ...byHand.map(() => `<li><a href="#posts"><b>LinkedIn post to copy by hand</b><small>Ready in Posts, with a Copy button.</small></a></li>`),
+  ];
+  const problemStage = d.stages.find((s) => ["failed", "bad", "warn"].includes(s.status));
+  const nowText = work
+    ? `<li><a href="${esc(safeUrl(main?.url))}" target="_blank" rel="noopener noreferrer"><b>${esc(work.label)} is running</b><small>Today's run${main ? `, started ${esc(time(main.created))}` : ""}. Opens its log on GitHub.</small></a></li>`
+    : `<li><a href="#today" data-jump="pipeline"><b>${esc(VERDICT[d.verdict](d))}</b><small>${d.verdict === "warn" && (d.reason || problemStage) ? esc(d.reason || `${problemStage.label}: ${stageSub(problemStage) || STATUS_WORD[problemStage.status]}. The pipeline below shows each step.`) : d.verdict === "ok" || d.verdict === "warn" ? "Nothing is running now. The pipeline below shows each step." : esc(d.reason || (d.nextRun ? `Next try at ${time(d.nextRun)}.` : "No run is working right now."))}</small></a></li>`;
+  const runs = d.runs.length ? `<li><a href="#history"><b>${d.runs.length} run${d.runs.length === 1 ? "" : "s"} today</b><small>${esc(d.runs.slice(0, 3).map((r) => `${time(r.created)} ${r.noop ? "nothing to do" : r.outcome === "unknown" ? "finished" : r.outcome}`).join(" · "))}</small></a></li>` : "";
+  const story = d.post ? `<li><a href="${SITE}posts/${esc(encodeURIComponent(d.post.slug))}/" target="_blank" rel="noopener noreferrer"><b>${esc(plain(d.post.headline))}</b><small>Today's post on the site, ${esc(String(d.post.minutes))} min read ↗</small></a></li>` : "";
+  const posted = rays.filter((r) => r.status === "posted").length;
+  const togo = rays.filter((r) => ["approved", "pending", "running"].includes(r.status)).length;
+  return `<section class="prism-home" aria-label="Today: the story splits into posts">
+    <div class="prism" id="prism"><canvas aria-hidden="true"></canvas><div class="prism-labels"></div></div>
+    <div class="prism-hero">
+      <h1>${posted ? `Today's story became <em>${posted} post${posted === 1 ? "" : "s"}</em>${togo ? `, ${togo} to go` : ""}.` : d.post ? "Today's story is in. No post is out yet." : "No story yet today."}</h1>
+      <p>${m ? `${num(m.togo)} more followers to ${num(m.next)}` : ""}${m && week ? " · " : ""}${week ? `this week ${num(week.reels)} Reels, median reach ${fmt1(week.reach)}` : ""}.</p>
+      ${needs.length ? `<p><a class="dmore warnlink" href="#needs">${needs.length} thing${needs.length === 1 ? " needs" : "s need"} you ↓</a></p>` : ""}
+      ${stuck ? `<p><a class="dmore" href="#today" data-jump="h-scoreboard">Bottleneck: ${esc(GATE_NAME[stuck.metric] || stuck.what)} →</a></p>` : ""}
+    </div>
+    <div class="prism-key" aria-hidden="true"><span class="k-out">Out, light flowing</span><span class="k-booked">Booked</span><span class="k-wait">Waits for your yes</span><span class="k-late">Did not arrive</span></div>
+  </section>
+  <section class="prism-below">
+    <div class="leaf"><h2>Happening now</h2><ul class="lined">${nowText}${story}${runs}</ul></div>
+    <div class="leaf" id="needs"><h2>Needs you</h2><ul class="plain">${needs.length ? needs.join("") : `<li class="none">Nothing needs you right now.</li>`}</ul></div>
+    <div class="leaf"><h2>Going out next</h2>
+      <ul class="nextlist">${next.length ? next.map((l) => `<li><a href="${esc(l.href)}">${l.cover ? `<img class="mini" src="${esc(safeUrl(l.cover))}" alt="" loading="lazy">` : `<span class="mini blank"></span>`}
+        <span><b>${esc(l.hook || l.label)}</b><small><span class="st ${l.status === "pending" ? "unsure" : "booked"}">${esc(l.time)} ${esc(l.label)}: ${esc(l.word)}</span></small></span></a></li>`).join("")
+        : `<li class="none">Nothing else is booked for today. Tomorrow's posts are made by the morning run.</li>`}</ul></div>
+  </section><div id="day-detail"></div>`;
+}
+
+function mountDial() {
+  const box = document.getElementById("prism");
+  if (!box || !window.Prism) { window.Prism?.hide(); return; }
+  window.Prism.set(state.dial);
+  window.Prism.mount(box);
+  view.querySelectorAll("img.mini").forEach((img) => img.addEventListener("error", () => img.replaceWith(Object.assign(document.createElement("span"), { className: "mini blank" })), { once: true }));
+  view.querySelector('a[href="#needs"]')?.addEventListener("click", (e) => { e.preventDefault(); document.getElementById("needs")?.scrollIntoView({ behavior: "smooth", block: "center" }); });
 }
 
 function animateHome() {
@@ -650,7 +747,8 @@ async function renderToday(date) {
     // the channel story (stats, scoreboard, Reels) loads alongside the day; if it fails, the pipeline still shows
     [d, st, social] = await Promise.all([load(`day?date=${date}`),
       state.status?.configured ? load("stats").catch(() => null) : null,
-      state.status?.configured ? load("social").catch(() => null) : null]);
+      state.status?.configured ? load("social").catch(() => null) : null,
+      state.status?.configured && date === today ? load(`media?date=${date}`).catch(() => null) : null]);
   } catch (err) {
     view.innerHTML = problem(err, "today's pipeline");
     return;
@@ -695,6 +793,7 @@ async function renderToday(date) {
         <p class="note" style="margin:0">${v === "paused" ? "Nothing runs while posts are paused." : `At each scheduled try the run collects from every source, ranks the stories, writes the post, checks every sentence against its sources twice, and publishes only if the gate passes. This page fills in stage by stage${d.nextRun ? ` from ${time(d.nextRun)} IST` : ""}.`}</p></section>` : stageCards(d)}</div>`;
   requestAnimationFrame(() => { const f = $(".rail .fill"); if (f) f.style.width = f.dataset.w; });
   animateHome();
+  mountDial();
   if (main?.outcome === "running" || v === "running") schedule(() => { state.days.delete(date); route(); }, 30000);
 }
 
@@ -1588,7 +1687,8 @@ async function onCardAction(btn) {
   if (act === "left" || act === "right") {
     const to = COLS[ci + (act === "left" ? -1 : 1)]?.[0];
     if (!to) return;
-    return saveRoadmap({ ...state.roadmap, cards: cards.map((x) => (x.id === c.id ? { ...x, column: to } : x)) });
+    const name = COLS.find(([k]) => k === to)?.[1] || to;
+    return saveRoadmap({ ...state.roadmap, cards: cards.map((x) => (x.id === c.id ? { ...x, column: to } : x)) }, `Moved to ${name}.`);
   }
   if (act === "delete") {
     if (!await confirmDialog("Delete this card?", `<p>${esc(c.title)}</p>`, "Delete", true)) return;
@@ -1906,7 +2006,9 @@ async function route({ keepScroll = false } = {}) {
   document.querySelectorAll("[data-tab]").forEach((a) => {
     if (a.dataset.tab === name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
-  document.title = `${name[0].toUpperCase()}${name.slice(1)} · Five Minute AI Control`;
+  const shown = name === "today" ? "Home" : name === "blog" ? "Blog settings" : name[0].toUpperCase() + name.slice(1);
+  document.title = `${shown} · Five Minute AI`;
+  if (name !== "today") window.Prism?.hide();
   view.setAttribute("aria-busy", "true");
   document.body.classList.add("loading-data");
   // a screen that has to wait shows a quiet placeholder after 150 ms instead of leaving the old one frozen
@@ -1969,19 +2071,49 @@ window.addEventListener("resize", () => {
 });
 window.addEventListener("hashchange", () => { $("#tip").hidden = true; window.scrollTo(0, 0); route(); });
 
+// ---------- live link: a light that says whether this page still reaches its server, and a red bar when it does not ----------
+let linkFails = 0;
+function setLink(ok, why = "") {
+  const el = $("#link"); if (!el) return;
+  linkFails = ok ? 0 : linkFails + 1;
+  const down = linkFails >= 2;                       // one missed answer can be a blip; two in a row is a stopped server
+  el.className = `linkp ${ok ? "ok" : down ? "bad" : ""}`;
+  $("#link-t").textContent = ok ? "Live" : down ? "Stopped" : "Checking";
+  if (why) el.title = why;
+  $("#down").hidden = !down;
+}
+function clock() {
+  const c = $("#clock"); if (c) c.textContent = new Date().toLocaleTimeString("en-GB", { ...IST, hour: "2-digit", minute: "2-digit" }) + " IST";
+}
+/** Every 30 s while the page is visible: refetch what the open screen uses; a change redraws it by itself. */
+function refreshOpen() {
+  if (document.hidden) return;
+  for (const path of usedPaths) {
+    const e = DATA.get(path);
+    if (e && !e.promise && Date.now() - e.at > FRESH_MS) fetchData(path).then(() => setLink(true), (err) => { if (err instanceof TypeError) setLink(false, err.message); });
+  }
+  if (state.dial && location.hash.replace(/^#/, "").split("/")[0] in { "": 1, today: 1 }) { state.dial.now = Date.now(); window.Prism?.set(state.dial); }
+}
+
 (async function start() {
+  clock(); setInterval(clock, 15e3);
   load(`day?date=${todayIstClient()}`).catch(() => {});      // the first screen's data, alongside the status call
   try {
     state.status = await api("status");
   } catch (err) {
+    if (!err.status) { setLink(false); setLink(false, err.message); }
     view.innerHTML = err.status === 403
       ? `<div class="banner bad">${svg("warn")}<div><h2>Not signed in</h2><p>${esc(err.message)}</p></div></div>`
       : problem(err, "the dashboard");
     return;
   }
+  setLink(true);
   renderMode();
   route();
   prefetch();
+  setInterval(refreshOpen, 30e3);
+  setInterval(() => { if (!document.hidden) fetch(state.status.desktop ? "/api/ping" : "/api/status", { cache: "no-store" })
+    .then((r) => setLink(r.ok, r.ok ? "" : `The server answered ${r.status}`), (err) => setLink(false, err.message)); }, 15e3);
   staleBanner();
   // every 5 minutes: is GitHub still answering, and has the India date rolled over? (11 Nov 2026 audit: a window
   // left open past midnight kept showing yesterday as "today", and failed refreshes left old data looking current)
@@ -1995,7 +2127,4 @@ window.addEventListener("hashchange", () => { $("#tip").hidden = true; window.sc
     }
     staleBanner();
   }, 5 * 60e3);
-  if (state.status.desktop) {
-    setInterval(() => fetch("/api/ping", { cache: "no-store" }).catch(() => {}), 60e3);   // keeps the desktop server running
-  }
 })();
