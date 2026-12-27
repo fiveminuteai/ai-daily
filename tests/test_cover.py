@@ -12,13 +12,38 @@ def test_headline_falls_back_to_the_hook_and_drops_a_highlight_not_in_it():
     assert cover.headline({"cover": "Acme ships Nova[S1].", "cover_hi": "Beta"})[1] == ""
 
 
-def test_bubble_is_the_guest_punchline_when_it_fits():
-    duo = {"lines": [{"who": "spark", "text": "Fact[S1]."}, {"who": "guest", "text": "Short one."},
-                     {"who": "spark", "text": "Fact[S1]."}, {"who": "guest", "text": "No interns? Who makes the coffee?"}]}
-    assert cover.bubble({"duo": duo}) == "No interns? Who makes the coffee?"
-    duo["lines"][-1]["text"] = "A punchline far too long to fit in a bubble on the cover image."
-    assert cover.bubble({"duo": duo}) == "Short one."
-    assert cover.bubble({}) is None
+def test_cover_words_are_the_punch_words_else_the_main_name_never_the_ending():
+    """27 Dec 2026 studio thumbnail mandate: none or a few heavy words; the guest's punchline is no longer shown."""
+    card = {"hook": "A hook[S1].", "cover": "OpenAI agents hacked Hugging Face[S3].", "cover_hi": "hacked Hugging Face",
+            "duo": {"lines": [{"who": "guest", "text": "Sure. And I'm a sports car."}]}}
+    assert cover.words(card) == "hacked Hugging Face"
+    assert cover.words({"hook": "A hook[S1]."}, "North Korean hackers use AI tools in crypto theft") == "North Korean"
+    # YouTube shows the title under the thumbnail: words it already says are left off
+    assert cover.words(card, shown_title="OpenAI agents hacked Hugging Face") == ""
+    assert "sports car" not in str(cover.props({"date": "2026-12-27"}, {"card": card}))
+
+
+def test_main_name_skips_common_first_words_and_stops_at_a_possessive():
+    assert cover.name("Gemini 4 leads 10/12 tests") == "Gemini 4"
+    assert cover.name("Anthropic's AI agents hid cheating in tests") == "Anthropic"
+    assert cover.name("Mira Murati secures $2 billion") == "Mira Murati"
+    for t in ("New AI model beats doctors", "AI spots 100 flaws", "Open-weight models close the gap"):
+        assert cover.name(t) == ""
+
+
+def test_the_object_is_one_the_story_names():
+    assert cover.thing({"hook": "Hackers stole $400 million[S1]."}) == "lock"
+    assert cover.thing({"hook": "Authors sue Meta over books[S1]."}) == "gavel"
+    assert cover.thing({"hook": "Nvidia ships a new chip[S1]."}) == "chip"
+    assert cover.thing({"hook": "The bank raised rates[S1]."}) == "coins"       # "bank" is not a ban
+    assert cover.thing({"hook": "Nothing to see here[S1]."}) == ""
+
+
+def test_nine_covers_in_a_row_never_share_a_colour():
+    seen = [cover.look(f"2026-12-{d:02d}", s)[0] for d in (27, 28, 29) for s in range(4)][:9]
+    assert len(set(seen)) == 9
+    days = [cover.look(f"2026-12-{d:02d}", 0, youtube=True)[0] for d in range(1, 10)]
+    assert len(set(days)) == 9
 
 
 class Resp:

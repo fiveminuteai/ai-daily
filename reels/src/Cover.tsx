@@ -1,108 +1,86 @@
-// The Reel's cover (8 Nov 2026, Pavan: "an attractive thumbnail with a catchy heading pulls more people"). One still
-// per Reel: a big headline with one key phrase lit up, the cast, and the guest's best line in a bubble. Instagram's
-// profile grid crops the 9:16 cover to the middle 3:4 (y 240-1680), so everything that matters sits inside that band.
+// The Reel's cover. 8 Nov 2026 (Pavan: "an attractive thumbnail with a catchy heading pulls more people"); redrawn
+// 27 Dec 2026 for the studio thumbnail mandate (channel-lead/CHANNEL-MANDATE.md, "Custom thumbnails on everything"):
+// - one clear idea: Spark, big, wide-eyed at the moment BEFORE the answer, looking at one large object the story
+//   names (Things.tsx). No speech bubble: the guest's punchline was the ending, given away on the cover.
+// - words: none, or the 1 to 3 punch words the Reel desk wrote (cover_hi, fact-checked with the cover line).
+// - face and words in the middle band (y 300-1600): Instagram's grid crops 9:16 to 3:4 (y 240-1680).
+// - recognisable (Spark, our yellow, our lettering) but never the same twice running: the colour wash, the side
+//   Spark stands on and the object change from cover to cover (fma/cover.py picks them).
 import React, {useLayoutEffect, useRef, useState} from 'react';
 import {AbsoluteFill, continueRender, delayRender} from 'remotion';
-import {Background, INK, MUTED, NIGHT, YELLOW, useFonts} from './DuoReel';
-import {Doubt, Rex, Spark} from './Characters';
+import {INK, NIGHT, YELLOW, useFonts} from './DuoReel';
+import {Spark} from './Characters';
+import {Thing} from './Things';
 
-export type CoverProps = {title: string; hi: string; bubble: string | null; guest: string; label: string};
+export type CoverProps = {words: string; thing: string; tint: number; flip: boolean;
+  title?: string; hi?: string; bubble?: string | null; guest?: string; label?: string};
 
-const BOX_W = 940;
-const BOX_H = 520;
+// nine washes, so nine covers in a row on the grid never share a colour
+export const TINTS: [string, string, string][] = [
+  ['#2A1240', '#FF7860', '#FFB347'], ['#0F2A3A', '#40D6C4', '#7FB2FF'], ['#24123F', '#946EFF', '#FF8FB1'],
+  ['#2E1A0E', '#FFB347', '#FF7860'], ['#0E2A22', '#5FE0A0', '#40D6C4'], ['#2A0E22', '#FF5FA0', '#946EFF'],
+  ['#101A3A', '#5F8BFF', '#40D6C4'], ['#2A2210', '#FFD65A', '#FF9A5F'], ['#1E0E2E', '#C46EFF', '#FF7860']];
 
-const linesAt = (title: string, size: number): number => {
-  const per = Math.floor(BOX_W / (0.5 * size));
-  let lines = 1, used = 0;
-  for (const w of title.split(/\s+/)) {
-    const need = used ? used + 1 + w.length : w.length;
-    if (need > per && used) { lines += 1; used = w.length; } else { used = need; }
-  }
-  return lines;
-};
+const WORDS_W = 940;
+const WORDS_H = 380;
 
-export const fitSize = (title: string): number => {
-  for (const size of [160, 144, 132, 120, 112, 104, 96, 88, 80, 72, 64, 58, 52]) {
-    if (linesAt(title, size) * size * 1.16 <= BOX_H && linesAt(title, size) <= 5) return size;
-  }
-  return 48;
-};
-
-const Headline: React.FC<{title: string; hi: string}> = ({title, hi}) => {
-  // 11 Dec 2026, Pavan: covers "out of boundaries or too long". The size is the largest that fits the headline box
-  // (940 x BOX_H): a line holds about 940 / (0.5 x size) characters, words never split, and the lines must fit.
-  // The estimate is only the start: once the fonts are in, the real text is measured and shrunk until it fits (11 Dec:
-  // an estimate alone set "Jensen Huang angered House intel panel" too big and it was clipped).
+const Words: React.FC<{text: string}> = ({text}) => {
+  // as big as fits the box; measured once the font is in (a guess alone clipped a headline on 11 Dec)
   const ref = useRef<HTMLDivElement>(null);
-  const [size, setSize] = useState(() => fitSize(title));
-  const [handle] = useState(() => delayRender('fit the headline'));
+  const start = text.length <= 8 ? 230 : text.length <= 14 ? 190 : 160;
+  const [size, setSize] = useState(start);
+  const [handle] = useState(() => delayRender('fit the cover words'));
   useLayoutEffect(() => {
     let done = false;
     const go = () => {
       const el = ref.current;
       if (!el) { continueRender(handle); return; }
-      // check() is true while no Bricolage face is added yet, so wait for a loaded face by name
       const ready = Array.from((document as any).fonts as Iterable<FontFace>).some((f) => f.family.replace(/["']/g, '') === 'Bricolage' && f.status === 'loaded');
       if (!ready) { setTimeout(go, 50); return; }
-      let s = fitSize(title);
+      let s = start;
       el.style.fontSize = `${s}px`;
-      while (s > 40 && (el.scrollHeight > BOX_H || el.scrollWidth > BOX_W + 60)) { s -= 4; el.style.fontSize = `${s}px`; }
+      while (s > 60 && (el.scrollHeight > WORDS_H || el.scrollWidth > WORDS_W)) { s -= 6; el.style.fontSize = `${s}px`; }
       if (!done) { done = true; setSize(s); continueRender(handle); }
     };
     go();
-  }, [title, handle]);
-  const at = hi ? title.toLowerCase().indexOf(hi.toLowerCase()) : -1;
-  const parts = at < 0 ? [{s: title, on: false}] : [{s: title.slice(0, at), on: false}, {s: title.slice(at, at + hi.length), on: true},
-    {s: title.slice(at + hi.length), on: false}];
+  }, [text, handle, start]);
   return (
-    <div ref={ref} style={{width: BOX_W, minWidth: BOX_W, flex: '0 0 auto', fontFamily: 'Bricolage', fontWeight: 800, fontSize: size, lineHeight: 1.16, color: INK, letterSpacing: -2,
-      textAlign: 'center', textShadow: '0 8px 30px rgba(0,0,0,0.45)'}}>
-      {parts.map((p, k) => p.on
-        ? <span key={k} style={{background: YELLOW, color: NIGHT, padding: '0 16px', borderRadius: 18, display: 'inline',
-            boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone',
-            boxShadow: '0 10px 30px rgba(0,0,0,0.35)'}}>{p.s}</span>
-        : <span key={k}>{p.s}</span>)}
+    <div ref={ref} style={{width: WORDS_W, fontFamily: 'Bricolage', fontWeight: 800, fontSize: size, lineHeight: 1.02,
+      letterSpacing: -3, color: YELLOW, textAlign: 'center', textTransform: 'uppercase', transform: 'rotate(-3deg)',
+      WebkitTextStroke: `10px ${NIGHT}`, paintOrder: 'stroke fill', textShadow: '0 14px 0 rgba(0,0,0,0.35), 0 20px 50px rgba(0,0,0,0.5)'}}>
+      {text}
     </div>
   );
 };
 
-export const Cover: React.FC<CoverProps> = ({title, hi, bubble, guest, label}) => {
+export const Cover: React.FC<CoverProps> = ({words, thing, tint, flip}) => {
   useFonts();
-  const solo = guest === 'solo';
-  const t = 1.3;
-  const still = {t, talking: false, pop: 0, vis: null};
-  const G = guest === 'rex' ? Rex : Doubt;
+  const [deep, a, b] = TINTS[((tint % 9) + 9) % 9];
+  const has = Boolean(words && words.trim());
+  const top = has ? 0 : -90;                // wordless: the picture moves up to the middle
+  const sparkX = flip ? 250 : -30, thingX = flip ? 20 : 570;
+  // the Spark still: eyes wide, mouth a small "oh", a drop of sweat, looking at the thing
+  const still = {t: 0.8, talking: true,   // talking lifts the brows: surprise
+    pop: 0, mouth: 0.8, look: flip ? -1 : 1, sweat: 0.8,
+    vis: {open: 0.85, wide: 0.7, teeth: 0, tongue: 0}};
   return (
-    <AbsoluteFill style={{backgroundColor: NIGHT}}>
-      <Background t={t} i={1} since={0} />
-      <div style={{position: 'absolute', left: 90, right: 90, top: 290, display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
-        <span style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 34, letterSpacing: 1, color: YELLOW}}>FIVE MINUTE AI</span>
-        {label && <span style={{fontFamily: 'Inter', fontWeight: 700, fontSize: 30, color: INK, border: `3px solid ${INK}cc`, borderRadius: 30, padding: '6px 24px'}}>{label}</span>}
-      </div>
-      <div style={{position: 'absolute', left: 70, right: 70, top: 390, height: BOX_H, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>
-        <Headline title={title} hi={hi} />
-      </div>
-      {solo ? (
-        <div style={{position: 'absolute', left: 540 - 250, top: 1050, width: 500, height: 525}}>
-          <Spark {...still} mouth={0.35} look={0} talking />
+    <AbsoluteFill style={{background: `linear-gradient(180deg, ${NIGHT} 0%, ${deep} 60%, ${NIGHT} 100%)`}}>
+      <AbsoluteFill style={{background: `radial-gradient(circle at ${flip ? 30 : 70}% 52%, ${a}88 0%, transparent 42%)`}} />
+      <AbsoluteFill style={{background: `radial-gradient(circle at ${flip ? 72 : 28}% 70%, ${b}55 0%, transparent 38%)`}} />
+      {/* rays behind the thing: the eye goes to it first */}
+      <div style={{position: 'absolute', left: thingX + 235 - 560, top: 870 + top - 560, width: 1120, height: 1120, borderRadius: '50%', opacity: 0.22,
+        background: `repeating-conic-gradient(${a} 0deg 8deg, transparent 8deg 22deg)`,
+        WebkitMaskImage: 'radial-gradient(circle, #000 20%, transparent 70%)', maskImage: 'radial-gradient(circle, #000 20%, transparent 70%)'}} />
+      {has && (
+        <div style={{position: 'absolute', left: 70, right: 70, top: 300, height: WORDS_H, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <Words text={words.trim()} />
         </div>
-      ) : (
-        <>
-          <div style={{position: 'absolute', left: 330 - 220, top: 1130, width: 440, height: 462}}><Spark {...still} mouth={0.25} look={1} /></div>
-          <div style={{position: 'absolute', left: 790 - 180, top: 1230, width: 360, height: 378}}><G {...still} mouth={0.4} look={-1} talking /></div>
-          {bubble && (
-            <div style={{position: 'absolute', right: 60, top: 975, maxWidth: 600, background: '#fff', color: NIGHT, borderRadius: 34,
-              padding: '22px 34px', fontFamily: 'Bricolage', fontWeight: 800, fontSize: 50, lineHeight: 1.08,
-              boxShadow: '0 14px 34px rgba(0,0,0,0.4)', transform: 'rotate(2deg)'}}>
-              {bubble}
-              <div style={{position: 'absolute', right: 200, bottom: -26, width: 0, height: 0, borderLeft: '22px solid transparent',
-                borderRight: '22px solid transparent', borderTop: '30px solid #fff'}} />
-            </div>
-          )}
-        </>
       )}
-      <div style={{position: 'absolute', bottom: 250, width: '100%', textAlign: 'center', fontFamily: 'Inter', fontWeight: 700, fontSize: 34, color: MUTED}}>
-        @fiveminute_ai
+      <div style={{position: 'absolute', left: thingX, top: 650 + top, transform: `rotate(${flip ? -9 : 9}deg)`}}>
+        <Thing kind={thing} size={470} />
+      </div>
+      <div style={{position: 'absolute', left: sparkX, top: 800 + top, width: 860, height: 903}}>
+        <Spark {...still} />
       </div>
     </AbsoluteFill>
   );

@@ -330,7 +330,11 @@ def youtube_cut(post: dict, site: dict, stories: list, folder: Path) -> dict | N
         for guest, lines, loop in takes(card, OUTRO, order):
             try:
                 duo_reel(post, sec, n, site, folder / "youtube.mp4", lines, guest=guest, renderer="remotion")
-                return {"file": "youtube.mp4", "story": n, "duo": guest, "loop": loop}
+                # 27 Dec 2026, studio thumbnail mandate: the Short's own designed thumbnail. YouTube takes a Short's
+                # thumbnail only in Studio, so it is handed to the channel lead (scripts/thumbs_handoff.py).
+                reel_cover(post, sec, folder / "youtube.jpg", guest="solo", shown_title=entry.get("cover") or "")
+                return {"file": "youtube.mp4", "story": n, "duo": guest, "loop": loop,
+                        **({"cover": "youtube.jpg"} if (folder / "youtube.jpg").exists() else {})}
             except ValueError as exc:
                 if "cap" not in str(exc):
                     raise
@@ -420,12 +424,12 @@ def write_manifest(folder: Path, post: dict, out: dict) -> None:
         "reel": out.get("reel"), "reels": reels, "youtube": out.get("youtube")}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def reel_cover(post: dict, sec: dict, out, guest: str, lines: list | None = None) -> None:
+def reel_cover(post: dict, sec: dict, out, guest: str, lines: list | None = None, shown_title: str = "") -> None:
     """The Reel's thumbnail (8 Nov 2026); a failure only costs the cover, never the Reel."""
     import logging
     try:
         from .cover import render_cover
-        render_cover(post, sec, out, guest=guest, lines=lines)
+        render_cover(post, sec, out, guest=guest, lines=lines, shown_title=shown_title)
     except Exception as exc:  # noqa: BLE001
         logging.getLogger(__name__).warning("cover for %s failed: %s", out.name, exc)
 

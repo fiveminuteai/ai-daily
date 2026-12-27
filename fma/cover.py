@@ -1,9 +1,13 @@
 """The Reel's cover (8 Nov 2026, Pavan: "an attractive thumbnail with a catchy heading pulls more people").
 
-Instagram shows a Reel on the profile grid and in feeds by its cover. Before this it took the frame at 3.5 s, which
-on a duo Reel is one caption word. Now every Reel gets a designed still (reels/src/Cover.tsx): the card's cover
-headline (written by the Reel desk, fact-checked like the hook) with its key words lit up, the cast, and the guest's
-punchline in a speech bubble. Saved next to the video as reels/NN.jpg; fma/instagram.py sends it as cover_url."""
+Instagram shows a Reel on the profile grid and in feeds by its cover; YouTube shows a Short by its thumbnail. 27 Dec 2026
+the studio thumbnail mandate (channel-lead/CHANNEL-MANDATE.md, "Custom thumbnails on everything") replaced the old
+design (a long headline, the cast and the guest's punchline in a bubble: one template with the words swapped, seven
+words or more, and the ending given away). Now reels/src/Cover.tsx draws one clear idea: Spark, big, wide-eyed just
+before the answer, looking at one large object the story itself names; words are none or the Reel desk's 1 to 3 punch
+words (cover_hi, fact-checked with the cover line). The colour wash and Spark's side change from cover to cover, so
+nine in a row never look the same. Saved next to the video as reels/NN.jpg (Instagram's cover_url) and youtube.jpg
+(the Short's thumbnail, which a person adds in YouTube Studio)."""
 import json
 import shutil
 import subprocess
@@ -12,7 +16,6 @@ from pathlib import Path
 
 from .social import plain
 
-BUBBLE_MAX = 42          # characters: a bubble longer than this covers the cast
 
 
 COVER_WORDS = 9         # 11 Dec 2026, Pavan: covers "out of boundaries or too long" on the grid (a 26-word hook ran
@@ -32,34 +35,99 @@ def headline(card: dict, title: str = "") -> tuple[str, str]:
     return head, lit if lit and lit.lower() in head.lower() else ""
 
 
-def bubble(card: dict) -> str | None:
-    """The guest's punchline for the speech bubble: the last line if it is short, else the shortest that fits."""
-    said = [plain(ln["text"]).strip() for ln in ((card.get("duo") or {}).get("lines") or []) if ln.get("who") == "guest"]
-    if not said:
-        return None
-    if len(said[-1]) <= BUBBLE_MAX:
-        return said[-1]
-    fits = sorted((s for s in said if len(s) <= BUBBLE_MAX), key=len)
-    return fits[0] if fits else None
+# The object on the cover, by the story's own words (first match wins). Point 6 of the mandate: the picture shows
+# only what the Reel says, so a story that names none of these gets the robot only if it is about AI at all.
+THINGS = [
+    ("lock", r"\b(hack\w*|breach\w*|stole|steal\w*|theft|scam\w*|exploit\w*|zero.day|vulnerab\w*|flaws?|malware|cyber\w*|security)\b"),
+    ("gavel", r"\b(sues?|sued|suing|lawsuit\w*|court|judge|ruling|bans?|banned|banning|law|laws|regulat\w*|antitrust|fine[sd]?|police)\b"),
+    ("coins", r"(\$|\b(billion|million|revenue|funding|raises?|raised|valuation|price\w*|pay\w*|sales|profit\w*|invest\w*|crypto\w*|money|deal)\b)"),
+    ("chip", r"\b(chips?|gpus?|nvidia|compute|data.?cent(er|re)s?|semiconductor\w*|servers?|tpus?|watt\w*|power|energy)\b"),
+    ("briefcase", r"\b(jobs?|hire[sd]?|hiring|quits?|layoffs?|laid off|resign\w*|workers?|employees?|staff|ceo|careers?)\b"),
+    ("eye", r"\b(leak\w*|privacy|private|spy\w*|track\w*|surveil\w*|watch\w*|personal data)\b"),
+    ("camera", r"\b(video\w*|camera\w*|film\w*|live|movie\w*)\b"),
+    ("book", r"\b(books?|news|articles?|copyright\w*|authors?|publishers?|paper|papers)\b"),
+    ("glass", r"\b(search\w*|finds?|found|spots?|discover\w*|detect\w*|research\w*)\b"),
+    ("warning", r"\b(risks?|danger\w*|warn\w*|cheat\w*|threat\w*|harm\w*|unsafe|safety)\b"),
+    ("robot", r"\b(ai|agents?|robots?|models?|chatbots?|chatgpt|gpt\S*|gemini|claude|llms?|bots?)\b"),
+]
+MAX_WORDS = 3            # the mandate allows 2-4 heavy words; the Reel desk's cover_hi is 1 to 3
 
 
-def props(post: dict, sec: dict, guest: str) -> dict:
-    from .duo_reel import CAT_NAMES
+def thing(card: dict, title: str = "") -> str:
+    import re
+    text = plain(" ".join(str(x or "") for x in (card.get("cover"), card.get("hook"), title))).lower()
+    return next((kind for kind, pat in THINGS if re.search(pat, text)), "")
+
+
+NOT_NAMES = {"the", "a", "an", "new", "how", "why", "what", "who", "when", "this", "these", "ai", "its", "it", "our",
+             "your", "big", "top", "after", "before", "now", "more", "less", "one", "two", "three", "researchers",
+             "scientists", "startups", "users", "report", "study", "studies", "companies", "firms", "tech", "experts"}
+
+
+def name(text: str) -> str:
+    """The story's main name: the first run of capitalised words in its checked headline ("North Korean",
+    "OpenAI", "Gemini 4"), at most 3 words. Not a sentence's first common word, and never "AI" alone."""
+    import re
+    toks = plain(text or "").replace("\u2011", "-").split()
+    run: list[str] = []
+    for t in toks:
+        w = t.strip(".,:;!?\"'()[]")
+        cap = bool(w) and (w[0].isupper() or (run and w.isdigit()))
+        common_start = not run and (w.lower() in NOT_NAMES or re.fullmatch(r"[A-Z][a-z]+-[a-z][\w-]*", w))
+        if cap and not common_start:            # "Open-weight models ..." starts with an adjective, not a name
+            poss = re.search(r"[’']s$", w)
+            run.append(w[:-2] if poss else w)
+            if poss or len(run) == MAX_WORDS:      # "Anthropic's AI agents" is about Anthropic
+                break
+        elif run:
+            break
+    out = " ".join(run)
+    return out if out and out.lower() != "ai" and len(out) <= 22 else ""
+
+
+def words(card: dict, title: str = "", shown_title: str = "") -> str:
+    """The cover's words: the Reel desk's punch words when they belong to the checked cover line and are short, else
+    the story's main name; none when the video's own title (YouTube shows it under the thumbnail) already says them."""
+    head, hi = headline(card, title)
+    hi = hi.strip()
+    if not hi or len(hi.split()) > MAX_WORDS or len(hi) > 22:
+        hi = name(head)
+    if not hi:
+        return ""
+    if shown_title and hi.lower() in plain(shown_title).lower():
+        return ""
+    return hi
+
+
+def look(date: str, slot: int, youtube: bool = False) -> tuple[int, bool]:
+    """The colour wash (0-8) and which side Spark stands on. Instagram's grid shows the Reels in order, up to four a
+    day, so the wash steps by one per Reel and nine in a row never repeat; the Shorts tab has one a day."""
+    from datetime import date as _d
+    day = _d.fromisoformat(str(date)[:10]).toordinal()
+    seq = day if youtube else day * 4 + slot
+    return seq % 9, bool(seq % 2)
+
+
+def props(post: dict, sec: dict, guest: str = "solo", slot: int = 0, shown_title: str = "", youtube: bool = False) -> dict:
     card = sec.get("card") or {}
-    title, hi = headline(card, sec.get("title") or "")
-    return {"title": title, "hi": hi, "bubble": None if guest == "solo" else bubble(card), "guest": guest,
-            "label": CAT_NAMES.get(sec.get("category", ""), "").upper()}
+    title = sec.get("title") or ""
+    tint, flip = look(post["date"], slot, youtube)
+    return {"words": words(card, title, shown_title), "thing": thing(card, title), "tint": tint, "flip": flip}
 
 
-def render_cover(post: dict, sec: dict, out: Path, guest: str = "solo", lines: list | None = None) -> Path:
-    """Draw the cover with Remotion and save it as a JPEG (what Instagram's cover_url takes). Raises on failure."""
+def render_cover(post: dict, sec: dict, out: Path, guest: str = "solo", lines: list | None = None,
+                 shown_title: str = "") -> Path:
+    """Draw the cover with Remotion and save it as a JPEG (what Instagram's cover_url takes). Raises on failure.
+    out reels/NN.jpg is Reel NN; youtube.jpg is the day's Short (shown_title: its YouTube title)."""
     from PIL import Image
     from .duo_reel import REELS, remotion_ready
     if not remotion_ready():
         raise RuntimeError("Remotion is not installed")
-    p = props(post, sec, guest)
-    if not p["title"]:
-        raise ValueError("no headline for the cover")
+    youtube = out.stem == "youtube"
+    slot = int(out.stem) - 1 if out.stem.isdigit() else 0
+    p = props(post, sec, guest, slot=slot, shown_title=shown_title, youtube=youtube)
+    if not p["thing"] and not p["words"]:
+        raise ValueError("nothing to show on the cover")
     job = REELS / "public" / "jobs" / uuid.uuid4().hex[:10]
     job.mkdir(parents=True)
     try:
@@ -71,7 +139,7 @@ def render_cover(post: dict, sec: dict, out: Path, guest: str = "solo", lines: l
         if r.returncode != 0 or not png.exists():
             raise RuntimeError(f"remotion still failed: {(r.stderr or r.stdout)[-500:]}")
         out.parent.mkdir(parents=True, exist_ok=True)
-        Image.open(png).convert("RGB").save(out, "JPEG", quality=90, optimize=True)
+        Image.open(png).convert("RGB").save(out, "JPEG", quality=88, optimize=True)   # sRGB, well under 2 MB
         return out
     finally:
         shutil.rmtree(job, ignore_errors=True)
