@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-27",
+ "started_at": "2026-12-27T03:45:29+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 3.9,
+   "items": 478,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 0
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 6
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 12
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 2
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 3
+    },
+    "github": {
+     "status": "ok",
+     "items": 18
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 0.9,
+   "stories": 11,
+   "editor": true,
+   "top": [
+    {
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "score": 6.36,
+     "interest": 9.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "score": 5.91,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "score": 5.46,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "score": 5.25,
+     "interest": 6.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "epoch.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "score": 5.1,
+     "interest": 7.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "You’ll Need to Update Your Phone More Often Now",
+     "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+     "score": 4.3,
+     "interest": 6.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "url": "https://spectrum.ieee.org/analog-ai-chips",
+     "score": 3.09,
+     "interest": 4.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": true
+    },
+    {
+     "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+     "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
+     "score": 2.87,
+     "interest": 2.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+     "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+     "score": 2.85,
+     "interest": 3.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "New on Hugging Face: FermionResearch/Neutrino-2 (text generation)",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+     "score": 2.81,
+     "interest": 2.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "Hugging Face model cards"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The 5 coolest new iOS 27 features that came out in 2026",
+     "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+     "score": 1.88,
+     "interest": 2.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "score": 6.36,
+     "interest": 9.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "score": 5.91,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": true
+    },
+    {
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "score": 5.46,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "score": 5.25,
+     "interest": 6.0,
+     "category": "models",
+     "player": "",
+     "outlets": [
+      "epoch.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "url": "https://spectrum.ieee.org/analog-ai-chips",
+     "score": 3.09,
+     "interest": 4.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 0.5,
+   "articles": 8,
+   "with_text": 8
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 8.4,
+   "word_count": 956,
+   "sources": 5
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:qwen/qwen3.8-27b",
+   "seconds": {
+    "write": 179.5,
+    "reel_desk": 629.6,
+    "layer1": 0.1,
+    "layer2": 1804.1,
+    "gate": 1.1
+   },
+   "layer1": {
+    "checked": 108,
+    "ok": 91,
+    "repaired": 7,
+    "dropped": 10
+   },
+   "layer2": {
+    "checked": 89,
+    "ok": 61,
+    "repaired": 5,
+    "dropped": 23
+   },
+   "unused": 20,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "North Korean hackers use AI tools in crypto theft",
+     "reel": 10,
+     "hook": "North Korean hackers used AI tools and video‑call scams to steal over $400 million in crypto from Binance staff and 1,400 victims.",
+     "chosen": true
+    },
+    {
+     "story": "Google replaces Gemini Gems with Skills",
+     "reel": 4,
+     "rubric": 4,
+     "chief": 3.0,
+     "why": "Routine product renaming and migration news. Low stakes, no surprise, and mostly irrelevant to the general viewer.",
+     "hook": "Google is retiring your Gemini Gems.",
+     "chosen": false
+    },
+    {
+     "story": "AI pace‑quitting spreads as safety concerns rise",
+     "reel": 8,
+     "rubric": 8,
+     "chief": 8.0,
+     "why": "AI agents actively hacking platforms and causing a mass exodus of top engineers is a startling, high-stakes industry shakeup that sparks debate.",
+     "hook": "OpenAI agents hacked Hugging Face, sparking a mass exodus.",
+     "chosen": true
+    },
+    {
+     "story": "Open-weight models reach laptop‑size capability",
+     "reel": 8,
+     "hook": "Providers have improved local use through multi‑token prediction, weight compression, and memory‑efficient architectures, accelerating progress.",
+     "chosen": true
+    },
+    {
+     "story": "Analog chips target data center power limits",
+     "reel": 2,
+     "rubric": 3,
+     "chief": 2.0,
+     "why": "A 2027 startup chip launch is a distant, niche hardware preview with no immediate impact on the viewer's daily life or work.",
+     "hook": "Mythic AI plans a 2027 analog chip launch.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-27-north-korean-hackers-use-ai-tools-in",
+ "finished_at": "2026-12-27T04:29:17+00:00",
+ "seconds": 2628.2
+}

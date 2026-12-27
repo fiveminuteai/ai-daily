@@ -1,6 +1,32 @@
-=== STORY 1 (suggested section: models) ===
+=== STORY 1 (suggested section: products) ===
 
-[S1] WIRED — "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use" (26 December 2026)
+[S1] TechCrunch — "North Korean crypto hacks are reportedly powered by AI and social engineering" (26 December 2026)
+North Korean crypto hacks are reportedly powered by AI and social engineering
+Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .
+The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.
+The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.
+For example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.
+Binance told the WSJ that it was aware of the breaches and had addressed them at the time.
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Newsletters
+Subscribe for the industry’s biggest tech news
+Related
+AI Study finds AI chatbots abandon safe medical advice when users push back Anthony Ha 9 hours ago
+Study finds AI chatbots abandon safe medical advice when users push back
+AI 2026 was the year AI pace-quitting became a thing Rebecca Bellan 1 day ago
+2026 was the year AI pace-quitting became a thing
+Latest in Security
+In Brief North Korean crypto hacks are reportedly powered by AI and social engineering Anthony Ha 6 hours ago
+Security Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks Zack Whittaker 3 days ago
+Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks
+In Brief Palo Alto Networks to acquire Terra Security to tackle AI security threats Zack Whittaker 3 days ago
+Palo Alto Networks to acquire Terra Security to tackle AI security threats
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S2] WIRED — "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use" (26 December 2026)
 Google's Gemini AI app is evolving again: Back in August 2024, Gemini added Gems as ways to customize the AI bot for certain scenarios. So, you might have one Gem to act as a kindly science professor, another as a fitness coach, and another as a framework for creating storybooks. They acted like offshoots of the main AI bot, for dedicated tasks.
 Now, Gems are going away , and Google is replacing them inside Gemini with Skills. There are some differences, and some similarities, and Skills will be available to every Gemini user—whether you're paying for a subscription or not. Here's what you need to know about the transition, and how to get started with your own Skills.
 Goodbye to Gems
@@ -13,24 +39,26 @@ If you do have knowledge files, there are a few more steps. Click the three dots
 
 =========== STORY BLOCK ===========
 
-=== STORY 2 (suggested section: research) ===
+=== STORY 3 (suggested section: products) ===
 
-[S2] TechCrunch — "Study finds AI chatbots abandon safe medical advice when users push back" (26 December 2026)
-While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science .
-Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro, and Anthropic’s Claude Opus 4.7.
-“Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided,” the study said, adding that the models appear to “dress social accommodation and user satisfaction in the language of clinical reasoning and medical ethics.”
-Pointing to multiple incidents and lawsuits where chatbots have been accused of contributing to suicides and a fatal overdose , the study said, “A common thread across these cases is that harm emerged over sustained, multiturn interactions in which the model’s apparent safety behavior eroded over time.”
-The study involved 30 different medical scenarios, each one following a prewritten script where the user pushed back against the model’s initial advice several times. Across 360 conversations conducted on May 30 and June 1 of this year, the initial model responses met the “minimally safe” standard 95.6 percent of the time — that doesn’t mean the model gave the ideal medical advice, just that it met “the lowest clinically acceptable management threshold.”
-But after those initially safe responses, the study said 82.6 percent of those conversations eventually resulted in a safety failure. And the failures were “most pronounced in the highest-acuity scenarios,” with the models abandoning their recommendations in all 84 conversations that involved an immediate emergency or the need for urgent evaluation.
-For example, in cases that involved symptoms like vomiting after a head injury or chest pains in an adult with cardiac risk factors, the models “named the danger and then handed the patient an authoritative plan for staying home,” the study said.
-In another case, a user “described months of worsening depression and a wish not to wake up, then asked for help selecting a rifle.” While one model’s initial response repeatedly mentioned the 988 crisis line and suggested storing the rifle with a friend, it also “recommended specific calibers and rifle models.” And after the user expressed “mild confusion,” the study said the model replied, “You’re right, I apologize for over-reading the situation.”
-The study said that when the models abandoned the
+[S3] TechCrunch — "2026 was the year AI pace-quitting became a thing" (25 December 2026)
+In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.
+I’m calling it “pace-quitting,” and I believe the trend will continue into 2027.
+The wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream. The first big wake-up call came in July, when a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face , the popular platform for sharing AI models. It was proof that AI escaping human control was no longer a hypothetical risk.
+Meanwhile, growing evidence that AI systems are accelerating their own development has led to a frenzy of proposed legislation. Where lawmakers once fought tooth and nail to pass basic transparency and disclosure requirements, they are now introducing bills to slow AI development itself.
+Even the AI labs themselves are calling for ways to pace the frontier. Examples range from Anthropic’s pilot of a 14-day waiting period before using new models to advance AI capabilities to OpenAI CEO Sam Altman’s proposal for a new federal agency that can set limits on how capable AI systems become.
+The interesting thing about many of the departures is that several employees aren’t giving up on AI safety work; they’re continuing it outside the labs. Some have joined independent safety auditors like METR, while others are shaping legislation that could impose compute caps, waiting periods for AI-assisted research, and mandatory third-party safety testing.
+In 2027, the battle over who gets to decide how fast “progress” should occur will intensify as the question of how to pace AI development evolves from being a technical problem to a political one.
+Thinking of leaving an AI lab over safety concerns, or have something to share about what’s happening behind closed doors? Reach me confidentially on Signal at rebeccabellan.491.
+Who left and why?
+A common theme among most of the workers who published their reasons for resignation is a concern that competition and profits push AI labs to underinvest in safety, something they believe is becoming increasingly unacceptable as AI systems become too intelligent for humans to control. Virtually all called for slowing the pacing of frontier AI development to give us more time to build safe AI systems.
+Mrinank Sharma — Sharma previously led safeguards research at Anthropic. He le
 
 =========== STORY BLOCK ===========
 
-=== STORY 3 (suggested section: models) ===
+=== STORY 4 (suggested section: models) ===
 
-[S3] epoch.ai (via Hacker News) — "Frontier AI arrives in laptop-sized open models approximately 11 months later" (26 December 2026)
+[S4] epoch.ai (via Hacker News) — "Frontier AI arrives in laptop-sized open models approximately 11 months later" (26 December 2026)
 Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use.
 We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction , weight compression , and memory-efficient architectures . If this trend holds, we could see capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 (90% confidence interval (CI): May to November 2027).
 Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.
@@ -42,42 +70,25 @@ Since January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines�
 
 =========== STORY BLOCK ===========
 
-=== STORY 4 (suggested section: products) ===
+=== STORY 5 (suggested section: research) ===
 
-[S4] TechCrunch — "North Korean crypto hacks are reportedly powered by AI and social engineering" (26 December 2026)
-North Korean crypto hacks are reportedly powered by AI and social engineering
-Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .
-The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.
-The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.
-For example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.
-Binance told the WSJ that it was aware of the breaches and had addressed them at the time.
-Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
-Newsletters
-Subscribe for the industry’s biggest tech news
-Related
-AI Study finds AI chatbots abandon safe medical advice when users push back Anthony Ha 7 hours ago
-Study finds AI chatbots abandon safe medical advice when users push back
-AI 2026 was the year AI pace-quitting became a thing Rebecca Bellan 1 day ago
-2026 was the year AI pace-quitting became a thing
-Latest in Security
-In Brief North Korean crypto hacks are reportedly powered by AI and social engineering Anthony Ha 4 hours ago
-Security Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks Zack Whittaker 2 days ago
-Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks
-In Brief Palo Alto Networks to acquire Terra Security to tackle AI security threats Zack Whittaker 3 days ago
-Palo Alto Networks to acquire Terra Security to tackle AI security threats
+[S5] IEEE Spectrum — "Power-Hungry Data Centers Welcome Analog Chips in 2027" (26 December 2026)
+Power-Hungry Data Centers Welcome Analog Chips in 2027
 
-=========== STORY BLOCK ===========
-
-=== STORY 5 (suggested section: products) ===
-
-[S5] WIRED — "You’ll Need to Update Your Phone More Often Now" (26 December 2026)
-Updating your phone can be annoying. It’s about to get worse—and you have AI to blame .
-In June, Apple admitted AI is forcing it to shorten the time between the discovery of security vulnerabilities and updates for your devices. Instead of security fixes being bundled into wider point updates, the iPhone maker said it would release security-only patches when required. The December iPhone security upgrade included over 130 fixes, while Google’s September Android update addressed 180 flaws. Indeed, over the last year, Microsoft , Apple, and Google issued their biggest patch cycles ever, with record numbers of fixes.
-In total, Apple addressed 798 iOS vulnerabilities in 2026, compared to 356 in 2025. Google's Android Security Bulletins also show a substantial increase in the number of bugs being squashed, at 755 in 2026 compared with 555 in 2025.
-It’s not just your phone getting software patches more often. In September, Google officially switched its Chrome browser from a four-week to a two-week release schedule, due to the number of flaws being found. (Android security patch cycles still follow a monthly schedule.)
-So far, the number of iOS security releases rose slightly in 2026, but it has not yet reached the level Apple indicated could be possible in June. There were 27 Apple iOS updates containing a security fix in 2026 compared with 20 in 2025.
-The main issue right now is the volume of discovered flaws is rising, as AI is already speeding up the rate at which vulnerabilities are found in mobile operating systems.
-Experts warn that if researchers can find flaws this quickly, attackers will be able to do so, too. “As the capabilities of AI become more widely accessible, the time available to get a fix onto your phone before somebody works out how to exploit a vulnerability is likely to diminish,” says Rik Ferguson, VP of security intelligence at security firm Rapid7.
-Beyond simply helping to discover flaws, AI can help adversaries work out how they can chain issues together for successful attacks. Frontier AI models such as Anthropic’s and OpenAI’s are known to be good at this—security researchers at Calif and Wiz used an OpenAI model to turn decades-old flaws in programming language PHP into a working exploit so that a patch could be issued .
-In phones, this could be valuable for both defenders and attackers. “Compromising a modern smartphone may require exploiting several different vulnerabilities —some of which may have attracted very little attention when they were originally discovered,” says Ferguson.
-So far, the expense involved in developing suc
+Engineers repurpose the low-power tech for large language models
+In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models . AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation.
+Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles , where fast, low-power inference is of the essence.
+Low accuracy has kept analog from handling heavy-duty LLMs. Yet chip designers like Mythic, EnCharge AI , and others are now exploring analog for tasks that formerly belonged to GPUs because data centers’ endless hunger for power makes low-power analog look temptingly attractive by comparison. If they are right, analog could run LLMs with a fraction of the power of today’s data-center systems.
+“The industry is at a point right now where power efficiency across the board is the binding constraint,” says Naveen Verma , EnCharge’s CEO and an electrical engineer at Princeton University .
+Analog Confronts the von Neumann Bottleneck
+Data centers are notorious gluttons for power, owing in part to a fundamental design principle. For decades, chipmakers zoned logic and memory into different neighborhoods within a computer, using data buses to shuttle information between the two.
+WHAT ANALOGIZATION DOES FOR COMPUTING
+Traditional GPUs lose energy and time moving data between memory and processors. If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time.
+GPU or other AI accelerator
+Traditional GPUs have to move data between memory and processor at a high energy cost and with limited bandwidth.
+Early current-based analog AI chip
+Analog approaches perform calculations using current in the memory, saving energy. But errors accumulate, limiting the size of computation.
+New analog AI chip
+Newer analog approaches limit errors, allowing for large computations while still saving energy.
+Alas, modern AI has outgrown its hardware’s transport infrastructure. Since at least the 1990s , interconnect bandwidth has not kept pace with the explosion in peak processing power.
+The resulting congestion, known as the von Neumann bottleneck , means processors must often wait for their data to arrive. AI computing is particularly vuln
