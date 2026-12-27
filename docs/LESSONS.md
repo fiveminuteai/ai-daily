@@ -194,3 +194,4 @@ work." Rules for this file:
 9. When it degrades, is it loud (a recorded reason, a warning) and does the health check notice?
 10. Does it fit inside its job's time limit with its own deadline, and what survives if it is killed anyway?
 11. Before pushing: did both test suites (pytest and `node --test dashboard/test/*.test.mjs`) pass by their own exit codes?
+| 27 Dec | Control app redesign: the new Home picture froze on its first frame (rAF's timestamp can be earlier than performance.now(), so the clock went negative and a path index became -1), and three new class names (.down, .side, .run) silently matched old rules and hid or restyled things. | Clamp animation clocks at 0 and path positions to [0,1); give new UI classes a prefix and check computed style/bounding box, not just the screenshot, for anything that "isn't there". |
