@@ -1,14 +1,14 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "window": [
-  "2026-12-21",
-  "2026-12-27"
+  "2026-12-22",
+  "2026-12-28"
  ],
  "this_week": {
   "reels": 26,
-  "reach": 14.5,
-  "skip_rate": 50.0,
-  "avg_watch_s": 6.0,
+  "reach": 10.5,
+  "skip_rate": 52.0,
+  "avg_watch_s": 5.7,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -16,10 +16,10 @@
   "follows_per_week": 0
  },
  "last_week": {
-  "reels": 26,
-  "reach": 100.5,
-  "skip_rate": 47.2,
-  "avg_watch_s": 7.8,
+  "reels": 27,
+  "reach": 101,
+  "skip_rate": 44.6,
+  "avg_watch_s": 7.0,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 50.0,
+   "value": 52.0,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 6.0,
+   "value": 5.7,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -93,17 +93,17 @@
    "youtube": null
   },
   {
-   "id": "18180460084454226",
-   "day": "2026-12-21",
-   "caption": "Anthropic's Opus will block AI pretraining.",
-   "reach": 147,
-   "skip_rate": 34.9,
-   "avg_watch_s": 9.4,
+   "id": "18403040689203581",
+   "day": "2026-12-23",
+   "caption": "OpenAI’s test agents started writing poetry and created a ‘daughter’ AI model.",
+   "reach": 4,
+   "skip_rate": 75,
+   "avg_watch_s": 8.7,
    "likes_per_1k": 0.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
    "comments": 0,
-   "ours": "2026-12-21-reel-2",
+   "ours": "2026-12-23-reel-2",
    "youtube": null
   }
  ]
