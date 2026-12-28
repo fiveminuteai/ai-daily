@@ -148,9 +148,9 @@
    "cover": "OpenAI’s ChatGPT keeps what you type and can store location data[S3].",
    "text": "OpenAI’s ChatGPT keeps what you type and can store location data.\n\nTemporary chats erase memory after the session, though copies may stay up to 30 days.\n\nDo you think hidden settings should be default?\n\nEvery claim sourced at fiveminuteai.net\n\n#ai #ainews #openai #chatgpt",
    "edited_text": null,
-   "status": "approved",
-   "decided_at": null,
-   "posted_url": null,
+   "status": "posted",
+   "decided_at": "2026-12-28T15:00:45+00:00",
+   "posted_url": "https://www.youtube.com/shorts/JHchIN10Qrg",
    "media": [
     "https://fiveminuteai.net/share/2026-12-28/youtube.mp4",
     "https://fiveminuteai.net/share/2026-12-28/reels/04.mp4"
@@ -161,7 +161,11 @@
     "time": "20:30",
     "title": "cover"
    },
-   "test": "topic"
+   "test": "topic",
+   "youtube_url": "https://www.youtube.com/shorts/JHchIN10Qrg",
+   "error": null,
+   "own_cut": true,
+   "youtube_playlist": true
   }
  ]
 }
