@@ -47,3 +47,17 @@ def test_health_fails_a_reel_whose_music_is_too_loud():
     health._bgm_check(r, "reels/02.mp4", {"bgm": {"median": 29.0, "worst10": 25.0, "ok": True}})
     health._bgm_check(r, "reels/03.mp4", {})
     assert [i["level"] for i in r.items] == ["FAIL"] and "01" in r.items[0]["msg"]
+
+
+def test_every_line_is_measured_on_its_own():
+    import numpy as np
+    from fma import bgm
+    sr = bgm.SR
+    t = np.arange(sr * 4) / sr
+    loud, quiet = 0.3 * np.sin(2 * np.pi * 220 * t[:sr]), 0.03 * np.sin(2 * np.pi * 220 * t[:sr])
+    voice = np.concatenate([loud, np.zeros(sr), quiet, np.zeros(sr)])
+    music = np.full(len(voice), 0.004)
+    q = bgm.per_line(voice, music, None, [("spark", 0, 1), ("doubt", 2, 3)])
+    assert q["lines"] == 2 and not q["ok"] and q["cast_spread"] == 20.0          # the quiet character fails
+    q = bgm.per_line(voice, music, None, [("spark", 0, 1)])
+    assert q["ok"] and q["worst_music"] > 30

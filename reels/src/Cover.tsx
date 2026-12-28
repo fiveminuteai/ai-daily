@@ -12,7 +12,7 @@ import {INK, NIGHT, YELLOW, useFonts} from './DuoReel';
 import {Spark} from './Characters';
 import {Thing} from './Things';
 
-export type CoverProps = {words: string; thing: string; tint: number; flip: boolean;
+export type CoverProps = {words: string; thing: string; tint: number; flip: boolean; layout?: number;
   title?: string; hi?: string; bubble?: string | null; guest?: string; label?: string};
 
 // nine washes, so nine covers in a row on the grid never share a colour
@@ -53,35 +53,58 @@ const Words: React.FC<{text: string}> = ({text}) => {
   );
 };
 
-export const Cover: React.FC<CoverProps> = ({words, thing, tint, flip}) => {
+// Four built-in layouts (29 Dec 2026, channel lead: the studio look-alike check, channel-lead/samecheck.py, found four of
+// our Short covers 8-17 apart out of 256 on its grey fingerprint; it warns at 38). Colour alone doesn't move that
+// fingerprint, so each layout changes where the light, the words, Spark and the object sit. fma/cover.py picks the
+// layout and checks the drawn cover against recent ones before it is kept.
+type Place = {wordsTop: number; thing: [number, number, number]; spark: [number, number, number]; bg: string};
+const place = (layout: number, flip: boolean, has: boolean, deep: string, a: string, b: string): Place => {
+  const m = (x: number, w: number) => (flip ? 1080 - x - w : x);          // mirror a box of width w
+  const up = has ? 0 : -90;
+  switch (((layout % 4) + 4) % 4) {
+    case 1:   // words low, Spark high: light from the top corner, a diagonal split
+      return {wordsTop: 1200, thing: [m(600, 430), 330 + (has ? 0 : 200), 430], spark: [m(-40, 860), 250 + (has ? 0 : 200), 860],
+        bg: `linear-gradient(${flip ? 225 : 135}deg, ${a}cc 0%, ${deep} 46%, ${NIGHT} 47%, ${NIGHT} 100%)`};
+    case 2:   // close-up: Spark huge and cropped at the bottom edge, the object up front; a spotlight ring
+      return {wordsTop: 300, thing: [m(600, 440), 640 + up, 440], spark: [m(-260, 1290), 860 + up, 1290],
+        bg: `radial-gradient(circle at ${flip ? 70 : 30}% 78%, ${a} 0%, ${deep} 34%, ${NIGHT} 62%)`};
+    case 3:   // the object is the hero in the middle, Spark small in a lower corner; a bright band behind it
+      return {wordsTop: 300, thing: [270, 700 + up, 560], spark: [m(560, 560), 1060 + up, 560],
+        bg: `linear-gradient(180deg, ${NIGHT} 0%, ${NIGHT} 34%, ${b}aa 34%, ${a}88 66%, ${NIGHT} 66%, ${NIGHT} 100%)`};
+    default:  // the 27 Dec layout: words top, object beside, Spark below
+      return {wordsTop: 300, thing: [flip ? 20 : 570, 650 + up, 470], spark: [flip ? 250 : -30, 800 + up, 860],
+        bg: `linear-gradient(180deg, ${NIGHT} 0%, ${deep} 60%, ${NIGHT} 100%)`};
+  }
+};
+
+export const Cover: React.FC<CoverProps> = ({words, thing, tint, flip, layout = 0}) => {
   useFonts();
   const [deep, a, b] = TINTS[((tint % 9) + 9) % 9];
   const has = Boolean(words && words.trim());
-  const top = has ? 0 : -90;                // wordless: the picture moves up to the middle
-  const sparkX = flip ? 250 : -30, thingX = flip ? 20 : 570;
+  const P = place(layout, flip, has, deep, a, b);
+  const [tx, ty, ts] = P.thing, [sx, sy, sw] = P.spark;
   // the Spark still: eyes wide, mouth a small "oh", a drop of sweat, looking at the thing
   const still = {t: 0.8, talking: true,   // talking lifts the brows: surprise
-    pop: 0, mouth: 0.8, look: flip ? -1 : 1, sweat: 0.8,
+    pop: 0, mouth: 0.8, look: tx < sx ? -1.6 : 1.6, sweat: 0.8,
     vis: {open: 0.85, wide: 0.7, teeth: 0, tongue: 0}};
   return (
-    <AbsoluteFill style={{background: `linear-gradient(180deg, ${NIGHT} 0%, ${deep} 60%, ${NIGHT} 100%)`}}>
-      <AbsoluteFill style={{background: `radial-gradient(circle at ${flip ? 30 : 70}% 52%, ${a}88 0%, transparent 42%)`}} />
-      <AbsoluteFill style={{background: `radial-gradient(circle at ${flip ? 72 : 28}% 70%, ${b}55 0%, transparent 38%)`}} />
+    <AbsoluteFill style={{background: P.bg, overflow: 'hidden'}}>
+      <AbsoluteFill style={{background: `radial-gradient(circle at ${flip ? 72 : 28}% 70%, ${b}44 0%, transparent 38%)`}} />
       {/* rays behind the thing: the eye goes to it first */}
-      <div style={{position: 'absolute', left: thingX + 235 - 560, top: 870 + top - 560, width: 1120, height: 1120, borderRadius: '50%', opacity: 0.22,
+      <div style={{position: 'absolute', left: tx + ts / 2 - 560, top: ty + ts / 2 - 560, width: 1120, height: 1120, borderRadius: '50%', opacity: 0.22,
         background: `repeating-conic-gradient(${a} 0deg 8deg, transparent 8deg 22deg)`,
         WebkitMaskImage: 'radial-gradient(circle, #000 20%, transparent 70%)', maskImage: 'radial-gradient(circle, #000 20%, transparent 70%)'}} />
+      <div style={{position: 'absolute', left: tx, top: ty, transform: `rotate(${flip ? -9 : 9}deg)`}}>
+        <Thing kind={thing} size={ts} />
+      </div>
+      <div style={{position: 'absolute', left: sx, top: sy, width: sw, height: sw * 903 / 860}}>
+        <Spark {...still} />
+      </div>
       {has && (
-        <div style={{position: 'absolute', left: 70, right: 70, top: 300, height: WORDS_H, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+        <div style={{position: 'absolute', left: 70, right: 70, top: P.wordsTop, height: WORDS_H, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
           <Words text={words.trim()} />
         </div>
       )}
-      <div style={{position: 'absolute', left: thingX, top: 650 + top, transform: `rotate(${flip ? -9 : 9}deg)`}}>
-        <Thing kind={thing} size={470} />
-      </div>
-      <div style={{position: 'absolute', left: sparkX, top: 800 + top, width: 860, height: 903}}>
-        <Spark {...still} />
-      </div>
     </AbsoluteFill>
   );
 };

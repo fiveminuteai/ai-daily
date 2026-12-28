@@ -9,12 +9,15 @@ words (cover_hi, fact-checked with the cover line). The colour wash and Spark's 
 nine in a row never look the same. Saved next to the video as reels/NN.jpg (Instagram's cover_url) and youtube.jpg
 (the Short's thumbnail, which a person adds in YouTube Studio)."""
 import json
+import logging
 import shutil
 import subprocess
 import uuid
 from pathlib import Path
 
 from .social import plain
+
+log = logging.getLogger(__name__)
 
 
 
@@ -99,20 +102,76 @@ def words(card: dict, title: str = "", shown_title: str = "") -> str:
     return hi
 
 
-def look(date: str, slot: int, youtube: bool = False) -> tuple[int, bool]:
-    """The colour wash (0-8) and which side Spark stands on. Instagram's grid shows the Reels in order, up to four a
-    day, so the wash steps by one per Reel and nine in a row never repeat; the Shorts tab has one a day."""
+def look(date: str, slot: int, youtube: bool = False) -> tuple[int, bool, int]:
+    """The colour wash (0-8), which side Spark stands on and the layout (0-3, Cover.tsx). Instagram's grid shows the
+    Reels in order, up to four a day, so the wash steps by one per Reel and nine in a row never repeat; the Shorts tab
+    has one a day. The layout and side step on different counts, so neighbours differ in shape, not only colour."""
     from datetime import date as _d
     day = _d.fromisoformat(str(date)[:10]).toordinal()
     seq = day if youtube else day * 4 + slot
-    return seq % 9, bool(seq % 2)
+    return seq % 9, bool((seq // 4) % 2), seq % 4
+
+
+# ---- look-alike guard (29 Dec 2026, channel lead; CHANNEL-SAFETY-RULES.md section 14 rule 2) -------------------
+# The studio's nightly check (channel-lead/samecheck.py) fingerprints every cover as a 16x16 grey difference map and
+# warns at 38 or fewer different cells out of 256. Four of our Short covers were 8-17 apart: same layout, other colour.
+# Before a Short cover is kept it is compared with the last weeks' covers by the same fingerprint; a near twin is
+# drawn again in another layout. Never blocks a cover: if nothing clears the bar, the most different one is kept.
+SAME_AT = 38            # the studio check's warning line
+CLEAR = 60              # ours: a clear margin above it
+RECENT_DAYS = 30
+
+
+def fingerprint(img) -> "object":
+    """samecheck.py's fingerprint: grey, 17x16, is each cell brighter than its left neighbour (256 bits)."""
+    import numpy as np
+    from PIL import Image
+    im = img if hasattr(img, "convert") else Image.open(img)
+    im.draft("L", (136, 128))
+    a = np.asarray(im.convert("L").resize((17, 16)), int)
+    return (a[:, 1:] > a[:, :-1]).ravel()
+
+
+def distance(a, b) -> int:
+    return int((a != b).sum())
+
+
+def recent_fingerprints(date: str, days: int = RECENT_DAYS) -> list:
+    """The Short covers of the days before `date`: the hand-over folder on this computer, then the live site."""
+    import io
+    import urllib.request
+    from datetime import date as _d, timedelta
+    out, seen = [], set()
+    folder = Path.home() / "Videos" / "UPLOAD-TODAY" / "Five Minute AI"
+    for f in sorted(folder.glob("*thumb*.jpg")) if folder.is_dir() else []:
+        if f.name[:10] < str(date)[:10]:
+            try:
+                out.append(fingerprint(f)); seen.add(f.name[:10])
+            except Exception:  # noqa: BLE001
+                pass
+    d0 = _d.fromisoformat(str(date)[:10])
+    for k in range(1, days + 1):
+        d = (d0 - timedelta(days=k)).isoformat()
+        if d in seen:
+            continue
+        try:
+            with urllib.request.urlopen(f"https://fiveminuteai.net/share/{d}/youtube.jpg", timeout=8) as r:
+                out.append(fingerprint(io.BytesIO(r.read())))
+        except Exception:  # noqa: BLE001  (an old day may have no Short; the network may be away)
+            continue
+    return out
+
+
+def nearest(fp, others: list) -> int:
+    return min((distance(fp, o) for o in others), default=256)
 
 
 def props(post: dict, sec: dict, guest: str = "solo", slot: int = 0, shown_title: str = "", youtube: bool = False) -> dict:
     card = sec.get("card") or {}
     title = sec.get("title") or ""
-    tint, flip = look(post["date"], slot, youtube)
-    return {"words": words(card, title, shown_title), "thing": thing(card, title), "tint": tint, "flip": flip}
+    tint, flip, layout = look(post["date"], slot, youtube)
+    return {"words": words(card, title, shown_title), "thing": thing(card, title), "tint": tint, "flip": flip,
+            "layout": layout}
 
 
 def render_cover(post: dict, sec: dict, out: Path, guest: str = "solo", lines: list | None = None,
@@ -128,6 +187,29 @@ def render_cover(post: dict, sec: dict, out: Path, guest: str = "solo", lines: l
     p = props(post, sec, guest, slot=slot, shown_title=shown_title, youtube=youtube)
     if not p["thing"] and not p["words"]:
         raise ValueError("nothing to show on the cover")
+    if not youtube:
+        _draw(p, out)
+        return out
+    others = recent_fingerprints(post["date"])
+    best = None
+    for k in range(4):                     # the day's layout first, then the others, each once
+        q = {**p, "layout": (p["layout"] + k) % 4, "flip": p["flip"] if k < 2 else not p["flip"]}
+        _draw(q, out)
+        near = nearest(fingerprint(out), others)
+        log.info("Short cover layout %s flip %s: nearest recent cover %s apart", q["layout"], q["flip"], near)
+        if best is None or near > best[0]:
+            best = (near, q, out.read_bytes())
+        if near > CLEAR:
+            break
+    if best[0] <= SAME_AT:
+        log.warning("Short cover still looks like a recent one (%s apart); kept the most different", best[0])
+    out.write_bytes(best[2])
+    return out
+
+
+def _draw(p: dict, out: Path) -> None:
+    from PIL import Image
+    from .duo_reel import REELS
     job = REELS / "public" / "jobs" / uuid.uuid4().hex[:10]
     job.mkdir(parents=True)
     try:
@@ -140,6 +222,5 @@ def render_cover(post: dict, sec: dict, out: Path, guest: str = "solo", lines: l
             raise RuntimeError(f"remotion still failed: {(r.stderr or r.stdout)[-500:]}")
         out.parent.mkdir(parents=True, exist_ok=True)
         Image.open(png).convert("RGB").save(out, "JPEG", quality=88, optimize=True)   # sRGB, well under 2 MB
-        return out
     finally:
         shutil.rmtree(job, ignore_errors=True)

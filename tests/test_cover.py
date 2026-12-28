@@ -88,3 +88,20 @@ def test_a_long_hook_gives_way_to_a_short_title_on_the_cover():
     assert cover.headline({"hook": hook}, long_title)[0] == long_title          # none short: the shortest
     assert cover.headline({"cover": "Huang now earns $1[S1].", "cover_hi": "$1", "hook": hook}, long_title) == \
         ("Huang now earns $1", "$1")
+
+
+def test_layout_and_side_change_between_neighbouring_covers():
+    days = [cover.look(f"2026-12-{d:02d}", 0, youtube=True) for d in range(1, 29)]
+    assert all(a[2] != b[2] for a, b in zip(days, days[1:]))          # no two Shorts in a row share a layout
+    assert len({(l, f) for _, f, l in days}) == 8                     # all four layouts, both sides, over a month
+    reels = [cover.look("2026-12-29", s) for s in range(4)]
+    assert len({r[2] for r in reels}) == 4
+
+
+def test_fingerprint_matches_the_studio_check_and_spots_twins():
+    from PIL import Image
+    a = Image.linear_gradient("L").rotate(90).resize((1080, 1920))        # brighter to one side
+    b = a.transpose(Image.FLIP_LEFT_RIGHT)                                 # its mirror: every cell flips
+    fa, fb = cover.fingerprint(a), cover.fingerprint(b)
+    assert fa.size == 256 and cover.distance(fa, fa) == 0 and cover.distance(fa, fb) > cover.SAME_AT
+    assert cover.nearest(fa, []) == 256

@@ -133,5 +133,57 @@ def mix_filter(fx: bool = True, voice_weight: float = 1.6) -> str:
             f"[m][v]amix=inputs=2:weights=1 {voice_weight}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
 
 
+# ---- every line heard (29 Dec 2026, Pavan: "voices volume for few characters for few scenes are low and the bgm
+# dominates voices"; channel-lead/CHANNEL-MANDATE.md "Voices, objects and new characters" rule 1). The windows above
+# can pass while one quiet line drowns, so each spoken line is also measured on its own, by the WORST line:
+# voice at least 18 dB over the music and 8 dB over the effects inside the line, and the characters' typical lines
+# within 2 dB of each other. The lead's starting numbers; Pavan's ear decides.
+LINE_MUSIC, LINE_FX, CAST_SPREAD = 18.0, 8.0, 2.0
+
+
+def _db(x: np.ndarray) -> float:
+    return float(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9))
+
+
+def per_line(voice: np.ndarray, music: np.ndarray, fx: np.ndarray | None, spans: list[tuple[str, float, float]]) -> dict:
+    """voice, music, fx as they go into the mix (same rate). spans: (who, start s, end s) of each spoken line.
+    Voice level is taken over the line's talking windows only, so the gaps between words don't count."""
+    n = int(WIN * SR)
+    rows = []
+    for who, a, b in spans:
+        i, j = int(a * SR), min(int(b * SR), len(voice))
+        if j - i < n:
+            continue
+        v = voice[i:j]
+        k = (len(v) // n) * n
+        ev = _rms(v[:k], n)
+        talk = ev > TALK
+        if not talk.any():
+            continue
+        vdb = float(20 * np.log10(np.sqrt(np.mean(ev[talk] ** 2)) + 1e-9))
+        row = {"who": who, "voice_db": round(vdb, 1), "over_music": round(vdb - _db(music[i:j]), 1)}
+        if fx is not None and len(fx) > i:     # an effect is short: its loudest 50 ms against the line's voice
+            f = np.pad(fx[i:j], (0, max(0, k - len(fx[i:j]))))[:k]
+            ef = _rms(f, n) if k else np.zeros(1)
+            row["over_fx"] = round(vdb - float(20 * np.log10(ef.max())), 1) if ef.max() > 1e-3 else None
+        rows.append(row)
+    if not rows:
+        return {"lines": 0, "ok": True}
+    cast = {}
+    for r in rows:
+        cast.setdefault(r["who"], []).append(r["voice_db"])
+    typical = {w: float(np.median(v)) for w, v in cast.items()}
+    fxs = [r["over_fx"] for r in rows if r.get("over_fx") is not None]
+    q = {"lines": len(rows), "worst_music": min(r["over_music"] for r in rows),
+         "worst_fx": min(fxs) if fxs else None,
+         "cast_spread": round(max(typical.values()) - min(typical.values()), 1),
+         "cast_db": {w: round(v, 1) for w, v in typical.items()}}
+    q["quiet_lines"] = [i for i, r in enumerate(rows) if r["over_music"] < LINE_MUSIC
+                        or (r.get("over_fx") is not None and r["over_fx"] < LINE_FX)]
+    q["ok"] = (q["worst_music"] >= LINE_MUSIC and (q["worst_fx"] is None or q["worst_fx"] >= LINE_FX)
+               and q["cast_spread"] <= CAST_SPREAD)
+    return q
+
+
 def record_for(video: Path) -> Path:
     return video.with_suffix(".bgm.json")

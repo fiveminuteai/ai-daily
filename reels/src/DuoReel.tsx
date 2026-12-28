@@ -5,6 +5,7 @@ import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, continueRender, delayRender, Img, interpolate, spring, staticFile, useCurrentFrame,
         useVideoConfig, Easing} from 'remotion';
 import {Doubt, Rex, Spark, Vis} from './Characters';
+import {Thing} from './Things';
 import {CommentDrop} from './CommentDrop';
 import {IMPACT_S, ImpactFrame} from './ImpactFrame';
 
@@ -160,6 +161,7 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
   const guest = timeline.guest;
   const cardFrom = lines.find((ln) => ln.card)?.start ?? timeline.seconds + 1;
   const onCard = t >= cardFrom;
+  const keyThing = (timeline.thing || null) as {kind: string; at: number} | null;
   const cp = onCard ? interpolate(t - cardFrom, [0, 0.7], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}) : 0;
   const lastStory = Math.max(...lines.map((ln, k) => (ln.card ? -1 : k)));
   const facing = onCard || i >= lastStory;
@@ -283,6 +285,17 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
         {panel && fade > 0 && !onCard && !hookOn && !askOn && !impactOn &&
           <Panel text={panel.text} p={fx.impact ? 1 : (t - panelFrom) / 0.6} fade={fade} t={t} />}
         {order.map(char)}
+        {/* 29 Dec 2026, Pavan: the object the story is built around must be seen (fma/duo_reel.key_object): it comes
+            in on the word that names it with a close look, then stays between the two, in front of them, the same drawing as the cover */}
+        {keyThing && t >= keyThing.at && !onCard && (() => {
+          const k = spring({frame: (t - keyThing.at) * fps, fps, config: {damping: 9, stiffness: 170}});
+          const close = interpolate(t - keyThing.at, [0, 0.25, 1.1, 1.5], [0, 1.5, 1.5, 1], {extrapolateRight: 'clamp'});
+          return (
+            <div style={{position: 'absolute', left: solo ? 800 : 530, top: 880, width: 160, height: 160,
+              transform: `scale(${k * close}) rotate(${(1 - k) * -25 + 6}deg)`, transformOrigin: '50% 50%'}}>
+              <Thing kind={keyThing.kind} size={160} />
+            </div>);
+        })()}
         {party && t >= party.start && <Confetti since={t - party.start} flop={flopLine && t >= flopLine.start ? t - flopLine.start : null} />}
         {dim > 0 && <AbsoluteFill style={{background: NIGHT, opacity: dim, transform: 'scale(1.2)'}} />}
         {/* the logo card */}

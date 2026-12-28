@@ -44,6 +44,11 @@ def _bgm_check(r, name: str, reel: dict) -> None:
     if q and q.get("median") is not None and not q.get("ok"):
         r.fail("media", f"{name}: the music is too loud under the voices ({q['median']} dB median, "
                         f"{q['worst10']} dB worst tenth; need 26 and 20)")
+    pl = (q or {}).get("per_line")       # 29 Dec 2026: every line heard, by the worst line (fma/bgm.per_line)
+    if pl and pl.get("lines") and not pl.get("ok"):
+        r.fail("media", f"{name}: a line is not heard clearly (worst line {pl.get('worst_music')} dB over the music, "
+                        f"{pl.get('worst_fx')} dB over the effects, voices {pl.get('cast_spread')} dB apart; "
+                        f"need 18, 8 and 2 or less)")
 
 
 def _voice_check(r, name: str, reel: dict) -> None:

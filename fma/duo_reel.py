@@ -367,6 +367,29 @@ def remotion_ready() -> bool:
             and (REELS / "node_modules" / ".remotion").exists())
 
 
+def key_object(card: dict, title: str, lines: list[dict]) -> dict | None:
+    """29 Dec 2026, Pavan: "when a particular object is referred and the content is built around it, that object
+    doesn't even appear in the video" (channel-lead/CHANNEL-MANDATE.md, rule 3). The story's key object is the one
+    its cover shows (fma/cover.thing, the same drawing, Things.tsx); it comes on screen on the word that first names
+    it, gets a close look, then stays in its corner for the rest of the Reel. Not named in so many words: it comes
+    in with the first line, as the cover promised it."""
+    import re
+    from .cover import THINGS, thing
+    kind = thing(card, title)
+    if not kind:
+        return None
+    pat = re.compile(dict(THINGS)[kind])
+    for ln in lines:
+        if ln["card"]:
+            continue
+        for g in ln["groups"]:
+            for w in g:
+                if pat.search(w["w"].lower()):
+                    return {"kind": kind, "at": round(ln["start"] + w["t"], 3)}
+    first = next((ln for ln in lines if not ln["card"]), None)
+    return {"kind": kind, "at": round(first["start"], 3)} if first else None
+
+
 def timeline(post: dict, section: dict, pl: dict) -> dict:
     """What the Remotion drawing needs, from the same plan the audio was made from: lines with their word timings
     and caption groups, the number to show, and each speaker's mouth openness per frame."""
@@ -381,6 +404,7 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
                                   for w, t in g] for g in chunks(timed)],
                       "fig": fig, "figAt": round(figure_time(timed, fig), 3) if fig else None})
     card = section.get("card") or {}
+    thing = key_object(card, section.get("title") or "", lines)
     # The hook as text from the first frame, for viewers watching muted (pilot 14 Nov, every duo from 15 Nov 2026).
     # It is the card's cover line, which both fact-checks have passed; a hand-set hook_card wins. 7 Dec 2026:
     # with no cover, the checked hook itself, and up to 14 words (6 before). The fact-check drops a cover often, and 7 of
@@ -410,7 +434,7 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
     return {**pilot, "fps": FPS, "seconds": round(pl["seconds"], 3), "guest": pl["guest"], "source": publishers(post, section),
             "label": CAT_NAMES.get(section.get("category", ""), "").upper(), "site": "FIVE MINUTE AI", "lines": lines,
             "mouth": {w: [round(float(x), 3) for x in m] for w, m in pl["mouth"].items()},
-            "visemes": pl.get("visemes") or {}}
+            "visemes": pl.get("visemes") or {}, **({"thing": thing} if thing else {})}
 
 
 def reel_fx(card: dict, lines: list[dict], fx: dict | None = None) -> dict:
@@ -490,7 +514,16 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
     from . import bgm      # 10 Dec 2026, Pavan: "bgm is dominating character voices"
     bgm.duck(music, vo, 1.6, bgm.record_for(out))
     rec = bgm.record_for(out)                  # which music this Reel used, for media.json
-    rec.write_text(json.dumps({**json.loads(rec.read_text(encoding="utf-8")), "music": source}), encoding="utf-8")
+    lines_q = None
+    try:                                       # 29 Dec 2026: every line measured on its own (bgm.per_line)
+        spans = [(ln["who"], ln["start"] + pl["lead"], ln["start"] + pl["lead"] + ln["said"])
+                 for ln in pl["lines"] if not ln["card"]]
+        lines_q = bgm.per_line(bgm.read(vo) * 1.6, bgm.read(music), bgm.read(fx) * 0.9, spans)
+    except Exception as exc:  # noqa: BLE001  (a measure must never stop a Reel)
+        import logging
+        logging.getLogger(__name__).warning("per-line sound measure failed: %s", exc)
+    rec.write_text(json.dumps({**json.loads(rec.read_text(encoding="utf-8")), "music": source,
+                               **({"per_line": lines_q} if lines_q else {})}), encoding="utf-8")
     mix = bgm.mix_filter()
     readback.write(readback.record_for(out), pl["readback"])   # 10 Dec 2026: every line listened back to
     if renderer in ("auto", "remotion") and remotion_ready():
