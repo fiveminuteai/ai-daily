@@ -1,7 +1,49 @@
 {
  "id": "education",
- "updated": "2026-12-26T01:00:05+00:00",
+ "updated": "2026-12-28T00:54:35+00:00",
  "stories": [
+  {
+   "title": "Students must check generative AI answers for mistakes",
+   "brief": "Students need to build a new study habit of checking AI answers. Generative AI produces confident, structured text that can be wrong. A suggested framework asks students to verify references and check if cited sources exist. Students should treat an AI response as a first draft rather than a final authority. The approach requires distinguishing evidence from assertion and calculation from approximation.",
+   "read": "This could mean students and university staff will spend more time verifying sources cited in AI answers.",
+   "url": "https://www.thehindu.com/education/how-spotting-mistakes-in-an-ai-answer-could-be-a-new-study-habit-for-students/article71848057.ece",
+   "publisher": "The Hindu",
+   "source_title": "How spotting mistakes in an AI answer could be a new study habit for students",
+   "published": "2026-12-27T03:09:34+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.thehindu.com/education/how-spotting-mistakes-in-an-ai-answer-could-be-a-new-study-habit-for-students/article71848057.ece",
+     "publisher": "The Hindu",
+     "title": "How spotting mistakes in an AI answer could be a new study habit for students"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Shanghai researchers present autonomous laboratory platform AutoDNA",
+   "brief": "Researchers from Shanghai Jiao Tong University presented an Agentic laboratory platform called AutoDNA in Nature. The system uses AI agents to perform complex physical experiments in a lab. Agentic AI can command pipettes, heat tubes, read fluorescence, and interpret results. These automated tasks previously required human researchers with years of training.",
+   "read": "This may mean University researchers and students face automated systems handling physical tasks in biology labs.",
+   "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
+   "publisher": "The Hindu",
+   "source_title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
+   "published": "2026-12-26T07:56:55+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
+     "publisher": "The Hindu",
+     "title": "Now agentic AI can perform complex lab research, and maybe cheaper too"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Schools offer AI literacy lessons to teach students critical thinking on tools",
    "brief": "Champlain Valley Union High School humanities teacher Molly Tonino uses art to spark discussion about technology consequences. A growing number of school districts are embedding lessons on AI cheating, deepfakes, hallucinations, misinformation, privacy and safety into courses. The Vermont AI Literacy Initiative at the University of Vermont is piloting a K-12 AI literacy curriculum emphasizing that AI is a machine. Stanford Graduate School of Education professor Victor Lee noted that defining AI literacy remains tricky. Westport Public Schools superintendent Thomas Scarice stated the district proceeds cautiously and limits student AI access to content uploaded by teachers.",
@@ -43,6 +85,27 @@
    "written": "2026-12-22T00:55:48+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Jill Barshay reviews education research on AI and school policies",
+   "brief": "Jill Barshay reviewed 2026 education research covering AI and classroom issues for The Hechinger Report. An audit of 39 meta-analyses revealed flaws in research claiming AI improves education. A Stanford study showed AI gave different feedback to Black students compared to white students. Another study found over 70 large language models produced highly similar writing outputs. Research also showed students using AI for math word problems experienced cognitive surrender.",
+   "read": "This might lead teachers and students to reconsider relying on AI for writing feedback and math problem solving.",
+   "url": "https://hechingerreport.org/top-proof-points-2026/",
+   "publisher": "The Hechinger Report",
+   "source_title": "ADHD, grade inflation, school shootings and AI: What the research reveals",
+   "published": "2026-12-21T11:00:00+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://hechingerreport.org/top-proof-points-2026/",
+     "publisher": "The Hechinger Report",
+     "title": "ADHD, grade inflation, school shootings and AI: What the research reveals"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
   }
  ],
  "removed": []

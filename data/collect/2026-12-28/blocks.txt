@@ -1,0 +1,89 @@
+=== STORY 1 (suggested section: models) ===
+
+[S1] Google DeepMind — "Dedicated cryptanalysis safeguards for Gemini" (27 December 2026)
+Dedicated cryptanalysis safeguards for Gemini
+Preventing the use of Gemini for breaking widely used cryptographic schemes
+Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.
+Earlier this month, such progress prompted a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption. We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition.
+After extensive discussions with defenders and engagement with the U.S. government, and consistent with our existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear (CBRN) misuse, we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.
+In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.
+We know how important it is for developers and researchers to have uninterrupted access to Gemini. That’s why we’ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science. With these steps, we expect the guardrails to affect a limited number of very specific requests.
+In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. Going beyond cryptographic use, they can continue securing their software and systems similarly to before - for example, conducting security reviews, rewriting parts of a system for stronger security, or performing defensive security operations.
+When it comes to academic research, Gemini continues to s
+
+[S2] TechCrunch — "Google says it’s adding guardrails to prevent Gemini from weakening cryptography" (27 December 2026)
+Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”
+The company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.
+Earlier this month, the National Security Agency and other government organizations released a vaguely-worded statement suggesting that evolving threats require tech companies to work with the government to “expeditiously upgrade our digital infrastructure and cybersecurity capabilities.” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quantum cryptography.
+Confusion and speculation about the seriousness of the threat led to a major selloff of bitcoin and other cryptocurrencies. The source of these concerns appeared to be research by Anthropic and OpenAI, which said they’d discovered “weaknesses in some of the cryptography that protects the internet.”However, they also claim
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: policy) ===
+
+[S3] Engadget — "The important ChatGPT security settings you should be using" (27 December 2026)
+The important ChatGPT security settings you should be using
+ChatGPT quietly hoovers up your conversations, memories and location. Seven toggles buried in Settings hand the data back
+ChatGPT competes with the likes of Gemini and Meta AI on the daily. The rise of AI has created genuine cause for concern on an environmental and accuracy grounds, but these tools are clearly here to stay. Though it has its own flaws and has drawn plenty of criticism, the AI bot known as ChatGPT is used by more than 1.2 billion people every week, according to OpenAI .
+But ChatGPT and its competitors should never be seen as 100 percent reliable or, perhaps more pertinent, secure. Using ChatGPT to ask basic questions should always be backed up by doing your own research.
+If you're using ChatGPT on the daily, or even a couple times a week, it's important to keep yourself safe and secure. Here are the key privacy settings you should be taking advantage of on ChatGPT.
+Use temporary chats to make sure nothing sensitive stays behind
+When you have a conversation with ChatGPT , it will retain the things you say and information you give it. Future chats will use that information to build out the next conversation, but an AI chatbot probably isn't something you want knowing your most personal thoughts or information. When you start a temporary chat , the AI won't remember anything you've told it, and the conversation drops out of your history when you leave — though OpenAI says it may retain a copy for up to 30 days for safety purposes. You can turn it on by starting a new chat , then clicking the temporary chat icon, which is usually located in the top right. Make sure you also select Unpersonalized, which stops ChatGPT from using your saved memories and custom instructions.
+When you use ChatGPT, it tends to take what you say and figure out ways to use it for your benefit. It may remember something you said and fold that into the conversation, but it also uses what you say to personalize and target ads towards you . It can feel like an invasion of privacy, so you may want to turn it off. To do so, go to Settings, then Ads controls and turn off Personalize ads.
+You can give ChatGPT your exact location, but you may not want to
+When you connect to ChatGPT, it uses your IP address to narrow down a general location. It doesn't know your street address or where your apartment building may be, but it does use general location data to give you information on local establishments or nearby places. If, for some reason, you want ChatGPT to have your exact location , you can do so by going to Setti
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: products) ===
+
+[S4] TechCrunch — "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’" (27 December 2026)
+Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios .
+The message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.”
+Trump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.”
+He also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”
+With China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls ; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year.
+Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+Newsletters
+Subscribe for the industry’s biggest tech news
+Related
+AI Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha 5 hours ago
+Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+Security Asia-Pacific ends 2026 on high cyber alert Kate Park 7 hours ago
+Asia-Pacific ends 2026 on high cyber alert
+AI Study finds AI chatbots abandon safe medical advice when users push back Anthony Ha 1 day ago
+Study finds AI chatbots abandon safe medical advice when users push back
+Latest in Government & Policy
+In Brief Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ Anthony Ha 2 hours ago
+AI 2026 was the year AI pace-quitting became a thing Rebecca Bellan 2 days ago
+2026 was the year AI pace-quitting became a thing
+Gaming Roblox to pay $75M to settle Texas child safety lawsuit Aisha Malik 3 days ago
+Roblox to pay $75M to settle Texas child safety lawsuit
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: products) ===
+
+[S5] TechCrunch — "Asia-Pacific ends 2026 on high cyber alert" (27 December 2026)
+More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars.
+The latest attacks in China mark the first reported cases in the country since a rise in AI-linked cyberattacks targeting financial systems worldwide in late September , according to the Caixin report.
+The incidents in China highlight potential security risks in enterprise resource planning (ERP) software, which businesses use to manage operations, including accounting and payments. Many of the affected companies used software from providers such as Kingdee and Yony, as well as services that connect corporate systems directly to banks. The AI-linked cyberattackers are believed to have compromised internal business systems and used these banking connections to initiate unauthorized transactions.
+It remains unclear whether vulnerabilities in the software itself played a role in the attacks, or which AI tools were used. Chinese financial authorities reportedly called for stronger cybersecurity safeguards last week, according to the report by Caixin.
+The cyberattacks came amid mounting cybersecurity concerns across the Asia-Pacific region, where government agencies, banks and healthcare providers have recently disclosed data breaches. Apart from China, recent incidents in Japan, South Korea, Singapore and Australia show a broader cybersecurity challenge that extends beyond the financial sector.
+Cyberattacks across Asia-Pacific
+Japan also disclosed two separate cybersecurity incidents on Christmas Day, involving its digital government infrastructure and banking sector. Japan’s Digital Agency said a security breach involving Mynaportal, an online platform for public services, could have exposed data on 300,000 people, including national identification numbers and bank account numbers. Japan Post Bank , meanwhile, took its international remittance website offline following a breach involving customer information. The bank said it had not detected any unauthorized money transfers.
+South Korea’s customs authorities also said on December 25 that a suspected AI-linked attack may have compromised the personal information of roughly 860,000 travelers. State-owned power company KEPCO said on Christmas Eve that a November breach had exposed more than 460 documents, including six sets of classified military documents linked to an infrastructure project with Korea’s Air Force, per a report. In addition, Korea’s Yonsei University announced on December 24 its security incident
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: tools) ===
+
+[S6] epoch.ai (via Hacker News) — "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023" (27 December 2026)
+Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it.
+We used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that making Nvidia’s AI chips took about 0.7 million exposures in 2023 and 13 million in 2026. About 60% of this increase came from the chips’ high-bandwidth memory (HBM), both because newer chips carry more of it and because HBM is increasingly being made with EUV. In comparison, the world’s EUV capacity roughly doubled, according to estimates we made using ASML’s shipment figures as compiled by AI 2040 and the Center for Technology & Statecraft . Growth in Nvidia chips’ EUV use has slowed each year, from more than 4× in 2024 to an estimated 1.7× in 2026, but remains well ahead of the growth in the world’s EUV capacity (1.25× in 2026).
+Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.
+Learn more about this graph
+The chart shows the estimated share of the world’s EUV lithography capacity that was needed to make Nvidia’s flagship AI chips, by the quarter in which their wafers were exposed, from 2023 to mid-2027, split into the chips’ logic dies and their high-bandwidth memory (HBM). Each bar is our mean estimate of the exposures for Nvidia’s chips in that quarter, divided by the midpoint of our low and high estimates of world EUV capacity. The brackets show the 5th to 95th percentile of the share and combine the uncertainty in the exposures with the uncertainty in world capacity. Our assumption is that these exposures take place two quarters before the chips are sold — this means that exposures from the second quarter of 2026 onward are based partially or wholly on forecasts of Nvidia’s chip sales. One exposure is a single wafer passing through an EUV scanner one time. Exposures from defective dies or chips are also included in the totals, and so are exposures that need to be repeated.
+
+We multiply the estimated exposures per chip by the number of each chip sold, as estimated in our AI Chip Sales database . Specifically, we 

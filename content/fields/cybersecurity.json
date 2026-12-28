@@ -1,6 +1,6 @@
 {
  "id": "cybersecurity",
- "updated": "2026-12-26T01:00:05+00:00",
+ "updated": "2026-12-28T00:54:35+00:00",
  "stories": [
   {
    "title": "Palo Alto Networks plans to acquire Terra Security",
@@ -49,6 +49,27 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
+   "title": "Orlando Health confirms IT disruption caused by ARTEX AI attack",
+   "brief": "Orlando Health confirmed a cyberattack involving the AI-enabled hacking tool ARTEX forced IT systems offline on December 20. The healthcare system purposefully disconnected select technology systems to protect patients, staff, and operations. Staff switched to pen and paper records while emergency rooms remained open. The organization partially restored access to its MyChart patient portal On Thursday. Orlando Health believes the cyberattack has been contained as of Saturday. The organization has not disclosed how attackers gained access or if data was stolen.",
+   "read": "",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "publisher": "BleepingComputer",
+   "source_title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "published": "2026-12-26T16:49:38+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "publisher": "BleepingComputer",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Eclypsium report warns of AI agents targeting network devices",
    "brief": "Eclypsium issued its December InfraTrust report warning of attacks against network appliances from major infrastructure vendors. The report tracks 141 advisories published between November 20 and December 15 covering 4,499 vulnerabilities. Attackers increasingly deploy AI agents to locate and exploit weaknesses with minimal human oversight. In one case, Amazon Web Services noted that attackers used AI agents to independently exploit a zero-day flaw. InfraTrust advised administrators to pull management interfaces from the internet and install hardening updates quickly.",
    "read": "This might push IT administrators to remove device management panels from public Networks to counter automated exploit discovery.",
@@ -89,27 +110,6 @@
    "written": "2026-12-25T00:59:16+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.5-flash"
-  },
-  {
-   "title": "Singapore healthcare breach impacts 1.1 million people",
-   "brief": "NHG Health disclosed a data breach affecting approximately 1.1 million people. IT teams discovered the breach on December 22 after detecting unusual access. Attackers breached a customer relationship management system three times in August and September 2026. Singapore Health Minister Ong Ye Kung said attackers may have used AI tools. Personal information including National Registration Identity Card numbers was exposed.",
-   "read": "This could mean IT teams must secure external cloud systems and monitor for automated vulnerability exploits.",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "publisher": "BleepingComputer",
-   "source_title": "Singapore healthcare data breach impacts 1.1 million people",
-   "published": "2026-12-24T20:35:45+00:00",
-   "weight": 0.85,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-     "publisher": "BleepingComputer",
-     "title": "Singapore healthcare data breach impacts 1.1 million people"
-    }
-   ],
-   "written": "2026-12-26T01:00:05+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

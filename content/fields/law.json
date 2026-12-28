@@ -1,7 +1,28 @@
 {
  "id": "law",
- "updated": "2026-12-26T01:00:05+00:00",
+ "updated": "2026-12-28T00:54:35+00:00",
  "stories": [
+  {
+   "title": "What to Expect From AI and Cybersecurity in 2027",
+   "brief": "Vinh Nguyen of the Council on Foreign Relations spoke about growing cybersecurity threats linked to AI advances. Earlier in 2026, Anthropic's Mythos model found thousands of unknown vulnerabilities across globally used operating systems and browsers. Following the discovery, the Trump administration temporarily barred foreign nationals from accessing Anthropic's models. Nguyen stated that modern systems rely on a fragile digital infrastructure built over 25 years without security integrated into its core design.",
+   "read": "This could mean that policy teams must prepare for tighter protocols around AI releases to address infrastructure vulnerabilities.",
+   "url": "https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027",
+   "publisher": "Tech Policy Press",
+   "source_title": "What to Expect From AI and Cybersecurity in 2027",
+   "published": "2026-12-27T14:23:59+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027",
+     "publisher": "Tech Policy Press",
+     "title": "What to Expect From AI and Cybersecurity in 2027"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "At least 16 tech workers leave top jobs over AI safety concerns",
    "brief": "At least 16 researchers and engineers have left or were pushed out of top tech jobs since February. Departures include former Anthropic safeguards lead Mrinank Sharma and OpenAI chief futurist Joshua Achiam. Workers cited concerns that corporate competition and profits cause companies to underinvest in safety. Some former employees are now working with independent auditors or shaping legislative proposals for compute caps and waiting periods. However, the author notes that deciding how to pace AI development is shifting from a technical problem to a political one.",
@@ -45,6 +66,27 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "Unredacted court filing details Meta internal discussions on AI web traffic",
+   "brief": "An unredacted court filing in a copyright lawsuit by Entrepreneur magazine quotes Meta employees discussing AI risks to web traffic. One internal statement noted that user value opposes publisher value, while another acknowledged driving traffic away from publisher links. Entrepreneur alleges Meta used 715,000 of its web pages and published books to train Llama 4. The publisher claims one internal test showed only 0.24% of Meta AI responses included external citations.",
+   "read": "This may influence how compliance teams and legal specialists evaluate copyright liability and compensation risks in AI model training.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "publisher": "The Verge",
+   "source_title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "published": "2026-12-24T13:08:03+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "publisher": "The Verge",
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Presidential task force instructs federal agencies to enforce existing laws on AI",
    "brief": "President Donald Trump's Super Intelligence Force issued an 18-page memo instructing federal agencies to address AI risks using existing statutes. The document outlines enforcement across four risk areas, including cyberattacks, national security, harms to children, and financial crime. The memo emphasizes a light-touch regulatory stance, stating the government should not impede development with overly burdensome rules. However, Congress has not yet reached a consensus on a comprehensive legislative framework to regulate the technology.",
    "read": "",
@@ -64,48 +106,6 @@
    "written": "2026-12-26T01:00:05+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Bombay High Court bars unauthorized AI use of Shreya Ghoshal's voice",
-   "brief": "The Bombay High Court restrained the unauthorized use of singer Shreya Ghoshal's voice, image, and personality attributes through AI. Justice Kamal Khata issued an ex-parte interim injunction against several AI platforms, including Starbar Corporation and Lalals. The singer raised concerns over generated recordings that imitated her voice without consent and harmed her reputation. The court held that a voice is personal to a performer and integral to their livelihood. The judge also rejected claims that disclaimers labeling content as AI-generated could resolve the harm.",
-   "read": "This could reinforce legal protections for performers by treating unauthorized AI voice synthesis as a direct violation of personality and privacy rights.",
-   "url": "https://www.medianama.com/2026/12/223-bombay-hc-restrains-unauthorised-ai-shreya-ghoshals/",
-   "publisher": "MediaNama",
-   "source_title": "Bombay HC restrains unauthorised AI use of Shreya Ghoshal’s voice, name and likeness",
-   "published": "2026-12-21T11:20:46+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.medianama.com/2026/12/223-bombay-hc-restrains-unauthorised-ai-shreya-ghoshals/",
-     "publisher": "MediaNama",
-     "title": "Bombay HC restrains unauthorised AI use of Shreya Ghoshal’s voice, name and likeness"
-    }
-   ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "FAA air traffic controller files whistleblower complaint over AI tool",
-   "brief": "An air traffic controller filed a whistleblower disclosure to Congress criticizing the SMART system. Michael Rejent reported that the integration of the AI tool caused confusion among staff. His disclosure described several incidents where system recommendations contradicted advice from local experts. Lawyers for Rejent stated that the hurried rollout created additional work and increased risks. Meanwhile, FAA Administrator Bryan Bedford has pushed for AI to handle some aircraft supervision duties.",
-   "read": "This could lead compliance officers to review safety risks and employee concerns before adopting automated tools in critical operations.",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "publisher": "TechCrunch",
-   "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "published": "2026-12-19T20:43:28+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-     "publisher": "TechCrunch",
-     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
-    }
-   ],
-   "written": "2026-12-20T00:57:35+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": [

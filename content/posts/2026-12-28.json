@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-28",
+  "slug": "2026-12-28-google-adds-cryptography-safeguards-to-gemini-models",
+  "headline": "Google adds cryptography safeguards to Gemini models",
+  "dek": "Google DeepMind is embedding guardrails in Gemini to block prompts that try to weaken widely used encryption, aligning with a Post‑quantum security push after a U.S. advisory[S1][S2].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "models",
+    "policy",
+    "products",
+    "tools",
+    "google",
+    "cryptography",
+    "post-quantum"
+  ],
+  "what_happened": [
+    "Google rolls out guardrails on Gemini to block AI‑assisted cryptographic attacks while keeping defensive use cases open[S1].",
+    "OpenAI’s ChatGPT retains user inputs and can store location data, which raises privacy concerns for its more than 1.2 billion weekly users[S3].",
+    "Trump warned that new chip export limits could make a Taiwan attack inevitable, raising geopolitical risk[S4]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "Google adds safeguards to Gemini models",
+      "category": "models",
+      "paragraphs": [
+        "Google DeepMind announced new safeguards for its Gemini models, Carbon and Neon, to block attempts to weaken widely used cryptography[S1]. The update follows a December 2 advisory from U.S. agencies urging faster migration to Post‑quantum encryption[S1]. Google also said the measures respond to broader industry concerns expressed in a joint statement by several AI and cloud firms[S2].",
+        "The safeguards are built into Gemini's generative AI service and will reject prompts that aim to break or weaken cryptographic schemes, reduce hardness assumptions, or narrow complexity gaps that affect security[S1]. Google emphasized that defensive security work, such as porting code to Post‑quantum algorithms or reviewing code for stronger encryption, will remain allowed[S1]. The company expects the guardrails to impact only a limited set of very specific requests, preserving access for researchers and developers[S1].",
+        "Modern cryptography secures internet communications, financial transactions, and software updates, but recent AI‑driven cryptanalysis research suggests some common schemes may be vulnerable[S1]."
+      ],
+      "card": {
+        "hook": "Google adds guardrails to Gemini, blocking crypto attacks[S1].",
+        "points": [
+          "Google DeepMind added safeguards to Gemini’s Carbon and Neon models to reject prompts that try to break cryptography[S1].",
+          "The guardrails mean the AI you use at work won’t help craft ways to weaken encryption[S1].",
+          "Google says the changes affect only a limited set of requests, so most developers stay unaffected[S1]."
+        ],
+        "take": "Read the update to know Gemini now blocks crypto‑weakening prompts[S1].",
+        "take_kind": "read",
+        "ask": "Will these guardrails limit your AI projects[S1][S2]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "Google’s new guardrails protect cryptographic security for AI users.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Google adds Gemini guardrails against crypto attacks[S1].",
+        "cover_hi": "guardrails against crypto",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Google DeepMind announced safeguards that block attempts to weaken encryption[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, because my passwords were just begging for a soap‑opera twist."
+            },
+            {
+              "who": "spark",
+              "text": "It protects researchers and developers by limiting only very specific requests[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now even my coffee orders have to go through a security checkpoint.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Google says defensive work like porting code to quantum algorithms remains allowed[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "So my bugs can finally time‑travel and return with a fresh pot of coffee.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "the jokes are light and connect, but not strong enough for repeated quoting"
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "ChatGPT privacy settings you should enable",
+      "category": "policy",
+      "paragraphs": [
+        "OpenAI’s ChatGPT retains user inputs and can store location data, which raises privacy concerns for its more than 1.2 billion weekly users[S3]. The service offers seven hidden toggles in Settings that let users limit data retention and ad personalization[S3]. Activating temporary chats and disabling personalized ads are the primary steps recommended for everyday users[S3].",
+        "When a temporary chat is started, the model does not remember the conversation after the session ends, though OpenAI may keep a copy for up to 30 days for safety purposes[S3]. Users must also enable the Unpersonalized option to stop the model from using saved memories and custom instructions[S3]. The Ads controls toggle lets users turn off personalized advertising, preventing the chatbot from using conversation content to target ads[S3]. Location data is inferred from IP addresses, but users can choose to share exact location via Settings if they wish[S3].",
+        "ChatGPT competes with Gemini and Meta AI and is widely used, but it is not 100 percent reliable or secure[S3]. Enabling these controls helps protect personal thoughts and reduces profiling based on chat content[S3]."
+      ],
+      "card": {
+        "hook": "OpenAI’s ChatGPT keeps what you type and can store location data[S3].",
+        "points": [
+          "Temporary chats erase memory after the session, though copies may stay up to 30 days[S3]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Do you think hidden settings should be default?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "OpenAI’s ChatGPT keeps what you type and can store location data[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "So my diary finally got a chatty roommate. Hope it doesn’t steal my pens."
+            },
+            {
+              "who": "spark",
+              "text": "Temporary chats erase memory after the session, though copies may stay up to 30 days[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Erase memory? Nice, now my lousy jokes can finally disappear.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "the jokes are light and fit the deadpan box, but not punchy enough to go viral"
+        },
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 3,
+      "title": "Trump warns chip export bill makes Taiwan attack inevitable",
+      "category": "products",
+      "paragraphs": [
+        "The message contrasted with his earlier statement that he would sign the bill after reading it that evening[S4]. China responded by saying it would take resolute countermeasures[S4].",
+        "The bill, approved unanimously by both the House and Senate, restricts the export of advanced AI chips that Nvidia’s Jensen Huang has been linked to in recent scandals[S4]. He asserted that while he was president China would never consider attacking Taiwan, the new law makes such an attack inevitable[S4].",
+        "The legislation will become law unless Trump vetoes it before year‑end, giving the executive a final decision point[S4]."
+      ],
+      "card": {
+        "hook": "Trump warns new chip export bill could make a Taiwan attack inevitable[S4].",
+        "points": [
+          "He says the law could push China toward World War III[S4].",
+          "Trump notes the China relationship shifted from peace to a warlike setting minutes later[S4]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will this affect your AI workflow?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Trump warns new chip export bill could make a Taiwan attack inevitable[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, another excuse for my inbox to explode."
+            },
+            {
+              "who": "spark",
+              "text": "He says the law could push China toward World War III[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "So the law now doubles as a drama script.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Trump notes the China relationship shifted from peace to a warlike setting minutes later[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "The peace treaty must have been on a sticky note",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "The jokes are mildly witty and flow, but not memorable enough for viral sharing"
+        },
+        "pain": "job",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 4,
+      "title": "AI‑linked cyberattacks hit Chinese payment firms",
+      "category": "products",
+      "paragraphs": [
+        "During the Christmas week of 2026, more than 50 third‑party payment firms in China experienced AI‑assisted cyberattacks, with at least one company losing hundreds of thousands of dollars[S5]. The attacks are the first reported cases in China since a global rise in AI‑linked attacks on financial systems that began in late September[S5]. Chinese financial authorities responded by calling for stronger cybersecurity safeguards the following week[S5].",
+        "The compromised firms largely used enterprise resource planning (ERP) software from providers such as Kingdee and Yony, which integrate accounting and payment functions[S5]. Attackers appear to have breached internal systems and exploited direct banking connections to initiate unauthorized transactions[S5]. It is not yet clear whether software vulnerabilities or specific AI tools enabled the breaches, and the exact methods remain undisclosed[S5].",
+        "AI‑assisted cyberattacks have been rising worldwide, targeting financial infrastructure since September 2026, according to a Caixin report cited by TechCrunch[S5]. Similar incidents have occurred across the Asia‑Pacific region, including data breaches in Japan, South Korea, Singapore and Australia, highlighting a broader security challenge beyond finance[S5]."
+      ],
+      "card": {
+        "hook": "More than 50 Chinese payment firms faced AI‑assisted hacks, losing cash[S5].",
+        "points": [
+          "Over 50 firms were hit during Christmas week, some losing hundreds of thousands of dollars[S5].",
+          "If your company uses ERP tools like Kingdee, its accounting could be exposed to AI attacks[S5].",
+          "Authorities say stronger cybersecurity safeguards may be required soon[S5]."
+        ],
+        "take": "Read the alert and check your payment software’s security settings[S5].",
+        "take_kind": "read",
+        "ask": "Will AI make finance safer or riskier[S5]?",
+        "interest": 2,
+        "reel": 5,
+        "angle": "AI‑driven hacks are now hitting payment systems, risking your business funds.",
+        "pain": "money",
+        "hook_type": "stakes",
+        "cover": "More than 50 Chinese firms hacked[S5].",
+        "cover_hi": "more than 50",
+        "repaired": true
+      }
+    },
+    {
+      "story": 5,
+      "title": "Nvidia AI chips use growing share of EUV lithography capacity",
+      "category": "tools",
+      "paragraphs": [
+        "Nvidia's AI chips required between 6 % and 9 % of the world’s extreme ultraviolet (EUV) lithography capacity in 2026, up from roughly 1 % in 2023[S6]. The estimate is based on the number of wafer exposures needed to produce the chips and on ASML’s reported EUV machine shipments[S6]. This share reflects how much AI hardware production now depends on the limited EUV infrastructure[S6].",
+        "Epoch.ai calculated that making Nvidia’s AI chips involved about 13 million EUV exposures in 2026, compared with 0.7 million in 2023[S6]. Around 60 % of the exposure increase stemmed from high‑bandwidth memory (HBM), which is increasingly fabricated with EUV and appears in newer chip designs[S6]. Global EUV capacity roughly doubled over the same period, so Nvidia’s share grew faster than the overall capacity growth of 1.25 × in 2026[S6].",
+        "As AI workloads demand larger and more complex chips, the pressure on EUV capacity is expected to increase, linking AI hardware supply to the pace of EUV expansion[S6]."
+      ],
+      "card": {
+        "hook": "Nvidia's AI chips may take up to 9% EUV capacity by 2026[S6].",
+        "points": [
+          "Epoch.ai says most exposure jump comes from high‑bandwidth memory chips[S6]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will you pay more for faster AI tools?",
+        "reel": 7,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Nvidia's AI chips may take up to 9% EUV capacity by 2026[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "So the chip maker's coffee break just got a micro‑snack."
+            },
+            {
+              "who": "spark",
+              "text": "Epoch.ai says most exposure jump comes from high‑bandwidth memory chips[S6]."
+            },
+            {
+              "who": "guest",
+              "text": "Looks like my printer will be starving after that memory went on a diet.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "solid jokes with a payoff, but not a viral laugh"
+        },
+        "pain": "money",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "The new guardrails help prevent AI tools from being misused to break encryption, protecting everyday online transactions, banking, and software updates, while still allowing developers to work on legitimate security research[S1][S2].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "ChatGPT quietly hoovers up your conversations, memories and location.",
+    "speaker": "Engadget",
+    "source": "S3"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-27T14:50:31+00:00",
+      "title": "Google adds safeguards to Gemini models",
+      "publisher": "Google DeepMind",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-27T18:15:00+00:00",
+      "title": "ChatGPT privacy settings you should enable",
+      "publisher": "Engadget",
+      "category": "policy"
+    },
+    {
+      "time": "2026-12-27T22:15:00+00:00",
+      "title": "Trump warns chip export bill makes Taiwan attack inevitable",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-27T17:00:00+00:00",
+      "title": "AI‑linked cyberattacks hit Chinese payment firms",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-27T13:29:24+00:00",
+      "title": "Nvidia AI chips use growing share of EUV lithography capacity",
+      "publisher": "epoch.ai (via Hacker News)",
+      "category": "tools"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publisher": "Google DeepMind",
+      "published": "2026-12-27T14:50:31+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-27T19:32:22+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "The important ChatGPT security settings you should be using",
+      "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+      "publisher": "Engadget",
+      "published": "2026-12-27T18:15:00+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-27T22:15:00+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "id": "S6",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "publisher": "epoch.ai (via Hacker News)",
+      "published": "2026-12-27T13:29:24+00:00"
+    }
+  ],
+  "model": "groq:qwen/qwen3.8-27b",
+  "generated_at": "2026-12-28T00:52:18+00:00",
+  "verification": {
+    "checked": 70,
+    "ok": 42,
+    "repaired": 0,
+    "dropped": 28,
+    "unused": 38,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 936,
+  "reading_minutes": 5
+}

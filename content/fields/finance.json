@@ -1,7 +1,49 @@
 {
  "id": "finance",
- "updated": "2026-12-26T01:00:05+00:00",
+ "updated": "2026-12-28T00:54:35+00:00",
  "stories": [
+  {
+   "title": "McKinsey report warns retail banks risk losing customer links to AI agents",
+   "brief": "McKinsey reported retail banks must transform mobile applications into conversational AI platforms to avoid losing customer relationships. Banks adopting conversational tools saw a 65 percent increase in cross-selling and 30 percent annual growth in primary customers. However, building these capabilities requires significant changes to bank technology, customer service, and data systems.",
+   "read": "This could mean retail banks must overhaul their digital interfaces and infrastructure to retain direct customer relationships.",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece",
+   "publisher": "BusinessLine",
+   "source_title": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
+   "published": "2026-12-26T11:43:10+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece",
+     "publisher": "BusinessLine",
+     "title": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Hackers use AI to breach settlement accounts at 50 Chinese payment firms",
+   "brief": "Hackers used AI to breach settlement accounts across more than 50 Chinese payment companies. Attackers exploited in-house systems to send transfer orders directly to banks. One targeted firm lost millions of yuan. Financial regulators cautioned institutions to bolster defenses, while internal teams anticipated further attacks over the weekend.",
+   "read": "This may alert payment processing and settlement firms to immediately strengthen internal transaction verification against automated cyber threats.",
+   "url": "https://www.pymnts.com/cybersecurity/2026/hackers-employ-ai-to-breach-50-chinese-payments-firms/",
+   "publisher": "PYMNTS",
+   "source_title": "Hackers Employ AI to Breach 50 Chinese Payments Firms",
+   "published": "2026-12-28T00:18:28+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.pymnts.com/cybersecurity/2026/hackers-employ-ai-to-breach-50-chinese-payments-firms/",
+     "publisher": "PYMNTS",
+     "title": "Hackers Employ AI to Breach 50 Chinese Payments Firms"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Bitcoin price rises following Anthropic quantum research",
    "brief": "Bitcoin surpassed $49,000 after Anthropic published research evaluating cryptographic defenses against quantum computing and AI. The cryptocurrency jumped over 7% in New York on Tuesday before paring back gains in Asia. Anthropic evaluated a proposal from Bitcoin developers to protect digital wallets. About $340 million in bearish crypto bets were liquidated within four hours following the report. However, Bitcoin's decentralized governance complicates implementing necessary security upgrades.",
@@ -64,27 +106,6 @@
    "written": "2026-12-22T00:55:48+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Lenders impose stricter criteria on OpenAI chip financing",
-   "brief": "Lenders are setting tougher criteria for OpenAI due to concerns over the company's creditworthiness. The Financial Times reported that short loan financing contracts are making it harder for the startup to fund compute power. OpenAI recently released new tools, including GPT-6.3 Astra and Skydive, to expand its software capabilities. One investor noted the firm must show revenue growth or sell compute capacity. OpenAI declined to comment to the Financial Times and did not respond to PYMNTS.",
-   "read": "This might prompt financial institutions using these AI tools to establish stricter access controls and approval rules for automated tasks.",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/",
-   "publisher": "PYMNTS",
-   "source_title": "OpenAI Lenders Concerned About Startup’s Creditworthiness",
-   "published": "2026-12-20T23:13:20+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/",
-     "publisher": "PYMNTS",
-     "title": "OpenAI Lenders Concerned About Startup’s Creditworthiness"
-    }
-   ],
-   "written": "2026-12-21T02:47:26+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
   }
  ],
  "removed": []

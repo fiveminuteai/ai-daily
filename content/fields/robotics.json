@@ -1,6 +1,6 @@
 {
  "id": "robotics",
- "updated": "2026-12-26T01:00:05+00:00",
+ "updated": "2026-12-28T00:54:35+00:00",
  "stories": [
   {
    "title": "Tesla delivers first Cybercab to private customer",
@@ -92,23 +92,23 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "OPTOWL to show flat optics for driver monitoring and robot picking",
-   "brief": "OPTOWL will demonstrate flat metasurface optics applications at CES 2027 for driver monitoring and robot picking. The company uses thin optical surfaces to replace conventional curved lenses and reflectors to save space. An in-cabin camera demo uses flat optics to shrink camera depth for easier installation in tight vehicle interiors. A second demo applies flat optics to a time-of-flight lidar receiver to help robots locate items in bins. The units shown at the event are technology demonstrations rather than commercial product releases. OPTOWL has not released data on imaging performance, cost, or manufacturing yields for the modules.",
-   "read": "This could assist automotive and factory engineers by making spatial sensors smaller and easier to integrate into vehicles and robot arms.",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/japans-optowl-to-demonstrate-flat-optics-for-robotic-vision-and-automotive-sensing-at-ces-2027/109328/",
-   "publisher": "Robotics & Automation News",
-   "source_title": "Japan’s OPTOWL to demonstrate flat optics for robotic vision and automotive sensing at CES 2027",
-   "published": "2026-12-23T00:49:56+00:00",
-   "weight": 1.0,
+   "title": "Odyssey Logistics targets freight audit and empty miles with AI",
+   "brief": "Odyssey Logistics is deploying AI to automate freight auditing, invoice matching, and load consolidation. CIO Maneet Singh says AI systems can eliminate invoice dispute cycles by sharing data across the freight lifecycle. The company also uses AI to match lanes, carrier capacity, and customer needs to cut empty miles. Singh does not expect net workforce reductions, noting human judgment remains essential. Odyssey launched an academy where more than 200 enrolled employees generated 600 potential use cases.",
+   "read": "This could reduce routine transaction tasks for logistics staff while requiring stronger critical thinking skills.",
+   "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
+   "publisher": "FreightWaves",
+   "source_title": "Logistics AI Jobs: What Actually Changes First?",
+   "published": "2026-12-21T18:49:03+00:00",
+   "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/23/japans-optowl-to-demonstrate-flat-optics-for-robotic-vision-and-automotive-sensing-at-ces-2027/109328/",
-     "publisher": "Robotics & Automation News",
-     "title": "Japan’s OPTOWL to demonstrate flat optics for robotic vision and automotive sensing at CES 2027"
+     "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
+     "publisher": "FreightWaves",
+     "title": "Logistics AI Jobs: What Actually Changes First?"
     }
    ],
-   "written": "2026-12-26T01:00:05+00:00",
+   "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }

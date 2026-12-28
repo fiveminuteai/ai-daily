@@ -1,0 +1,1392 @@
+{
+  "checked": 70,
+  "ok": 42,
+  "repaired": 0,
+  "dropped": 28,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Google adds cryptography safeguards to Gemini models",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "ChatGPT quietly hoovers up your conversations, memories and location.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Google DeepMind is embedding guardrails in Gemini to block prompts that try to weaken widely used encryption, aligning with a post‑quantum security push after a U.S. advisory.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Google rolls out guardrails on Gemini to block AI‑assisted cryptographic attacks while keeping defensive use cases open.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Enable temporary chats, unpersonalized mode, and turn off personalized ads to limit data retention.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source describes each setting but does not state that together they limit data retention; turning off ads is about ad personalization, not retention."
+      ]
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Trump warned that new chip export limits could make a Taiwan attack inevitable, raising geopolitical risk.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Over 50 Chinese payment firms were hit by AI‑assisted attacks, causing losses of hundreds of thousands of dollars.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Nvidia’s AI chips used 6‑9 % of global EUV capacity in 2026, up from about 1 % in 2023.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google DeepMind announced new safeguards for its Gemini models, Carbon and Neon, to block attempts to weaken widely used cryptography.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The update follows a December 2 advisory from U.S. agencies urging faster migration to post‑quantum encryption.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google also said the measures respond to broader industry concerns expressed in a joint statement by several AI and cloud firms.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The safeguards are built into Gemini's generative AI service and will reject prompts that aim to break or weaken cryptographic schemes, reduce hardness assumptions, or narrow complexity gaps that affect security.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Google emphasized that defensive security work, such as porting code to post‑quantum algorithms or reviewing code for stronger encryption, will remain allowed.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The company expects the guardrails to impact only a limited set of very specific requests, preserving access for researchers and developers.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The move aligns with a coordinated industry pledge, announced after the NSA advisory, to accelerate the transition to post‑quantum cryptography.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'NSA' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Modern cryptography secures internet communications, financial transactions, and software updates, but recent AI‑driven cryptanalysis research suggests some common schemes may be vulnerable.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Governments warned that both AI and quantum computers could increase these risks, prompting the NSA and other agencies to call for rapid adoption of quantum‑resistant algorithms.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'NSA' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "In response, major tech companies, including Google, have committed to adding technical controls that prevent their models from being misused for cryptanalytic attacks.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms Google adding technical controls, but provides no evidence that other major tech companies have made similar commitments."
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Google adds guardrails to stop crypto hacks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Google’s Gemini models now reject prompts that try to break encryption.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Your apps using Gemini won’t help create weak passwords or keys.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions preventing weakening of cryptographic assumptions but does not specifically address creating weak passwords or keys."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Watch for updates as post‑quantum rollout continues after the NSA advisory.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'NSA' not in cited source"
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "If you rely on Gemini, expect it to block risky crypto requests, keeping your data safer.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Should AI be limited in security research?",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Google blocks crypto‑break prompts.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Google DeepMind announced safeguards that block attempts to weaken encryption.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "It protects researchers and developers by limiting only very specific requests.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Google says defensive work like porting code to quantum algorithms remains allowed.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google adds safeguards to Gemini models",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "OpenAI’s ChatGPT retains user inputs and can store location data, which raises privacy concerns for its more than 1.2 billion weekly users.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The service offers seven hidden toggles in Settings that let users limit data retention and ad personalization.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Activating temporary chats and disabling personalized ads are the primary steps recommended for everyday users.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "When a temporary chat is started, the model does not remember the conversation after the session ends, though OpenAI may keep a copy for up to 30 days for safety purposes.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Users must also enable the Unpersonalized option to stop the model from using saved memories and custom instructions.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The Ads controls toggle lets users turn off personalized advertising, preventing the chatbot from using conversation content to target ads.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Location data is inferred from IP addresses, but users can choose to share exact location via Settings if they wish.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "ChatGPT competes with Gemini and Meta AI and is widely used, but it is not 100 percent reliable or secure.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Privacy settings are buried in the interface, so many users may be unaware of the data collection risks.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes settings are buried but does not state that many users are unaware of data‑collection risks; the claim adds unsupported inference."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Enabling these controls helps protect personal thoughts and reduces profiling based on chat content.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "OpenAI hides seven privacy toggles you should enable.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "ChatGPT retains user inputs and location data for up to 30 days.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source only mentions retaining a copy of temporary chats for up to 30 days, not user inputs and location data generally."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Activating temporary chats stops the model remembering your conversation.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch Settings for any changes OpenAI may roll out to data retention.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source sentence mentions watching Settings for changes to data‑retention policies."
+      ]
+    },
+    {
+      "where": "card[1] take",
+      "text": "Enable temporary chats and the Unpersonalized option now to keep your prompts private.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Do you think hidden settings should be default?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "OpenAI’s seven hidden privacy toggles.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "OpenAI’s ChatGPT keeps what you type and can store location data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "OpenAI says you can turn on hidden toggles to limit data retention and ads.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Seven toggles buried in Settings hand the data back. You can turn off Personalize ads in Settings > Ads controls, and start a temporary chat to limit data retention.\""
+      ]
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Temporary chats erase memory after the session, though copies may stay up to 30 days.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "ChatGPT privacy settings you should enable",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "President Donald Trump sent a holiday message to Republican lawmakers warning that the newly passed chip export controls could make an attack on Taiwan inevitable, a claim he framed as potentially leading to World War III.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Republican' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The message contrasted with his earlier statement that he would sign the bill after reading it that evening.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "China responded by saying it would take resolute countermeasures.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The bill, approved unanimously by both the House and Senate, restricts the export of advanced AI chips that Nvidia’s Jensen Huang has been linked to in recent scandals.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Trump’s note said the relationship with China shifted from “Peace, Harmony, Friendship, and Success” to a “Warlike setting” within minutes.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "He asserted that while he was president China would never consider attacking Taiwan, the new law makes such an attack inevitable.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Export controls on AI hardware aim to limit China’s access to technology that could enhance military AI capabilities.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state the aim of export controls to limit China’s military AI capabilities."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The legislation will become law unless Trump vetoes it before year‑end, giving the executive a final decision point.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "This political tension reflects broader concerns about strategic technology competition and its potential to destabilize international security.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention broader strategic technology competition concerns."
+      ]
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Trump says chip bill makes Taiwan attack inevitable.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "The bipartisan chip export bill now blocks advanced AI chips like those tied to Nvidia.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions export controls but does not state the bill blocks advanced AI chips tied to Nvidia."
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "If the law passes, AI tools you rely on may lose Chinese‑made components, slowing performance.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Chinese' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for a possible veto by year‑end, which could keep the restrictions in place.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Claim says a veto would keep restrictions in place, but source indicates a veto would prevent the bill from becoming law."
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "If you depend on AI‑accelerated software, monitor your vendor’s supply updates for any chip shortages.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will this affect your AI workflow?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Trump warns Republicans that chip export bill would make att\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Trump warns chip bill triggers Taiwan attack.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Trump warns Republicans that chip export bill would make att\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Trump warns new chip export bill could make a Taiwan attack inevitable.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "He says the law could push China toward World War III.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Trump notes the China relationship shifted from peace to a warlike setting minutes later.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Trump warns chip export bill makes Taiwan attack inevitable",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "During the Christmas week of 2026, more than 50 third‑party payment firms in China experienced AI‑assisted cyberattacks, with at least one company losing hundreds of thousands of dollars.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The attacks are the first reported cases in China since a global rise in AI‑linked attacks on financial systems that began in late September.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Chinese financial authorities responded by calling for stronger cybersecurity safeguards the following week.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The compromised firms largely used enterprise resource planning (ERP) software from providers such as Kingdee and Yony, which integrate accounting and payment functions.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Attackers appear to have breached internal systems and exploited direct banking connections to initiate unauthorized transactions.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "It is not yet clear whether software vulnerabilities or specific AI tools enabled the breaches, and the exact methods remain undisclosed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "AI‑assisted cyberattacks have been rising worldwide, targeting financial infrastructure since September 2026, according to a Caixin report cited by TechCrunch.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Similar incidents have occurred across the Asia‑Pacific region, including data breaches in Japan, South Korea, Singapore and Australia, highlighting a broader security challenge beyond finance.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "These events underscore growing concerns about AI being used to automate and scale malicious activities against enterprise systems.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions general cybersecurity concerns but does not state AI is being used to automate and scale malicious activities against enterprise systems."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "50 Chinese payment firms hit by AI attacks, losing cash.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"more than 50\"; keep \"more than\""
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Over 50 firms were breached, one lost hundreds of thousands of dollars.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "If you rely on ERP tools like Kingdee, unauthorized transfers could hit your business.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Chinese regulators may issue stronger cybersecurity safeguards as early as next week.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Your finance software could be exposed, so watch for upcoming security mandates.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should regulators force stricter AI security standards?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "50 Chinese firms hit by AI attacks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"more than 50\"; keep \"more than\""
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "AI‑linked cyberattacks hit Chinese payment firms",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Nvidia's AI chips required between 6 % and 9 % of the world’s extreme ultraviolet (EUV) lithography capacity in 2026, up from roughly 1 % in 2023.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The estimate is based on the number of wafer exposures needed to produce the chips and on ASML’s reported EUV machine shipments.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "This share reflects how much AI hardware production now depends on the limited EUV infrastructure.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Epoch.ai calculated that making Nvidia’s AI chips involved about 13 million EUV exposures in 2026, compared with 0.7 million in 2023.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Around 60 % of the exposure increase stemmed from high‑bandwidth memory (HBM), which is increasingly fabricated with EUV and appears in newer chip designs.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Global EUV capacity roughly doubled over the same period, so Nvidia’s share grew faster than the overall capacity growth of 1.25 × in 2026.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "EUV lithography machines, produced solely by ASML in the Netherlands, are required to print the smallest features on advanced chips.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Netherlands' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Because each exposure corresponds to a wafer passing through an EUV scanner, the number of exposures indicates how much of the scarce EUV resource is consumed.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source defines exposure but does not explicitly say the number of exposures indicates consumption of the scarce EUV resource."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "As AI workloads demand larger and more complex chips, the pressure on EUV capacity is expected to increase, linking AI hardware supply to the pace of EUV expansion.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Nvidia now hogs 6% EUV capacity, squeezing supply.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source gives the share but does not state that Nvidia is \"hogging\" capacity or that it is \"squeezing supply\"."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Nvidia’s AI chips used 6‑9% of global EUV capacity in 2026, up from 1% in 2023.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "That could push up prices or delay new AI GPUs you rely on.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source evidence about price increases or GPU delays; claim is speculative."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for tighter EUV supply limits as AI demand keeps rising.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions rising AI chip EUV share but does not state that EUV supply limits are tightening."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Expect AI‑accelerated apps to cost more as Nvidia’s chip demand strains scarce EUV production.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will you pay more for faster AI tools?",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Nvidia grabs up to 9% EUV share.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "Nvidia's AI chips may take up to 9% EUV capacity by 2026.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "ASML says AI hardware now depends heavily on its scarce EUV machines.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: The source attributes the statement to epoch.ai, not ASML; the claim incorrectly cites ASML as saying AI hardware now depends heavily on its EUV machines."
+      ]
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "Epoch.ai says most exposure jump comes from high‑bandwidth memory chips.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia AI chips use growing share of EUV lithography capacity",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "The new guardrails help prevent AI tools from being misused to break encryption, protecting everyday online transactions, banking, and software updates, while still allowing developers to work on legitimate security research.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Google adds guardrails to Gemini, blocking crypto attacks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Google DeepMind added safeguards to Gemini’s Carbon and Neon models to reject prompts that try to break cryptography.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "The guardrails mean the AI you use at work won’t help craft ways to weaken encryption.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Google says the changes affect only a limited set of requests, so most developers stay unaffected.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Read the update to know Gemini now blocks crypto‑weakening prompts.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Will these guardrails limit your AI projects?",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Google adds Gemini guardrails against crypto attacks.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "OpenAI's ChatGPT hides your data for privacy.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says ChatGPT collects data, not hides it."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "ChatGPT stores inputs and location, but offers seven hidden toggles.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Enable temporary chats and turn off personalized ads to keep conversations private.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "OpenAI may keep a copy for up to 30 days for safety.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Read how to enable hidden privacy toggles in ChatGPT settings to protect your chats.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Do you think these settings are enough?",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "OpenAI hides ChatGPT data with hidden toggles.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Trump says chip bill makes Taiwan attack inevitable.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Trump warned the bipartisan chip export bill could make a Chinese attack on Taiwan inevitable.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Chinese' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "If the bill becomes law, it could affect AI chip availability for tools you use.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Trump can veto the bill before year‑end, deciding its fate.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Read the bill’s impact on AI chip supply and geopolitics.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Should Congress act on this bill?",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Congress' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Trump warns chip bill makes Taiwan attack inevitable.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Trump warns Republicans that chip export bill would make att\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair layer2",
+      "text": "If the bill becomes law, it could affect AI Chip availability for tools you use.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention the bill affecting AI chip availability for tools you use."
+      ]
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "More than 50 Chinese payment firms faced AI‑assisted hacks, losing cash.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Over 50 firms were hit during Christmas week, some losing hundreds of thousands of dollars.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "If your company uses ERP tools like Kingdee, its accounting could be exposed to AI attacks.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Authorities say stronger cybersecurity safeguards may be required soon.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Read the alert and check your payment software’s security settings.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Will AI make finance safer or riskier?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "More than 50 Chinese firms hacked.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Nvidia chips used 9% of EUV capacity.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Nvidia AI chips used 6–9% of global EUV capacity in 2026.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "This is up from roughly 1% in 2023.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"about 1\"; keep \"about\""
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Pressure on EUV capacity is expected to increase.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Pressure' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "AI hardware production depends on limited EUV infrastructure.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Does chip supply matter to you?",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Nvidia uses 9% EUV.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 17,
+  "cards_repaired": 2,
+  "cards_fallback": 3,
+  "unused": 38,
+  "date": "2026-12-28",
+  "slug": "2026-12-28-google-adds-cryptography-safeguards-to-gemini-models",
+  "model": "groq:qwen/qwen3.8-27b"
+}

@@ -1,0 +1,406 @@
+{
+ "at": "2026-12-28T00:54:35+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:0",
+    "fierce-health": "ok:4",
+    "medcity": "ok:8",
+    "kff": "ok:0",
+    "npr-health": "ok:1",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:2",
+    "medicalxpress-ai": "ok:5",
+    "hitconsultant": "ok:3"
+   },
+   "candidates": 23,
+   "written": 0,
+   "rejected": [
+    {
+     "title": "2027 Outlook: Women’s health could see increased investment, research amid new federal attention",
+     "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Clinical AI in 2027: What Will Scale & What Will Stall",
+     "url": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "25,000-nurse Kaiser Permanente union launches 2-day strike over AI",
+     "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    },
+    {
+     "title": "AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare",
+     "url": "https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "Around 25,000 nurses represented by the California Nurses Association started a two-day strike on Monday at Kaiser Permanente facilities.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Around' not in cited source"
+     ]
+    }
+   ],
+   "checked": 8,
+   "dropped": 1
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:3",
+    "krebs": "ok:0",
+    "securityweek": "ok:2",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:7",
+    "register-sec": "ok:4"
+   },
+   "candidates": 16,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Beijing is recruiting the engineers behind American AI",
+     "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1 our read",
+     "text": "This could force healthcare IT teams to implement zero-trust access controls and prepare offline emergency procedures for AI-driven system outages.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-driven' not in cited source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Researchers found exposed server consoles running ARTEX across 103 countries.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that 1,852 exposed consoles were found in a November search, whereas the 103 countries metric applies to 23,755 hosts running ARTEX and two similar frameworks."
+     ]
+    }
+   ],
+   "checked": 30,
+   "dropped": 2
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:2",
+    "businessline": "ok:3",
+    "insurancejournal": "ok:3",
+    "pymnts": "ok:2",
+    "bbc-business": "ok:0",
+    "fortune": "ok:1",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:1"
+   },
+   "candidates": 12,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "‘Godfather of AI’ says he would do the same thing he did in the 1980s when he pioneered artificial neural networks—but shares his only regret",
+     "url": "https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Indian banks seek to expand cyber insurance as AI risks mount",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+     "why": "only 2 checked sentences (37 words)"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "Fifty-seven percent of surveyed customers would consider third-party AI agents if their banks do not offer similar tools.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Fifty-seven' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "The institutions aim to protect against potential financial losses from AI-enabled cyberattacks and system disruptions.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-enabled' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "Insurers are expanding policy scopes to cover AI-related risks and supply-chain failures.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-related' not in cited source"
+     ]
+    }
+   ],
+   "checked": 18,
+   "dropped": 3
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:0",
+    "edsurge": "ok:2",
+    "hechinger": "ok:3",
+    "chalkbeat": "ok:1",
+    "the74": "ok:1",
+    "hindu-edu": "ok:6"
+   },
+   "candidates": 13,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "AI jobs boom: are Indian engineering graduates ready?",
+     "url": "https://www.thehindu.com/education/ai-jobs-boom-are-indian-engineering-graduates-ready/article71772341.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Why students need to be able to work on real cloud and AI environments",
+     "url": "https://www.thehindu.com/education/why-students-need-to-be-able-to-work-on-real-cloud-and-ai-environments/article71840490.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 20,
+   "dropped": 0
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:5",
+    "eff": "ok:1",
+    "lawnext": "ok:1",
+    "politico-eu": "error:HTTPError",
+    "medianama": "ok:2",
+    "fedscoop": "ok:3",
+    "statescoop": "ok:1",
+    "verge-policy": "ok:1",
+    "ars-policy": "ok:3",
+    "tc-policy": "ok:2"
+   },
+   "candidates": 19,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+     "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "section title",
+     "text": "CFR fellow warns of growing cybersecurity risks from AI models",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'CFR' not in cited source"
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "Entrepreneur states that post-2024 sales for books closely matching Llama 3 answers dropped by 60 percent relative to less similar titles.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'post-2024' not in cited source"
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "The directive follows AI-assisted cyberattacks that disrupted state payment systems and caused an open-source CIA system breach.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-assisted' not in cited source",
+      "name 'CIA' not in cited source"
+     ]
+    }
+   ],
+   "checked": 27,
+   "dropped": 3
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:1",
+    "fastcompany": "ok:5",
+    "hrkatha": "ok:7",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:2",
+    "cio": "ok:4",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:3",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 25,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "7 ways AI actually changed work for the better in 2026",
+     "url": "https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Case-in-Point: When AI rejects the hiring manager’s best candidate",
+     "url": "https://www.hrkatha.com/features/case-in-point/case-in-point-when-ai-rejects-the-hiring-managers-best-candidate/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI can wait, from Silicon Valley to India, HR is consulting the stars and witches!",
+     "url": "https://www.hrkatha.com/global-hr-news/ai-can-wait-from-silicon-valley-to-india-hr-is-consulting-the-stars-and-witches/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 7,
+   "dropped": 0
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "error:HTTPError",
+    "sciencedaily": "ok:2",
+    "mit-ai": "ok:1",
+    "quanta": "ok:1",
+    "techxplore-ml": "ok:21",
+    "physorg": "ok:0"
+   },
+   "candidates": 25,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI reveals details on virtual wedding arranged by agents",
+     "url": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 19,
+   "dropped": 0
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:0",
+    "tc-transport": "ok:3",
+    "verge-transport": "ok:1",
+    "techxplore-robots": "ok:3",
+    "freightwaves": "ok:3",
+    "robot-news": "ok:5",
+    "electrek": "ok:4",
+    "dronelife": "ok:2",
+    "robohub": "ok:3"
+   },
+   "candidates": 24,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Bulk Logistics Is Ripe for AI, but Execution Still Wins",
+     "url": "https://www.freightwaves.com/news/bulk-logistics-is-ripe-for-ai-but-execution-still-wins",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "Quantix plans to launch an AI-enhanced transportation management system on January 1.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-enhanced' not in cited source"
+     ]
+    },
+    {
+     "where": "story 4",
+     "text": "Chief Executive Officer Nate Gesse says the platform aims to identify logistics problems early and keep customers informed.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Chief' not in cited source",
+      "name 'Executive' not in cited source",
+      "name 'Officer' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "RoboSense notes that individual sensor safety certifications do not guarantee complete safety compliance for an entire robot.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The article author makes this statement as a general note; the source text does not state that RoboSense noted or claimed this."
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 3
+  }
+ ]
+}

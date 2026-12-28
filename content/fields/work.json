@@ -1,7 +1,28 @@
 {
  "id": "work",
- "updated": "2026-12-26T01:00:05+00:00",
+ "updated": "2026-12-28T00:54:35+00:00",
  "stories": [
+  {
+   "title": "US president gains power to pick head of Copyright Office",
+   "brief": "The US president will now directly appoint the head of the Copyright Office. The change follows a congressional update to the Library of Congress appointment process in a stopgap funding bill. President Trump previously tried to fire Register of Copyrights Shira Perlmutter after a report suggested generative AI training might infringe copyrights. Eric Schwartz, a former acting general counsel at the office, warned that the post could lose its objectivity. The Senate must confirm the president's nominee for the position.",
+   "read": "This could affect how future regulations and legal advice regarding AI training and copyright claims are handled.",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+   "publisher": "NPR",
+   "source_title": "The president is now in charge of picking the head of the Copyright Office",
+   "published": "2026-12-27T10:00:00+00:00",
+   "weight": 0.85,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+     "publisher": "NPR",
+     "title": "The president is now in charge of picking the head of the Copyright Office"
+    }
+   ],
+   "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "₹55,000 cr lost to cybercrime in 5 years: Ashwini Vaishnaw seeks public views on…",
    "brief": "Union Minister Ashwini Vaishnaw introduced an online public consultation to seek suggestions on defining deepfakes and cyber harassment. The initiative aims to strengthen online safety measures and increase accountability for digital platforms. Vaishnaw stated that cybercrime led to about 66 lakh complaints and nearly ₹ 55,000 crore in financial losses over five years. He called for platforms to listen to citizens and promptly remove harmful digital content. The minister questioned whether large technology companies are doing enough to protect their users.",
@@ -83,27 +104,6 @@
     }
    ],
    "written": "2026-12-26T01:00:05+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Salesforce executive outlines steps to rescue stranded AI returns",
-   "brief": "Salesforce executive Shibani Ahuja recommends that leaders measure process performance alongside task performance to find stranded AI value. Stranded return on investment happens when an AI agent speeds up a single task without improving the broader business outcome. Ahuja notes that faster contract drafting fails to help if legal teams still delay final approvals. Salesforce advises companies to allow agents to evolve over time and connect them across siloed business systems. CIOs are urged to create process ownership across teams to ensure shared accountability for overall results.",
-   "read": "This could help managers restructure workflows to ensure AI tools deliver measurable business outcomes.",
-   "url": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
-   "publisher": "CIO",
-   "source_title": "How CIOs can rescue ‘stranded’ agentic ROI",
-   "published": "2026-12-20T21:52:20+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
-     "publisher": "CIO",
-     "title": "How CIOs can rescue ‘stranded’ agentic ROI"
-    }
-   ],
-   "written": "2026-12-21T02:47:26+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }
