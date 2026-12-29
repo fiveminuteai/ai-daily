@@ -93,7 +93,7 @@ def build_queue(post: dict, site: dict, existing: dict | None = None) -> dict:
         item = {"id": iid, "platform": "instagram_reel", **REEL, "story": n, "hook": sec["card"]["hook"],
                 "duo": bool(sec["card"].get("duo")),       # the Reel must render as the duo (media_problem)
                 "cover": sec["card"].get("cover"),
-                "text": reel_caption(sec, site), "edited_text": None,
+                "text": reel_caption(sec, site, date=post["date"]), "edited_text": None,
                 # auto_post_reels (Pavan, 1 Nov 2026: "don't ask, just post them"): queued already approved, so
                 # post-scheduled.yml posts each at its time; Skip in the control app before then still stops it
                 "status": "approved" if site.get("auto_post_reels") else "pending", "decided_at": None,

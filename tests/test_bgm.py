@@ -61,3 +61,15 @@ def test_every_line_is_measured_on_its_own():
     assert q["lines"] == 2 and not q["ok"] and q["cast_spread"] == 20.0          # the quiet character fails
     q = bgm.per_line(voice, music, None, [("spark", 0, 1)])
     assert q["ok"] and q["worst_music"] > 30
+
+
+def test_a_loud_effect_under_a_line_is_turned_down_and_the_voice_kept():
+    import numpy as np
+    from fma import bgm
+    sr = bgm.SR
+    t = np.arange(sr) / sr
+    voice = np.concatenate([0.2 * np.sin(2 * np.pi * 220 * t), np.zeros(sr)])
+    fx = np.zeros(2 * sr); fx[sr // 2: sr // 2 + 2400] = 0.25; fx[int(1.5 * sr): int(1.5 * sr) + 2400] = 0.25
+    out = bgm.fit_fx(fx, voice, [("spark", 0, 1)])
+    q = bgm.per_line(voice, np.full(2 * sr, 0.001), out, [("spark", 0, 1)])
+    assert q["worst_fx"] >= bgm.LINE_FX and out[int(1.5 * sr) + 10] == fx[int(1.5 * sr) + 10]   # between lines: untouched

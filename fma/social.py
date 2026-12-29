@@ -13,6 +13,19 @@ X_LIMIT = 280
 X_URL_LEN = 23           # X counts every link as 23 characters, whatever its length
 HASHTAGS_LINKEDIN = "#AI #ArtificialIntelligence #MachineLearning #DataEngineering"
 HASHTAGS_INSTAGRAM = "#ai #ainews #artificialintelligence #tech #technews"     # five at most (Instagram, Dec 2025)
+# 29 Dec 2026, Pavan ("go ahead and do it"; channel-lead/CHANNEL-MANDATE.md "Copyright notice"): text only, last line
+# before the hashtags on Instagram and Facebook, last line of a YouTube description. New posts only: from 30 Dec,
+# so anything already queued or booked keeps its text.
+COPYRIGHT_FROM = "2026-12-30"
+COPYRIGHT_IG = "\u00a9 Hundred Roots Studios. Share it, please don't re-upload."
+
+
+def copyright_youtube(year: str) -> str:
+    return f"\u00a9 {year} Hundred Roots Studios. All rights reserved. Please share this video by its link; don't re-upload it."
+
+
+def notice_due(date: str | None) -> bool:
+    return not date or str(date)[:10] >= COPYRIGHT_FROM
 
 
 def plain(text: str) -> str:
@@ -58,7 +71,7 @@ def send_line(section: dict) -> str:
     return SEND_LINES[zlib.crc32(plain(section.get("card", {}).get("hook", "")).encode()) % len(SEND_LINES)]
 
 
-def reel_caption(section: dict, site: dict, tags: bool = False) -> str:
+def reel_caption(section: dict, site: dict, tags: bool = False, date: str | None = None) -> str:
     """Caption for one story's Reel, from its fact-checked card only.
     9 Dec 2026, Pavan: copy what the top AI pages do. Six of them (0.5 to 5 million followers, 40 posts each): a short
     told story, not bullets; most add no hashtags; several end on a question. Our send line had got 1 share in 91
@@ -78,8 +91,9 @@ def reel_caption(section: dict, site: dict, tags: bool = False) -> str:
     from .duo_desk import is_sensitive
     question = plain(card.get("ask") or "").strip()
     ask = question if question and card.get("take_kind") != "do" else cta_for(card, is_sensitive(section))
+    notice = f"\n\n{COPYRIGHT_IG}" if notice_due(date) and not tags else ""     # YouTube gets its own (description_for)
     return (f"{plain(card['hook'])}\n\n{lines}{take}\n\n{ask}\n\n"
-            f"Every claim sourced at {domain}" + (f"\n\n{reel_hashtags(section)}" if tags else ""))
+            f"Every claim sourced at {domain}{notice}" + (f"\n\n{reel_hashtags(section)}" if tags else ""))
 
 
 def share_texts(post: dict, site: dict) -> dict[str, str]:
@@ -101,7 +115,8 @@ def share_texts(post: dict, site: dict) -> dict[str, str]:
     # Instagram doesn't make links in captions clickable, so point to the profile link instead
     domain = re.sub(r"^https?://|/$", "", site["base_url"])
     instagram = (f"{head}\n\n{lines}\n\n"
-                 f"Full five-minute read, every claim sourced: link in bio ({domain})\n\n{HASHTAGS_INSTAGRAM}")
+                 f"Full five-minute read, every claim sourced: link in bio ({domain})"
+                 + (f"\n\n{COPYRIGHT_IG}" if notice_due(post.get("date")) else "") + f"\n\n{HASHTAGS_INSTAGRAM}")
     return {"x": x, "linkedin": linkedin, "instagram": instagram, "url": url}
 
 

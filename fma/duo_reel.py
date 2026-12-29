@@ -367,6 +367,13 @@ def remotion_ready() -> bool:
             and (REELS / "node_modules" / ".remotion").exists())
 
 
+def number_in(fig: str, text: str) -> bool:
+    """Is the figure's number printed in the text? "$2B" is in "$2 billion"; "12 uses" isn't in "Apple Watch"."""
+    import re
+    n = re.findall(r"\d+(?:[.,]\d+)?", fig or "")
+    return bool(n) and n[0].replace(",", "") in [x.replace(",", "") for x in re.findall(r"\d+(?:[.,]\d+)?", text or "")]
+
+
 def key_object(card: dict, title: str, lines: list[dict]) -> dict | None:
     """29 Dec 2026, Pavan: "when a particular object is referred and the content is built around it, that object
     doesn't even appear in the video" (channel-lead/CHANNEL-MANDATE.md, rule 3). The story's key object is the one
@@ -418,7 +425,10 @@ def timeline(post: dict, section: dict, pl: dict) -> dict:
     hook_text = card.get("hook_card") or headline
     pilot = ({"hookCard": hook_text.rstrip("."), "hookUntil": round(lines[0]["end"], 2),
               **({"hookHi": card["cover_hi"]} if card.get("cover_hi") and not card.get("hook_card") else {}),
-              **({"badge": card["hook_badge"]} if card.get("hook_badge") else {})}
+              **({"badge": card["hook_badge"]} if card.get("hook_badge") else
+                 # 29 Dec 2026 (the studio picture check): the number panel waits for the hook card, so a number the
+                 # hook line says but the card doesn't print goes in the badge above the card, from the first frame
+                 {"badge": lines[0]["fig"]} if lines[0].get("fig") and not number_in(lines[0]["fig"], hook_text) else {})}
              if hook_text and lines else {})
     # Kicks (15 Nov 2026): a short shake of the picture on the word that lands, so the Reel never sits still for long.
     # One on the first frame (the hook), one on the last word of every guest line (the punchline), none on the logo card.
@@ -518,12 +528,22 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
     try:                                       # 29 Dec 2026: every line measured on its own (bgm.per_line)
         spans = [(ln["who"], ln["start"] + pl["lead"], ln["start"] + pl["lead"] + ln["said"])
                  for ln in pl["lines"] if not ln["card"]]
-        lines_q = bgm.per_line(bgm.read(vo) * 1.6, bgm.read(music), bgm.read(fx) * 0.9, spans)
+        v48 = bgm.read(vo) * 1.6
+        bgm.write(fx, bgm.fit_fx(bgm.read(fx) * 0.9, v48, spans) / 0.9)   # effects under a line: turned down first
+        lines_q = bgm.per_line(v48, bgm.read(music), bgm.read(fx) * 0.9, spans)
     except Exception as exc:  # noqa: BLE001  (a measure must never stop a Reel)
         import logging
         logging.getLogger(__name__).warning("per-line sound measure failed: %s", exc)
+    shown_q = None
+    try:                                       # 29 Dec 2026: the studio picture check (fma/show.py)
+        from . import show
+        shown_q = show.check(timeline(post, section, pl))
+    except Exception as exc:  # noqa: BLE001
+        import logging
+        logging.getLogger(__name__).warning("picture check failed to run: %s", exc)
     rec.write_text(json.dumps({**json.loads(rec.read_text(encoding="utf-8")), "music": source,
-                               **({"per_line": lines_q} if lines_q else {})}), encoding="utf-8")
+                               **({"per_line": lines_q} if lines_q else {}),
+                               **({"show": shown_q} if shown_q else {})}), encoding="utf-8")
     mix = bgm.mix_filter()
     readback.write(readback.record_for(out), pl["readback"])   # 10 Dec 2026: every line listened back to
     if renderer in ("auto", "remotion") and remotion_ready():

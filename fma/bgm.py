@@ -185,5 +185,30 @@ def per_line(voice: np.ndarray, music: np.ndarray, fx: np.ndarray | None, spans:
     return q
 
 
+def fit_fx(fx: np.ndarray, voice: np.ndarray, spans: list[tuple[str, float, float]], margin: float = 1.0) -> np.ndarray:
+    """An effect inside a spoken line is turned down until the line's voice is LINE_FX (+ margin) dB over its loudest
+    50 ms (29 Dec 2026: a gag sound sat 1.8 dB under a line). The voice is never changed; effects between lines stay."""
+    out, n, ramp = fx.copy(), int(WIN * SR), int(RAMP * SR)
+    for _, a, b in spans:
+        i, j = int(a * SR), min(int(b * SR), len(voice), len(out))
+        k = ((j - i) // n) * n
+        if k < n:
+            continue
+        ev, ef = _rms(voice[i:i + k], n), _rms(out[i:i + k], n)
+        talk = ev > TALK
+        if not talk.any() or ef.max() <= 1e-3:
+            continue
+        vdb = float(20 * np.log10(np.sqrt(np.mean(ev[talk] ** 2)) + 1e-9))
+        over = vdb - float(20 * np.log10(ef.max()))
+        if over < LINE_FX + margin:
+            g = 10 ** ((over - LINE_FX - margin) / 20)
+            env = np.ones(len(out)); env[i:j] = g
+            r = min(ramp, i, len(out) - j)
+            if r:
+                env[i - r:i] = np.linspace(1, g, r); env[j:j + r] = np.linspace(g, 1, r)
+            out = out * env
+    return out
+
+
 def record_for(video: Path) -> Path:
     return video.with_suffix(".bgm.json")

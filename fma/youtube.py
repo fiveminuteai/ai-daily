@@ -62,13 +62,15 @@ def description_for(caption: str, site: dict, date: str) -> str:
             continue
         if t.startswith("#"):
             tags += [w for w in t.split() if w.startswith("#")]
-        elif re.search(r"link in bio|send this|every claim sourced|tag a friend|follow", t, re.I):
+        elif re.search(r"link in bio|send this|every claim sourced|tag a friend|follow|\u00a9", t, re.I):
             continue
         else:
             keep.append(_plain(t.lstrip("•")))
     tags = list(dict.fromkeys([*tags, "#ainews", "#shorts"]))[:5]
+    from .social import copyright_youtube, notice_due
+    notice = f"\n\n{copyright_youtube(str(date)[:4])}" if notice_due(date) else ""    # always the last line
     text = "\n".join(keep[:3]) + f"\n\nEvery claim checked against its source: {domain}\n\n" + " ".join(tags)
-    return text[:DESC_MAX]
+    return text[:DESC_MAX - len(notice)] + notice
 
 
 def wanted(iid: str, growth: dict) -> bool:

@@ -1,0 +1,15 @@
+# Five Minute AI: hand-over (start here)
+
+```
+python ../channel-library/lib.py before writing --channel "Five Minute AI"    # also: recording, drawing, posting
+python ../channel-library/lib.py add AREA "Five Minute AI" "what went wrong" "the rule" "the check, or NONE" --for all
+```
+Run the first before each step of a new Reel, Short or film, and give its list to whoever writes or draws. After any mistake, run the second the same day, and add a row to `docs/LESSONS.md`.
+(The shared library is on the laptop, at Projects/AI/channel-library. Its rules: START-HERE.md there.)
+
+- Pavan's orders for every channel: `../channel-lead/CHANNEL-MANDATE.md`; platform rules: `../CHANNEL-SAFETY-RULES.md`.
+- This channel's own lessons: `docs/LESSONS.md` (read before any build); monetisation state: `docs/MONETISATION-READINESS.md`.
+- Live checks on every Reel (29 Dec 2026): sound measured line by line (`fma/bgm.per_line`), the key object on screen
+  when named (`fma/duo_reel.key_object`), the studio picture check (`fma/show.py`, a copy of the library's
+  showcheck.py), and the cover look-alike guard (`fma/cover.py`). The daily health check fails on any of them.
+- Finished and booked videos are never changed for a new lesson.

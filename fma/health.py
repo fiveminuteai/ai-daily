@@ -49,6 +49,9 @@ def _bgm_check(r, name: str, reel: dict) -> None:
         r.fail("media", f"{name}: a line is not heard clearly (worst line {pl.get('worst_music')} dB over the music, "
                         f"{pl.get('worst_fx')} dB over the effects, voices {pl.get('cast_spread')} dB apart; "
                         f"need 18, 8 and 2 or less)")
+    sc = (q or {}).get("show")           # 29 Dec 2026: the studio picture check (fma/show.py)
+    if sc and not sc.get("ok"):
+        r.fail("media", f"{name}: the picture doesn't show what the voice says: {'; '.join(sc.get('faults') or [])[:300]}")
 
 
 def _voice_check(r, name: str, reel: dict) -> None:
