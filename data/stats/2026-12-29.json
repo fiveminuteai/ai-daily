@@ -1,22 +1,275 @@
 {
  "date": "2026-12-29",
- "collected_at": "2026-12-29T01:41:16+00:00",
+ "collected_at": "2026-12-29T18:00:47+00:00",
  "website": {
-  "status": "error",
-  "error": "HTTP 404"
+  "status": "ok",
+  "visitors_28d": 92,
+  "visitors_day": 6,
+  "daily": [
+   {
+    "day": "2026-12-02",
+    "visitors": 4
+   },
+   {
+    "day": "2026-12-03",
+    "visitors": 17
+   },
+   {
+    "day": "2026-12-04",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-05",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-06",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-07",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-08",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-09",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-10",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-11",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-12",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-13",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-14",
+    "visitors": 2
+   },
+   {
+    "day": "2026-12-15",
+    "visitors": 2
+   },
+   {
+    "day": "2026-12-16",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-17",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-18",
+    "visitors": 9
+   },
+   {
+    "day": "2026-12-19",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-20",
+    "visitors": 3
+   },
+   {
+    "day": "2026-12-21",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-22",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-23",
+    "visitors": 2
+   },
+   {
+    "day": "2026-12-24",
+    "visitors": 9
+   },
+   {
+    "day": "2026-12-25",
+    "visitors": 1
+   },
+   {
+    "day": "2026-12-26",
+    "visitors": 5
+   },
+   {
+    "day": "2026-12-27",
+    "visitors": 0
+   },
+   {
+    "day": "2026-12-28",
+    "visitors": 6
+   },
+   {
+    "day": "2026-12-29",
+    "visitors": 6
+   },
+   {
+    "day": "2026-12-30",
+    "visitors": 0
+   }
+  ],
+  "top_paths": [
+   {
+    "path": "/",
+    "title": "Five Minute AI",
+    "visitors": 13
+   },
+   {
+    "path": "/posts/2026-12-25-nvidia-shifts-to-frontier-ai-model-company",
+    "title": "Nvidia shifts to frontier AI model company with open‑model focus · Five Minute AI",
+    "visitors": 5
+   },
+   {
+    "path": "/ai-in/law",
+    "title": "AI in law & policy: the top stories now · Five Minute AI",
+    "visitors": 3
+   },
+   {
+    "path": "/tags",
+    "title": "Topics · Five Minute AI",
+    "visitors": 3
+   },
+   {
+    "path": "/about",
+    "title": "How this blog is made · Five Minute AI",
+    "visitors": 2
+   },
+   {
+    "path": "/tags/research",
+    "title": "Research · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/ai-in/science",
+    "title": "AI in science: the top stories now · Five Minute AI",
+    "visitors": 1
+   },
+   {
+    "path": "/archive",
+    "title": "Archive · Five Minute AI",
+    "visitors": 1
+   }
+  ],
+  "top_refs": [
+   {
+    "name": "(direct)",
+    "visitors": 15
+   },
+   {
+    "name": "fiveminuteai.net",
+    "visitors": 4
+   },
+   {
+    "name": "fiveminuteai.net/ai-in/robotics",
+    "visitors": 3
+   },
+   {
+    "name": "fiveminuteai.net/tags",
+    "visitors": 2
+   },
+   {
+    "name": "Yahoo",
+    "visitors": 1
+   },
+   {
+    "name": "www.youtube.com",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/about",
+    "visitors": 1
+   },
+   {
+    "name": "fiveminuteai.net/archive",
+    "visitors": 1
+   }
+  ],
+  "reads_7d": {
+   "post_views": 5,
+   "read_30s": 0,
+   "read_half": 0,
+   "read_end": 0,
+   "read_end_rate": 0.0
+  }
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 17,
-  "media_count": 208,
+  "media_count": 211,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 39,
+   "views": 42,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "17971223222981582",
+    "timestamp": "2026-12-29T07:32:20+0000",
+    "permalink": "https://www.instagram.com/reel/DhhjCPfiqm5/",
+    "type": "VIDEO",
+    "caption": "A zero-day lets any terminal command fully control Meta’s Muse assistant.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 26,
+    "views": 27,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 5.3,
+    "skip_rate": 48,
+    "reposts": 0
+   },
+   {
+    "id": "18431059906155176",
+    "timestamp": "2026-12-29T05:31:06+0000",
+    "permalink": "https://www.instagram.com/p/DhhVN-fmwxY/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "Anthropic disables hidden device fingerprinting in Claude Desktop",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "17951912190369728",
+    "timestamp": "2026-12-29T03:31:17+0000",
+    "permalink": "https://www.instagram.com/reel/DhhHddrim0S/",
+    "type": "VIDEO",
+    "caption": "Claude Desktop secretly checked users' computers with a module called Umber Finch.",
+    "likes": 2,
+    "comments": 0,
+    "reach": 104,
+    "views": 116,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "avg_watch_s": 8.3,
+    "skip_rate": 40.7,
+    "reposts": 0
+   },
    {
     "id": "18515313046098042",
     "timestamp": "2026-12-28T12:31:26+0000",
@@ -42,13 +295,13 @@
     "caption": "Google adds guardrails to Gemini, blocking crypto attacks.",
     "likes": 0,
     "comments": 0,
-    "reach": 19,
-    "views": 20,
+    "reach": 25,
+    "views": 26,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 7.7,
-    "skip_rate": 40,
+    "avg_watch_s": 6.8,
+    "skip_rate": 42.3,
     "reposts": 0
    },
    {
@@ -77,7 +330,7 @@
     "likes": 0,
     "comments": 0,
     "reach": 1,
-    "views": 2,
+    "views": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -91,15 +344,15 @@
     "permalink": "https://www.instagram.com/reel/DheqBUyxUeZ/",
     "type": "VIDEO",
     "caption": "Trump warns new chip export bill could make a Taiwan attack inevitable.",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "reach": 49,
-    "views": 63,
+    "reach": 74,
+    "views": 86,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 8.3,
-    "skip_rate": 43.9,
+    "total_interactions": 1,
+    "avg_watch_s": 9.7,
+    "skip_rate": 47.4,
     "reposts": 0
    },
    {
@@ -1155,57 +1408,6 @@
     "avg_watch_s": 2.1,
     "skip_rate": 100,
     "reposts": 0
-   },
-   {
-    "id": "18007344735009527",
-    "timestamp": "2026-12-14T12:31:18+0000",
-    "permalink": "https://www.instagram.com/reel/Dg7dVFyAiZF/",
-    "type": "VIDEO",
-    "caption": "OpenAI says a single ChatGPT query uses just 0.33 watt-hours.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 3,
-    "views": 3,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 9.1,
-    "skip_rate": 100,
-    "reposts": 0
-   },
-   {
-    "id": "17921197896542223",
-    "timestamp": "2026-12-14T10:31:40+0000",
-    "permalink": "https://www.instagram.com/reel/Dg7Pm8gJ55f/",
-    "type": "VIDEO",
-    "caption": "Anthropic hears 32% demand safer AI.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 153,
-    "views": 172,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 10.9,
-    "skip_rate": 33.1,
-    "reposts": 0
-   },
-   {
-    "id": "18135321883771771",
-    "timestamp": "2026-12-14T07:32:09+0000",
-    "permalink": "https://www.instagram.com/reel/Dg67F8mvwmo/",
-    "type": "VIDEO",
-    "caption": "Google rolls out Nano Banana 3, reshaping design work.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 7,
-    "views": 6,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 2.0,
-    "skip_rate": 83.3,
-    "reposts": 0
    }
   ]
  },
@@ -1216,12 +1418,19 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 7,
-  "channel_views": 747,
+  "channel_views": 755,
   "shorts": {
+   "o_iAT-v7cgE": {
+    "title": "Claude Desktop secretly checked users' computers with a module called Umber Finch",
+    "published": "2026-12-29T15:01:09Z",
+    "viewCount": 4,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "JHchIN10Qrg": {
     "title": "OpenAI’s ChatGPT keeps what you type and can store location data",
     "published": "2026-12-28T15:01:09Z",
-    "viewCount": 3,
+    "viewCount": 5,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1437,7 +1646,7 @@
    }
   },
   "summary": {
-   "shorts": 31,
+   "shorts": 32,
    "zero_views": 5,
    "median_views": 3
   }
