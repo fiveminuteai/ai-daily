@@ -1,6 +1,6 @@
 {
  "id": "healthcare",
- "updated": "2026-12-28T00:54:35+00:00",
+ "updated": "2026-12-29T00:43:23+00:00",
  "stories": [
   {
    "title": "Kaiser nurses dispute AI use in staffing and call centers",
@@ -85,6 +85,27 @@
    "written": "2026-12-23T01:03:51+00:00",
    "model": "gemini:gemini-3.5-flash",
    "checker": "gemini:gemini-3.5-flash"
+  },
+  {
+   "title": "Researchers identify when heart imaging AI produces errors",
+   "brief": "Researchers from Rice University and Houston Methodist studied errors made by AI models evaluating echocardiography videos. These models estimate left ventricular ejection fraction, which measures how much blood the heart pumps out. The team found the tools made larger errors on cropped, zoomed-in, or contrast-enhanced images. When mistakes occurred, the models tended to overestimate the ejection fraction. Internal image features could enable selective estimation so models withhold unreliable measurements for clinician review.",
+   "read": "This may help clinicians avoid missed signs of heart failure by alerting them when an automated reading is likely unreliable.",
+   "url": "https://medicalxpress.com/news/2026-12-medical-imaging-ai.html",
+   "publisher": "Medical Xpress",
+   "source_title": "Teaching medical imaging AI when not to trust its own readings",
+   "published": "2026-12-22T14:40:04+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://medicalxpress.com/news/2026-12-medical-imaging-ai.html",
+     "publisher": "Medical Xpress",
+     "title": "Teaching medical imaging AI when not to trust its own readings"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

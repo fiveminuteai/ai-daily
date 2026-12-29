@@ -1,7 +1,30 @@
 {
  "id": "cybersecurity",
- "updated": "2026-12-28T00:54:35+00:00",
+ "updated": "2026-12-29T00:43:23+00:00",
  "stories": [
+  {
+   "title": "Mistral AI warns users of breach in Vibe sandbox environments",
+   "brief": "Mistral AI notified customers about a security breach affecting its temporary Vibe sandboxes. Unidentified attackers accessed a limited number of sandboxes created on November 3 and 4. The company asked affected customers to revoke or rotate credentials used in those environments. Compromised data might include source code, uploaded files, and session history. Mistral AI stated that the unauthorized access was contained within hours and affected sandboxes were decommissioned.",
+   "read": "This could force security teams to rotate credentials and audit source code repositories linked to affected sandboxes.",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "publisher": "BleepingComputer",
+   "source_title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "published": "2026-12-28T15:45:22+00:00",
+   "weight": 1.2,
+   "also": [
+    "SecurityWeek"
+   ],
+   "links": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "publisher": "BleepingComputer",
+     "title": "Mistral AI discloses breach, asks users to rotate credentials"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Palo Alto Networks plans to acquire Terra Security",
    "brief": "Palo Alto Networks announced plans to acquire Terra Security to add offensive testing capabilities to its defense platform. The platform runs groups of AI agents to test web applications, networks, and cloud services. These agents identify exploitable attack paths and can apply temporary virtual patches. Calcalist reported that Palo Alto Networks will pay $550 million for the startup. The transaction is expected to close in the fiscal third quarter of 2027, subject to customary conditions.",
@@ -49,6 +72,27 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
+   "title": "Anthropic removes device inspection module after user scrutiny",
+   "brief": "Anthropic collected extensive system metadata from users through testing in Claude Desktop and Claude Code CLI. A social media user identified 128 data points collected across hardware, network, and system security settings. An Anthropic staff member stated the test aimed to detect account farms and unauthorized access resellers. Developers later confirmed that Anthropic removed the Umber Finch inspection module from recent Desktop software builds. However, developers warned that this data collection functionality could still return in future software updates.",
+   "read": "This might prompt IT staff to monitor software telemetry and restrict unauthorized device inspection modules.",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "publisher": "The Register",
+   "source_title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "published": "2026-12-28T22:03:09+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+     "publisher": "The Register",
+     "title": "Anthropic under fire for hoovering up metadata on Claude users"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Orlando Health confirms IT disruption caused by ARTEX AI attack",
    "brief": "Orlando Health confirmed a cyberattack involving the AI-enabled hacking tool ARTEX forced IT systems offline on December 20. The healthcare system purposefully disconnected select technology systems to protect patients, staff, and operations. Staff switched to pen and paper records while emergency rooms remained open. The organization partially restored access to its MyChart patient portal On Thursday. Orlando Health believes the cyberattack has been contained as of Saturday. The organization has not disclosed how attackers gained access or if data was stolen.",
    "read": "",
@@ -68,48 +112,6 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Eclypsium report warns of AI agents targeting network devices",
-   "brief": "Eclypsium issued its December InfraTrust report warning of attacks against network appliances from major infrastructure vendors. The report tracks 141 advisories published between November 20 and December 15 covering 4,499 vulnerabilities. Attackers increasingly deploy AI agents to locate and exploit weaknesses with minimal human oversight. In one case, Amazon Web Services noted that attackers used AI agents to independently exploit a zero-day flaw. InfraTrust advised administrators to pull management interfaces from the internet and install hardening updates quickly.",
-   "read": "This might push IT administrators to remove device management panels from public Networks to counter automated exploit discovery.",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "publisher": "BleepingComputer",
-   "source_title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "published": "2026-12-23T15:00:10+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-     "publisher": "BleepingComputer",
-     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
-    }
-   ],
-   "written": "2026-12-25T00:59:16+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.5-flash"
-  },
-  {
-   "title": "Open source projects address issues found by Anthropic scanner",
-   "brief": "Open source software maintainers fixed over 21,000 issues identified by Anthropic's OSS Scanner. The free service periodically examines enrolled Code and provides maintainers with automated reports and suggested fixes. Maintainers resolved roughly a quarter of the more than 85,000 reported findings. For high or critical severity findings, the median remediation time was 4.7 days. However, Curl maintainers previously accepted only five of 45 reported items, warning that one suggested fix would introduce a flaw.",
-   "read": "This could allow development teams to discover and patch critical software flaws faster by automating initial Code reviews.",
-   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "publisher": "SecurityWeek",
-   "source_title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "published": "2026-12-24T06:29:15+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-     "publisher": "SecurityWeek",
-     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner"
-    }
-   ],
-   "written": "2026-12-25T00:59:16+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.5-flash"
   }
  ],
  "removed": []

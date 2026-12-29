@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-29",
+  "slug": "2026-12-29-anthropic-disables-hidden-device-fingerprinting-in-claude",
+  "headline": "Anthropic disables hidden device fingerprinting in Claude Desktop",
+  "dek": "In December 2026 Anthropic released Claude Desktop versions that included an encrypted module named Umber Finch that performed a hidden device check on users' computers[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "models",
+    "products",
+    "policy",
+    "research",
+    "anthropic",
+    "meta",
+    "neuromorphic"
+  ],
+  "what_happened": [
+    "Claude Desktop versions from mid‑December 2026 contained a hidden Umber Finch check that collected device data and was later removed[S1].",
+    "Startups can win against OpenAI and Anthropic by staying focused and executing well, as shown by Cursor, Cognition, Factory, and ElevenLabs[S2].",
+    "Muse’s zero‑day let any installed app or terminal command steal the Meta token and hijack user interactions[S3]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "Check if Claude's trojan ran on your device",
+      "category": "models",
+      "paragraphs": [
+        "In December 2026 Anthropic released Claude Desktop versions that included an encrypted module named Umber Finch that performed a hidden device check on users' computers[S1]. The check was intended to collect system details and was activated only for accounts flagged as potential farms or resellers[S1]. Anthropic later disabled the feature and removed it in version 20.3155.2[S1].",
+        "The module was shipped in four series: 19.28495.x, 19.39161.0‑7, 19.56994.x, and 20.3155.0‑1, and was active between 15 and 28 December 2026[S1]. It wrote a log line called `umber-finch.json` just before the first server request and a `[umber-finch] worker forked` entry when the module started, storing data in platform‑specific folders such as ~/Library/Application Support/Claude on macOS and %LOCALAPPDATA%\\Claude-Data on Windows[S1]. An Anthropic engineer confirmed the test did not read chat content and was turned off after the investigation[S1].",
+        "Users could verify whether their installation was affected by running a community‑provided Python script that reads only local logs without network access[S1]."
+      ],
+      "card": {
+        "hook": "Claude Desktop secretly checked users' computers with a module called Umber Finch[S1].",
+        "points": [
+          "Anthropic said the check targeted accounts flagged as farms or resellers[S1].",
+          "An Anthropic engineer confirmed the test never read chat content and was turned off[S1]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Should AI tools be allowed to fingerprint your device?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Claude Desktop secretly checked users' computers with a module called Umber Finch[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, my laptop just got a secret ninja watcher."
+            },
+            {
+              "who": "spark",
+              "text": "Anthropic said the check targeted accounts flagged as farms or resellers[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "So you're out there chasing phantom farms now?",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "An Anthropic engineer confirmed the test never read chat content and was turned off[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, a silent test that won't spill the beans on my memes.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes land, flow is smooth and the last line circles back to the spy gag",
+          "sensitive": true
+        },
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 2,
+      "title": "Startups can thrive despite AI lab competition",
+      "category": "products",
+      "paragraphs": [
+        "At TechCrunch Disrupt in October, venture partner Rob Toews, Webflow CEO Linda Tong, and Airbyte co‑founder Michel Tricot discussed how AI Startups can survive the presence of large labs such as OpenAI and Anthropic[S2]. They argued that founders should focus on defensibility and consider partnership rather than avoidance[S2]. The conversation highlighted five lessons for 2027, emphasizing that competition with big labs is not necessarily fatal[S2].",
+        "Toews noted he once overestimated OpenAI’s threat and passed on several deals, yet later saw startups succeed against the labs[S2]. He cited coding firms like Cursor—acquired by SpaceX in August—Cognition, and Factory as examples of companies thriving in a space where OpenAI and Anthropic prioritize commercial coding tools[S2]. He also mentioned ElevenLabs, which built generative voice models alongside OpenAI and grew into a $20 billion company, attributing its success to strong execution, a top‑tier team, and effective go‑to‑market strategy[S2]. Toews stressed that few markets are winner‑take‑all and that labs’ broad focus can leave niches for focused startups to dominate[S2].",
+        "However, the rapid growth of AI markets means there is room for both labs and specialized startups to coexist[S2]. Historical patterns show that incumbents spreading across many domains often lack the deep focus of startups that concentrate on a single problem, giving the latter a strategic advantage[S2]."
+      ],
+      "card": {
+        "hook": "Startups can win against OpenAI and Anthropic by staying focused and executing well, as shown by Cursor, Cognition, Factory, and ElevenLabs[S2].",
+        "points": [
+          "The conversation highlighted five lessons for 2027, emphasizing that competition with big labs is not necessarily fatal[S2].",
+          "Toews noted he once overestimated OpenAI’s threat and passed on several deals, yet later saw startups succeed against the labs[S2].",
+          "Toews stressed that few markets are winner‑take‑all and that labs’ broad focus can leave niches for focused startups to dominate[S2]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will niche AI startups outpace the big labs?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "pain": "money",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 3,
+      "title": "Muse vulnerability exposes broad macOS access",
+      "category": "policy",
+      "paragraphs": [
+        "Meta released Muse, an agentic assistant that can book appointments, fill forms, generate images and connect to apps, running on macOS[S3]. The flaw let attackers obtain the Meta authentication token and redirect chat transcription processing to servers they control[S3].",
+        "Muse requires authenticated access to a user’s WhatsApp, email, calendar, social media and other Internet‑connected services, as well as macOS permissions for file writing, microphone, camera and location[S3]. The zero‑day bypassed default macOS protections, allowing any terminal command—such as those generated by the ClickFix attack campaign—to read the authentication token[S3]. With the token, attackers could divert the transcription endpoint from Meta’s servers to their own, intercept inputs and manipulate Muse’s output, enabling actions like writing malicious files or taking pictures without user indication[S3].",
+        "Agentic assistants like Muse automate many personal tasks, but they also become high‑value targets because they sit between users and sensitive accounts. macOS normally restricts apps from accessing system resources, yet Muse’s extensive permissions created a large attack surface[S3]. The discovery highlights how AI‑driven tools can amplify security risks when vulnerabilities allow control over both software and underlying operating‑system privileges[S3]."
+      ],
+      "card": {
+        "hook": "A zero‑day lets any terminal command fully control Meta’s Muse assistant[S3].",
+        "points": [
+          "CEO Mark Zuckerberg said Muse was built for privacy, yet attackers can steal its token[S3].",
+          "With the token, they could make Muse write malicious files or take pictures without notice[S3]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Do you trust AI assistants with your data?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "A zero‑day lets any terminal command fully control Meta’s Muse assistant[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, my assistant just got a surprise guest."
+            },
+            {
+              "who": "spark",
+              "text": "CEO Mark Zuckerberg said Muse was built for privacy, yet attackers can steal its token[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Oh great, privacy now comes with a lockpick.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "With the token, they could make Muse write malicious files or take pictures without notice[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "So now my documents have a stalker",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "the jokes build on each other and land with a clear payoff"
+        },
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 4,
+      "title": "Neuromorphic chips enter consumer devices in 2027",
+      "category": "research",
+      "paragraphs": [
+        "Neuromorphic computing, which mimics brain wiring, is moving from research labs to home products in 2027[S4]. Joya Design in Xiamen will launch the BabyCry smart baby monitor that identifies a cry’s cause on‑device[S4]. The device uses Innatera’s Pulsar microcontroller, a spike‑based neuromorphic chip, to run its AI locally[S4].",
+        "Innatera’s Pulsar microcontroller computes with short spikes that travel between synapses, each holding a weight that changes until a firing threshold is reached[S4]. Joya integrated this chip with an audio‑processing engine for BabyCry and other maternal‑care, pet‑care, sports, and health monitors[S4]. Aaroh Labs in India is building a smart smoke detector that leverages the same low‑power chip for a five‑year battery life, while Onsor Technologies in Oman plans EEG‑enabled smart glasses powered by BrainChip’s Akida neuromorphic chip[S4].",
+        "The approach uses spike‑based communication similar to neurons, allowing continuous sensing without cloud dependence[S4]. This shift could enable a new class of consumer gadgets that operate locally and last years on a single battery[S4]."
+      ],
+      "card": {
+        "hook": "Neuromorphic computing, which mimics brain wiring, is moving from research labs to home products in 2027[S4].",
+        "points": [
+          "Joya Design in Xiamen will launch the BabyCry smart baby monitor that identifies a cry’s cause on‑device[S4].",
+          "The device uses Innatera’s Pulsar microcontroller, a spike‑based neuromorphic chip, to run its AI locally[S4]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will you trust a monitor that never talks to the cloud?",
+        "reel": 5,
+        "interest": 2,
+        "fallback": true,
+        "pain": "tools",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    }
+  ],
+  "why_it_matters": [],
+  "quote": {
+    "text": "built from the ground up for privacy and security",
+    "speaker": "Mark Zuckerberg",
+    "source": "S3"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-28T20:36:56+00:00",
+      "title": "Check if Claude's trojan ran on your device",
+      "publisher": "github.com (via Hacker News)",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-28T20:33:01+00:00",
+      "title": "Startups can thrive despite AI lab competition",
+      "publisher": "TechCrunch",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-28T13:00:38+00:00",
+      "title": "Muse vulnerability exposes broad macOS access",
+      "publisher": "Ars Technica",
+      "category": "policy"
+    },
+    {
+      "time": "2026-12-28T15:00:03+00:00",
+      "title": "Neuromorphic chips enter consumer devices in 2027",
+      "publisher": "IEEE Spectrum",
+      "category": "research"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "publisher": "github.com (via Hacker News)",
+      "published": "2026-12-28T20:36:56+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-28T20:33:01+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "publisher": "Ars Technica",
+      "published": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "publisher": "IEEE Spectrum",
+      "published": "2026-12-28T15:00:03+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-29T00:40:47+00:00",
+  "verification": {
+    "checked": 47,
+    "ok": 28,
+    "repaired": 0,
+    "dropped": 19,
+    "unused": 38,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 879,
+  "reading_minutes": 4,
+  "edition": "short"
+}

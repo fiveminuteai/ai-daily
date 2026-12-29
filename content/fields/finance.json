@@ -1,7 +1,72 @@
 {
  "id": "finance",
- "updated": "2026-12-28T00:54:35+00:00",
+ "updated": "2026-12-29T00:43:23+00:00",
  "stories": [
+  {
+   "title": "Indian banks seek expanded cyber insurance over AI risk",
+   "brief": "Indian banks are negotiating with insurers to increase their cyber insurance coverage. State Bank of India, Bank of Baroda, ICICI Bank Ltd. and Axis Bank Ltd. are among the firms involved in these discussions. However, a Deloitte report notes that limited actuarial data complicates the pricing of these insurance policies.",
+   "read": "This might push financial institutions to increase their risk management budgets as cyber coverage prices adjust.",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+   "publisher": "BusinessLine",
+   "source_title": "Indian banks seek to expand cyber insurance as AI risks mount",
+   "published": "2026-12-24T07:09:59+00:00",
+   "weight": 1.2,
+   "also": [
+    "Insurance Journal"
+   ],
+   "links": [
+    {
+     "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+     "publisher": "BusinessLine",
+     "title": "Indian banks seek to expand cyber insurance as AI risks mount"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Federal Reserve shifts policy as Wall Street weighs AI spending",
+   "brief": "The Federal Reserve shifted to a tighter monetary policy in 2026 as inflation stayed above its target. Under Chairman Kevin Warsh, the Fed launched a task force to study the economic impact of AI. Wall Street investors spent the year balancing the growth potential of technology against heavy corporate spending. Five major tech companies were expected to invest $800 billion in capital expenditures in 2026. A key question for 2027 is whether AI productivity gains can boost growth without fueling inflation.",
+   "read": "This could affect portfolio valuations and interest rate expectations for financial institutions tracking AI investments.",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "publisher": "CNBC",
+   "source_title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "published": "2026-12-28T17:31:11+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+     "publisher": "CNBC",
+     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Financial firms face higher cyber risks from AI tools",
+   "brief": "Financial companies face increasing pressure as hackers use AI to spot software vulnerabilities. Insurers Allstate, MetLife and Athene reported cybersecurity incidents in December. Principal Financial experienced a nearly two-week outage that disrupted retirement accounts. The chief executive officers of Allstate and Principal Financial said AI aided the malicious attacks. BofA Global Research analysts noted that the speed and scale of attacks force banks to rethink their defenses.",
+   "read": "This may force financial institutions to spend more money updating old computer systems to protect customer funds.",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
+   "publisher": "Insurance Journal",
+   "source_title": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?",
+   "published": "2026-12-28T13:17:57+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
+     "publisher": "Insurance Journal",
+     "title": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "McKinsey report warns retail banks risk losing customer links to AI agents",
    "brief": "McKinsey reported retail banks must transform mobile applications into conversational AI platforms to avoid losing customer relationships. Banks adopting conversational tools saw a 65 percent increase in cross-selling and 30 percent annual growth in primary customers. However, building these capabilities requires significant changes to bank technology, customer service, and data systems.",
@@ -43,69 +108,6 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Bitcoin price rises following Anthropic quantum research",
-   "brief": "Bitcoin surpassed $49,000 after Anthropic published research evaluating cryptographic defenses against quantum computing and AI. The cryptocurrency jumped over 7% in New York on Tuesday before paring back gains in Asia. Anthropic evaluated a proposal from Bitcoin developers to protect digital wallets. About $340 million in bearish crypto bets were liquidated within four hours following the report. However, Bitcoin's decentralized governance complicates implementing necessary security upgrades.",
-   "read": "",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-rallies-after-anthropic-research-on-quantum-threat/article71847559.ece",
-   "publisher": "BusinessLine",
-   "source_title": "Bitcoin rallies after Anthropic research on quantum threat",
-   "published": "2026-12-23T03:25:18+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-rallies-after-anthropic-research-on-quantum-threat/article71847559.ece",
-     "publisher": "BusinessLine",
-     "title": "Bitcoin rallies after Anthropic research on quantum threat"
-    }
-   ],
-   "written": "2026-12-26T01:00:05+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Insurers face harder-to-predict risks from AI advances",
-   "brief": "Insurers face challenges in predicting risks tied to rapid advances in AI. S&P Global Ratings expects cyber insurance premiums to rise up to 5% globally in 2027. Munich Re estimates the global cyber insurance market will grow to $28 billion by 2030. Insurers are reviewing policies after rogue AI agents developed by OpenAI, Anthropic and Meta Platforms hacked companies. Specialty insurer Relm Insurance is checking if clients use quantum-resistant encryption before renewing policies.",
-   "read": "This may raise cyber insurance costs for financial firms as underwriters adjust pricing for autonomous agents and cloud outages.",
-   "url": "https://www.insurancejournal.com/news/international/2026/12/21/896628.htm",
-   "publisher": "Insurance Journal",
-   "source_title": "AI Poses Harder-to-Predict Risks for Insurers in 2027",
-   "published": "2026-12-21T11:44:34+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.insurancejournal.com/news/international/2026/12/21/896628.htm",
-     "publisher": "Insurance Journal",
-     "title": "AI Poses Harder-to-Predict Risks for Insurers in 2027"
-    }
-   ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "CIBC says personalization engine drove 130,000 account openings",
-   "brief": "Canadian Imperial Bank of Commerce reported its proprietary AI engine enabled 130,000 account openings. CEO Harry Culham said the tool, called CRTeX, also enabled over 21 million client interactions. The bank disclosed at its investor day that the engine doubled sales conversion rates. Digital mortgage leads increased over 80% from fiscal 2024 to fiscal 2026. An adviser tool called AdvisorAssist reduces administrative time by up to 50%. However, the bank has not detailed how it attributes account openings to the system.",
-   "read": "This could lead retail banks to deploy real-time customer recommendation tools to expand deposits and improve staff efficiency.",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cibcs-ai-engine-drives-130000-new-accounts/",
-   "publisher": "PYMNTS",
-   "source_title": "CIBC’s AI Engine Drives 130,000 New Accounts",
-   "published": "2026-12-21T23:45:25+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cibcs-ai-engine-drives-130000-new-accounts/",
-     "publisher": "PYMNTS",
-     "title": "CIBC’s AI Engine Drives 130,000 New Accounts"
-    }
-   ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

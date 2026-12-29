@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-29",
+ "started_at": "2026-12-29T00:15:41+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 4.8,
+   "items": 480,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 0
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 0
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 7
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 7
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 3
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 0
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 8
+    },
+    "github": {
+     "status": "ok",
+     "items": 19
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.2,
+   "stories": 21,
+   "editor": true,
+   "top": [
+    {
+     "title": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "score": 9.25,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "github.com (via Hacker News)",
+      "twitter.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Anthropic is stealing researchers' work and banning their accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "score": 7.56,
+     "interest": 8.0,
+     "category": "research",
+     "player": "giant",
+     "outlets": [
+      "twitter.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "score": 5.61,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "score": 5.26,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+     "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+     "score": 5.11,
+     "interest": 5.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    },
+    {
+     "title": "2026 was the year that AI changed security forever",
+     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "score": 5.07,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Fraude – Anthropic Wall of Shame",
+     "url": "https://edison-land.github.io/fraude/?lang=en",
+     "score": 5.0,
+     "interest": 4.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "edison-land.github.io (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Can a word-guessing game keep AI under control?",
+     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "score": 4.63,
+     "interest": 6.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "How Hinge is courting an AI-wary Gen Z",
+     "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+     "score": 4.4,
+     "interest": 6.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+     "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+     "score": 4.34,
+     "interest": 6.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": true
+    },
+    {
+     "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+     "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+     "score": 4.26,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    },
+    {
+     "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+     "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+     "score": 4.19,
+     "interest": 5.0,
+     "category": "tools",
+     "player": "",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "score": 9.25,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "github.com (via Hacker News)",
+      "twitter.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "score": 5.61,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "2026 was the year that AI changed security forever",
+     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "score": 5.07,
+     "interest": 7.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+     "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+     "score": 4.34,
+     "interest": 6.0,
+     "category": "research",
+     "player": "",
+     "outlets": [
+      "IEEE Spectrum"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 0.9,
+   "articles": 7,
+   "with_text": 6
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 12.5,
+   "word_count": 879,
+   "sources": 4
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 148.9,
+    "reel_desk": 571.1,
+    "layer1": 0.1,
+    "layer2": 778.7,
+    "gate": 1.5
+   },
+   "layer1": {
+    "checked": 85,
+    "ok": 76,
+    "repaired": 4,
+    "dropped": 5
+   },
+   "layer2": {
+    "checked": 47,
+    "ok": 28,
+    "repaired": 0,
+    "dropped": 19
+   },
+   "unused": 38,
+   "fails": [
+    "word count 879 outside 880-1150",
+    "no 'why it matters'"
+   ],
+   "reel_desk": [
+    {
+     "story": "Check if Claude's trojan ran on your device",
+     "reel": 8,
+     "hook": "Claude Desktop secretly checked users' computers with a module called Umber Finch.",
+     "chosen": true
+    },
+    {
+     "story": "Startups can thrive despite AI lab competition",
+     "reel": 6,
+     "hook": "Startups can win against OpenAI and Anthropic by staying focused and executing well, as shown by Cursor, Cognition, Factory, and ElevenLabs.",
+     "chosen": false
+    },
+    {
+     "story": "Muse vulnerability exposes broad macOS access",
+     "reel": 8,
+     "hook": "A zero‑day lets any terminal command fully control Meta’s Muse assistant.",
+     "chosen": true
+    },
+    {
+     "story": "Neuromorphic chips enter consumer devices in 2027",
+     "reel": 5,
+     "hook": "Neuromorphic computing, which mimics brain wiring, is moving from research labs to home products in 2027.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-29-anthropic-disables-hidden-device-fingerprinting-in-claude",
+ "finished_at": "2026-12-29T00:41:01+00:00",
+ "seconds": 1519.9
+}

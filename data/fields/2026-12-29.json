@@ -1,0 +1,325 @@
+{
+ "at": "2026-12-29T00:43:23+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:0",
+    "fierce-health": "ok:1",
+    "medcity": "ok:6",
+    "kff": "ok:0",
+    "npr-health": "ok:0",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:0",
+    "medicalxpress-ai": "ok:4",
+    "hitconsultant": "ok:5"
+   },
+   "candidates": 16,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare",
+     "url": "https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "In Physical Therapy, What Are We Doing With the Time AI Gives Us Back?",
+     "url": "https://hitconsultant.net/2026/12/28/in-physical-therapy-what-are-we-doing-with-the-time-ai-gives-us-back/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI is already part of your health care, often without you knowing",
+     "url": "https://medicalxpress.com/news/2026-12-ai-health.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Clinical AI in 2027: What Will Scale & What Will Stall",
+     "url": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 7,
+   "dropped": 0
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:4",
+    "krebs": "ok:0",
+    "securityweek": "ok:1",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:7",
+    "register-sec": "ok:6"
+   },
+   "candidates": 18,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Exposed servers reveal how AI agents are going after the US government",
+     "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+     "why": "only 3 checked sentences (43 words)"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "Human operators selected targets while AI agents performed scanning, exploitation, and documentation tasks.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Human' not in cited source"
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "The safeguards block attempts to break cryptographic schemes, weaken hardness assumptions, or alter complexity classes.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The claim states safeguards block attempts to 'alter complexity classes', whereas the source specifically mentions attempts to 'reduce gaps between computational complexity classes in ways that affect cryptography'."
+     ]
+    },
+    {
+     "where": "story 4",
+     "text": "Attackers used the ARTEX open-source hacking framework across five distinct campaigns to probe targets.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states ARTEX was used for the majority of the activity, not that it was used across all five distinct campaigns."
+     ]
+    }
+   ],
+   "checked": 35,
+   "dropped": 3
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:3",
+    "businessline": "ok:3",
+    "insurancejournal": "ok:3",
+    "pymnts": "ok:3",
+    "bbc-business": "ok:0",
+    "fortune": "ok:0",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:2"
+   },
+   "candidates": 14,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-managers/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1",
+     "text": "The move follows a global rise in cyberattacks, including AI-enabled threats against governments and businesses.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-enabled' not in cited source"
+     ]
+    },
+    {
+     "where": "story 1",
+     "text": "Insurers are expanding coverage to include AI-related risks, supply-chain issues and system failure disruptions.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'AI-related' not in cited source"
+     ]
+    }
+   ],
+   "checked": 21,
+   "dropped": 2
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:0",
+    "edsurge": "ok:2",
+    "hechinger": "ok:1",
+    "chalkbeat": "ok:0",
+    "the74": "ok:1",
+    "hindu-edu": "ok:6"
+   },
+   "candidates": 10,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "A learning workshop that explores models of learning and collaboration",
+     "url": "https://www.thehindu.com/society/a-learning-workshop-that-explores-modelsoflearningandcollaboration/article69712911.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "Teacher Caitlin Malloy highlighted how educators can value a child's home language without speaking it fluently.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: Caitlin Malloy is described as a 'school director', not a teacher."
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 1
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:4",
+    "eff": "ok:2",
+    "lawnext": "ok:1",
+    "politico-eu": "error:HTTPError",
+    "medianama": "ok:5",
+    "fedscoop": "ok:2",
+    "statescoop": "ok:2",
+    "verge-policy": "ok:2",
+    "ars-policy": "ok:2",
+    "tc-policy": "ok:2"
+   },
+   "candidates": 22,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+     "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 28,
+   "dropped": 0
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:1",
+    "fastcompany": "ok:5",
+    "hrkatha": "ok:6",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:1",
+    "cio": "ok:3",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:4",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 23,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Maybe the enterprise AI laggards are onto something",
+     "url": "https://www.fastcompany.com/91660789/maybe-the-enterprise-ai-laggards-are-onto-something?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Case-in-Point: When AI rejects the hiring manager’s best candidate",
+     "url": "https://www.hrkatha.com/features/case-in-point/case-in-point-when-ai-rejects-the-hiring-managers-best-candidate/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI can wait, from Silicon Valley to India, HR is consulting the stars and witches!",
+     "url": "https://www.hrkatha.com/global-hr-news/ai-can-wait-from-silicon-valley-to-india-hr-is-consulting-the-stars-and-witches/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "error:HTTPError",
+    "sciencedaily": "ok:2",
+    "mit-ai": "ok:1",
+    "quanta": "ok:1",
+    "techxplore-ml": "ok:13",
+    "physorg": "ok:2"
+   },
+   "candidates": 19,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "New framework guides responsible use of generative AI in online higher education",
+     "url": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Hollywood inches toward acceptance of AI",
+     "url": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI reveals details on virtual wedding arranged by agents",
+     "url": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 7,
+   "dropped": 0
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:0",
+    "tc-transport": "ok:3",
+    "verge-transport": "ok:1",
+    "techxplore-robots": "ok:2",
+    "freightwaves": "ok:0",
+    "robot-news": "ok:5",
+    "electrek": "ok:5",
+    "dronelife": "ok:0",
+    "robohub": "ok:3"
+   },
+   "candidates": 19,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Robotics roadmaps from around the world spotlight of the month: European Union",
+     "url": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Trains, brains and the politics of electricity: Canopy Compute and the AI revolution",
+     "url": "https://roboticsandautomationnews.com/2026/12/23/trains-brains-and-the-politics-of-electricity-canopy-compute-and-the-ai-revolution/109254/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 21,
+   "dropped": 0
+  }
+ ]
+}

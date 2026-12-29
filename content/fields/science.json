@@ -1,6 +1,6 @@
 {
  "id": "science",
- "updated": "2026-12-28T00:54:35+00:00",
+ "updated": "2026-12-29T00:43:23+00:00",
  "stories": [
   {
    "title": "MIT engineers use AI to reduce hydrogen electrolyzer wear",
@@ -22,6 +22,27 @@
     }
    ],
    "written": "2026-12-28T00:54:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Combining storm motion and deep learning improves rain nowcasting",
+   "brief": "Mindo Jeong and co-authors created a rain forecast method combining storm motion and two deep learning models. The three-model blend beat two-model blends in 140 of 162 comparisons across different rain intensities and lead times. It achieved statistically significant improvements in 126 of those tests. When fed into a hydrological model for South Korea's Soyang River Basin, the blended forecasts overestimated all three peak river flows. The authors could not isolate how much error came from the rain forecast versus the river model.",
+   "read": "This could mean combining physical storm motion with deep learning improves short-term rain forecasts, though river flow predictions still face accuracy limits.",
+   "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+   "publisher": "Phys.org",
+   "source_title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+   "published": "2026-12-28T21:20:01+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+     "publisher": "Phys.org",
+     "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
@@ -87,27 +108,6 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Model predicts electrolyzer wear from early operational data",
-   "brief": "EPFL researchers created a machine-learning model named ElectroTS to predict wear in electrolyzers. Electrolyzers use electricity to run chemical reactions, but assessing their durability usually requires thousands of hours. The model uses voltage data from the first 100 hours to forecast degradation over about 1,000 hours. ElectroTS outperformed several baseline models on devices that were excluded from its initial training. Adapting it to solid-oxide cells roughly halved forecast errors compared with training from scratch.",
-   "read": "This could allow researchers to screen promising electrolyzer materials much faster without running lengthy durability experiments.",
-   "url": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
-   "publisher": "Phys.org",
-   "source_title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
-   "published": "2026-12-21T21:30:02+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
-     "publisher": "Phys.org",
-     "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers"
-    }
-   ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

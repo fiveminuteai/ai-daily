@@ -1,6 +1,6 @@
 {
  "id": "robotics",
- "updated": "2026-12-28T00:54:35+00:00",
+ "updated": "2026-12-29T00:43:23+00:00",
  "stories": [
   {
    "title": "Tesla delivers first Cybercab to private customer",
@@ -50,6 +50,27 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "Tesla files patent applications for self-driving compute failover",
+   "brief": "Tesla has applied for two patents on a self-driving computer design intended to safely stop a vehicle if a chip fails. Published on December 24, the applications detail hardware that selects which chip drives and manages emergency maneuvers. The setup runs two chips at the same time alongside a hardware referee circuit. Tesla notes in The filings that cross-diagnosis between peer computing platforms can make failover difficult to validate. The patent applications have not been granted, and Tesla has not explained how much compute it reserves for failures.",
+   "read": "This might influence how vehicle engineers design backup safety hardware for autonomous driving systems.",
+   "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+   "publisher": "Electrek",
+   "source_title": "Tesla still doesn’t know how much compute self-driving needs",
+   "published": "2026-12-28T16:51:36+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+     "publisher": "Electrek",
+     "title": "Tesla still doesn’t know how much compute self-driving needs"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "UK manufacturers explore digital foundations for lights-out factories",
    "brief": "UK manufacturers are exploring fully automated, lights-out operations to handle production, inspection, and decision-making. Make UK estimated unfilled manufacturing vacancies cost the UK economy about £21 million daily in 2022. PwC found the proportion of manufacturers expecting highly automated processes by 2030 is nearly triple current levels. However, disconnected legacy systems, inconsistent data, and high technology costs prevent many facilities from achieving fully autonomous operations. Manufacturers are taking incremental steps, such as adopting AI and robotics, to build connected digital backbones.",
    "read": "This could mean factory staff will need to focus on resolving data silos and integrating connected digital systems.",
@@ -88,27 +109,6 @@
     }
    ],
    "written": "2026-12-26T01:00:05+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Odyssey Logistics targets freight audit and empty miles with AI",
-   "brief": "Odyssey Logistics is deploying AI to automate freight auditing, invoice matching, and load consolidation. CIO Maneet Singh says AI systems can eliminate invoice dispute cycles by sharing data across the freight lifecycle. The company also uses AI to match lanes, carrier capacity, and customer needs to cut empty miles. Singh does not expect net workforce reductions, noting human judgment remains essential. Odyssey launched an academy where more than 200 enrolled employees generated 600 potential use cases.",
-   "read": "This could reduce routine transaction tasks for logistics staff while requiring stronger critical thinking skills.",
-   "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
-   "publisher": "FreightWaves",
-   "source_title": "Logistics AI Jobs: What Actually Changes First?",
-   "published": "2026-12-21T18:49:03+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
-     "publisher": "FreightWaves",
-     "title": "Logistics AI Jobs: What Actually Changes First?"
-    }
-   ],
-   "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }

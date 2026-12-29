@@ -1,7 +1,49 @@
 {
  "id": "law",
- "updated": "2026-12-28T00:54:35+00:00",
+ "updated": "2026-12-29T00:43:23+00:00",
  "stories": [
+  {
+   "title": "Trump will allow AI chip export control bill to become law",
+   "brief": "President Donald Trump says he will not sign the Export Controls Modernization Act of 2026 but will allow it to become law. Congress passed the legislation to restrict China's access to advanced AI chips. The bill bans sales of Nvidia's advanced Blackwell chips to China and requires companies to verify chip locations before exporting. Trump claims the legislation is misguided and will cause serious damage to US relations with China. The bill automatically becomes law 10 days after reaching the president's desk if unsigned while Congress is in session.",
+   "read": "This could affect how tech vendors and compliance teams monitor international exports of high-end hardware for AI systems.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "publisher": "The Verge",
+   "source_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "published": "2026-12-28T15:13:10+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "publisher": "The Verge",
+     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "California updates risk assessment process for government generative AI tools",
+   "brief": "The California Department of Technology released Technology Letter 26-04 to update statewide risk assessments for generative AI. The framework evaluates AI applications across five factors, including data types, decision influence, public safety, public exposure, and technical capabilities. State departments must document risks and obtain sign-offs from business sponsors, information security officers, and CIOs. Agencies no longer need to submit low-risk assessments to the central department but must keep records for audits. California has previously secured discounted access to ChatGPT Enterprise and Claude for state and local government entities.",
+   "read": "This may change how state agencies document compliance and assess risk when deploying generative AI systems.",
+   "url": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
+   "publisher": "StateScoop",
+   "source_title": "California revises AI oversight rules as agencies prepare for emerging technologies",
+   "published": "2026-12-28T13:00:00+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
+     "publisher": "StateScoop",
+     "title": "California revises AI oversight rules as agencies prepare for emerging technologies"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "What to Expect From AI and Cybersecurity in 2027",
    "brief": "Vinh Nguyen of the Council on Foreign Relations spoke about growing cybersecurity threats linked to AI advances. Earlier in 2026, Anthropic's Mythos model found thousands of unknown vulnerabilities across globally used operating systems and browsers. Following the discovery, the Trump administration temporarily barred foreign nationals from accessing Anthropic's models. Nguyen stated that modern systems rely on a fragile digital infrastructure built over 25 years without security integrated into its core design.",
@@ -59,48 +101,6 @@
      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
      "publisher": "Ars Technica",
      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
-    }
-   ],
-   "written": "2026-12-26T01:00:05+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Unredacted court filing details Meta internal discussions on AI web traffic",
-   "brief": "An unredacted court filing in a copyright lawsuit by Entrepreneur magazine quotes Meta employees discussing AI risks to web traffic. One internal statement noted that user value opposes publisher value, while another acknowledged driving traffic away from publisher links. Entrepreneur alleges Meta used 715,000 of its web pages and published books to train Llama 4. The publisher claims one internal test showed only 0.24% of Meta AI responses included external citations.",
-   "read": "This may influence how compliance teams and legal specialists evaluate copyright liability and compensation risks in AI model training.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "publisher": "The Verge",
-   "source_title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "published": "2026-12-24T13:08:03+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "publisher": "The Verge",
-     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
-    }
-   ],
-   "written": "2026-12-28T00:54:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Presidential task force instructs federal agencies to enforce existing laws on AI",
-   "brief": "President Donald Trump's Super Intelligence Force issued an 18-page memo instructing federal agencies to address AI risks using existing statutes. The document outlines enforcement across four risk areas, including cyberattacks, national security, harms to children, and financial crime. The memo emphasizes a light-touch regulatory stance, stating the government should not impede development with overly burdensome rules. However, Congress has not yet reached a consensus on a comprehensive legislative framework to regulate the technology.",
-   "read": "",
-   "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-   "publisher": "FedScoop",
-   "source_title": "Trump’s AI task force tells agencies to address risks with existing laws",
-   "published": "2026-12-23T20:35:45+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-     "publisher": "FedScoop",
-     "title": "Trump’s AI task force tells agencies to address risks with existing laws"
     }
    ],
    "written": "2026-12-26T01:00:05+00:00",

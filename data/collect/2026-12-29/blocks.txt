@@ -1,0 +1,89 @@
+=== STORY 1 (suggested section: models) ===
+
+[S1] github.com (via Hacker News) — "Check if Claude's trojan ran on your device" (28 December 2026)
+# umber-finch-check
+
+Did Claude Desktop's hidden device check run on your computer?
+
+*Made by [Rokas](https://rokas.dev), who is also making [Nopular](https://nopular.com), a free daily game launching on 10 January.*
+
+In December 2026, [LiteLoaderCC](https://github.com/LiteLoaderCC/claude-risk-control-report) found an encrypted module called Umber Finch inside Claude Desktop. Anthropic's servers could unlock it after you signed in, and it could then collect details about your computer. An Anthropic engineer [said](https://x.com/addyosmani/status/2137276318526148657) it was a test on some accounts to catch account farms and resellers, that it didn't read chats, and that it has been turned off. Version 20.3155.2 removed it.
+
+This script reads the records Claude Desktop saved on your computer and searches its logs for the line written when the module starts. It then tells you how far the check got: no trace, started, activated, or report accepted by the server. It also lists which affected versions appear in your logs, and when.
+
+## Usage
+
+Download `umber_finch_check.py`, read it, then run it with Python 3.9 or newer:
+
+```
+python3 umber_finch_check.py
+```
+
+The script only reads files and doesn't use the network.
+
+## Affected versions
+
+The module shipped between 15 and 28 December 2026, in four series: 19.28495.x, 19.39161.0 to 19.39161.7, 19.56994.x, and 20.3155.0 and 20.3155.1. It was removed in 19.39161.8 and 20.3155.2. Having one of these versions doesn't mean the check ran.
+
+Sources: [SteamDB](https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check) and [ZeroTB](https://www.zerotb.ai/blogs/claude-desktop-umber-finch-device-check-soc-2/) looked inside the installers for each series, [XenoSpectrum](https://xenospectrum.com/en/claude-desktop-device-check-test/) and [AI Game Dev](https://ai-game.dev/blog/claude-desktop-device-fingerprinting-game-developers) traced the first version, and [LiteLoaderCC](https://github.com/LiteLoaderCC/claude-risk-control-report) confirmed the removal in 20.3155.2.
+
+## What it looks for
+
+The app keeps small records in its data folder and writes a log line when it starts the module. The data folder is:
+
+- **macOS:** `~/Library/Application Support/Claude`
+- **Windows:** `%LOCALAPPDATA%\Claude-Data` or `%APPDATA%\Claude`, depending on the version
+- **Linux:** `~/.config/Claude`
+
+| Trace | When it's written | Result |
+|---|---|---|
+| `umber-finch.json` | Just before the first request to the server, if the check is switched on for your account | Started |
+| `[umber-finch] worker forked` in the logs | When the module start
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: products) ===
+
+[S2] TechCrunch — "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027" (28 December 2026)
+As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models.
+As we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market.
+At TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses.
+Here are five lessons from that conversation.
+1. Startups can survive the labs’ blast radius
+Competing with a big AI lab doesn’t have to be fatal for a startup. Toews admitted onstage that he passed on several investment opportunities because he overestimated the threat from OpenAI and has since seen startups take on the big labs and win.
+He pointed to coding companies such as Cursor (which SpaceX officially acquired in August), Cognition, and Factory. Coding is one of OpenAI’s and Anthropic’s biggest commercial priorities, yet these startups have succeeded.
+He also pointed to AI startup ElevenLabs, which Toews said “arguably has no right to be so successful” because it started building generative voice models at the same time as OpenAI.
+“But ElevenLabs just executed really well,” Toews said. “They recruited a top-tier team. They’re amazing at go-to-market, and now they’re a $20 billion juggernaut that’s the go-to for voice.”
+“I think if you have the right team and the right strategy, it’s absolutely possible to build successful startups in any category, even if the labs are also doing it,” Toews said. “Very few categories are actually winner-take-all, and so many of these markets are growing so quickly that labs can be successful, and you can also.”
+Startups can always benefit from having a singular focus as labs spread themselves thin across numerous industries or products.
+“It has never been the case that a big incumbent trying to do a million different things is better positioned than a startup that is super focused on one thing,” Toews said.
+Tri
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: policy) ===
+
+[S3] Ars Technica — "2026 was the year that AI changed security forever" (28 December 2026)
+The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels.
+Muse: The poster child for AI insecurity
+Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent .
+The breadth of Muse capabilities is dizzying. The assistant can book appointments, fill out forms, handle customer service requests, make purchases, generate images, create documents, and connect to apps and services. When a task requires a tool or app that doesn’t exist, Muse can create one on the fly.
+For the assistant to do any of these things, though, it first must have authenticated access to a user’s most sensitive apps and data. That means WhatsApp, email, calendar, social media accounts, and just about any other service that connects to the Internet. Because the app runs on macOS, it also requires permissions for a broad range of operating system-restricted device resources, like writing files to disk, accessing the mic and camera, and monitoring location and calendars.
+The zero-day completely left some of those default macOS protections undone. With Muse installed, any terminal command—for instance, one generated through the surprisingly effective ClickFix attack campaign —could access the token that authenticated users to their Meta account. Any installed app could do the same. With possession of the token, an attacker could divert the endpoint that processed chat transcriptions. Instead of it occurring on a Meta server, it could happen on one controlled by the attacker.
+With control of the endpoint, attackers could intercept user inputs to Muse. Even worse, the attacker could control the resulting output. And because Muse has access to just about every user resource, the output had the potential to do scary things. Proof-of-concept attacks Wardle developed could perform functions like writing malicious files to disk and snapping pictures, in many cases with no indica
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: research) ===
+
+[S4] IEEE Spectrum — "Brain-Like Computing Is Coming to Consumers in 2027" (28 December 2026)
+Brain-Like Computing Is Coming to Consumers in 2027
+
+Neuromorphic devices bring always-on AI to the home
+Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.
+The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir , former vice president of global research operations at neuromorphic-computing startup SynSense and founder of LexChip . “At the moment, there is not a neuromorphic chip that can compete at data-center scale with GPU efficiency.”
+Joya Design, a company in Xiamen, China , primarily designs and builds products for other brands. It will be releasing its own smart baby monitor, BabyCry, in 2027. The company says the device will identify in real time the cause of a baby’s cries, such as hunger, tiredness, or discomfort.
+To run the on-device AI, Joya has partnered with the Rijswijk, Netherlands–based neuromorphic chip startup Innatera . Innatera’s Pulsar microcontroller computes with short spikes that travel between the chip’s synapses. Each synapse has an internal weight, and incoming spikes alter that weight until a threshold is reached, causing the synapse to fire spikes of its own. Joya integrated this microcontroller with an audio-processing engine to be used in BabyCry and other devices for maternal care, pet care, sports, and health monitoring.
+Startup Innatera’s Pulsar microcontroller—based on a brain-like architecture that computes by sending spikes between artificial neurons—will be embedded in consumer devices in 2027. Innatera
+Meanwhile, Aaroh Labs , in Hinjawadi, India , is developing a smart smoke detector that uses radar to locate humans during a fire and aid fire rescue teams. Due to the low power draw of the Innatera neuromorphic chip it is using, the company advertises a five-year battery life. Aaroh CEO Girish Gaikwad said at Semicon India in 2025 that the smoke detector will be the first in a planned line of neuromorphic-powered devices.
+Oman-based Onsor Technologies is developing a line of health care wearables called Nexa , starting with smart glasses that have electroencephalogram ( EEG ) capabilities for predicting seizures in epileptic patients. The glasses’ on-device AI is powered by the neuromorphic Akida chip from BrainChip , in Sydney, and works similarly to Innatera’s Pulsar chip. T

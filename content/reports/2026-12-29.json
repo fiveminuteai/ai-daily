@@ -1,0 +1,1089 @@
+{
+  "checked": 47,
+  "ok": 28,
+  "repaired": 0,
+  "dropped": 19,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Anthropic disables hidden device fingerprinting in Claude Desktop",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "built from the ground up for privacy and security",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Anthropic removed the Umber Finch fingerprinting module from Claude Desktop after a brief rollout, while Meta’s new Muse assistant was found to have a zero‑day macOS vulnerability, and neuromorphic chips are slated for consumer gadgets in 2027.",
+      "sources": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"In December 2026, LiteLoaderCC found an encrypted module called Umber Finch inside Claude Desktop... it could then collect details about your computer. | Researcher Patrick Wardle discovered a zero‑da\""
+      ]
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Claude Desktop versions from mid‑December 2026 contained a hidden Umber Finch check that collected device data and was later removed.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Startups can win against OpenAI and Anthropic by staying focused and executing well, as shown by Cursor, Cognition, Factory, and ElevenLabs.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Muse’s zero‑day let any installed app or terminal command steal the Meta token and hijack user interactions.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "Neuromorphic chips will power consumer gadgets like baby monitors and smoke detectors by 2027, offering on‑device AI with multi‑year battery life.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Joya Design ... will be releasing its own smart baby monitor, BabyCry, in 2027. Meanwhile, Aaroh Labs ... is developing a smart smoke detector and advertises a five‑year battery life due to the low‑po\""
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "In December 2026 Anthropic released Claude Desktop versions that included an encrypted module named Umber Finch that performed a hidden device check on users' computers.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The check was intended to collect system details and was activated only for accounts flagged as potential farms or resellers.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Anthropic later disabled the feature and removed it in version 20.3155.2.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The module was shipped in four series: 19.28495.x, 19.39161.0‑7, 19.56994.x, and 20.3155.0‑1, and was active between 15 and 28 December 2026.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "It wrote a log line called `umber-finch.json` just before the first server request and a `[umber-finch] worker forked` entry when the module started, storing data in platform‑specific folders such as ~/Library/Application Support/Claude on macOS and %LOCALAPPDATA%\\Claude-Data on Windows.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "An Anthropic engineer confirmed the test did not read chat content and was turned off after the investigation.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Claude Desktop is a locally installed AI assistant that syncs with Anthropic's cloud services.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that Claude Desktop is a locally installed AI assistant that syncs with Anthropic's cloud services."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The hidden check was a form of device fingerprinting used to identify automated account usage, a common anti‑abuse technique in software distribution.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms device data collection to catch farms, but does not describe it as a \"common anti‑abuse technique in software distribution\"."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Users could verify whether their installation was affected by running a community‑provided Python script that reads only local logs without network access.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Anthropic disabled hidden device check after privacy outcry.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions it was turned off but does not attribute this to a privacy outcry."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Claude Desktop shipped a hidden Umber Finch module in Dec 2026.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "If you run Claude, your system details could have been logged.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Check your logs with the community script; Anthropic says it’s now off.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Review Claude’s local logs to confirm the check is gone.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Should AI tools be allowed to fingerprint your device?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Anthropic disables Claude’s hidden fingerprinting module.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Claude Desktop secretly checked users' computers with a module called Umber Finch.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Anthropic said the check targeted accounts flagged as farms or resellers.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "An Anthropic engineer confirmed the test never read chat content and was turned off.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Claude Desktop ran a hidden device check",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says it was a test on some accounts, not that Claude Desktop universally ran a hidden device check."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "At TechCrunch Disrupt in October, venture partner Rob Toews, Webflow CEO Linda Tong, and Airbyte co‑founder Michel Tricot discussed how AI startups can survive the presence of large labs such as OpenAI and Anthropic.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "They argued that founders should focus on defensibility and consider partnership rather than avoidance.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The conversation highlighted five lessons for 2027, emphasizing that competition with big labs is not necessarily fatal.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Toews noted he once overestimated OpenAI’s threat and passed on several deals, yet later saw startups succeed against the labs.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "He cited coding firms like Cursor—acquired by SpaceX in August—Cognition, and Factory as examples of companies thriving in a space where OpenAI and Anthropic prioritize commercial coding tools.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "He also mentioned ElevenLabs, which built generative voice models alongside OpenAI and grew into a $20 billion company, attributing its success to strong execution, a top‑tier team, and effective go‑to‑market strategy.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Toews stressed that few markets are winner‑take‑all and that labs’ broad focus can leave niches for focused startups to dominate.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Large AI labs are moving “up the stack,” creating applications and services that sit on top of their core models, which raises concerns for smaller AI firms.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Large' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "However, the rapid growth of AI markets means there is room for both labs and specialized startups to coexist.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Historical patterns show that incumbents spreading across many domains often lack the deep focus of startups that concentrate on a single problem, giving the latter a strategic advantage.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "OpenAI fuels $20 billion voice startup success, says venture partner.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes ElevenLabs built models alongside OpenAI but does not say OpenAI fuels its $20 billion success; causation is not supported."
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "OpenAI and Anthropic aren’t killing niche AI firms, according to Rob Toews.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Startups like ElevenLabs grew into a $20 billion company by focusing on voice.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for more labs moving up the stack, opening niche opportunities in 2027.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "If you’re building an AI product, double‑down on a narrow problem.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will niche AI startups outpace the big labs?",
+      "sources": [
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "OpenAI doesn’t crush $20 billion voice startup.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "OpenAI doesn’t crush $20 billion voice startup.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Startups can thrive despite AI lab competition",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Meta released Muse, an agentic assistant that can book appointments, fill forms, generate images and connect to apps, running on macOS.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Within days of CEO Mark Zuckerberg saying Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle found a zero‑day vulnerability that gave installed apps and terminal commands full control of the assistant.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The flaw let attackers obtain the Meta authentication token and redirect chat transcription processing to servers they control.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Muse requires authenticated access to a user’s WhatsApp, email, calendar, social media and other internet‑connected services, as well as macOS permissions for file writing, microphone, camera and location.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The zero‑day bypassed default macOS protections, allowing any terminal command—such as those generated by the ClickFix attack campaign—to read the authentication token.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "With the token, attackers could divert the transcription endpoint from Meta’s servers to their own, intercept inputs and manipulate Muse’s output, enabling actions like writing malicious files or taking pictures without user indication.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Agentic assistants like Muse automate many personal tasks, but they also become high‑value targets because they sit between users and sensitive accounts. macOS normally restricts apps from accessing system resources, yet Muse’s extensive permissions created a large attack surface.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The discovery highlights how AI‑driven tools can amplify security risks when vulnerabilities allow control over both software and underlying operating‑system privileges.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Meta's Muse lets hackers hijack your Mac instantly.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Mac' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "A zero‑day lets any terminal command steal Muse’s authentication token.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "That means attackers could read your messages or snap photos without you knowing.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for updates as Meta patches the flaw, expected soon.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "Stay alert for Meta’s security update and consider limiting app permissions now.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Do you trust AI assistants with your data?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Meta's Muse hack exposes token theft.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "A zero‑day lets any terminal command fully control Meta’s Muse assistant.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "CEO Mark Zuckerberg said Muse was built for privacy, yet attackers can steal its token.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "With the token, they could make Muse write malicious files or take pictures without notice.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Muse vulnerability exposes broad macOS access",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Neuromorphic computing, which mimics brain wiring, is moving from research labs to home products in 2027.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Joya Design in Xiamen will launch the BabyCry smart baby monitor that identifies a cry’s cause on‑device.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The device uses Innatera’s Pulsar microcontroller, a spike‑based neuromorphic chip, to run its AI locally.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Innatera’s Pulsar microcontroller computes with short spikes that travel between synapses, each holding a weight that changes until a firing threshold is reached.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Joya integrated this chip with an audio‑processing engine for BabyCry and other maternal‑care, pet‑care, sports, and health monitors.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Aaroh Labs in India is building a smart smoke detector that leverages the same low‑power chip for a five‑year battery life, while Onsor Technologies in Oman plans EEG‑enabled smart glasses powered by BrainChip’s Akida neuromorphic chip.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Neuromorphic devices aim to deliver always‑on AI with minimal energy, unlike data‑center GPUs that consume far more power.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Neuromorphic devices bring always‑on AI to the home ... ‘At the moment, there is not a neuromorphic chip that can compete at data‑center scale with GPU efficiency.’ Vendors claim energy reduction of 1\""
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The approach uses spike‑based communication similar to neurons, allowing continuous sensing without cloud dependence.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "This shift could enable a new class of consumer gadgets that operate locally and last years on a single battery.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "BrainChip's Akida chips will power year‑long smart gadgets.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions Akida powering glasses but gives no claim of year‑long battery life."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Joya Design will launch BabyCry, a monitor that tells why a baby cries, using Innatera’s Pulsar neuromorphic chip.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "That means your baby monitor can work offline and last years on one battery.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state that the baby monitor will work offline or last years on a single battery; only general low‑power benefits are mentioned for other devices."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for more gadgets—smart smoke detectors and EEG glasses—using the same low‑power chips.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Smart smoke detector uses Innatera’s Pulsar chip while EEG glasses use BrainChip’s Akida chip; they are not the same low‑power chip as claimed."
+      ]
+    },
+    {
+      "where": "card[3] take",
+      "text": "If you buy a baby monitor, expect it to run without cloud and need battery changes only rarely.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will you trust a monitor that never talks to the cloud?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "BrainChip's Akida powers year‑long gadgets.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions Akida powers smart glasses but does not specify year‑long battery life for gadgets."
+      ]
+    },
+    {
+      "where": "section title",
+      "text": "Neuromorphic chips enter consumer devices in 2027",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "The hidden device check collected system details to flag potential farm or reseller accounts, raising privacy concerns for everyday users and prompting developers to add verification tools to ensure their installations are clean.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: While the source confirms data collection to flag farms/resellers, it does not mention raised privacy concerns or developers adding verification tools, so the claim is not fully supported."
+      ]
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "Muse’s zero‑day flaw could let attackers hijack authentication tokens, giving them control over email, calendar and other personal services, which puts ordinary users’ data and device integrity at risk.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions token theft but does not state that this gives attackers control over email, calendar or other personal services."
+      ]
+    },
+    {
+      "where": "diagram",
+      "text": "Install Muse on macOS → Run terminal command via ClickFix → Steal Meta authentication token → Redirect transcription endpoint → Control Muse output",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "a step could not be traced to the source"
+      ]
+    },
+    {
+      "where": "repair card[0] hook",
+      "text": "Anthropic's hidden module scanned your PC, then vanished.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says it could collect details (possibility), not that it definitively scanned your PC; claim is more certain."
+      ]
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Claude Desktop shipped an encrypted Umber Finch check in versions 19.28495.x to 20.3155.0‑1.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "If you run Claude, the check could have logged your system details locally.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] point",
+      "text": "Anthropic removed the feature in version 20.3155.2; verify with the community script.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] take",
+      "text": "Check your Claude logs now to see if the hidden scan ran on your device.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] ask",
+      "text": "Should companies be allowed secret device checks?",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[0] cover",
+      "text": "Anthropic’s hidden PC scan",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "OpenAI isn’t killing startup dreams, says venture partner.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "OpenAI and Anthropic aren’t a fatal threat, founders can still win.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Your AI project can focus on a niche and attract investors.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions niche focus helps startups survive, but does not say it attracts investors."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Watch for more startup lessons at next TechCrunch Disrupt in 2027.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions a future TechCrunch Disrupt in 2027; the article refers to a past event."
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Read the five 2027 lessons to shape your AI startup strategy.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Can startups really outpace big AI labs?",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "OpenAI isn’t killing AI startups, says venture partner.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Meta's Muse lets hackers hijack macOS instantly.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says control of the agent, not instant hijacking of macOS"
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "A zero‑day flaw let attackers steal Meta’s auth token on macOS.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "That token lets them reroute chat transcripts and control your apps.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Watch for updates as Meta patches the vulnerability.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Your assistant could be used to spy or write files, so stay alert for patches.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Should AI assistants have deep system access?",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Meta's Muse hack exposes macOS token leak.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "Joya Design launches BabyCry monitor using brain‑like chip.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says the monitor will be released in 2027, not that it has already launched."
+      ]
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Joya Design in Xiamen will launch the BabyCry smart baby monitor that identifies a cry’s cause on‑device.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "The monitor runs its AI locally on Innatera’s Pulsar spike‑based neuromorphic microcontroller.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Other products like smart smoke detectors and EEG‑enabled glasses are also being built with similar low‑power chips.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"Aaroh Labs is developing a smart smoke detector using the low‑power Innatera neuromorphic chip, and Onsor Technologies is building EEG‑enabled smart glasses powered by the Akida chip, a similar low‑po\""
+      ]
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "Keep an eye on new gadgets that process data locally without cloud reliance.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Which offline AI device would you try first?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "Joya Design launches BabyCry monitor with neuromorphic chip.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 14,
+  "cards_fallback": 4,
+  "unused": 38,
+  "date": "2026-12-29",
+  "slug": "2026-12-29-anthropic-disables-hidden-device-fingerprinting-in-claude",
+  "model": "groq:openai/gpt-oss-120b"
+}

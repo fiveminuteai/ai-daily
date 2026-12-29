@@ -1,6 +1,6 @@
 {
  "id": "education",
- "updated": "2026-12-28T00:54:35+00:00",
+ "updated": "2026-12-29T00:43:23+00:00",
  "stories": [
   {
    "title": "Students must check generative AI answers for mistakes",
@@ -66,46 +66,46 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Students report little change from New York City AI rules",
-   "brief": "New York City Public Schools released AI guidance in September to restrict use for younger grades. The policy bars students in 2-K through eighth grade from using generative AI. High school students get limited access and must finish two 45-minute literacy modules. However, students report they still use AI tools for studying inside and outside class. Several students said their teachers had never discussed the policy with them. One administrator noted school periods are shorter than the mandated module length.",
-   "read": "This could mean high school teachers must find extra class time to fulfill mandated training modules.",
-   "url": "https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/",
-   "publisher": "Chalkbeat",
-   "source_title": "NYC AI policy has made little change in high schools, students say",
-   "published": "2026-12-21T19:00:00+00:00",
-   "weight": 1.2,
+   "title": "Allison Dulin Salisbury discusses high school AI challenges on Class Disrupted",
+   "brief": "Allison Dulin Salisbury discussed how AI is reshaping high school education on the Class Disrupted podcast. She argued that student anger over AI stems from feeling school is already irrelevant to their lives. Students use AI more than adults, making traditional homework feel even less meaningful. Salisbury noted that AI might create a divide between low and higher-income families if public schools ban it. She suggested shifting assessments from evaluating student work products to understanding their thought processes.",
+   "read": "This could encourage university staff and teachers to focus assessments on student thinking rather than final written assignments.",
+   "url": "https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/",
+   "publisher": "The 74",
+   "source_title": "How AI Is Forcing Us to Rethink the High School Experience",
+   "published": "2026-12-22T17:30:00+00:00",
+   "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/",
-     "publisher": "Chalkbeat",
-     "title": "NYC AI policy has made little change in high schools, students say"
+     "url": "https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/",
+     "publisher": "The 74",
+     "title": "How AI Is Forcing Us to Rethink the High School Experience"
     }
    ],
-   "written": "2026-12-22T00:55:48+00:00",
-   "model": "gemini:gemini-3.8-flash",
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Jill Barshay reviews education research on AI and school policies",
-   "brief": "Jill Barshay reviewed 2026 education research covering AI and classroom issues for The Hechinger Report. An audit of 39 meta-analyses revealed flaws in research claiming AI improves education. A Stanford study showed AI gave different feedback to Black students compared to white students. Another study found over 70 large language models produced highly similar writing outputs. Research also showed students using AI for math word problems experienced cognitive surrender.",
-   "read": "This might lead teachers and students to reconsider relying on AI for writing feedback and math problem solving.",
-   "url": "https://hechingerreport.org/top-proof-points-2026/",
-   "publisher": "The Hechinger Report",
-   "source_title": "ADHD, grade inflation, school shootings and AI: What the research reveals",
-   "published": "2026-12-21T11:00:00+00:00",
-   "weight": 1.2,
+   "title": "EdSurge recaps educator advice on AI tools and teaching from 2026",
+   "brief": "Host Ira Apfel reviewed educator advice on the final 2026 episode of This Week with EdSurge. High school engineering teacher Steven Swanson recommended checking AI grading tool scores against a teacher's own judgement. EdSurge editor-in-chief Sarah McKibben shared Philip Seyfried's idea for students to microdose conversations with AI for eight to 10 minutes. Researcher Mi Aniefuna emphasized focusing on human skills that will outlast changing digital tools.",
+   "read": "This may help teachers incorporate short AI exercises while continuing to prioritize core human writing skills.",
+   "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+   "publisher": "EdSurge",
+   "source_title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+   "published": "2026-12-23T00:00:00+00:00",
+   "weight": 0.7500000000000001,
    "also": [],
    "links": [
     {
-     "url": "https://hechingerreport.org/top-proof-points-2026/",
-     "publisher": "The Hechinger Report",
-     "title": "ADHD, grade inflation, school shootings and AI: What the research reveals"
+     "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+     "publisher": "EdSurge",
+     "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026"
     }
    ],
-   "written": "2026-12-28T00:54:35+00:00",
+   "written": "2026-12-29T00:43:23+00:00",
    "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []
