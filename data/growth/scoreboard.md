@@ -15,6 +15,6 @@ Median reach per Reel: 10.5 (last week 102). Comments: 0.
 **Bottleneck: % leave in the first 3 s.** People scroll past in the first 3 s: test stronger first lines and covers (the hook, not the facts).
 
 Best Reels this week (by watch time):
-- Google hacker stole Gemini code during holiday testing. (18.3 s, reach 2, skip 50%)
-- Meta Chief calls humans stupid, predicts jobless future. (14.2 s, reach 102, skip 39.6%)
+- Google hacker stole Gemini code during holiday testing. (18.3 s, reach 2, skip 33.3%)
+- Meta Chief calls humans stupid, predicts jobless future. (14.1 s, reach 103, skip 39.3%)
 - Mathematicians are asking AI labs to formally present and explain thei (14 s, reach 11, skip 18.2%)
