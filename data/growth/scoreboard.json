@@ -1,14 +1,14 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "window": [
-  "2026-12-23",
-  "2026-12-29"
+  "2026-12-24",
+  "2026-12-30"
  ],
  "this_week": {
   "reels": 24,
   "reach": 10.5,
-  "skip_rate": 50.9,
-  "avg_watch_s": 6.1,
+  "skip_rate": 51.0,
+  "avg_watch_s": 5.4,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -17,9 +17,9 @@
  },
  "last_week": {
   "reels": 27,
-  "reach": 104,
-  "skip_rate": 45.6,
-  "avg_watch_s": 7.0,
+  "reach": 102,
+  "skip_rate": 46.7,
+  "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 50.9,
+   "value": 51.0,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 6.1,
+   "value": 5.4,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -65,6 +65,34 @@
  ],
  "best": [
   {
+   "id": "18092448527566245",
+   "day": "2026-12-30",
+   "caption": "Google hacker stole Gemini code during holiday testing.",
+   "reach": 2,
+   "skip_rate": 50,
+   "avg_watch_s": 18.3,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-30-reel-3",
+   "youtube": null
+  },
+  {
+   "id": "18027163883728940",
+   "day": "2026-12-30",
+   "caption": "Meta Chief calls humans stupid, predicts jobless future.",
+   "reach": 102,
+   "skip_rate": 39.6,
+   "avg_watch_s": 14.2,
+   "likes_per_1k": 0.0,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-30-reel-1",
+   "youtube": null
+  },
+  {
    "id": "18088324352584780",
    "day": "2026-12-24",
    "caption": "Mathematicians are asking AI labs to formally present and explain their claimed solutions ",
@@ -76,34 +104,6 @@
    "saves_per_1k": 0.0,
    "comments": 0,
    "ours": "2026-12-24-reel-3",
-   "youtube": null
-  },
-  {
-   "id": "17983369035148276",
-   "day": "2026-12-24",
-   "caption": "Anthropic's agents outpace human oversight.",
-   "reach": 5,
-   "skip_rate": 20,
-   "avg_watch_s": 12.4,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-24-reel-2",
-   "youtube": null
-  },
-  {
-   "id": "18118462213869176",
-   "day": "2026-12-28",
-   "caption": "Trump warns new chip export bill could make a Taiwan attack inevitable.",
-   "reach": 74,
-   "skip_rate": 47.4,
-   "avg_watch_s": 9.7,
-   "likes_per_1k": 13.5,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-28-reel-1",
    "youtube": null
   }
  ]

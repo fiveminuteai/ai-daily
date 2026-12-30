@@ -1,224 +1,107 @@
 {
  "date": "2026-12-30",
- "collected_at": "2026-12-29T23:21:20+00:00",
+ "collected_at": "2026-12-30T18:00:41+00:00",
  "website": {
-  "status": "ok",
-  "visitors_28d": 88,
-  "visitors_day": 0,
-  "daily": [
-   {
-    "day": "2026-12-03",
-    "visitors": 17
-   },
-   {
-    "day": "2026-12-04",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-05",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-06",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-07",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-08",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-09",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-10",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-11",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-12",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-13",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-14",
-    "visitors": 2
-   },
-   {
-    "day": "2026-12-15",
-    "visitors": 2
-   },
-   {
-    "day": "2026-12-16",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-17",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-18",
-    "visitors": 9
-   },
-   {
-    "day": "2026-12-19",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-20",
-    "visitors": 3
-   },
-   {
-    "day": "2026-12-21",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-22",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-23",
-    "visitors": 2
-   },
-   {
-    "day": "2026-12-24",
-    "visitors": 9
-   },
-   {
-    "day": "2026-12-25",
-    "visitors": 1
-   },
-   {
-    "day": "2026-12-26",
-    "visitors": 5
-   },
-   {
-    "day": "2026-12-27",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-28",
-    "visitors": 6
-   },
-   {
-    "day": "2026-12-29",
-    "visitors": 6
-   },
-   {
-    "day": "2026-12-30",
-    "visitors": 0
-   },
-   {
-    "day": "2026-12-31",
-    "visitors": 0
-   }
-  ],
-  "top_paths": [
-   {
-    "path": "/",
-    "title": "Five Minute AI",
-    "visitors": 12
-   },
-   {
-    "path": "/posts/2026-12-25-nvidia-shifts-to-frontier-ai-model-company",
-    "title": "Nvidia shifts to frontier AI model company with open‑model focus · Five Minute AI",
-    "visitors": 5
-   },
-   {
-    "path": "/ai-in/law",
-    "title": "AI in law & policy: the top stories now · Five Minute AI",
-    "visitors": 3
-   },
-   {
-    "path": "/tags",
-    "title": "Topics · Five Minute AI",
-    "visitors": 2
-   },
-   {
-    "path": "/about",
-    "title": "How this blog is made · Five Minute AI",
-    "visitors": 2
-   },
-   {
-    "path": "/tags/research",
-    "title": "Research · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/ai-in/science",
-    "title": "AI in science: the top stories now · Five Minute AI",
-    "visitors": 1
-   },
-   {
-    "path": "/archive",
-    "title": "Archive · Five Minute AI",
-    "visitors": 1
-   }
-  ],
-  "top_refs": [
-   {
-    "name": "(direct)",
-    "visitors": 14
-   },
-   {
-    "name": "fiveminuteai.net",
-    "visitors": 3
-   },
-   {
-    "name": "fiveminuteai.net/ai-in/robotics",
-    "visitors": 3
-   },
-   {
-    "name": "fiveminuteai.net/tags",
-    "visitors": 2
-   },
-   {
-    "name": "Yahoo",
-    "visitors": 1
-   },
-   {
-    "name": "www.youtube.com",
-    "visitors": 1
-   },
-   {
-    "name": "fiveminuteai.net/about",
-    "visitors": 1
-   },
-   {
-    "name": "fiveminuteai.net/archive",
-    "visitors": 1
-   }
-  ],
-  "reads_7d": {
-   "post_views": 5,
-   "read_30s": 0,
-   "read_half": 0,
-   "read_end": 0,
-   "read_end_rate": 0.0
-  }
+  "status": "error",
+  "error": "HTTP 404"
  },
  "instagram": {
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 17,
-  "media_count": 211,
+  "media_count": 216,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 114,
+   "views": 131,
+   "accounts_engaged": 0,
+   "total_interactions": 0
   },
   "posts": [
+   {
+    "id": "18138414170502368",
+    "timestamp": "2026-12-30T13:32:05+0000",
+    "permalink": "https://www.instagram.com/reel/Dhkw-FnsJV-/",
+    "type": "VIDEO",
+    "caption": "Nvidia invested in 139 AI startups in 2026 despite a 40% stock drop linked to a leadership",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 1.0,
+    "skip_rate": 100,
+    "reposts": 0
+   },
+   {
+    "id": "18092448527566245",
+    "timestamp": "2026-12-30T10:31:31+0000",
+    "permalink": "https://www.instagram.com/reel/DhkcT8-hUS2/",
+    "type": "VIDEO",
+    "caption": "Google hacker stole Gemini code during holiday testing.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 18.3,
+    "skip_rate": 50,
+    "reposts": 0
+   },
+   {
+    "id": "18363173899168055",
+    "timestamp": "2026-12-30T07:31:15+0000",
+    "permalink": "https://www.instagram.com/reel/DhkHtZYuTw_/",
+    "type": "VIDEO",
+    "caption": "The hearing will focus on safety, and lawmakers will press CEOs on rules.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 21,
+    "views": 21,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 4.5,
+    "skip_rate": 66.7,
+    "reposts": 0
+   },
+   {
+    "id": "17963519979336344",
+    "timestamp": "2026-12-30T05:31:12+0000",
+    "permalink": "https://www.instagram.com/p/Dhj6BgSnX1t/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "Meta AI chief’s controversial remarks on human work",
+    "likes": 0,
+    "comments": 0,
+    "reach": 2,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "18027163883728940",
+    "timestamp": "2026-12-30T04:31:17+0000",
+    "permalink": "https://www.instagram.com/reel/DhjzHlgoPK5/",
+    "type": "VIDEO",
+    "caption": "Meta Chief calls humans stupid, predicts jobless future.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 102,
+    "views": 115,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 14.2,
+    "skip_rate": 39.6,
+    "reposts": 0
+   },
    {
     "id": "17971223222981582",
     "timestamp": "2026-12-29T07:32:20+0000",
@@ -227,13 +110,13 @@
     "caption": "A zero-day lets any terminal command fully control Meta’s Muse assistant.",
     "likes": 0,
     "comments": 0,
-    "reach": 30,
-    "views": 31,
+    "reach": 38,
+    "views": 39,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 5.0,
-    "skip_rate": 51.7,
+    "avg_watch_s": 4.8,
+    "skip_rate": 54.1,
     "reposts": 0
    },
    {
@@ -245,7 +128,7 @@
     "likes": 0,
     "comments": 0,
     "reach": 2,
-    "views": 4,
+    "views": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -329,8 +212,8 @@
     "caption": "Google adds cryptography safeguards to Gemini models",
     "likes": 0,
     "comments": 0,
-    "reach": 2,
-    "views": 3,
+    "reach": 3,
+    "views": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1323,91 +1206,6 @@
     "avg_watch_s": 7.9,
     "skip_rate": 35.9,
     "reposts": 0
-   },
-   {
-    "id": "18001088241060874",
-    "timestamp": "2026-12-15T13:31:20+0000",
-    "permalink": "https://www.instagram.com/reel/Dg-JAIDq9WC/",
-    "type": "VIDEO",
-    "caption": "Nvidia's chips to China sparked a scandal involving the Trump administration.",
-    "likes": 1,
-    "comments": 0,
-    "reach": 101,
-    "views": 113,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "avg_watch_s": 18.9,
-    "skip_rate": 55.4,
-    "reposts": 0
-   },
-   {
-    "id": "18355761892255083",
-    "timestamp": "2026-12-15T10:31:11+0000",
-    "permalink": "https://www.instagram.com/reel/Dg90YVlvzy7/",
-    "type": "VIDEO",
-    "caption": "Apple delays Siri Recap on Watch, 14 Dec.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 95,
-    "views": 105,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 5.3,
-    "skip_rate": 43,
-    "reposts": 0
-   },
-   {
-    "id": "17914237836669691",
-    "timestamp": "2026-12-15T07:31:58+0000",
-    "permalink": "https://www.instagram.com/reel/Dg9f14mBl-D/",
-    "type": "VIDEO",
-    "caption": "Google launches Gemini agent, a single-thread AI that handles tasks across apps.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 1,
-    "views": 2,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 2.2,
-    "skip_rate": 100,
-    "reposts": 0
-   },
-   {
-    "id": "18154548811600701",
-    "timestamp": "2026-12-15T05:31:11+0000",
-    "permalink": "https://www.instagram.com/p/Dg9SGQOCTR7/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "OpenAI launches Skydive voice control for desktop ChatGPT",
-    "likes": 0,
-    "comments": 0,
-    "reach": 2,
-    "views": 3,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "18028758398712969",
-    "timestamp": "2026-12-15T04:31:16+0000",
-    "permalink": "https://www.instagram.com/reel/Dg9LMIiTctc/",
-    "type": "VIDEO",
-    "caption": "Meta plans to buy up to 1 million books for AI training.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 3,
-    "views": 2,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 2.1,
-    "skip_rate": 100,
-    "reposts": 0
    }
   ]
  },
@@ -1418,19 +1216,26 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 7,
-  "channel_views": 755,
+  "channel_views": 761,
   "shorts": {
+   "l7QeXV9EwPU": {
+    "title": "Google hack steals Gemini code",
+    "published": "2026-12-30T15:01:21Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "o_iAT-v7cgE": {
     "title": "Claude Desktop secretly checked users' computers with a module called Umber Finch",
     "published": "2026-12-29T15:01:09Z",
-    "viewCount": 6,
+    "viewCount": 9,
     "likeCount": 0,
     "commentCount": 1
    },
    "JHchIN10Qrg": {
     "title": "OpenAI’s ChatGPT keeps what you type and can store location data",
     "published": "2026-12-28T15:01:09Z",
-    "viewCount": 5,
+    "viewCount": 6,
     "likeCount": 0,
     "commentCount": 1
    },
@@ -1632,8 +1437,8 @@
    }
   },
   "summary": {
-   "shorts": 30,
-   "zero_views": 5,
+   "shorts": 31,
+   "zero_views": 6,
    "median_views": 3
   }
  }
