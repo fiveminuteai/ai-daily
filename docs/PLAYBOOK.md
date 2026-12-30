@@ -246,10 +246,10 @@ TASK: write the story as 4 short lines for Spark, the presenter, in the order a 
 
 RULES (check every line against each rule before you reply)
 1. Line 1 is the most surprising fact, at most 12 words: it is the hook and must land in the first 4 seconds.
-   Lines 2-4 add the next most interesting facts, one fact per line. Line 3 is the payoff: hold back for it the
-   reason behind line 1, or the fact a viewer would least expect. If the story text says what changes for
-   people or who is affected, that is line 2: a viewer who stayed past the hook is asking "why should I care?".
-   Line 4 is a spare, in case another line fails its check.
+   Line 2 is the second hook, bigger than the first: the fact a viewer would least expect, or the reason behind
+   line 1. It must land by the 16th second, before anyone scrolls on, so it never waits for line 3.
+   Line 3: what changes for people or who is affected, if the story text says it; otherwise the next most
+   interesting fact. One fact per line. Line 4 is a spare, in case another line fails its check.
 2. Each line: 8 to 15 words (about 5 seconds spoken; a longer line holds one picture too long). Plain everyday
    words a 12-year-old understands. Short sentences.
 3. Only facts from the story text. Never add a number, name or date that is not there.
@@ -266,8 +266,8 @@ Story text: "A federal judge denied xAI's motion to dismiss a lawsuit filed by t
 operated at least 35 combustion turbines at its Colossus data centre in Memphis without required permits[S1]. xAI
 argued the turbines were mobile and thus exempt, but the judge rejected both defenses[S1][S2]."
 Reply: {"lines": ["xAI is accused of running at least 35 turbines at its Memphis data centre without the permission it needed[S1].",
-"The NAACP took xAI to court over it, on clean air grounds[S1].",
 "xAI said the turbines can move, so the rules don't apply[S1][S2].",
+"The NAACP took xAI to court over it, on clean air grounds[S1].",
 "The judge said no, and the case goes ahead[S1][S2]."]}
 
 Reply as {"lines": ["...[S1].", "...[S1].", "...[S2].", "...[S1]."]}
