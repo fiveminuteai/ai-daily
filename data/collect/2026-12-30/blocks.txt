@@ -1,0 +1,100 @@
+=== STORY 1 (suggested section: policy) ===
+
+[S1] The Verge — "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work" (29 December 2026)
+Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’
+Alexandr Wang, Meta’s 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would “obviously” outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, “We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.”
+The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that “everyone will have powerful tools to create new businesses and the economy will become more entrepreneurial… Many ideas that would have been too hard or expensive to try before will now be possible.”
+Related
+Four takeaways from Mark Zuckerberg’s massive AI manifesto
+In a statement (included in full below), Wang said excerpts of his comments made in the spirit of debate intended to explore provocative scenarios were “clearly taken out of context,” and that “I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated, which is the work we’re doing every day in our lab.”
+He later tweeted the statement , adding that “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI.”
+Venture capitalist Neil Mehta said the recording came from an off-the-record event put on by his firm, Greenoaks, where he challenged Wang to “explore uncomfortable scenarios about the future of AI,” and that the comments “were part of a deliberate exercise in exploring intentionally provocative and hypothetical outcomes.”
+Wang, who joined Meta when it bought into his startup Scale AI last year for $14 billion , reportedly said that he joined Meta because his choice was either to join the most important event in humanity’s history, or be “left as a skeleton, as a dry bone” after a few giant AI labs “slowly hollowed out the entirety of human society and economy.”
+Other quotes from his 45-minute talk targeted the “shit show” of Meta’s previous work on AI, overseen by people he preferred to researchers hired away from competitors , a
+
+[S2] Engadget — "Meta AI chief says 'humans are so stupid' in leaked comments" (29 December 2026)
+Meta AI chief says 'humans are so stupid' in leaked comments
+He also described the company’s previous AI work as a “s**t show.”
+Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as "stupid" and "retards." Wang's comments were reported by The New York Times , which got a hold of a leaked audio from an event the Meta executive spoke at earlier this year.
+"We will all recognize that obviously the AI is going to be better at making money than us," Wang reportedly said. "We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans."
+According to The New York Times , Wang was speaking during a "private retreat" this summer for startup CEOs. As the report notes, Wang's views aren't unusual among AI researchers and executives, though Wang has been more restrained in his public comments and interviews. It's also significantly darker than the picture presented publicly by Meta and Mark Zuckerberg, who has painted AI as a democratizing force for good. "We're 
+
+=========== STORY BLOCK ===========
+
+=== STORY 2 (suggested section: models) ===
+
+[S3] github.com (via Hacker News) — "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s" (29 December 2026)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light.svg">
+    <img alt="Marlin banner" src="assets/banner_light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/spaces/SimeronAI/Marlin-4B-Demo">Live Demo</a> |
+  <a href="https://colab.research.google.com/github/simeronAI/marlin/blob/main/examples/marlin_4b_colab.ipynb">Colab</a> |
+  <a href="#models">Models</a> |
+  <a href="#benchmarks">Benchmarks</a> |
+  <a href="#quick-start">Quick Start</a> |
+  <a href="#how-marlin-works">Architecture</a> |
+  <a href="#reproducing-paper-1">Paper 1</a> |
+  <a href="#citation">Citation</a>
+  <br>
+  <b>License</b>: <a href="LICENSE">Apache-2.0</a> | <b>Paper</b>: <a href="https://arxiv.org/abs/2612.39723">arXiv:2612.39723</a> | <b>Models</b>: <a href="https://huggingface.co/SimeronAI">Hugging Face</a>
+</p>
+
+**Marlin** (`marlin-kv`) is the official PyTorch library, evaluation suite, and open-weight model family for [Marlin: Recurrent KV Memory for Looped Language Models](https://arxiv.org/abs/2612.39723) by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies).
+
+* **Marlin-4B (2.6 GB, trained on Qwen3.5-4B, 256K context):** 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all <= 4 GB models and beating Devstral Small 2 24B, Ministral 3 (3B, 8B, 14B), Gemma 4 E2B (5B total), Phi-4 14B, Qwen3-8B, and base Qwen3.5-4B.
+* **Marlin-4B-Dory (trained on NVIDIA Dory 2.0-4B, zero external teacher):** 100% pure self-distillation lifting fast `K=2` MATH-500 from 21.4% to 70.0% (+48.6 pp) and 6-exam avg from 51.8% to 61.1%.
+* **Marlin-9B (5.3 GB, trained on Qwen3.5-9B):** Drop-in `k=1` weights reaching 62.1% GPQA Diamond (+12.6 pp vs. base 9B), 90.8% HumanEval, and 93.2% GSM8K at 2.6x faster decode.
+* **Zero extra parameters and raw logs included:** Every table and chart traces directly to raw JSON files in `eval_results/`.
+
+## Models
+
+| Model | Trained On | 4-Bit Size | Highlights | License |
+| :--- | :--- | :---: | :--- | :---: |
+| **[Marlin-4B](https://huggingface.co/SimeronAI/Marlin-4B)** | `Qwen3.5-4B` | 2.6 GB (`Q4_K_M`) | 66.0% 6-exam avg, 114.9 tok/s M4 Max, 3.6x faster than Qwen3.5-9B | Apache-2.0 |
+| **[Marlin-9B](https://huggingface.co/SimeronAI/Marlin-9B)** | `Qwen3.5-9B` | 5.3 GB (`Q4_K_M`) | Drop-in `k=1`: 62.1% GPQA (+12.6 pp), 90.8% HumanEval, 93.2% GSM8K | Apache-2.0 |
+| **[Marlin-4B-Dory](https://huggingface.co/SimeronAI/Marlin-4B-Dory)** | `NVIDIA Dory 2.0-4B` 
+
+=========== STORY BLOCK ===========
+
+=== STORY 3 (suggested section: policy) ===
+
+[S4] Engadget — "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety" (29 December 2026)
+Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety
+Sundar Pichai and Anthropic's Dario Amodei will also attend.
+The CEOs of five leading AI companies will testify in Congress about AI safety on February 9. Representative Frank Pallone, incoming chair of the House Energy and Commerce Committee, announced the upcoming hearing, which will feature SpaceX CEO Elon Musk, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei and Google CEO Sundar Pichai.
+"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," Pallone said in a statement . "Congress has a responsibility to establish governing rules for AI, and I'm hopeful these companies will be a productive part of that process."companies."
+It will be one of the first major Congressional hearings after Democrats take control of the House and Senate next month. Members of Congress are likely to grill the CEOs on AI safety issues and cybersecurity incidents involving their companies' models. House members are also likely to try to pin down the CEOs on whether they will commit to supporting specific pieces of AI safety-related legislation.
+The hearing comes as polls show that Americans have an increasingly negative view of the AI industry. AI and data centers were also a central issue of November's election, with voters overwhelmingly voting in favor of additional restrictions on data centers.
+
+=========== STORY BLOCK ===========
+
+=== STORY 4 (suggested section: models) ===
+
+[S5] Engadget — "Google says a hacker stole code from two of its Gemini AI models" (29 December 2026)
+Google says a hacker stole code from two of its Gemini AI models
+It’s unclear exactly what the attacker obtained.
+On Tuesday, Google disclosed a security incident that targeted its latest Gemini AI models. Over the Christmas holiday, the search giant says an attacker "exploited a vulnerability involving an employee credential" to access a cloud testing environment where it was storing code for its Gemini 4 Hydrogen and Carbon models . The company has since blocked the attacker's access, but not before they obtained some part of the code for those models. Google did not specify if the hacker obtained the underlying architecture.
+"Our security teams blocked the attacker's access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data," the company wrote in a terse blog post short on details . "We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally."
+Google says it's working with law enforcement to investigate the incident and identify the attacker. That Gemini 4 Carbon was a target of the attack is notable. Over the weekend, Google said it would add stronger guardrails to its Carbon and Neon models to prevent their use in breaking common cryptographic schemes. On Tuesday, the company said it has recently seen "a number of attempts" to access, distill or exfiltrate code related to its AI models and that of other AI labs.
+"Countering fast-moving adversaries targeting leading AI companies requires collective defense," the company said. "We'll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry."
+
+=========== STORY BLOCK ===========
+
+=== STORY 5 (suggested section: products) ===
+
+[S6] TechCrunch — "Nvidia’s biggest startup bets since 2023, from AI labs to robots" (29 December 2026)
+No company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since.
+That’s why when Nvidia found itself embroiled in crisis at the end of 2026, the reverberations extended far beyond the company itself. Nvidia’s high-performance GPUs power the most influential technology companies in the world, but its ballooning fortunes have also supplied AI startups with hefty investments that accelerate the industry’s momentum.
+After news broke of CEO Jensen Huang’s affair with a woman who the U.S. government believes is a Chinese spy, Nvidia’s seemingly invincible stock took a nose dive, declining about 40% from its peak in October to the end of 2026. But even as Huang testified in Congress this month about potentially endangering U.S. national security, Nvidia still has about a $3.4 trillion market cap.
+Nvidia is among the busiest investors in the AI industry. According to PitchBook data, Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. Note that these investments exclude those made by its formal corporate VC fund, NVentures, which has also significantly increased its investment pace. (PitchBook says NVentures engaged in 30 deals in 2025, compared to just one in 2022.)
+We don’t know how Nvidia’s investment strategies might change in 2027, given the tumult the company now finds itself in. Nvidia was so wildly active as an investor in 2026 that it’s hard to imagine how it could outpace itself anyway, so it’s more likely the company will slow down, at least a little bit.
+During the brief period when Colette Kress was CEO of Nvidia, she said on a quarterly earnings call that Nvidia is “rigorously evaluating future investments, commitments, and guarantees.” In the past, the company had stated that the goal of its corporate investing is to expand the AI ecosystem by backing startups it considers to be “game changers and market makers.”
+Below is a list of startups that have raised rounds exceeding $100 million since 2023 where Nvidia is a named participant. This list shows just how far and wide Nvidia has spread its tentacles in the tech industry, beyond supplying its products. It’s worth noting that this list grown drastically since it was first published in early 2025; it’s become more sprawling and encyclopedic with each update, representing just how omnipresent Nvidia is across AI.
+The billion-dollar-round cl

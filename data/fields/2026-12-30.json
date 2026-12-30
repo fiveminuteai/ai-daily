@@ -1,0 +1,323 @@
+{
+ "at": "2026-12-30T00:55:25+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:0",
+    "fierce-health": "ok:0",
+    "medcity": "ok:4",
+    "kff": "ok:0",
+    "npr-health": "ok:0",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:0",
+    "medicalxpress-ai": "ok:1",
+    "hitconsultant": "ok:5"
+   },
+   "candidates": 10,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Four Clinical Trial Trends Heading into 2027: Execution Modernization, Site Capacity, ICH E6(R3), and AI ROI",
+     "url": "https://hitconsultant.net/2026/12/29/clinical-trial-execution-trends-2027-trialblazer-surpass-ich-e6-r3-ai/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "In Physical Therapy, What Are We Doing With the Time AI Gives Us Back?",
+     "url": "https://hitconsultant.net/2026/12/28/in-physical-therapy-what-are-we-doing-with-the-time-ai-gives-us-back/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI is already part of your health care, often without you knowing",
+     "url": "https://medicalxpress.com/news/2026-12-ai-health.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 5",
+     "text": "Sixty percent of those clinicians said the tool made them more likely to remain in practice.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Sixty' not in cited source"
+     ]
+    },
+    {
+     "where": "story 5",
+     "text": "Furthermore, an Ontario audit found that nine of 20 tested scribe tools fabricated medical details.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'Furthermore' not in cited source"
+     ]
+    }
+   ],
+   "checked": 15,
+   "dropped": 2
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:5",
+    "krebs": "ok:0",
+    "securityweek": "ok:2",
+    "therecord": "ok:2",
+    "cyberscoop": "ok:8",
+    "register-sec": "ok:3"
+   },
+   "candidates": 20,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "why": "same event as a brief already shown"
+    },
+    {
+     "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+     "url": "https://therecord.media/playstation-privacy-policy-ai",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+     "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Testing environment for two AI models penetrated by attacker, Google says",
+     "url": "https://therecord.media/google-gemini-cyberattack-ai",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:3",
+    "businessline": "ok:3",
+    "insurancejournal": "ok:3",
+    "pymnts": "ok:1",
+    "bbc-business": "ok:0",
+    "fortune": "ok:1",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:4"
+   },
+   "candidates": 15,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/29/897281.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 5",
+     "text": "The offering faces competition from other vendors as financial regulations like DORA mandate strict third-party data rules.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'DORA' not in cited source"
+     ]
+    }
+   ],
+   "checked": 28,
+   "dropped": 1
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:0",
+    "edsurge": "ok:0",
+    "hechinger": "ok:0",
+    "chalkbeat": "ok:0",
+    "the74": "ok:0",
+    "hindu-edu": "ok:6"
+   },
+   "candidates": 6,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "A learning workshop that explores models of learning and collaboration",
+     "url": "https://www.thehindu.com/society/a-learning-workshop-that-explores-modelsoflearningandcollaboration/article69712911.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Looking back at the trends that impacted higher education in the past year",
+     "url": "https://www.thehindu.com/education/looking-back-at-the-trends-that-impacted-higher-education-in-the-past-year/article71841812.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:2",
+    "eff": "ok:2",
+    "lawnext": "ok:0",
+    "politico-eu": "error:HTTPError",
+    "medianama": "ok:2",
+    "fedscoop": "ok:2",
+    "statescoop": "ok:1",
+    "verge-policy": "ok:3",
+    "ars-policy": "ok:2",
+    "tc-policy": "ok:1"
+   },
+   "candidates": 15,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+     "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "An 18-page memo details enforcement avenues across cybersecurity, national security, consumer protection, and financial crime.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The third risk category listed in the source is 'harms to children and families', not 'consumer protection'."
+     ]
+    }
+   ],
+   "checked": 24,
+   "dropped": 1
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:0",
+    "fastcompany": "ok:6",
+    "hrkatha": "ok:5",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:1",
+    "cio": "ok:2",
+    "computerworld": "ok:1",
+    "mint-tech": "ok:3",
+    "hindu-tech": "ok:2",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 20,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "OpenAI employees invited to screening of film portraying Sam Altman",
+     "url": "https://www.hrkatha.com/news/openai-employees-invited-to-screening-of-film-portraying-sam-altman/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 29,
+   "dropped": 0
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "ok:0",
+    "sciencedaily": "ok:2",
+    "mit-ai": "ok:0",
+    "quanta": "ok:1",
+    "techxplore-ml": "ok:8",
+    "physorg": "ok:2"
+   },
+   "candidates": 13,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+     "url": "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+     "why": "only 3 checked sentences (44 words)"
+    },
+    {
+     "title": "Hollywood inches toward acceptance of AI",
+     "url": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 4",
+     "text": "The system learned from 300,000 driving videos and completed over 30,000 simulated drives in the AlpaSim environment.",
+     "sources": [
+      "S4"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The AI did not learn directly from 300,000 videos; rather, researchers selected 1,400 clips from those 300,000 videos to train the model."
+     ]
+    }
+   ],
+   "checked": 24,
+   "dropped": 1
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:1",
+    "tc-transport": "ok:3",
+    "verge-transport": "ok:1",
+    "techxplore-robots": "ok:1",
+    "freightwaves": "ok:1",
+    "robot-news": "ok:13",
+    "electrek": "ok:3",
+    "dronelife": "ok:1",
+    "robohub": "ok:2"
+   },
+   "candidates": 26,
+   "written": 4,
+   "rejected": [
+    {
+     "title": "Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering",
+     "url": "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1",
+     "text": "XPeng shares autonomous driving technology and hardware architectures between its cars and humanoid robots.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that XPeng shares its physical AI architecture, not hardware architectures."
+     ]
+    },
+    {
+     "where": "story 2",
+     "text": "It also intends to recruit 100 people during 2027 to double its workforce.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that recruiting 100 people will 'more than double' its workforce, not just double it."
+     ]
+    }
+   ],
+   "checked": 32,
+   "dropped": 2
+  }
+ ]
+}

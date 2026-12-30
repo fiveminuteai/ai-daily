@@ -1,0 +1,1304 @@
+{
+  "checked": 86,
+  "ok": 52,
+  "repaired": 8,
+  "dropped": 26,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "Meta AI chief’s blunt remarks spark debate over AI’s impact on jobs",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Sources confirm the chief made blunt remarks and discussed AI replacing workers, but they do not state that his remarks sparked a debate about AI's impact on jobs.",
+        "model check: Sources confirm the chief made blunt remarks and discussed AI replacing workers, but they do not state that his remarks sparked a debate about AI's impact on jobs."
+      ]
+    },
+    {
+      "where": "quote",
+      "text": "We’re such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "Meta’s chief AI officer called humans \"stupid\" and said AI will outpace people in building businesses, prompting backlash and highlighting tension between the company’s public optimism and internal concerns.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Meta’s AI chief warned that AI will outcompete humans at business building, calling humans \"stupid\".",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Marlin‑4B, a 2.6 GB model, beats 24 B‑scale rivals on standard exams while running at 115 tok/s on Apple M4 Max.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Five AI CEOs will appear before Congress on Feb 9 to discuss safety and regulation.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Feb' not in cited source"
+      ]
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "A hacker stole code from Google’s Gemini 4 Hydrogen and Carbon models during a holiday‑time credential breach.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Nvidia invested in 139 AI startups in 2026 despite a 40% stock drop linked to a leadership scandal.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Alexandr Wang, Meta’s chief AI officer, told startup founders at a private retreat this summer that AI will eventually outperform humans at building businesses and that humans are \"stupid\" and \"retards\".",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "He framed the comments as an exploration of provocative scenarios, later apologising on Twitter and saying the language was \"totally dumb and wrong\".",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Twitter' not in cited source",
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "The remarks were leaked to the media and sparked criticism of Meta’s public messaging about AI’s role in the economy.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Wang’s statements were recorded by The New York Times and released by Engadget, showing him saying, \"We’re such retards.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Humans are so stupid.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "AI is definitely going to be better at building businesses than humans\".",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "He added that the AI his company is developing will \"obviously\" outrun human capabilities, suggesting a future where humans no longer work.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Wang joined Meta after the company invested $14 billion in his startup Scale AI, and he said his choice was between joining \"the most important event in humanity’s history\" or becoming a \"skeleton\" as AI labs reshape society.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Meta has publicly portrayed AI as a tool for entrepreneurship, with Mark Zuckerberg promising that AI will enable more people to start businesses.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "However, Wang’s private comments reveal a more pessimistic view that aligns with concerns among AI leaders that automation could displace many workers.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The incident highlights the tension between Meta’s optimistic public narrative and internal discussions about the societal impact of advanced AI.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Meta chief calls humans stupid, predicts jobless future.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Alexandr Wang told founders AI will outpace humans and called people “stupid”.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "If AI builds businesses alone, many tech workers could see roles shrink.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Meta’s next AI rollout may test those predictions later this year.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source mentions a forthcoming AI rollout or its timing."
+      ]
+    },
+    {
+      "where": "card[0] take",
+      "text": "Your tech job could be at risk as Meta’s AI aims to replace human entrepreneurs.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Will AI really take over your work?",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Meta chief calls humans stupid.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Meta Chief calls humans stupid.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the hook attributes this claim to someone; the cover states it as fact"
+      ]
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Meta’s AI Chief called humans “stupid” and “retards” at a private retreat.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Wang said AI will eventually outperform humans at building businesses.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Meta’s CEO says AI will help more people start businesses, contrasting Wang’s view.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Meta AI chief’s controversial remarks on human work",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Simeron Technologies released the Marlin‑4B model, a 2.6 GB language model built on the Qwen3.5‑4B base, on 29 December 2026.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The model runs with the official Marlin‑kv PyTorch library and is available under an Apache‑2.0 license.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Benchmarks show it achieving a 66.0 % six‑exam average at 114.9 tokens per second on an Apple M4 Max chip.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Marlin‑4B scores higher than the 24‑billion‑parameter Mistral 24B and the 12‑billion‑parameter Gemma 12B while staying under a 4 GB memory footprint.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "It also beats Devstral Small 2 24B, Ministral 3 series, Phi‑4 14B, Qwen3‑8B, and the base Qwen3.5‑4B in the same benchmark suite.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The model supports a 256 K token context window, enabling longer passages to be processed without truncation.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "All evaluation data and raw logs are published in JSON format for reproducibility.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Marlin‑kv is a library that adds recurrent key‑value memory to language models, allowing them to reuse past hidden states efficiently.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "This design reduces the compute needed for long‑range dependencies, which is why a 4‑billion‑parameter model can match or exceed much larger models on standard exams.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source shows performance but does not state the design reduces compute for long‑range dependencies."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The open‑weight release lets researchers experiment with the architecture without licensing barriers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "66 % exam average with sub‑4 GB model",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '66%' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "66.0 % six‑exam avg at 114.9 tok/s on M4 Max",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Beats Mistral 24B and Gemma 12B despite 2.6 GB size",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "256 K context window enables longer inputs",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Consider testing Marlin‑4B for cost‑effective high‑accuracy inference",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will you try a sub‑4 GB model?",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Marlin‑4B model outperforms larger rivals",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Five CEOs will testify before the House Energy and Commerce Committee on February 9 about AI safety.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The hearing will include Elon Musk of SpaceX, Mark Zuckerberg of Meta, Sam Altman of OpenAI, Dario Amodei of Anthropic, and Sundar Pichai of Google.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Representative Frank Pallone announced the event as one of the first major hearings after Democrats gain control of both chambers.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The hearing will focus on safety and cybersecurity incidents linked to the companies' models, with lawmakers likely to press the executives on specific legislation.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Pallone said the American people want Congress to set enforceable guardrails and expressed hope that the CEOs will help shape rules.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Polls indicate a growing negative perception of the AI industry among Americans, and data center regulation was a prominent issue in the November election, with voters favoring tighter restrictions.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Congressional oversight of AI has intensified as the technology becomes more embedded in daily life and national infrastructure.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source statement indicates oversight has intensified as AI becomes more embedded."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The upcoming hearing follows a shift in political power, giving Democrats the ability to advance AI policy agendas.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Public concern over AI safety and data center impacts is driving demand for clearer regulatory frameworks.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Elon Musk testifies on AI safety Feb 9.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Feb' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Elon Musk, Mark Zuckerberg, Sam Altman and others will appear before Congress on Feb 9.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Feb' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Lawmakers may push new rules that could limit AI tools you use at work.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for any legislation announced after the Feb 9 hearing.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Feb' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Expect tighter AI guardrails that could affect the software you rely on daily.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Do you trust Congress to regulate AI?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Musk Zuckerberg Altman to testify.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "The hearing will focus on safety, and lawmakers will press CEOs on rules.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "Pallone says Americans want Congress to set enforceable guardrails.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Public worry about AI safety and data centers is driving demand for clear rules.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Congress schedules AI safety hearing with top CEOs",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google disclosed that a hacker accessed a cloud testing environment and stole code from its Gemini 4 Hydrogen and Carbon models over the Christmas holiday.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The breach was discovered on Tuesday and the attacker exploited a vulnerability involving an employee credential.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google blocked the attacker’s access and reported no signs of model tampering or data leakage.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The stolen assets were parts of the code for Gemini 4 Hydrogen and Gemini 4 Carbon, two of Google’s latest large language models.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"they obtained some part of the code for those models ... Gemini 4 Hydrogen and Carbon models are the targeted Gemini AI models.\""
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google said the attacker did not obtain the underlying architecture and that no other models, including unreleased next‑generation offerings, were accessed.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says it is unclear whether the underlying architecture was obtained, not that it was definitively not obtained; only the second part about other models is supported."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The company noted recent attempts to access, distill, or exfiltrate code from its AI models and from other labs, prompting it to add stronger guardrails to its Carbon and Neon models to block cryptographic misuse.",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google is cooperating with law enforcement to identify the perpetrator and is sharing threat intelligence with industry partners.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Gemini 4 is the newest generation of Google’s AI models, built to improve reasoning and multimodal capabilities.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not describe Gemini 4 as the newest generation built to improve reasoning and multimodal capabilities."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "The models are stored in a cloud testing environment where developers can run experiments before public release.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions storage in a cloud testing environment but does not state that developers run experiments there before public release."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Security incidents like this highlight the growing interest of threat actors in proprietary AI code, which can reveal optimization techniques or vulnerabilities that could be weaponized.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not discuss threat actors' interest in proprietary AI code or potential weaponization of optimization techniques or vulnerabilities."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "Google’s response emphasizes containment, investigation, and industry‑wide defensive collaboration.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "Google hacker stole Gemini code during holiday testing.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "A hacker accessed Google’s cloud test env and stole code from Gemini 4 Hydrogen and Carbon models.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "If you use Google AI, expect tighter guardrails but no immediate impact on your prompts.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch for Google’s upcoming Carbon and Neon updates that aim to block cryptographic misuse.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Read Google’s security blog for details on the breach and new AI safeguards.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Should AI companies share more security details?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "Google hack steals Gemini code.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "Google hacker stole Gemini code during holiday testing.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "If you use Google AI, expect tighter guardrails but no immediate impact on your prompts.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Watch for Google’s upcoming Carbon and Neon updates that aim to block cryptographic misuse.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Google reports code theft from Gemini 4 models",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "In 2026 Nvidia faced a leadership scandal when CEO Jensen Huang was accused of an affair with a woman alleged to be a Chinese spy, prompting congressional testimony and a stock decline of about 40% from its October peak to year‑end.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Despite the turmoil the company retained a market value near $3.4 trillion.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Throughout the year Nvidia remained a major investor in AI startups, participating in 139 deals in 2026.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Throughout' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "PitchBook data shows Nvidia engaged in 139 investment transactions in 2026, following 67 deals in 2025 and 54 in 2024, not counting its corporate venture arm NVentures which completed 30 deals in 2025 after a single deal in 2022.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The company’s investments span startups that have each raised over $100 million since 2023, illustrating Nvidia’s extensive reach beyond hardware supply.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "During Colette Kress’s brief tenure as CEO, she announced that Nvidia was “rigorously evaluating future investments, commitments, and guarantees,” reflecting a possible shift toward more cautious capital allocation.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "quotation not verbatim in source"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Nvidia’s GPUs power many leading technology firms, making its financial health a bellwether for the broader AI sector.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The scandal’s impact on stock price underscores how non‑technical issues can affect market perception of a hardware leader.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Historically, Nvidia has used its investment arm to nurture “game changers and market makers” in the AI ecosystem, a strategy that has amplified its influence across the industry.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "more than one quotation"
+      ]
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Nvidia’s scandal slashes stock 40%.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"about 40\"; keep \"about\""
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Nvidia logged 139 AI startup deals in 2026 despite the scandal.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "If you rely on Nvidia GPUs, the turmoil could ripple into AI tool pricing.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention any effect on AI tool pricing from the turmoil."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for Nvidia’s investment outlook when Colette Kress finalizes the next funding round.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes Colette Kress evaluating investments but gives no information about a forthcoming funding round or investment outlook."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Read the latest on Nvidia’s investments and how the scandal may affect your AI workloads.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will leadership drama change your AI tools?",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Nvidia’s scandal cuts stock 40%.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"about 40\"; keep \"about\""
+      ]
+    },
+    {
+      "where": "card[4] duo line 1",
+      "text": "Nvidia logged 139 AI startup deals in 2026 despite the scandal.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 3",
+      "text": "If you rely on Nvidia GPUs, the turmoil could ripple into AI tool pricing.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] duo line 5",
+      "text": "Watch for Nvidia’s investment outlook when Colette Kress finalizes the next funding round.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia’s investment surge amid leadership scandal",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'surge' is not in the source"
+      ]
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "If AI can indeed outperform humans at building businesses, workers may face displacement and firms will need to rethink hiring and training strategies, a scenario echoed by critics of Wang’s comments.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source evidence that critics echoed the specific scenario described."
+      ]
+    },
+    {
+      "where": "why_it_matters[1]",
+      "text": "The upcoming congressional hearing on AI safety signals that lawmakers are preparing enforceable guardrails, which could lead to new compliance requirements for AI developers and users alike.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Simeron Technologies' 2.6 GB model outpaces giant AI rivals.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Marlin‑4B runs at 114.9 tokens/sec on an Apple M4 Max chip.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "It beats 24B Mistral and 12B Gemma while staying under 4 GB memory.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions beating a 24B Devstral model and various Gemma sizes, but does not state beating a 24B Mistral or the 12B Gemma model."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "The model supports a 256 K token context window for longer passages.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Read the benchmark details and try the open‑source Marlin‑kv library if you need fast, low‑memory AI.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Will small models replace big ones?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Simeron’s 2.6 GB model beats giants.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Elon Musk testifies on AI safety today.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source says testimony is scheduled for February 9, not today."
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Five CEOs, including Elon Musk and Mark Zuckerberg, will testify on February 9.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Lawmakers say they want enforceable guardrails that may change how AI tools work at your job.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions enforceable guardrails but does not say they may change how AI tools work at your job."
+      ]
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Watch for any new AI regulations announced after the hearing.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"\""
+      ]
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Read the hearing transcript to see how upcoming rules might change the AI tools you use.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Do you think Congress can curb AI risks?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Elon Musk testifies on AI safety.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Nvidia stock fell about 40% after scandal.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "The CEO was accused of an affair with an alleged Chinese spy.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Its market value stays near $3.4 trillion, so the company remains a AI sector bellwether.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source gives market value but does not state Nvidia remains an AI sector bellwether"
+      ]
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Investments rose to 139 deals in 2026, showing aggressive startup betting.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: source confirms 139 deals; it does not describe the activity as \"aggressive startup betting\""
+      ]
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "The scandal shows non‑technical issues can sway Nvidia’s market perception.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Should personal data concerns affect your view of Nvidia?",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Nvidia stock down about 40% after CEO scandal.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "layer2_flagged": 12,
+  "cards_repaired": 1,
+  "cards_fallback": 2,
+  "unused": 26,
+  "headline_rescued": {
+    "was": "Meta AI chief’s blunt remarks spark debate over AI’s impact on jobs",
+    "problems": [
+      "model check: Sources confirm the chief made blunt remarks and discussed AI replacing workers, but they do not state that his remarks sparked a debate about AI's impact on jobs."
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "2026-12-30-meta-ai-chief-s-blunt-remarks-spark",
+  "model": "groq:openai/gpt-oss-120b"
+}

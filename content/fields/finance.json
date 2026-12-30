@@ -1,6 +1,6 @@
 {
  "id": "finance",
- "updated": "2026-12-29T00:43:23+00:00",
+ "updated": "2026-12-30T00:55:25+00:00",
  "stories": [
   {
    "title": "Indian banks seek expanded cyber insurance over AI risk",
@@ -47,6 +47,27 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "Banks redirect budgets toward cybersecurity as AI expands hacking risks",
+   "brief": "Banks are shifting tech spending to defend against rising cyberattacks fueled by AI. Executives say AI makes it easier for hackers to find system vulnerabilities. Leaders at KeyCorp and Zions Bancorporation have granted open-ended defense budgets to security heads. KeyCorp noted it may put other planned projects on hold to fund these protections. However, Bank of America analysts note investors currently have very little visibility into total protection costs.",
+   "read": "This could force banking and payment leaders to pause commercial software projects while diverting tech budgets to shield sensitive financial accounts.",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
+   "publisher": "Insurance Journal",
+   "source_title": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
+   "published": "2026-12-29T06:10:14+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
+     "publisher": "Insurance Journal",
+     "title": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats"
+    }
+   ],
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
    "title": "Financial firms face higher cyber risks from AI tools",
    "brief": "Financial companies face increasing pressure as hackers use AI to spot software vulnerabilities. Insurers Allstate, MetLife and Athene reported cybersecurity incidents in December. Principal Financial experienced a nearly two-week outage that disrupted retirement accounts. The chief executive officers of Allstate and Principal Financial said AI aided the malicious attacks. BofA Global Research analysts noted that the speed and scale of attacks force banks to rethink their defenses.",
    "read": "This may force financial institutions to spend more money updating old computer systems to protect customer funds.",
@@ -68,46 +89,25 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "McKinsey report warns retail banks risk losing customer links to AI agents",
-   "brief": "McKinsey reported retail banks must transform mobile applications into conversational AI platforms to avoid losing customer relationships. Banks adopting conversational tools saw a 65 percent increase in cross-selling and 30 percent annual growth in primary customers. However, building these capabilities requires significant changes to bank technology, customer service, and data systems.",
-   "read": "This could mean retail banks must overhaul their digital interfaces and infrastructure to retain direct customer relationships.",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece",
-   "publisher": "BusinessLine",
-   "source_title": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey",
-   "published": "2026-12-26T11:43:10+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.thehindubusinessline.com/money-and-banking/banks-face-race-to-build-ai-powered-interfaces-as-57-of-customers-open-to-third-party-financial-agents-mckinsey/article71858955.ece",
-     "publisher": "BusinessLine",
-     "title": "Banks face race to build AI-powered interfaces as 57% of customers open to third-party financial agents: McKinsey"
-    }
-   ],
-   "written": "2026-12-28T00:54:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Hackers use AI to breach settlement accounts at 50 Chinese payment firms",
-   "brief": "Hackers used AI to breach settlement accounts across more than 50 Chinese payment companies. Attackers exploited in-house systems to send transfer orders directly to banks. One targeted firm lost millions of yuan. Financial regulators cautioned institutions to bolster defenses, while internal teams anticipated further attacks over the weekend.",
-   "read": "This may alert payment processing and settlement firms to immediately strengthen internal transaction verification against automated cyber threats.",
-   "url": "https://www.pymnts.com/cybersecurity/2026/hackers-employ-ai-to-breach-50-chinese-payments-firms/",
+   "title": "Banks accelerate encryption replacements after AI models expose code flaws",
+   "brief": "Banks are speeding up migrations to post-quantum encryption after AI research exposed mathematical weaknesses in internet Security codes. Anthropic and OpenAI separately identified these vulnerabilities while testing unreleased AI models. JPMorganChase aims to move parts of its operations to the new encryption standard by July 1, 2027. Switching could cost the global banking industry 12 billion to 25 billion dollars, according to Boston Consulting Group estimates. A European Banking Authority survey found only 8% of European banks currently have an operational migration plan.",
+   "read": "This may require banking and payments institutions to redirect capital away from new product development to fund complex encryption overhauls.",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/",
    "publisher": "PYMNTS",
-   "source_title": "Hackers Employ AI to Breach 50 Chinese Payments Firms",
-   "published": "2026-12-28T00:18:28+00:00",
+   "source_title": "Anthropic and OpenAI Put Banks on the Encryption Clock",
+   "published": "2026-12-29T21:04:30+00:00",
    "weight": 0.9,
    "also": [],
    "links": [
     {
-     "url": "https://www.pymnts.com/cybersecurity/2026/hackers-employ-ai-to-breach-50-chinese-payments-firms/",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/",
      "publisher": "PYMNTS",
-     "title": "Hackers Employ AI to Breach 50 Chinese Payments Firms"
+     "title": "Anthropic and OpenAI Put Banks on the Encryption Clock"
     }
    ],
-   "written": "2026-12-28T00:54:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

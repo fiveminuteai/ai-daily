@@ -1,6 +1,6 @@
 {
  "id": "cybersecurity",
- "updated": "2026-12-29T00:43:23+00:00",
+ "updated": "2026-12-30T00:55:25+00:00",
  "stories": [
   {
    "title": "Mistral AI warns users of breach in Vibe sandbox environments",
@@ -49,27 +49,25 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
-   "title": "Ivanti suspends ITSM cloud after automated attack",
-   "brief": "Ivanti shut down its IT Service Management cloud environments following an automated attack using ARTEX. Ivanti warned commercial customers that credentials shared with the platform should be considered compromised. Suspicious logins surfaced in multiple environments, with initial traffic traced to Hong Kong, China, and Singapore. Ivanti has not yet set a restoration date for customer services.",
-   "read": "This may require IT staff to immediately invalidate and rotate administrative credentials and application tokens tied to integrated cloud services.",
-   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-   "publisher": "CyberScoop",
-   "source_title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-   "published": "2026-12-22T15:46:05+00:00",
+   "title": "Hackers exploit maximum severity flaw in ByteDance UI-TARS AI agent",
+   "brief": "Attackers are actively exploiting a critical flaw in ByteDance's open-source UI-TARS AI agent. The vulnerability, CVE-2026-81735, allows remote command execution without authentication. Pluto Security reported the issue in June, but ByteDance failed to publish the patch to npm. ByteDance later archived the UI-TARS project on November 9. A second DNS rebinding security issue in the software also remains unpatched.",
+   "read": "This might require IT staff to remove affected UI-TARS servers or switch them to stdio mode.",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "publisher": "BleepingComputer",
+   "source_title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "published": "2026-12-29T19:17:32+00:00",
    "weight": 1.2,
-   "also": [
-    "The Register"
-   ],
+   "also": [],
    "links": [
     {
-     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-     "publisher": "CyberScoop",
-     "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools"
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "publisher": "BleepingComputer",
+     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
     }
    ],
-   "written": "2026-12-25T00:59:16+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.5-flash"
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
   },
   {
    "title": "Anthropic removes device inspection module after user scrutiny",

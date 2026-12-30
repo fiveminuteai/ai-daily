@@ -1,7 +1,53 @@
 {
  "id": "robotics",
- "updated": "2026-12-29T00:43:23+00:00",
+ "updated": "2026-12-30T00:55:25+00:00",
  "stories": [
+  {
+   "title": "XPeng aims for humanoid robots to exceed car profits in three to four years",
+   "brief": "XPeng founder He Xiaopeng expects its humanoid robotics business to generate more profit than its cars in three to four years. The company plans to begin mass production of its IRON humanoid robot in January 2027. The CEO stated that 75% of auto technologies can be used in humanoid robots. Achieving full autonomy for the robots remains challenging and requires continuous software improvements. XPeng aims to sell to business customers before expanding into the consumer market.",
+   "read": "This could help logistics and factory staff understand how car technologies transition into humanoid automation.",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "publisher": "TechCrunch",
+   "source_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "published": "2026-12-29T20:15:00+00:00",
+   "weight": 1.2,
+   "also": [
+    "Robotics & Automation News"
+   ],
+   "links": [
+    {
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "publisher": "TechCrunch",
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
+    }
+   ],
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Foundry Robotics secures 40 million dollars in debt financing",
+   "brief": "Foundry Robotics has secured $40 million in debt financing from Erebor Bank. The company plans to expand its autonomous assembly factory floor in Emeryville, California. Foundry owns and runs automated production equipment, selling manufacturing capacity to hardware developers. Its software platform coordinates AI robotic cells for complex assembly without building dedicated lines. The company did not disclose the interest rate or repayment terms of the borrowing.",
+   "read": "This may allow factory and logistics staff to access shared robotic manufacturing capacity without building custom lines.",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/foundry-robotics-secures-40-million-in-debt-financing-to-expand-autonomous-manufacturing/109493/",
+   "publisher": "Robotics & Automation News",
+   "source_title": "Foundry Robotics secures $40 million in debt financing to expand autonomous manufacturing",
+   "published": "2026-12-29T19:54:26+00:00",
+   "weight": 1.0,
+   "also": [
+    "DroneLife"
+   ],
+   "links": [
+    {
+     "url": "https://roboticsandautomationnews.com/2026/12/29/foundry-robotics-secures-40-million-in-debt-financing-to-expand-autonomous-manufacturing/109493/",
+     "publisher": "Robotics & Automation News",
+     "title": "Foundry Robotics secures $40 million in debt financing to expand autonomous manufacturing"
+    }
+   ],
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Tesla delivers first Cybercab to private customer",
    "brief": "Tesla delivered its first Cybercab to Matt Holm, the founder of the Tesla Owners Club of Austin, Texas. The two-seater robotaxi has no steering wheel or pedals. Tesla sells the Cybercab to selected private buyers for $29,990 plus a monthly subscription of $299. The vehicles can only be used in approved areas, including Austin, Dallas, and Miami. The delivery comes while federal regulators investigate whether the vehicle meets safety standards. Elon Musk previously stated the vehicle is designed for ride-hailing rather than private ownership.",
@@ -27,88 +73,44 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Uber and WeRide expand autonomous vehicle testing to London",
-   "brief": "Uber and WeRide plan to begin mapping and testing self-driving GXR vehicles in London in the coming weeks. The pilot is part of a U.K. government plan to test self-driving vehicles. London currently lacks a commercial robotaxi service. Uber and WeRide intend to expand robotaxi services to 15 cities by 2030. The companies also agreed to deploy at least 1,200 robotaxis across the Middle East by as early as 2027. Uber aims to become the world's largest facilitator of autonomous vehicle trips by 2029.",
-   "read": "This could signal future opportunities for fleet operators and drivers as autonomous vehicle tests expand into new cities.",
-   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-   "publisher": "TechCrunch",
-   "source_title": "Uber and WeRide expand self-driving vehicle partnership to London",
-   "published": "2026-12-22T17:21:13+00:00",
+   "title": "PCS Software names Danielle Villegas CEO to advance Cortex AI",
+   "brief": "PCS Software named Danielle Villegas as chief executive officer on December 18. Villegas previously served as chief product and technology officer and led development of the Cortex AI platform. The company is accelerating Cortex development by expanding its team and prototyping features with customers. Cortex uses AI agents to process documents and provide driver assignment recommendations. Most new product investments are going to Cortex, while the older Express platform remains supported. PCS Software did not provide aggregate figures for customer time savings.",
+   "read": "This might reduce dispatching workloads for drivers and logistics staff by automating document scanning and driver assignments.",
+   "url": "https://www.freightwaves.com/news/pcs-software-names-danielle-villegas-ceo-pushes-all-the-chips-into-cortex-ai",
+   "publisher": "FreightWaves",
+   "source_title": "PCS Software names Danielle Villegas CEO, pushes “all the chips” into Cortex AI",
+   "published": "2026-12-29T15:52:56+00:00",
    "weight": 1.1,
-   "also": [
-    "Robotics & Automation News"
-   ],
+   "also": [],
    "links": [
     {
-     "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-     "publisher": "TechCrunch",
-     "title": "Uber and WeRide expand self-driving vehicle partnership to London"
+     "url": "https://www.freightwaves.com/news/pcs-software-names-danielle-villegas-ceo-pushes-all-the-chips-into-cortex-ai",
+     "publisher": "FreightWaves",
+     "title": "PCS Software names Danielle Villegas CEO, pushes “all the chips” into Cortex AI"
     }
    ],
-   "written": "2026-12-24T02:52:13+00:00",
+   "written": "2026-12-30T00:55:25+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Tesla files patent applications for self-driving compute failover",
-   "brief": "Tesla has applied for two patents on a self-driving computer design intended to safely stop a vehicle if a chip fails. Published on December 24, the applications detail hardware that selects which chip drives and manages emergency maneuvers. The setup runs two chips at the same time alongside a hardware referee circuit. Tesla notes in The filings that cross-diagnosis between peer computing platforms can make failover difficult to validate. The patent applications have not been granted, and Tesla has not explained how much compute it reserves for failures.",
-   "read": "This might influence how vehicle engineers design backup safety hardware for autonomous driving systems.",
-   "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
-   "publisher": "Electrek",
-   "source_title": "Tesla still doesn’t know how much compute self-driving needs",
-   "published": "2026-12-28T16:51:36+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
-     "publisher": "Electrek",
-     "title": "Tesla still doesn’t know how much compute self-driving needs"
-    }
-   ],
-   "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "UK manufacturers explore digital foundations for lights-out factories",
-   "brief": "UK manufacturers are exploring fully automated, lights-out operations to handle production, inspection, and decision-making. Make UK estimated unfilled manufacturing vacancies cost the UK economy about £21 million daily in 2022. PwC found the proportion of manufacturers expecting highly automated processes by 2030 is nearly triple current levels. However, disconnected legacy systems, inconsistent data, and high technology costs prevent many facilities from achieving fully autonomous operations. Manufacturers are taking incremental steps, such as adopting AI and robotics, to build connected digital backbones.",
-   "read": "This could mean factory staff will need to focus on resolving data silos and integrating connected digital systems.",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+   "title": "FF EAI Robotics begins pilot production at San Bernardino factory",
+   "brief": "FF EAI Robotics Ecosystem has started pilot production at its new factory in San Bernardino, California. The facility is designed for an eventual annual capacity of 10,000 robots. Pilot production marks a step toward domestic manufacturing, but full-scale capacity has not yet been reached. The factory supports research, prototype construction, production, and testing across multiple robot models. Future manufacturing plans depend on funding, equipment, staffing, and validation of suppliers and processes. FFR has not confirmed when the facility will reach its target capacity.",
+   "read": "This may provide factory and logistics teams with quadruped and inspection robots once full production begins.",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
    "publisher": "Robotics & Automation News",
-   "source_title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
-   "published": "2026-12-23T15:44:23+00:00",
+   "source_title": "FF EAI Robotics begins pilot production at California factory",
+   "published": "2026-12-29T20:03:00+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+     "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
      "publisher": "Robotics & Automation News",
-     "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?"
+     "title": "FF EAI Robotics begins pilot production at California factory"
     }
    ],
-   "written": "2026-12-24T02:52:13+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "University of Michigan creates inflatable robot skin for gentle gripping",
-   "brief": "University of Michigan Engineering built a robot skin called MoiréSkin that senses light weights and adjusts grip force. The team combined an inflatable surface with internal pressure measurements and a camera tracking moiré patterns. The sensor system detected forces as small as 3.78 millinewtons and located contact edges within 0.1 mm. In tests, a robot gripper using the skin lifted a strawberry without crushing it. The gripper also increased force as a glass filled with water while keeping the skin sensitive. Recreating human touch adaptability remains a difficult challenge for researchers.",
-   "read": "This may help factory and logistics staff deploy grippers capable of handling fragile items without damaging them.",
-   "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
-   "publisher": "Tech Xplore",
-   "source_title": "Pliant robot fingertips can sense a sticky note's weight and tighten their grip as a glass fills",
-   "published": "2026-12-23T15:20:01+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
-     "publisher": "Tech Xplore",
-     "title": "Pliant robot fingertips can sense a sticky note's weight and tighten their grip as a glass fills"
-    }
-   ],
-   "written": "2026-12-26T01:00:05+00:00",
+   "written": "2026-12-30T00:55:25+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }

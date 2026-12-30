@@ -1,6 +1,6 @@
 {
  "id": "education",
- "updated": "2026-12-29T00:43:23+00:00",
+ "updated": "2026-12-30T00:55:25+00:00",
  "stories": [
   {
    "title": "Students must check generative AI answers for mistakes",
@@ -45,67 +45,25 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Schools offer AI literacy lessons to teach students critical thinking on tools",
-   "brief": "Champlain Valley Union High School humanities teacher Molly Tonino uses art to spark discussion about technology consequences. A growing number of school districts are embedding lessons on AI cheating, deepfakes, hallucinations, misinformation, privacy and safety into courses. The Vermont AI Literacy Initiative at the University of Vermont is piloting a K-12 AI literacy curriculum emphasizing that AI is a machine. Stanford Graduate School of Education professor Victor Lee noted that defining AI literacy remains tricky. Westport Public Schools superintendent Thomas Scarice stated the district proceeds cautiously and limits student AI access to content uploaded by teachers.",
-   "read": "This could help teachers guide students to recognize the technical limits and non-human nature of AI tools.",
-   "url": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
-   "publisher": "The Hechinger Report",
-   "source_title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks",
-   "published": "2026-12-22T06:00:00+00:00",
-   "weight": 1.2,
+   "title": "AI tools cut traditional entry-level coding jobs in India",
+   "brief": "AI tools perform routine coding work that previously required teams of fresh engineering graduates. The shift creates new roles in AI security, governance, and resilience as companies deploy autonomous AI agents. Senior and hybrid roles are expanding in India. Traditional entry-level IT and customer service jobs are visibly shrinking. No Indian university currently prepares students for these new positions.",
+   "read": "This could mean engineering students must learn to audit and debug AI outputs alongside core subjects.",
+   "url": "https://www.thehindu.com/education/ai-jobs-boom-are-indian-engineering-graduates-ready/article71772341.ece",
+   "publisher": "The Hindu",
+   "source_title": "AI jobs boom: are Indian engineering graduates ready?",
+   "published": "2026-12-26T07:48:49+00:00",
+   "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
-     "publisher": "The Hechinger Report",
-     "title": "Deepfakes, privacy fears, misinformation: How schools are teaching students to understand AI’s risks"
+     "url": "https://www.thehindu.com/education/ai-jobs-boom-are-indian-engineering-graduates-ready/article71772341.ece",
+     "publisher": "The Hindu",
+     "title": "AI jobs boom: are Indian engineering graduates ready?"
     }
    ],
-   "written": "2026-12-26T01:00:05+00:00",
+   "written": "2026-12-30T00:55:25+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Allison Dulin Salisbury discusses high school AI challenges on Class Disrupted",
-   "brief": "Allison Dulin Salisbury discussed how AI is reshaping high school education on the Class Disrupted podcast. She argued that student anger over AI stems from feeling school is already irrelevant to their lives. Students use AI more than adults, making traditional homework feel even less meaningful. Salisbury noted that AI might create a divide between low and higher-income families if public schools ban it. She suggested shifting assessments from evaluating student work products to understanding their thought processes.",
-   "read": "This could encourage university staff and teachers to focus assessments on student thinking rather than final written assignments.",
-   "url": "https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/",
-   "publisher": "The 74",
-   "source_title": "How AI Is Forcing Us to Rethink the High School Experience",
-   "published": "2026-12-22T17:30:00+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.the74million.org/article/how-ai-is-forcing-us-to-rethink-the-high-school-experience/",
-     "publisher": "The 74",
-     "title": "How AI Is Forcing Us to Rethink the High School Experience"
-    }
-   ],
-   "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "EdSurge recaps educator advice on AI tools and teaching from 2026",
-   "brief": "Host Ira Apfel reviewed educator advice on the final 2026 episode of This Week with EdSurge. High school engineering teacher Steven Swanson recommended checking AI grading tool scores against a teacher's own judgement. EdSurge editor-in-chief Sarah McKibben shared Philip Seyfried's idea for students to microdose conversations with AI for eight to 10 minutes. Researcher Mi Aniefuna emphasized focusing on human skills that will outlast changing digital tools.",
-   "read": "This may help teachers incorporate short AI exercises while continuing to prioritize core human writing skills.",
-   "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
-   "publisher": "EdSurge",
-   "source_title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
-   "published": "2026-12-23T00:00:00+00:00",
-   "weight": 0.7500000000000001,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
-     "publisher": "EdSurge",
-     "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026"
-    }
-   ],
-   "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
   }
  ],
  "removed": []

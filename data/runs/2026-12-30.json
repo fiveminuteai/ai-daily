@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-30",
+ "started_at": "2026-12-30T00:15:50+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 6.2,
+   "items": 660,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 7
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 4
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 9
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 2
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 4
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 3
+    },
+    "github": {
+     "status": "ok",
+     "items": 19
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.7,
+   "stories": 214,
+   "editor": true,
+   "top": [
+    {
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "score": 7.76,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "score": 7.59,
+     "interest": 9.0,
+     "category": "models",
+     "player": "challenger",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+     "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+     "score": 7.1,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google says a hacker stole code from two of its Gemini AI models",
+     "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+     "score": 7.07,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "score": 6.72,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "score": 6.29,
+     "interest": 7.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "PlayStation has been training AI on your personal data for months",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "score": 6.28,
+     "interest": 9.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Claude’s office suite is a logical step toward workplace slopification",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "score": 6.07,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The latest AI news we announced in December 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "score": 5.78,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Google AI blog"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Get Ready for AI in Your Brain",
+     "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "score": 5.56,
+     "interest": 8.0,
+     "category": "impact",
+     "player": "",
+     "outlets": [
+      "WIRED"
+     ],
+     "picked": false
+    },
+    {
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "score": 5.21,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+     "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+     "score": 4.95,
+     "interest": 5.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "score": 7.76,
+     "interest": 8.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "score": 7.59,
+     "interest": 9.0,
+     "category": "models",
+     "player": "challenger",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+     "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+     "score": 7.1,
+     "interest": 9.0,
+     "category": "policy",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Google says a hacker stole code from two of its Gemini AI models",
+     "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+     "score": 7.07,
+     "interest": 9.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "score": 6.72,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.1,
+   "articles": 11,
+   "with_text": 11
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 10.3,
+   "word_count": 981,
+   "sources": 6
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 178.2,
+    "reel_desk": 1080.8,
+    "layer1": 0.1,
+    "layer2": 808.6,
+    "gate": 1.7
+   },
+   "layer1": {
+    "checked": 112,
+    "ok": 82,
+    "repaired": 16,
+    "dropped": 14
+   },
+   "layer2": {
+    "checked": 86,
+    "ok": 52,
+    "repaired": 8,
+    "dropped": 26
+   },
+   "unused": 26,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "Meta AI chief’s controversial remarks on human work",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 9.0,
+     "why": "Meta exec’s bold claim hits job security fears, big office buzz",
+     "hook": "Meta Chief calls humans stupid, predicts jobless future.",
+     "chosen": true
+    },
+    {
+     "story": "Marlin‑4B model outperforms larger rivals",
+     "reel": 4,
+     "hook": "Simeron Technologies' 2.6 GB model outpaces giant AI rivals.",
+     "chosen": false
+    },
+    {
+     "story": "Congress schedules AI safety hearing with top CEOs",
+     "reel": 8,
+     "hook": "The hearing will focus on safety, and lawmakers will press CEOs on rules.",
+     "chosen": true
+    },
+    {
+     "story": "Google reports code theft from Gemini 4 models",
+     "reel": 6,
+     "rubric": 6,
+     "chief": 6.0,
+     "why": "Google Gemini hack is serious but more niche to AI security pros",
+     "hook": "Google hacker stole Gemini code during holiday testing.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "reel": 6,
+     "hook": "Nvidia invested in 139 AI startups in 2026 despite a 40% stock drop linked to a leadership scandal.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2026-12-30-meta-ai-chief-s-blunt-remarks-spark",
+ "finished_at": "2026-12-30T00:50:38+00:00",
+ "seconds": 2088.7
+}

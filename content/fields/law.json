@@ -1,7 +1,28 @@
 {
  "id": "law",
- "updated": "2026-12-29T00:43:23+00:00",
+ "updated": "2026-12-30T00:55:25+00:00",
  "stories": [
+  {
+   "title": "Federal agencies consider introducing agentic AI to handle routine tasks",
+   "brief": "The State Department is introducing agentic AI through a $17.3 million Technology Modernization Fund investment. The project aims to save over 100,000 hours annually across help desk and policy teams once fully implemented. The agency operates more than 450 technology systems supporting approximately 80,000 users. A broader question remains on how much work AI agents can assume within existing infrastructure.",
+   "read": "This could affect how public servants interact with internal government software and process operational exceptions.",
+   "url": "https://fedscoop.com/federal-agencies-invisible-workforce-ai-agents/",
+   "publisher": "FedScoop",
+   "source_title": "The invisible workforce: Where federal agencies should put AI agents to work",
+   "published": "2026-12-29T17:28:41+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://fedscoop.com/federal-agencies-invisible-workforce-ai-agents/",
+     "publisher": "FedScoop",
+     "title": "The invisible workforce: Where federal agencies should put AI agents to work"
+    }
+   ],
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.5-flash"
+  },
   {
    "title": "Trump will allow AI chip export control bill to become law",
    "brief": "President Donald Trump says he will not sign the Export Controls Modernization Act of 2026 but will allow it to become law. Congress passed the legislation to restrict China's access to advanced AI chips. The bill bans sales of Nvidia's advanced Blackwell chips to China and requires companies to verify chip locations before exporting. Trump claims the legislation is misguided and will cause serious damage to US relations with China. The bill automatically becomes law 10 days after reaching the president's desk if unsigned while Congress is in session.",
@@ -66,46 +87,25 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "At least 16 tech workers leave top jobs over AI safety concerns",
-   "brief": "At least 16 researchers and engineers have left or were pushed out of top tech jobs since February. Departures include former Anthropic safeguards lead Mrinank Sharma and OpenAI chief futurist Joshua Achiam. Workers cited concerns that corporate competition and profits cause companies to underinvest in safety. Some former employees are now working with independent auditors or shaping legislative proposals for compute caps and waiting periods. However, the author notes that deciding how to pace AI development is shifting from a technical problem to a political one.",
-   "read": "This could affect future compliance requirements if lawmakers adopt proposed compute caps, waiting periods, or mandatory third-party safety testing.",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "publisher": "TechCrunch",
-   "source_title": "2026 was the year AI pace-quitting became a thing",
-   "published": "2026-12-25T23:25:29+00:00",
-   "weight": 1.1,
+   "title": "Democrats prepare tech and AI regulation plans for the new Congress",
+   "brief": "Democratic lawmakers plan to advance tech and AI legislation starting January 3rd after winning congressional majorities. They intend to push legislation to President Donald Trump's desk and open oversight investigations. Planned inquiries target operations at the Department of Government Efficiency and actions involving Nvidia. It remains uncertain whether passed legislation will be signed by the president.",
+   "read": "This may signal increased legislative oversight and new compliance requirements for technology companies under the incoming congressional majority.",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "publisher": "The Verge",
+   "source_title": "A guide to Congress’ big plans for Big Tech",
+   "published": "2026-12-29T13:00:00+00:00",
+   "weight": 0.7500000000000001,
    "also": [],
    "links": [
     {
-     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-     "publisher": "TechCrunch",
-     "title": "2026 was the year AI pace-quitting became a thing"
+     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "publisher": "The Verge",
+     "title": "A guide to Congress’ big plans for Big Tech"
     }
    ],
-   "written": "2026-12-26T01:00:05+00:00",
+   "written": "2026-12-30T00:55:25+00:00",
    "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "brief": "Employment Tribunals President Judge Barry Clarke issued 18 pages of guidance regarding AI use in England and Wales Tribunals. The guidance provides sample prompts, instructs users to keep submissions short, and forbids using AI to invent facts. Litigants must understand their filings, and failure to disclose AI use when asked can result in legal sanctions.",
-   "read": "",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "publisher": "Ars Technica",
-   "source_title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "published": "2026-12-23T18:30:32+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-     "publisher": "Ars Technica",
-     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
-    }
-   ],
-   "written": "2026-12-26T01:00:05+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
+   "checker": "gemini:gemini-3.5-flash"
   }
  ],
  "removed": [
