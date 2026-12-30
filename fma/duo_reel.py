@@ -377,8 +377,8 @@ def number_in(fig: str, text: str) -> bool:
 def key_object(card: dict, title: str, lines: list[dict]) -> dict | None:
     """29 Dec 2026, Pavan: "when a particular object is referred and the content is built around it, that object
     doesn't even appear in the video" (channel-lead/CHANNEL-MANDATE.md, rule 3). The story's key object is the one
-    its cover shows (fma/cover.thing, the same drawing, Things.tsx); it comes on screen on the word that first names
-    it, gets a close look, then stays in its corner for the rest of the Reel. Not named in so many words: it comes
+    its cover shows (fma/cover.thing, the same drawing, Things.tsx). 30 Dec 2026 (channel-lead/STORY-REEL-STANDARD.md):
+    it is planted on screen from the first frame and gets its close look on the word that first names it ("at"). Not named in so many words: it comes
     in with the first line, as the cover promised it."""
     import re
     from .cover import THINGS, thing

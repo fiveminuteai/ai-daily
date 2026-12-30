@@ -34,7 +34,7 @@ def build(tl: dict) -> dict:
             pairs.append({"say": word, "show": th["kind"]})
         else:                                 # not named in so many words: listed so the plan sees it
             things[th["kind"]] = [th["kind"]]
-        shown.append({"what": th["kind"], "from": at, "to": card_from})
+        shown.append({"what": th["kind"], "from": 0.0, "to": card_from})      # planted from the first frame
     # the number panel, as DuoReel.tsx draws it: up from the word (or when the hook card goes), off when Spark moves on
     panel = None
     for k, ln in enumerate(lines):

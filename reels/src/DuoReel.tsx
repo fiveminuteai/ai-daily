@@ -287,9 +287,10 @@ export const DuoReel: React.FC<{timeline: Timeline; audio: string}> = ({timeline
         {order.map(char)}
         {/* 29 Dec 2026, Pavan: the object the story is built around must be seen (fma/duo_reel.key_object): it comes
             in on the word that names it with a close look, then stays between the two, in front of them, the same drawing as the cover */}
-        {keyThing && t >= keyThing.at && !onCard && (() => {
-          const k = spring({frame: (t - keyThing.at) * fps, fps, config: {damping: 9, stiffness: 170}});
-          const close = interpolate(t - keyThing.at, [0, 0.25, 1.1, 1.5], [0, 1.5, 1.5, 1], {extrapolateRight: 'clamp'});
+        {keyThing && !onCard && (() => {
+          // 30 Dec 2026 (STORY-REEL-STANDARD rule 3): planted from the first frame, then the close look on its word
+          const k = 1;
+          const close = t < keyThing.at ? 1 : interpolate(t - keyThing.at, [0, 0.25, 1.1, 1.5], [1, 1.5, 1.5, 1], {extrapolateRight: 'clamp'});
           return (
             <div style={{position: 'absolute', left: solo ? 800 : 530, top: 880, width: 160, height: 160,
               transform: `scale(${k * close}) rotate(${(1 - k) * -25 + 6}deg)`, transformOrigin: '50% 50%'}}>
