@@ -35,6 +35,26 @@
 </section>
 
 <div class="wrap">
+  {% if fields %}
+  <section class="by-field" aria-labelledby="by-field-h">
+    <div class="week-head">
+      <div><h2 id="by-field-h">AI in your field</h2><p class="hint" style="margin:6px 0 0">Pick your line of work: its top AI stories, refreshed every morning. Every story has its own page to share.</p></div>
+      <a class="more" href="{{ base }}ai-in/">All fields →</a>
+    </div>
+    <div class="field-panels field-panels-home">
+      {% for f in fields %}
+      <section class="field-panel" data-topic="{{ f.color }}" aria-labelledby="hf-{{ f.id }}">
+        <h3 id="hf-{{ f.id }}"><a href="{{ base }}{{ f.path }}"><span class="chip">{{ f.name }}</span></a></h3>
+        <ol class="field-heads">
+          {% for s in f.stories[:2] %}<li><a href="{{ base }}{{ s.path }}">{{ s.title }}</a></li>{% endfor %}
+        </ol>
+        <a class="more" href="{{ base }}{{ f.path }}">{{ f.stories|length }} {{ "story" if f.stories|length == 1 else "stories" }} →</a>
+      </section>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <section class="today" aria-labelledby="today-stories-h">
     <h2 id="today-stories-h" class="eyebrow">In today's post</h2>
     <p class="hint">The stories covered today. Tap one to jump straight to it.</p>
@@ -45,19 +65,6 @@
     </div>
   </section>
 
-  {% if fields %}
-  <section class="by-field" aria-labelledby="by-field-h">
-    <div class="week-head">
-      <div><h2 id="by-field-h">AI in your field</h2><p class="hint" style="margin:6px 0 0">The top stories in each line of work, refreshed every morning.</p></div>
-      <a class="more" href="{{ base }}ai-in/">All fields →</a>
-    </div>
-    <div class="cards" style="--n: 4">
-      {% for f in fields %}
-      <a class="card" data-topic="{{ f.color }}" href="{{ base }}{{ f.path }}"><span class="chip">{{ f.name }}</span><b>{{ f.stories[0].title }}</b></a>
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
 
   <section class="week" aria-labelledby="week-h">
     <div class="week-head">

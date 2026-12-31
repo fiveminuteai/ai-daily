@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "macros.html" import share %}
+{% block main %}
+<article class="post wrap-narrow field-story" data-topic="{{ field.color }}">
+  <header class="post-head">
+    <p class="kicker"><a class="badge" href="{{ base }}{{ field.path }}">AI in {{ field.name|lower }}</a><time datetime="{{ story.published[:10] }}">{{ story.date_long }}</time></p>
+    <h1 class="headline story-headline">{{ story.title }}</h1>
+    <div class="head-actions">{{ share(story.path, story.title, "Share this story", "share-lg") }}</div>
+    {% if not current %}<p class="meta">This brief is from {{ story.date_long }}. <a href="{{ base }}{{ field.path }}">See today's top stories in {{ field.name|lower }}</a>.</p>{% endif %}
+  </header>
+  <section class="story story-solo" aria-label="The brief">
+    <p class="story-brief">{{ story.brief }}</p>
+    {% if story.read %}<p class="spec"><span class="spec-label">Our read · analysis, not reported fact</span>{{ story.read }}</p>{% endif %}
+    <p class="field-src">Source: {% for l in story.links %}<a href="{{ l.url }}" rel="noopener">{{ l.publisher }}: {{ l.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% if story.also %}<span class="muted"> · also reported by {{ story.also|join(", ") }}</span>{% endif %}</p>
+    <p class="byline">Drafted with AI from the article above. Every sentence was checked against it, and what couldn't be confirmed was cut. <a href="{{ base }}about/">How it's checked</a>.</p>
+  </section>
+  {% if more %}
+  <section class="earlier" aria-labelledby="more-h">
+    <h2 id="more-h" class="eyebrow">More AI in {{ field.name|lower }}</h2>
+    <ul class="earlier-list">
+      {% for s in more %}<li><a href="{{ base }}{{ s.path }}"><time datetime="{{ s.published[:10] }}">{{ s.date_short }}</time><span>{{ s.title }}</span></a></li>{% endfor %}
+    </ul>
+    <p><a class="more" href="{{ base }}{{ field.path }}">All of AI in {{ field.name|lower }} →</a></p>
+  </section>
+  {% endif %}
+  <nav class="field-nav" aria-label="Other fields">
+    <h2 class="eyebrow">Other fields</h2>
+    <ul class="tag-row">
+      {% for f in fields if f.id != field.id %}<li><a class="tag" data-topic="{{ f.color }}" href="{{ base }}{{ f.path }}">{{ f.name }}</a></li>{% endfor %}
+    </ul>
+  </nav>
+</article>
+{% endblock %}

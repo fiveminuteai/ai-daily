@@ -1614,6 +1614,35 @@ async function renderPages() {
     ${where}`;
 }
 
+// ---------- AI by field (31 Dec 2026): each field page as the site shows it, with links ready to share ----------
+const FIELD_STALE_H = 30;     // the fields refresh once a day after the post; older than this means a run was missed
+
+async function renderFields() {
+  let r;
+  try { r = await load("fields"); } catch (err) { view.innerHTML = pageHead("Fields") + problem(err, "the site's field pages"); return; }
+  const fields = r.fields || [];
+  if (!fields.length) {
+    view.innerHTML = `${pageHead("Fields")}<p class="empty">${r.missing ? "The site has no fields.json yet: it appears after the next deploy." : "No field has stories yet."}</p>`;
+    return;
+  }
+  const origin = r.origin || "https://fiveminuteai.net/";
+  const stale = fields.filter((f) => (Date.now() - Date.parse(f.updated)) / 36e5 > FIELD_STALE_H);
+  const stories = fields.reduce((n, f) => n + f.stories.length, 0);
+  const link = (path, label) => `<a class="btn ghost" href="${esc(origin + path)}" target="_blank" rel="noopener">${svg("ext")}${label}</a>`
+    + `<button class="btn ghost" data-copy="${esc(origin + path)}" data-copy-label="Link copied.">${svg("copy")}Copy link</button>`;
+  view.innerHTML = `${pageHead("Fields", `<span class="muted">${fields.length} fields · ${stories} stories live</span>`)}
+    ${stale.length ? `<div class="banner">${svg("warn")}<div><h2>${stale.map((f) => esc(f.name)).join(", ")} not refreshed for over ${FIELD_STALE_H} h</h2><p>The field step runs after the daily post on Gemini's free tier. Check the daily run's "AI by field" step.</p></div></div>` : ""}
+    <div class="fl-top card"><div><p class="eyebrow">Index page</p><b>AI in your field</b><span class="muted small"> · every field on one page</span></div><div class="fl-btns">${link("ai-in/", "Open")}</div></div>
+    <div class="fl-grid">${fields.map((f) => `<section class="card fl-card">
+      <div class="card-head"><h3>${esc(f.name)}</h3><span class="muted small">updated ${esc(ago(f.updated))}${f.past ? ` · ${f.past} earlier` : ""}${f.corrections ? ` · ${f.corrections} correction${f.corrections === 1 ? "" : "s"}` : ""}</span></div>
+      <div class="fl-btns">${link(f.path, "Field page")}</div>
+      <ol class="fl-list">${f.stories.map((s) => `<li><a href="${esc(origin + s.path)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+        <span class="muted small">${esc(s.publisher)} · ${esc(ago(s.published))}</span>
+        <button class="btn ghost fl-copy" data-copy="${esc(origin + s.path)}" data-copy-label="Story link copied." aria-label="Copy link to ${esc(s.title)}">${svg("copy")}</button></li>`).join("")}</ol>
+    </section>`).join("")}</div>
+    <p class="note">Read from the live site's fields.json. To take a wrong brief down: <code>python -m fma.fields remove FIELD "title start" --reason TEXT</code>.</p>`;
+}
+
 // ---------- roadmap ----------
 const COLS = [["ideas", "Ideas"], ["next", "Next"], ["doing", "Doing"], ["done", "Done"]];
 
@@ -2001,7 +2030,7 @@ async function route({ keepScroll = false } = {}) {
   const scrollY = window.scrollY;
   const [tab = "today", arg] = location.hash.replace(/^#/, "").split("/");
   const desk = ["pages", "mail", "accounts", "roadmap", "settings"];
-  const all = ["today", "history", "posts", "stats", "controls", "blog", "more", ...(state.status?.desktop ? desk : [])];
+  const all = ["today", "history", "posts", "fields", "stats", "controls", "blog", "more", ...(state.status?.desktop ? desk : [])];
   const name = tab === "social" ? "posts" : all.includes(tab) ? tab : "today";
   document.querySelectorAll("[data-tab]").forEach((a) => {
     if (a.dataset.tab === name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
@@ -2020,6 +2049,7 @@ async function route({ keepScroll = false } = {}) {
   else if (name === "history") await renderHistory();
   else if (name === "posts") await renderPosts();
   else if (name === "stats") await renderStats();
+  else if (name === "fields") await renderFields();
   else if (name === "pages") await renderPages();
   else if (name === "mail") await renderMail();
   else if (name === "accounts") await renderAccounts();

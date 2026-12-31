@@ -333,3 +333,16 @@ test("a past day: nothing is pending any more, and a day without a run says so",
   assert.ok(empty.stages.every((s) => s.status === "skipped"));
 });
 
+
+test("fields reads the live site's fields.json, and a site without one says so", async () => {
+  const body = { origin: "https://fiveminuteai.net/", fields: [{ id: "work", name: "Work & jobs", path: "ai-in/work/", updated: "2026-12-31T01:00:00+00:00",
+    past: 3, corrections: 0, stories: [{ title: "A", path: "ai-in/work/a/", published: "2026-12-30T00:00:00+00:00", publisher: "BBC" }] }] };
+  const seen = [];
+  const ok = async (url) => { seen.push(String(url)); return new Response(JSON.stringify(body), { status: 200 }); };
+  const r = await handle(req("fields"), LOCAL, { fetchImpl: ok });
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), body);
+  assert.equal(seen[0], "https://fiveminuteai.net/fields.json");
+  const none = await handle(req("fields"), LOCAL, { fetchImpl: async () => new Response("", { status: 404 }) });
+  assert.equal((await none.json()).missing, true);
+});

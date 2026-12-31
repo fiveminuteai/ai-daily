@@ -309,3 +309,39 @@ def test_health_flags_a_stale_field(tmp_path):
 @pytest.mark.parametrize("text", ["Dec 16, 2026 3:22pm", "Wed, 16 Dec 2026 15:22:00 GMT"])
 def test_fierce_healthcares_dates_are_read(text):
     assert parse_date(text) == datetime(2026, 12, 16, 15, 22, tzinfo=timezone.utc)
+
+
+def test_a_brief_that_leaves_the_top_five_keeps_its_own_page(tmp_path):
+    go(tmp_path, Model())
+    go(tmp_path, Model(), now=NOW + timedelta(days=8))
+    data = F.load_field("healthcare", tmp_path)
+    assert data["stories"] == [] and [x["url"] for x in data["past"]] == ["https://h.test/a"]
+
+
+def test_a_removed_past_brief_loses_its_page_too(tmp_path):
+    go(tmp_path, Model())
+    go(tmp_path, Model(), now=NOW + timedelta(days=8))
+    F.remove("healthcare", "Hospital uses", "the source corrected its story", root=tmp_path)
+    data = F.load_field("healthcare", tmp_path)
+    assert data["past"] == [] and "https://h.test/a" in data["removed"]
+
+
+def test_brief_addresses_are_plain_and_unique():
+    assert F.slug("UK & EU set AI rules: what's next?") == "uk-and-eu-set-ai-rules-what-s-next"
+    assert len(F.slug("word " * 40)) <= 60
+
+
+def test_each_brief_has_a_shareable_page(tmp_path):
+    from fma.site import build
+    content = tmp_path / "content"
+    (content / "posts").mkdir(parents=True)
+    go(tmp_path, Model())
+    out = build(content_dir=content, out_dir=tmp_path / "public")
+    page = (out / "ai-in/healthcare/hospital-uses-ai-tool-to-write-up-emergency-calls/index.html").read_text(encoding="utf-8")
+    assert "Share this story" in page and 'data-share-url="' in page and 'href="https://h.test/a"' in page
+    assert "og/ai-in-healthcare-hospital-uses-ai-tool-to-write-up-emergency-calls.png" in page
+    assert (out / "og/ai-in-healthcare-hospital-uses-ai-tool-to-write-up-emergency-calls.png").exists()
+    field = (out / "ai-in/healthcare/index.html").read_text(encoding="utf-8")
+    assert "Share this field" in field and "hospital-uses-ai-tool-to-write-up-emergency-calls/" in field
+    assert 'class="fieldbar"' in (out / "index.html").read_text(encoding="utf-8")
+    assert "hospital-uses-ai-tool" in (out / "sitemap.xml").read_text(encoding="utf-8")

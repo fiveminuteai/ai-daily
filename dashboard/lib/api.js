@@ -43,6 +43,7 @@ export async function handle(request, env = {}, { fetchImpl, local, desktop } = 
         url.searchParams));
     }
     if (key === "GET media") return json(await media(ctx, url.searchParams.get("date")));
+    if (key === "GET fields") return json(await fieldsLive(ctx));
     if (request.method === "GET" && !gh) {
       return json({ error: "no_token", message: "No GITHUB_TOKEN is set, so there is no GitHub data to show. "
         + "Locally: set the GITHUB_TOKEN environment variable before starting the dev server. "
@@ -406,6 +407,19 @@ async function media({ fetchImpl }, date) {
     mediaCache.set(date, { at: Date.now(), value });
     if (mediaCache.size > 60) mediaCache.delete(mediaCache.keys().next().value);
   }
+  return value;
+}
+
+// ---------- AI by field (31 Dec 2026): what the site shows now, read from its own fields.json ----------
+let fieldsCache = null;
+async function fieldsLive({ fetchImpl }) {
+  if (!fetchImpl && fieldsCache && Date.now() - fieldsCache.at < 5 * 60e3) return fieldsCache.value;
+  const res = await (fetchImpl || globalThis.fetch.bind(globalThis))(`${SITE}fields.json`, { headers: { "User-Agent": "fiveminuteai-dashboard" } });
+  let value;
+  if (res.status === 404) value = { origin: SITE, fields: [], missing: true };
+  else if (!res.ok) throw Object.assign(new Error(), { userMessage: `The site's fields.json answered ${res.status}.`, status: 502 });
+  else value = await res.json();
+  if (!fetchImpl) fieldsCache = { at: Date.now(), value };
   return value;
 }
 

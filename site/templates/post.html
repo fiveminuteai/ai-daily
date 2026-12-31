@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "macros.html" import share %}
 {% block main %}
 <div class="progress" aria-hidden="true"><span></span></div>
 <article class="post wrap-narrow">
@@ -10,6 +11,7 @@
     <p class="byline">By <strong>{{ post.byline }}</strong> · drafted with AI, every line checked against its source. The small numbers<sup class="cite"><a href="#src-h">1</a></sup> link to the source list at the bottom.</p>
     {% for c in post.corrections or [] %}<p class="correction"><strong>Correction, {{ c.date }}.</strong> {{ c.text }}</p>
     {% endfor %}
+    <div class="head-actions">{{ share(post.url_path, post.headline, "Share today's post") }}</div>
     <ul class="tag-row" aria-label="Topics">
       {% for t in post.tags %}<li><a class="tag" {% if t in labels %}data-topic="{{ t }}"{% endif %} href="{{ base }}tags/{{ tag_slug(t) }}/">{{ labels.get(t, t) }}</a></li>{% endfor %}
     </ul>
@@ -39,6 +41,7 @@
       <footer>{{ post.quote_r.speaker }}<sup class="cite"><a href="#src-{{ post.quote_r.source }}">{{ post.quote_r.source_n }}</a></sup></footer>
     </blockquote>
     {% endif %}
+    <div class="story-actions">{{ share(post.url_path ~ "#s" ~ loop.index, s.title, "Share this story") }}</div>
   </section>
   {% endfor %}
 
@@ -63,6 +66,16 @@
       <span>Checked automatically before publishing: {{ post.verification.checked }} statements were compared with the source text{% if post.verification.dropped %}, and {{ post.verification.dropped }} that couldn't be confirmed {{ "was" if post.verification.dropped == 1 else "were" }} cut{% else %}, and all of them were confirmed{% endif %}. <a href="{{ base }}{{ post.url_path }}verification/">See the log</a>.</span>
     </p>
   </section>
+
+  {% if field_bar %}
+  <nav class="field-nav post-fields" aria-label="AI by field">
+    <h2 class="eyebrow">AI in your field</h2>
+    <p class="hint">The top AI stories for your line of work, refreshed every morning.</p>
+    <ul class="tag-row">
+      {% for f in field_bar %}<li><a class="tag tag-lg" data-topic="{{ f.color }}" href="{{ base }}{{ f.path }}">{{ f.name }}</a></li>{% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
 
   <nav class="pager" aria-label="More posts">
     {% if older %}<a class="pager-prev" href="{{ base }}{{ older.url_path }}"><span class="muted">Previous day</span>{{ older.headline }}</a>{% else %}<span></span>{% endif %}

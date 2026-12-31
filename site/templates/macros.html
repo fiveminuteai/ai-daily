@@ -1,0 +1,5 @@
+{# Share button (31 Dec 2026). The script in base.html opens the phone's own share sheet, or on a computer a small menu
+   of plain share links (WhatsApp, X, LinkedIn, Facebook, Telegram, email, copy). No third-party scripts, no tracking. #}
+{% macro share(path, title, label="Share", cls="") -%}
+<button class="share-btn {{ cls }}" type="button" data-share-url="{{ origin }}{{ base }}{{ path }}" data-share-title="{{ title }}"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.4M8.3 13.2l7.4 4.4"/></svg><span>{{ label }}</span></button>
+{%- endmacro %}

@@ -6,7 +6,7 @@ import html
 import json
 import re
 import shutil
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -467,6 +467,18 @@ def article_jsonld(p: dict, site: dict, origin: str, base: str) -> dict:
             "isAccessibleForFree": True}
 
 
+STORY_CARD_DAYS = 30        # briefs newer than this get their own share card; older ones reuse the field's
+
+
+def field_story_jsonld(s: dict, f: dict, site: dict, origin: str, base: str) -> dict:
+    url = f"{origin}{base}{s['path']}"
+    return {"@context": "https://schema.org", "@type": "NewsArticle", "@id": f"{url}#article", "headline": s["title"],
+            "description": s["brief"][:300], "url": url, "mainEntityOfPage": url, "datePublished": s.get("written") or s["published"],
+            "inLanguage": site.get("language", "en"), "articleSection": f"AI in {f['name'].lower()}",
+            "author": {"@id": f"{origin}{base}#org"}, "publisher": {"@id": f"{origin}{base}#org"},
+            "citation": [l["url"] for l in s.get("links", []) if l.get("url")], "isAccessibleForFree": True}
+
+
 ABOUT_FAQ = [
     ("Is Five Minute AI written by AI?", "Yes. A language model drafts each post from the public sources linked in it, "
      "and a program checks every number and name against those sources before anything is published."),
@@ -541,6 +553,8 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
     from .fields import pages as field_pages
     fields = field_pages(content_dir)
     env.globals["has_fields"] = bool(fields)
+    # the field bar under the masthead on every page (31 Dec 2026): the way in on a phone, where the nav is short
+    env.globals["field_bar"] = [{"id": f["id"], "name": f["name"], "color": f["color"], "path": f["path"]} for f in fields]
 
     posts = [prepare(p, site) for p in load_posts(content_dir)]
     for i, p in enumerate(posts):
@@ -587,8 +601,26 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
     for f in fields:
         f["updated_long"] = fmt_date(local_day(f["updated"], site.get("timezone", "Asia/Kolkata")))
         f["count_word"] = {2: "two", 3: "three", 4: "four", 5: "five"}.get(len(f["stories"]), str(len(f["stories"])))
-        for s in f["stories"]:
+        for s in [*f["stories"], *f["past"]]:
             s["date_short"] = fmt_date(local_day(s["published"], site.get("timezone", "Asia/Kolkata")), "short")
+            s["date_long"] = fmt_date(local_day(s["published"], site.get("timezone", "Asia/Kolkata")))
+    newest = max((s["published"] for f in fields for s in f["stories"]), default="")
+    card_from = (datetime.fromisoformat(newest) - timedelta(days=STORY_CARD_DAYS)).isoformat() if newest else ""
+    for f in fields:
+        # each brief's own page, the one a reader shares; older briefs reuse the field's card to keep the build quick
+        for n, s in enumerate([*f["stories"], *f["past"]]):
+            current = n < len(f["stories"])
+            card = f"og/ai-in-{f['id']}.png"
+            if s["published"] >= card_from:
+                card = f"og/ai-in-{f['id']}-{s['slug']}.png"
+                og_card(out_dir / card, s["title"], site["name"], s["date_short"], f"AI in {f['name'].lower()}",
+                        topics=[f["color"]])
+            more = [x for x in f["stories"] if x is not s][:4]
+            write(f"{s['path']}index.html", env.get_template("field_story.html").render(
+                story=s, field=f, fields=fields, more=more, current=current, page_title=s["title"],
+                description=" ".join(split_sentences(s["brief"])[:2]) if split_sentences(s["brief"]) else s["brief"],
+                og_image=f"{base}{card}", canonical=s["path"], og_type="article", nav="fields",
+                page_ld=field_story_jsonld(s, f, site, origin, base)))
     for f in fields:
         title = f"AI in {f['name'].lower()}: the top stories now"
         og_card(out_dir / f"og/ai-in-{f['id']}.png", f"AI in {f['name'].lower()}", site["name"], "By field", f["blurb"],
@@ -653,9 +685,15 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
               "ds": p["date_short"], "x": " ".join([s["title"] for s in p["sections"]] +
                                                     [CITE_RE.sub("", t) for s in p["sections"] for t in s["paragraphs"]])}
              for p in posts]
-    index += [{"u": f"{base}{f['path']}#f{n}", "t": s["title"], "d": f"AI in {f['name'].lower()}", "date": s["published"][:10],
-               "ds": s["date_short"], "x": f"{s['brief']} {s['read']}"} for f in fields for n, s in enumerate(f["stories"], 1)]
+    index += [{"u": f"{base}{s['path']}", "t": s["title"], "d": f"AI in {f['name'].lower()}", "date": s["published"][:10],
+               "ds": s["date_short"], "x": f"{s['brief']} {s['read']}"} for f in fields for s in [*f["stories"], *f["past"]]]
     write("search.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    # what the control app's Fields screen shows (31 Dec 2026): each field, its briefs and their shareable addresses
+    write("fields.json", json.dumps({"origin": f"{origin}{base}", "fields": [
+        {"id": f["id"], "name": f["name"], "color": f["color"], "blurb": f["blurb"], "path": f["path"], "updated": f["updated"],
+         "past": len(f["past"]), "corrections": len(f["corrections"]),
+         "stories": [{"title": s["title"], "path": s["path"], "published": s["published"], "publisher": s["publisher"]}
+                     for s in f["stories"]]} for f in fields]}, ensure_ascii=False, separators=(",", ":")))
     write("404.html", env.get_template("404.html").render(page_title="Not found", description=site["tagline"],
                                                            og_image=f"{base}og/default.png", canonical="", og_type="website"))
     write("feed.xml", env.get_template("feed.xml").render(
@@ -664,7 +702,8 @@ def build(content_dir: Path | None = None, out_dir: Path | None = None, base_url
     urls = (["", "archive/", "tags/", "about/", "search/", "privacy/", "terms/"] + [p["url_path"] for p in posts]
             + [f"{p['url_path']}verification/" for p in posts if (content_dir / "reports" / f"{p['date']}.json").exists()]
             + [f"tags/{tag_slug(t)}/" for t in tags] + [f"checks/{c['slug']}/" for c in checks]
-            + (["ai-in/"] if fields else []) + [f["path"] for f in fields])
+            + (["ai-in/"] if fields else []) + [f["path"] for f in fields]
+            + [s["path"] for f in fields for s in [*f["stories"], *f["past"]]])
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "\n".join(f"  <url><loc>{html.escape(origin + base + u)}</loc></url>" for u in urls) + "\n</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}share/\nSitemap: {origin}{base}sitemap.xml\n")

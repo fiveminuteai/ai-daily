@@ -1,11 +1,22 @@
 {% extends "base.html" %}
+{% from "macros.html" import share %}
 {% block main %}
 <div class="wrap page">
-  <h1 class="page-title">AI by field</h1>
-  <p class="muted">The AI stories that matter now in each line of work, five at most, refreshed every morning after the daily post. Each brief is checked sentence by sentence against the article it links to.</p>
-  <div class="cards" style="--n: 4">
+  <h1 class="page-title">AI in your field</h1>
+  <p class="muted">Pick your line of work. Each field keeps its top AI stories, five at most, refreshed every morning after the daily post. Every brief is checked sentence by sentence against the article it links to, and each one has its own page you can share.</p>
+  <div class="field-panels">
     {% for f in fields %}
-    <a class="card" data-topic="{{ f.color }}" href="{{ base }}{{ f.path }}"><span class="chip">{{ f.name }}</span><b>{{ f.stories[0].title }}</b><span class="muted field-more">{{ f.blurb }}</span></a>
+    <section class="field-panel" data-topic="{{ f.color }}" aria-labelledby="fp-{{ f.id }}">
+      <div class="field-panel-head">
+        <h2 id="fp-{{ f.id }}"><a href="{{ base }}{{ f.path }}"><span class="chip">{{ f.name }}</span></a></h2>
+        {{ share(f.path, "AI in " ~ f.name|lower ~ ": the top stories now", "Share", "share-sm") }}
+      </div>
+      <p class="muted field-more">{{ f.blurb }}</p>
+      <ol class="field-heads">
+        {% for s in f.stories[:3] %}<li><a href="{{ base }}{{ s.path }}">{{ s.title }}</a><span class="muted">{{ s.date_short }}</span></li>{% endfor %}
+      </ol>
+      <a class="more" href="{{ base }}{{ f.path }}">{% if f.stories|length > 3 %}All {{ f.stories|length }} stories{% else %}Open {{ f.name|lower }}{% endif %} →</a>
+    </section>
     {% endfor %}
   </div>
 </div>

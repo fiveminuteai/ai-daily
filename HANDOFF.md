@@ -12,6 +12,11 @@ Run the first before each step of a new Reel, Short or film, and give its list t
 - Live checks on every Reel (29 Dec 2026): sound measured line by line (`fma/bgm.per_line`), the key object on screen
   when named (`fma/duo_reel.key_object`), the studio picture check (`fma/show.py`, a copy of the library's
   showcheck.py), and the cover look-alike guard (`fma/cover.py`). The daily health check fails on any of them.
+- Site, AI by field (31 Dec 2026): a field bar under the masthead on every page (the way in on a phone), fields first on
+  the home page, and each brief has its own page `/ai-in/<field>/<slug>/` with its own share card. Share buttons (phone share
+  sheet, or plain links on a computer; no third-party scripts) on posts, stories, fields and briefs. Briefs that leave the
+  top five move to the field's `past` list so shared links keep working; `fma.fields remove` takes them off both. The
+  control app's Fields screen reads the site's `fields.json`.
 - Pavan's bar for new scripts (30 Dec): `../channel-lead/STORY-REEL-STANDARD.md`. Here: Spark's line 2 is the second,
   bigger hook (lands by about 8 s, never after 16 s); the key object is on screen from the first frame; every speaker
   within 2 dB, and no thump except at a real turn.

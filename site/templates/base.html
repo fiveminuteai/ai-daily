@@ -52,6 +52,14 @@
     </nav>
   </div>
 </header>
+{% set cur_field = field.id if field is defined and field else "" %}
+{% if field_bar %}<nav class="fieldbar" aria-label="AI by field">
+  <div class="wrap fieldbar-row">
+    <a class="fieldbar-all" href="{{ base }}ai-in/"{% if nav == "fields" and not cur_field %} aria-current="page"{% endif %}><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>AI in your field</a>
+    {% for f in field_bar %}<a href="{{ base }}{{ f.path }}" data-topic="{{ f.color }}"{% if cur_field == f.id %} aria-current="page"{% endif %}>{{ f.name }}</a>{% endfor %}
+  </div>
+</nav>
+{% endif %}
 <main id="main">
 {% block main %}{% endblock %}
 </main>
@@ -65,6 +73,40 @@
 </footer>
 <script>
 (function(){var b=document.querySelector(".theme-toggle");if(!b)return;b.addEventListener("click",function(){var r=document.documentElement,next=r.dataset.theme==="light"?"dark":"light";r.dataset.theme=next;try{localStorage.setItem("theme",next)}catch(e){}document.dispatchEvent(new Event("themechange"))});})();
+</script>
+<script>
+/* the field bar starts at the field you are reading, not off the edge of a phone screen */
+(function(){var r=document.querySelector(".fieldbar-row"),a=r&&r.querySelector("[aria-current]");if(a&&a.offsetLeft+a.offsetWidth>r.clientWidth)r.scrollLeft=a.offsetLeft-r.clientWidth/3;})();
+</script>
+<dialog class="share-sheet" id="share-sheet" aria-labelledby="share-h">
+  <form method="dialog" class="share-close-row"><p id="share-h" class="eyebrow">Share</p><button class="share-x" value="close" aria-label="Close">&times;</button></form>
+  <p class="share-title" id="share-title"></p>
+  <div class="share-grid">
+    <a data-via="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+    <a data-via="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+    <a data-via="x" target="_blank" rel="noopener">X</a>
+    <a data-via="facebook" target="_blank" rel="noopener">Facebook</a>
+    <a data-via="telegram" target="_blank" rel="noopener">Telegram</a>
+    <a data-via="email">Email</a>
+  </div>
+  <div class="share-link"><input id="share-url" readonly aria-label="Link"><button type="button" id="share-copy">Copy link</button></div>
+</dialog>
+<script>
+/* Share (31 Dec 2026): a phone gets its own share sheet; a computer, or a phone without one, gets plain share links.
+   One cookie-free GoatCounter event per share ("share-whatsapp" and so on); nothing about the reader is sent. */
+(function(){var d=document.getElementById("share-sheet");if(!d)return;var u="",t="";
+function ev(n){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"share-"+n,title:"share-"+n,event:true})}catch(e){}}
+var make={whatsapp:function(){return"https://wa.me/?text="+encodeURIComponent(t+" "+u)},linkedin:function(){return"https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent(u)},
+x:function(){return"https://x.com/intent/post?text="+encodeURIComponent(t)+"&url="+encodeURIComponent(u)},facebook:function(){return"https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(u)},
+telegram:function(){return"https://t.me/share/url?url="+encodeURIComponent(u)+"&text="+encodeURIComponent(t)},email:function(){return"mailto:?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(t+"\n\n"+u)}};
+document.addEventListener("click",function(e){var b=e.target.closest("[data-share-url]");if(!b)return;u=b.dataset.shareUrl;t=b.dataset.shareTitle||document.title;
+if(navigator.share&&matchMedia("(pointer: coarse)").matches){navigator.share({title:t,text:t,url:u}).then(function(){ev("native")},function(){});return}
+document.getElementById("share-title").textContent=t;document.getElementById("share-url").value=u;
+d.querySelectorAll("[data-via]").forEach(function(a){a.href=make[a.dataset.via]()});
+var c=document.getElementById("share-copy");c.textContent="Copy link";if(d.showModal)d.showModal();else d.setAttribute("open","")});
+d.addEventListener("click",function(e){var a=e.target.closest("[data-via]");if(a){ev(a.dataset.via);return}if(e.target===d)d.close()});
+document.getElementById("share-copy").addEventListener("click",function(){var i=document.getElementById("share-url"),c=this;
+function done(){c.textContent="Copied";ev("copy")}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(done,function(){i.select();document.execCommand("copy");done()});else{i.select();document.execCommand("copy");done()}});})();
 </script>
 {% block scripts %}{% endblock %}
 {% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}

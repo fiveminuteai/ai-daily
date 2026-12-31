@@ -5,6 +5,9 @@ fields, each a short brief at /ai-in/<field>/, written and checked the way the d
     python -m fma.fields candidates [--only healthcare]                                what each field would pick
     python -m fma.fields remove FIELD "start of the title" --reason TEXT               take a wrong brief down for good
 
+Each brief also has its own page, /ai-in/<field>/<slug>/, so one story can be shared (31 Dec 2026, Pavan). A brief
+that drops out of the top five moves to the field's "past" list instead of vanishing, so a shared link keeps working.
+
 How it stays free: a story is written once and stays until better ones push it out or it is a week old, so a day costs
 at most one writing call and one checking call per field. They run only on Gemini's free tier, after the daily post is
 done; Groq's free day belongs to the post. How it stays accurate: the writer sees only the article text; every
@@ -38,6 +41,7 @@ from .write import HYPE_WORDS, fix_citations, tidy_heading
 log = logging.getLogger(__name__)
 
 MIN_WORDS, MIN_SENTENCES = 45, 3
+PAST_KEEP = 120             # briefs kept per field after they leave the top five, newest first
 ARTICLE_CHARS = 5000
 MAYBE = re.compile(r"\b(could|may|might)\b", re.I)
 NAME = re.compile(r"\b[A-Z][\w&.-]*(?:\s+(?:of\s+|for\s+|and\s+)?[A-Z][\w&.-]*)+")   # "SI Workforce Hub", "Department of Labor"
@@ -407,6 +411,8 @@ def update_field(field: dict, cfg: dict, chain, http, now: datetime, taken: list
     report["written"] = len(new)
     rows = [(stored_score(x, now, float(s["half_life_hours"])), x["publisher"], x) for x in [*stored, *new]]
     data["stories"] = top(rows, s["keep"], s["per_outlet"])
+    shown_now = {x["url"] for x in data["stories"]}
+    retire(data, [x for x in [*load_field(field["id"], root)["stories"], *new] if x["url"] not in shown_now])
     data["updated"] = now.isoformat(timespec="seconds")
     save_field(data, root)
     return report
@@ -500,13 +506,43 @@ def run(only: str | None = None, provider: str | None = None, minutes: float | N
     return summary
 
 
+def retire(data: dict, gone: list[dict]) -> None:
+    """Briefs that left the top five keep their own page: newest first, no repeats, nothing removed for a mistake."""
+    removed = {norm_url(u) for u in data.get("removed", [])}
+    keep, seen = [], set()
+    for x in [*sorted(gone, key=lambda x: x.get("published", ""), reverse=True), *data.get("past", [])]:
+        u = norm_url(x["url"])
+        if u in seen or u in removed:
+            continue
+        seen.add(u)
+        keep.append(x)
+    data["past"] = keep[:PAST_KEEP]
+
+
+def slug(title: str) -> str:
+    """A brief's address: its title in plain lower-case words, cut at a word near 60 letters."""
+    words = re.sub(r"[^a-z0-9]+", " ", title.lower().replace("&", " and ")).split()
+    out = ""
+    for w in words:
+        if out and len(out) + 1 + len(w) > 60:
+            break
+        out = f"{out}-{w}" if out else w
+    return out or "story"
+
+
 def remove(fid: str, start: str, reason: str, root: Path | None = None) -> str:
-    """Take a brief down for good: it is logged and its address is never written up again in this field."""
+    """Take a brief down for good: it is logged and its address is never written up again in this field.
+    It also leaves the past list, so its own page goes too."""
     data = load_field(fid, root)
     hit = [x for x in data["stories"] if x["title"].lower().startswith(start.lower())]
-    if len(hit) != 1:
-        raise SystemExit(f"{len(hit)} stories start with {start!r}; need exactly one")
-    data["stories"].remove(hit[0])
+    past = [x for x in data.get("past", []) if x["title"].lower().startswith(start.lower())]
+    if len(hit) + len(past) != 1:
+        raise SystemExit(f"{len(hit) + len(past)} stories start with {start!r}; need exactly one")
+    hit = hit or past
+    if hit[0] in data["stories"]:
+        data["stories"].remove(hit[0])
+    else:
+        data["past"].remove(hit[0])
     data["removed"] = [*data.get("removed", []), *[x["url"] for x in hit[0]["links"]]]
     data.setdefault("corrections", []).append({"date": datetime.now(IST).date().isoformat(),
                                                "title": hit[0]["title"], "reason": reason})
@@ -524,7 +560,21 @@ def pages(content_dir: Path, cfg: dict | None = None) -> list[dict]:
         except (OSError, ValueError):
             continue
         if data.get("stories"):
-            out.append({**f, "stories": data["stories"], "updated": data["updated"], "path": f"ai-in/{f['id']}/",
+            path = f"ai-in/{f['id']}/"
+            removed = {norm_url(u) for u in data.get("removed", [])}
+            now_urls = {norm_url(x["url"]) for x in data["stories"]}
+            past = [dict(x) for x in data.get("past", [])
+                    if norm_url(x["url"]) not in removed and norm_url(x["url"]) not in now_urls]
+            stories = [dict(x) for x in data["stories"]]
+            taken: set[str] = set()
+            for x in [*stories, *past]:          # current briefs claim their address first, so it never moves
+                base = name = slug(x["title"])
+                k = 2
+                while name in taken:
+                    name, k = f"{base}-{k}", k + 1
+                taken.add(name)
+                x["slug"], x["path"] = name, f"{path}{name}/"
+            out.append({**f, "stories": stories, "past": past, "updated": data["updated"], "path": path,
                         "corrections": data.get("corrections", [])})
     return out
 

@@ -929,3 +929,15 @@ details.older > div { margin-top: var(--s4); }
   .home-block > .section-title .muted { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) { .mring .arc, .gbar i, .rcover { transition: none; } }
+
+/* Fields screen (31 Dec 2026) */
+.fl-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s3); margin-bottom: var(--s4); padding: var(--s4) var(--s5); }
+.fl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--s4); }
+.fl-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.fl-list { list-style: none; margin: var(--s4) 0 0; padding: 0; }
+.fl-list li { display: grid; grid-template-columns: 1fr auto; gap: 2px var(--s2); padding: 10px 0; border-top: 1px solid var(--line); }
+.fl-list li a { font-weight: 600; line-height: 1.35; text-decoration: none; color: var(--ink); }
+.fl-list li a:hover { color: var(--accent); }
+.fl-list li .small { grid-column: 1; }
+.fl-copy { grid-column: 2; grid-row: 1 / span 2; align-self: center; padding: 6px 8px; }
+.fl-copy svg { margin: 0; }
