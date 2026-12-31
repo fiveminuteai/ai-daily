@@ -1,14 +1,14 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "window": [
-  "2026-12-24",
-  "2026-12-30"
+  "2026-12-25",
+  "2026-12-31"
  ],
  "this_week": {
   "reels": 24,
-  "reach": 10.5,
-  "skip_rate": 51.0,
-  "avg_watch_s": 5.4,
+  "reach": 6.5,
+  "skip_rate": 57.6,
+  "avg_watch_s": 4.5,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
   "saves_per_1k": 0.0,
@@ -17,8 +17,8 @@
  },
  "last_week": {
   "reels": 27,
-  "reach": 102,
-  "skip_rate": 46.7,
+  "reach": 100,
+  "skip_rate": 44.6,
   "avg_watch_s": 7.3,
   "likes_per_1k": 0.0,
   "sends_per_1k": 0.0,
@@ -29,14 +29,14 @@
  "gates": [
   {
    "metric": "skip_rate",
-   "value": 51.0,
+   "value": 57.6,
    "target": "at most 45",
    "what": "% leave in the first 3 s",
    "met": false
   },
   {
    "metric": "avg_watch_s",
-   "value": 5.4,
+   "value": 4.5,
    "target": "at least 15",
    "what": "s watched on average",
    "met": false
@@ -65,26 +65,12 @@
  ],
  "best": [
   {
-   "id": "18092448527566245",
-   "day": "2026-12-30",
-   "caption": "Google hacker stole Gemini code during holiday testing.",
-   "reach": 2,
-   "skip_rate": 33.3,
-   "avg_watch_s": 18.3,
-   "likes_per_1k": 0.0,
-   "sends_per_1k": 0.0,
-   "saves_per_1k": 0.0,
-   "comments": 0,
-   "ours": "2026-12-30-reel-3",
-   "youtube": null
-  },
-  {
    "id": "18027163883728940",
    "day": "2026-12-30",
    "caption": "Meta Chief calls humans stupid, predicts jobless future.",
-   "reach": 103,
-   "skip_rate": 39.3,
-   "avg_watch_s": 14.1,
+   "reach": 105,
+   "skip_rate": 39.4,
+   "avg_watch_s": 14.0,
    "likes_per_1k": 0.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
@@ -93,17 +79,31 @@
    "youtube": null
   },
   {
-   "id": "18088324352584780",
-   "day": "2026-12-24",
-   "caption": "Mathematicians are asking AI labs to formally present and explain their claimed solutions ",
-   "reach": 11,
-   "skip_rate": 18.2,
-   "avg_watch_s": 14.0,
+   "id": "18092448527566245",
+   "day": "2026-12-30",
+   "caption": "Google hacker stole Gemini code during holiday testing.",
+   "reach": 3,
+   "skip_rate": 66.7,
+   "avg_watch_s": 12.4,
    "likes_per_1k": 0.0,
    "sends_per_1k": 0.0,
    "saves_per_1k": 0.0,
    "comments": 0,
-   "ours": "2026-12-24-reel-3",
+   "ours": "2026-12-30-reel-3",
+   "youtube": null
+  },
+  {
+   "id": "18118462213869176",
+   "day": "2026-12-28",
+   "caption": "Trump warns new chip export bill could make a Taiwan attack inevitable.",
+   "reach": 75,
+   "skip_rate": 48.1,
+   "avg_watch_s": 9.6,
+   "likes_per_1k": 13.3,
+   "sends_per_1k": 0.0,
+   "saves_per_1k": 0.0,
+   "comments": 0,
+   "ours": "2026-12-28-reel-1",
    "youtube": null
   }
  ]

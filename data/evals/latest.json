@@ -1,11 +1,11 @@
 {
- "at": "2026-12-30T23:28:41+00:00",
+ "at": "2026-12-31T18:01:53+00:00",
  "ok": true,
  "suites": [
   {
    "suite": "facts-true",
-   "n": 3415,
-   "passed": 3404,
+   "n": 3489,
+   "passed": 3478,
    "rate": 0.997,
    "bar": 0.97,
    "ok": true,
@@ -22,8 +22,8 @@
   },
   {
    "suite": "facts-broken",
-   "n": 999,
-   "passed": 922,
+   "n": 1016,
+   "passed": 938,
    "rate": 0.923,
    "bar": 0.9,
    "ok": true,
@@ -78,8 +78,8 @@
   },
   {
    "suite": "decency-clean",
-   "n": 544,
-   "passed": 544,
+   "n": 558,
+   "passed": 558,
    "rate": 1.0,
    "bar": 1.0,
    "ok": true,

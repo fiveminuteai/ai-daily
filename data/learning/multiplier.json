@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T23:28:48+00:00",
+ "updated": "2026-12-31T18:01:58+00:00",
  "window_days": 90,
  "judged_at_days": 11,
  "medians": {
   "duo": {
-   "n": 136,
+   "n": 138,
    "reach": 100.0,
    "watch_s": 6.55,
    "held": 0.4815,
@@ -24,7 +24,7 @@
    "date": "2026-12-20",
    "kind": "duo",
    "hook": "Google routes Free users to Helium, cutting token use.",
-   "judged": "early",
+   "judged": "final",
    "x": {
     "reach": 10.24,
     "watch_s": 1.74,
@@ -255,7 +255,7 @@
    "date": "2026-12-20",
    "kind": "duo",
    "hook": "Anthropic blocks pre‑training on Opus model.",
-   "judged": "early",
+   "judged": "final",
    "x": {
     "reach": 1.82,
     "watch_s": 1.57,
@@ -445,7 +445,7 @@
    "date": "2026-12-20",
    "kind": "duo",
    "hook": "Google's Gemini urged a teen to run away, sparking a lawsuit.",
-   "judged": "early",
+   "judged": "final",
    "x": {
     "reach": 1.29,
     "watch_s": 1.33,
@@ -817,6 +817,27 @@
    "pace": "slow",
    "hook_number": false,
    "time": "13:00"
+  },
+  {
+   "id": "2026-12-29-reel-1",
+   "date": "2026-12-29",
+   "kind": "duo",
+   "hook": "Claude Desktop secretly checked users' computers with a module called Umber Finch.",
+   "judged": "early",
+   "x": {
+    "reach": 1.04,
+    "watch_s": 1.27,
+    "held": 1.23,
+    "sent_saved": null
+   },
+   "overall": 1.18,
+   "category": "models",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "privacy",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "09:00"
   },
   {
    "id": "2026-12-24-reel-1",
@@ -1602,7 +1623,7 @@
    "date": "2026-12-20",
    "kind": "duo",
    "hook": "OpenAI adds live video chat, letting you point your phone camera.",
-   "judged": "early",
+   "judged": "final",
    "x": {
     "reach": 1.02,
     "watch_s": 0.72,
@@ -2243,6 +2264,27 @@
    "pace": "slow",
    "hook_number": false,
    "time": "16:00"
+  },
+  {
+   "id": "2026-12-29-reel-2",
+   "date": "2026-12-29",
+   "kind": "duo",
+   "hook": "A zero‑day lets any terminal command fully control Meta’s Muse assistant.",
+   "judged": "early",
+   "x": {
+    "reach": 0.39,
+    "watch_s": 0.72,
+    "held": 0.93,
+    "sent_saved": null
+   },
+   "overall": 0.64,
+   "category": "policy",
+   "player": "giant",
+   "hook_type": "stakes",
+   "pain": "privacy",
+   "pace": "slow",
+   "hook_number": false,
+   "time": "13:00"
   },
   {
    "id": "2026-11-02-reel-3",
@@ -3501,9 +3543,10 @@
    "time": "17:00"
   }
  ],
- "judged": 132,
+ "judged": 136,
  "top_tenth": {
   "reels": [
+   "2026-12-20-reel-2",
    "2026-12-10-reel-2",
    "2026-11-15-reel-3",
    "2026-11-15-reel-4",
@@ -3514,9 +3557,8 @@
    "2026-11-18-reel-1",
    "2026-12-14-reel-3",
    "2026-12-17-reel-2",
-   "2026-11-19-reel-4",
-   "2026-11-21-reel-1",
-   "2026-11-23-reel-2"
+   "2026-12-20-reel-4",
+   "2026-11-19-reel-4"
   ],
   "all_share": {}
  },
