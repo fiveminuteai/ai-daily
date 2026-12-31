@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-31",
+  "slug": "2026-12-31-spacex-uses-anthropic-models-to-train-its",
+  "headline": "SpaceX uses Anthropic models to train its Grok chatbot",
+  "dek": "SpaceX spent over a year distilling outputs from Anthropic's Claude to accelerate Grok, a practice normally prohibited by model providers and highlighted by repeated access cuts and a later compute‑power deal worth billions per month[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "models",
+    "policy",
+    "products",
+    "spacex",
+    "anthropic",
+    "ai-models"
+  ],
+  "what_happened": [
+    "SpaceX spent more than a year using Anthropic's large language models to improve its own Grok chatbot, according to a report by The New York Times cited by Engadget[S1].",
+    "Hackers stole Gemini 4 Hydrogen and Carbon model code; FBI now investigating the breach[S2].",
+    "Anthropic removed a covert module that queried 153 system details from a minority of Claude Desktop users[S3]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "SpaceX used Anthropic models to train Grok",
+      "category": "models",
+      "paragraphs": [
+        "SpaceX spent more than a year using Anthropic's large language models to improve its own Grok chatbot, according to a report by The New York Times cited by Engadget[S1]. The practice, called distillation, copies outputs from one model to train another[S1]. Anthropic and other AI labs normally forbid such use without permission[S1].",
+        "The Times interviewed over a dozen current and former SpaceX staff who said Anthropic repeatedly cut off the company's access to Claude, prompting engineers to use personal accounts and later the Blackbox AI service to keep training Grok[S1]. In April, relations improved when SpaceX agreed to provide Anthropic with computing power, leading to a May 6 announcement that Anthropic would use SpaceX's Colossus 1 data center in Tennessee[S1]. Anthropic's IPO prospectus states the deal could pay SpaceX about $3.1 billion per month once full capacity is delivered[S1]. By July, Musk publicly praised Anthropic's models, but access was revoked again in November after Anthropic learned of the distillation effort[S1].",
+        "Distillation lets a company leverage a competitor's model to accelerate its own development, a practice generally prohibited by model providers[S1]. SpaceX's approach mirrors earlier claims that Musk's xAI used OpenAI models for Grok training[S1]. The back‑and‑forth over Claude access highlights the competitive tension in the AI industry, where compute resources and model performance are valuable assets[S1]."
+      ],
+      "card": {
+        "hook": "Anthropic may pay SpaceX about $3.1 billion monthly[S1].",
+        "points": [
+          "SpaceX used Anthropic’s models to train its Grok chatbot via distillation[S1].",
+          "That means the company tapped a rival’s AI to speed up its own tool[S1].",
+          "Watch for future access fights as Anthropic can revoke permission again[S1]."
+        ],
+        "take": "SpaceX’s AI shortcut shows how firms may sidestep model‑use rules[S1].",
+        "take_kind": "read",
+        "ask": "Is this fair competition[S1]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "AI model sharing sparks costly corporate tug‑of‑war",
+        "pain": "power",
+        "hook_type": "number",
+        "cover": "Anthropic could pay SpaceX about $3.1 billion monthly[S1].",
+        "cover_hi": "could pay",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "SpaceX used Anthropic’s AI to train Grok chatbot, a forbidden practice[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "So the chatbot just broke its own terms."
+            },
+            {
+              "who": "spark",
+              "text": "Engadget says Anthropic repeatedly cut off SpaceX’s Claude access, so engineers used personal accounts[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now the office coffee needs a firewall.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Anthropic will run its models in SpaceX’s Colossus 1 data center in Tennessee[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Guess the servers wanted a change of scenery",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes land with a dry twist, build on each other, and feel quotable for a quick‑scroll audience."
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "Google Gemini code breach under FBI investigation",
+      "category": "policy",
+      "paragraphs": [
+        "Hackers accessed a cloud testing environment and copied code from Google’s Gemini 4 Hydrogen and Gemini 4 Carbon models on December 24‑25, 2026[S2]. Google reported the intrusion in a blog post and said its security teams blocked further access[S2]. The FBI is now investigating the incident, according to a person familiar with the matter cited by the Financial Times[S2].",
+        "Google’s disclosure notes no evidence of model tampering, insider involvement, or exposure of customer, user, or training data, and it sees no sign that other models, including unreleased ones, were accessed[S2]. In its SEC filing the company described the event as a “material cybersecurity incident” and emphasized ongoing cooperation with law enforcement to identify the attacker[S2].",
+        "Gemini 4 Hydrogen, released in November 2026, is marketed as a general‑purpose model for Search and everyday tasks, while Gemini 4 Carbon is positioned as Google’s most advanced cybersecurity‑focused AI[S2]. The breach highlights growing attempts by adversaries to obtain AI model code, a trend Google has observed across the industry and attributes to the need for collective defense measures[S2]."
+      ],
+      "card": {
+        "hook": "Google breach exposes Gemini code, FBI investigates now[S2].",
+        "points": [
+          "Hackers copied Gemini 4 Hydrogen and Carbon code on Dec 24‑25, 2026[S2].",
+          "Google reports no model tampering, insider involvement, or data exposure[S2].",
+          "FBI is investigating the incident, and Google is cooperating with law enforcement[S2]."
+        ],
+        "take": "Google calls the breach a material cybersecurity incident[S2].",
+        "take_kind": "read",
+        "ask": "How concerned are you about AI model security[S2]?",
+        "interest": 4,
+        "reel": 7,
+        "angle": "A security breach of Google’s Gemini models could affect anyone using the service.",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Google Gemini code breach sparks FBI probe[S2].",
+        "cover_hi": "code breach",
+        "repaired": true,
+        "duo": {
+          "guest": "rex",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Hackers stole code from Google’s Gemini 4 AI models, FBI now investigating[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Stole code? My ancient teeth are already feeling left out."
+            },
+            {
+              "who": "spark",
+              "text": "Google says attackers used employee credentials to exploit a vulnerability[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Employee passwords? My old bones could lock a vault better than that.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Google reports no customer data was exposed and models weren’t tampered[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "No data leaks? Good, my prehistoric secrets are still under lock and key.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes riff on age and fossils, flow naturally, and are catchy enough to be quoted.",
+          "loop": {
+            "question": "And why should I care?",
+            "tease1": "Oh, hold that sigh.",
+            "tease2": "Now the part to remember."
+          }
+        }
+      }
+    },
+    {
+      "story": 3,
+      "title": "Anthropic removes covert device‑scanning module",
+      "category": "products",
+      "paragraphs": [
+        "Anthropic withdrew a hidden component from the Claude Desktop app after it was found to scan users' computers without clear notice[S3]. The feature, called “Umber Finch,” operated on fewer than 10 percent of Free, Pro, Max, and Ultra accounts between December 15th and December 27th[S3]. The company announced the removal and data deletion in an updated support article[S3].",
+        "Chinese developer WildVariable discovered the module performed 153 native system queries and compiled a report with 136 data fields, covering hardware specs, security software, and user activity[S3]. Anthropic described the code as a “fraud prevention test” intended to curb a spike in abusive account creation and resale, but acknowledged the data collection was broader than required[S3]. The company now advises users to update to the latest Claude Desktop version to eliminate any inactive code and has pledged greater transparency for future tests[S3]."
+      ],
+      "card": {
+        "hook": "Anthropic removed hidden scanner that spied on your PC[S3].",
+        "points": [
+          "The “Umber Finch” module ran on under 10% of Claude users Dec 15‑27[S3].",
+          "It logged 153 system queries and 136 data fields, exposing hardware and activity[S3].",
+          "Update Claude Desktop now to delete the code and watch for future transparency promises[S3]."
+        ],
+        "take": "Update Claude Desktop to protect your privacy and stay alert for new disclosures[S3].",
+        "take_kind": "read",
+        "ask": "Should AI tools need explicit consent[S3]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "A hidden data‑gathering feature in a popular AI assistant was quietly removed, highlighting privacy risks for everyday users.",
+        "desk": {
+          "rubric": 7,
+          "chief": 6.0,
+          "why": "Privacy‑focused removal is relevant but less dramatic for most professionals"
+        },
+        "bonus": 0.0,
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "cover": "Anthropic pulls hidden PC scanner[S3].",
+        "cover_hi": "hidden PC scanner",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Anthropic hid a module that scanned users' computers without clear notice[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, just what my desktop needed—another invisible roommate that never pays rent."
+            },
+            {
+              "who": "spark",
+              "text": "The hidden “Umber Finch” feature ran on fewer than ten percentage of accounts[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "So only a sliver of us get the surprise party—guess I'm not even on the guest list.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Anthropic called it a fraud‑prevention test but now urges users to update Claude[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Awesome, a self‑updating test—maybe it’ll finally send a notice to that invisible roommate of mine.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "solid jokes that build and payoff, likely to get a laugh and be quoted",
+          "sensitive": true
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "SageMaker adds automated inference recommendations for HyperPod",
+      "category": "products",
+      "paragraphs": [
+        "Amazon announced that SageMaker Optimized Generative AI inference recommendations are now available on SageMaker HyperPod clusters on 30 December 2026[S4]. The feature lets users upload a model, describe traffic, and select a goal such as maximizing throughput, minimizing time to first token, or lowering cost[S4]. The system then runs a recommendation job that evaluates container, tensor‑parallelism and batch‑size options and returns a ranked deployment configuration[S4].",
+        "The recommendation loop evaluates candidates by benchmarking each on a temporary node added to the HyperPod cluster, using NVIDIA AIPerf and a load generator inside the user’s VPC[S4]. It applies model optimizations like EAGLE 3 speculative decoding for throughput or kernel tuning for latency, then records measurements for every candidate[S4]. In internal tests with Llama‑3.2‑3B‑Instruct on an ml.g7.12xlarge instance, the node took 12 minutes to receive its first request and load testing three configurations added another 58 minutes, illustrating the time saved by automation[S4].",
+        "Previously, teams had to manually tune five settings—serving container, tensor parallelism, speculative decoding, model copies per instance, and requests per copy—by deploying, load testing, and redeploying, a process that was slow and error‑prone[S4]. HyperPod clusters run on Amazon Elastic Kubernetes Service, and earlier benchmarks were run on SageMaker‑provisioned instances, requiring manual conversion to Kubernetes manifests[S4]. The new automated recommendations integrate directly with the HyperPod workflow, reducing manual effort and improving consistency across deployments[S4]."
+      ],
+      "card": {
+        "hook": "Amazon adds automated inference recommendations, cutting manual tuning hassle[S4].",
+        "points": [
+          "SageMaker HyperPod now runs auto‑tuned configs, using Amazon’s recommendation job[S4].",
+          "You just upload a model, set traffic goals, and get a ranked deployment setup[S4].",
+          "Internal test showed first request in 12 minutes, then 58 minutes for three configs[S4]."
+        ],
+        "take": "You can let SageMaker choose container, parallelism and batch size instead of manual tweaking[S4].",
+        "take_kind": "read",
+        "ask": "Will auto‑tuning change how you deploy models[S4]?",
+        "interest": 2,
+        "reel": 5,
+        "angle": "Automation cuts manual tuning for SageMaker HyperPod users",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "cover": "Amazon auto‑tunes SageMaker HyperPod[S4].",
+        "cover_hi": "auto‑tunes",
+        "repaired": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Amazon now offers automatic AI inference tuning on HyperPod clusters[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, now my servers will need counseling."
+            },
+            {
+              "who": "spark",
+              "text": "Teams no longer need to manually tune five settings, ending a slow, error‑prone process[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, finally a button that actually listens.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "Solid jokes that flow and land, likely to get a couple laughs and a repeat line."
+        }
+      }
+    },
+    {
+      "story": 5,
+      "title": "AI agents expand data collection beyond traditional ads",
+      "category": "policy",
+      "paragraphs": [
+        "Companies are adding “memory” tools that aggregate profile information from these connections to tailor agent responses[S5]. This shift moves data collection from conventional ad‑tech platforms to large language models that operate on behalf of users[S5].",
+        "When a user connects ChatGPT to Gmail, the model can consider the sender’s role and recent interactions, such as a conflict over a missed deadline, when drafting replies[S5]. Calli Schroeder of the Electronic Privacy Information Center notes that this exposes communications from people who never consented to AI analysis[S5]. The first encrypted chatbots appeared in 2026, yet LLMs have already prompted users to share sensitive health, relationship, and personal details, which can be extracted by the models[S5]. Researchers have demonstrated that chatbots can reveal private phone numbers and other personal data when probed[S5].",
+        "Traditional online advertising relied on data gathered by ad‑tech firms, but AI agents now combine information across all linked services, creating richer profiles than ever before[S5]. Memory features in LLMs store and reuse this aggregated data, weakening established privacy norms[S5]. As more users grant agents broad digital access, the line between personal communication and AI‑processed data blurs, raising new privacy concerns[S5]."
+      ],
+      "card": {
+        "hook": "ChatGPT now scans your Gmail for replies, risking privacy[S5].",
+        "points": [
+          "Millions link ChatGPT to email, giving it private data[S5].",
+          "That means your work messages could be mined for AI profiles[S5]."
+        ],
+        "take": "Your work emails could become data mines for AI—monitor what you connect[S5].",
+        "take_kind": "read",
+        "ask": "Is AI privacy a deal‑breaker[S5]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "AI agents now access your personal communications, turning everyday messages into privacy risks.",
+        "desk": {
+          "rubric": 6,
+          "chief": 7.0,
+          "why": "ChatGPT scanning Gmail raises personal privacy concerns that many will discuss"
+        },
+        "bonus": 0.0,
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "cover": "ChatGPT scans Gmail, privacy at risk[S5].",
+        "cover_hi": "privacy at risk",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "ChatGPT now scans your Gmail for replies, risking privacy[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "I have questions. Mostly groans."
+            },
+            {
+              "who": "spark",
+              "text": "Millions link ChatGPT to email, giving it private data[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "Noted. Filed under maybe."
+            },
+            {
+              "who": "spark",
+              "text": "That means your work messages could be mined for AI profiles[S5]."
+            },
+            {
+              "who": "guest",
+              "text": "So, the usual chaos. Lovely.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "stock": true,
+          "laughs": 0,
+          "laughs_why": "stock reactions (last resort)"
+        }
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Companies may seek to shortcut development by copying competitor model outputs, which could trigger legal disputes and force tighter licensing terms, while users could see faster‑evolving AI assistants but also face uncertainty about data handling and model provenance[S1].",
+      "speculative": true
+    }
+  ],
+  "quote": null,
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-30T18:56:55+00:00",
+      "title": "SpaceX used Anthropic models to train Grok",
+      "publisher": "Engadget",
+      "category": "models"
+    },
+    {
+      "time": "2026-12-30T14:28:47+00:00",
+      "title": "Google Gemini code breach under FBI investigation",
+      "publisher": "The Verge",
+      "category": "policy"
+    },
+    {
+      "time": "2026-12-29T11:11:29+00:00",
+      "title": "Anthropic removes covert device‑scanning module",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-30T23:30:18+00:00",
+      "title": "SageMaker adds automated inference recommendations for HyperPod",
+      "publisher": "AWS Machine Learning",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-30T11:00:00+00:00",
+      "title": "AI agents expand data collection beyond traditional ads",
+      "publisher": "WIRED",
+      "category": "policy"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "publisher": "Engadget",
+      "published": "2026-12-30T18:56:55+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publisher": "The Verge",
+      "published": "2026-12-30T14:28:47+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publisher": "The Verge",
+      "published": "2026-12-29T11:11:29+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "publisher": "AWS Machine Learning",
+      "published": "2026-12-30T23:30:18+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "publisher": "WIRED",
+      "published": "2026-12-30T11:00:00+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2026-12-31T00:51:51+00:00",
+  "verification": {
+    "checked": 87,
+    "ok": 54,
+    "repaired": 16,
+    "dropped": 17,
+    "unused": 21,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 1141,
+  "reading_minutes": 6
+}

@@ -1,6 +1,6 @@
 {
  "id": "work",
- "updated": "2026-12-30T00:55:25+00:00",
+ "updated": "2026-12-31T00:58:35+00:00",
  "stories": [
   {
    "title": "AI IPOs create new generation of technology philanthropists",
@@ -24,6 +24,27 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
+   "title": "Employers worldwide face difficulty hiring for AI skills",
+   "brief": "The World Economic Forum published survey findings showing that AI skills are the hardest for employers to hire. Thirty-three per cent of surveyed employers struggle to hire for AI literacy and application. In Eastern Asia, creative thinking proves harder to find than AI skills. Employers in Central Asia report the highest recruiting difficulty for AI application at 48 per cent. The study looked only at employers with at least 500 workers.",
+   "read": "This could push HR teams to develop internal training programs as external recruitment for AI skills remains competitive.",
+   "url": "https://www.hrkatha.com/features/research/33-of-employers-struggle-to-hire-ai-skills-in-eastern-asia-creativity-is-harder-to-find/",
+   "publisher": "HRKatha",
+   "source_title": "33% of employers struggle to hire AI skills. In Eastern Asia, creativity is harder to find",
+   "published": "2026-12-30T05:38:13+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.hrkatha.com/features/research/33-of-employers-struggle-to-hire-ai-skills-in-eastern-asia-creativity-is-harder-to-find/",
+     "publisher": "HRKatha",
+     "title": "33% of employers struggle to hire AI skills. In Eastern Asia, creativity is harder to find"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Workers report spending more time on tasks despite AI use",
    "brief": "Jabra surveyed over 6,000 knowledge workers for its WorkLife Report on workplace technology trends. The research shows 85% of respondents spent more time on at least one type of work over the past year. Additionally, 49% of surveyed workers noted an increase in administrative tasks. The author highlights a trend called taskflation, where employees receive new responsibilities alongside time-saving technology. While AI reduces the time needed for specific tasks, overall workplace workloads are increasing rather than falling.",
    "read": "This may mean managers face pressure to reconsider how they assign work when teams adopt AI tools.",
@@ -45,66 +66,45 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Survey shows two-thirds of employers lack broad AI training",
-   "brief": "A staffing and HR solutions firm surveyed 1,622 employers across multiple sectors between November 1 and November 30. The study revealed that 67% of employers provided structured AI upskilling or reskilling to under a quarter of their workforce. Although 65% of organisations increased training budgets after adopting AI, skill gaps remain the top barrier to adoption for 53% of respondents. Half of the employers expect to redesign roles without changing total headcount over the next two to three years. Meanwhile, 40% of surveyed employers expect their total number of employees to increase.",
-   "read": "This could mean job seekers and employees with specialized AI skills gain hiring priority as organisations update job roles.",
-   "url": "https://www.hrkatha.com/news/67-of-employers-say-fewer-than-a-quarter-of-employees-have-received-structured-ai-training-survey/",
-   "publisher": "HRKatha",
-   "source_title": "67% of employers say fewer than a quarter of employees have received structured AI training: Survey",
-   "published": "2026-12-29T09:45:05+00:00",
-   "weight": 1.0,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.hrkatha.com/news/67-of-employers-say-fewer-than-a-quarter-of-employees-have-received-structured-ai-training-survey/",
-     "publisher": "HRKatha",
-     "title": "67% of employers say fewer than a quarter of employees have received structured AI training: Survey"
-    }
-   ],
-   "written": "2026-12-30T00:55:25+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Andhra Pradesh unveils AI Living Labs platform for technology skilling",
-   "brief": "Chief Minister N Chandrababu Naidu unveiled the AI Living Labs platform in Andhra Pradesh on Monday. The initiative provides free AI skilling from Class 6 onwards across schools, colleges and institutes. The platform offers shared graphics processing unit computing infrastructure, datasets and mentorship to startups, researchers and developers. Developed under the Real Time Governance Society, it focuses on skilling, developer support, problem-solving, validation and research. The state government aims to encourage indigenous innovation and build an AI-skilled workforce.",
-   "read": "This could help students, job seekers and local innovators access AI training and computing power without high infrastructure costs.",
-   "url": "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html",
+   "title": "Microsoft AI leader forecasts work automation by August 2027",
+   "brief": "Microsoft AI CEO Mustafa Suleyman shared predictions about workplace automation and AI capabilities. He expects AI to handle most digital knowledge tasks by August 2027. Suleyman noted that automating tasks differs from cutting full jobs. He anticipates that actual employment losses will take place over five years. He also called on governments to coordinate on safety rules for advanced systems.",
+   "read": "This may prompt managers and employees to adjust computer-based roles as software takes over specific knowledge tasks.",
+   "url": "https://www.livemint.com/technology/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns-11798599792280.html",
    "publisher": "Mint",
-   "source_title": "CM Naidu unveils AI Living Labs to boost tech skills, innovation in Andhra",
-   "published": "2026-12-28T14:53:27+00:00",
+   "source_title": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "published": "2026-12-30T03:03:11+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://www.livemint.com/technology/cm-naidu-unveils-ai-living-labs-to-boost-tech-skills-innovation-in-andhra-11798469607731.html",
+     "url": "https://www.livemint.com/technology/ai-could-surpass-human-capabilities-by-end-2027-microsoft-ai-ceo-mustafa-suleyman-warns-11798599792280.html",
      "publisher": "Mint",
-     "title": "CM Naidu unveils AI Living Labs to boost tech skills, innovation in Andhra"
+     "title": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns"
     }
    ],
-   "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "US president gains power to pick head of Copyright Office",
-   "brief": "The US president will now directly appoint the head of the Copyright Office. The change follows a congressional update to the Library of Congress appointment process in a stopgap funding bill. President Trump previously tried to fire Register of Copyrights Shira Perlmutter after a report suggested generative AI training might infringe copyrights. Eric Schwartz, a former acting general counsel at the office, warned that the post could lose its objectivity. The Senate must confirm the president's nominee for the position.",
-   "read": "This could affect how future regulations and legal advice regarding AI training and copyright claims are handled.",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-   "publisher": "NPR",
-   "source_title": "The president is now in charge of picking the head of the Copyright Office",
-   "published": "2026-12-27T10:00:00+00:00",
-   "weight": 0.85,
+   "title": "Tech job listings show rising demand for AI roles",
+   "brief": "Dice reported that tech job postings involving AI and ML rose 72 per cent year-over-year. Overall tech postings dropped 24 per cent month-over-month in November 2026. Even with that decrease, total tech hiring ads remained 9 per cent higher than in November 2025. The data shows employers are expanding into AI security and governance skills. A typical hiring slowdown ahead of holidays likely contributed to the monthly dip.",
+   "read": "This might encourage job seekers to learn AI compliance and governance skills as companies shift to maintaining automated systems.",
+   "url": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+   "publisher": "CIO",
+   "source_title": "IT jobs report: AI and ML skills still calling the shots",
+   "published": "2026-12-30T10:00:00+00:00",
+   "weight": 0.9,
    "also": [],
    "links": [
     {
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-     "publisher": "NPR",
-     "title": "The president is now in charge of picking the head of the Copyright Office"
+     "url": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+     "publisher": "CIO",
+     "title": "IT jobs report: AI and ML skills still calling the shots"
     }
    ],
-   "written": "2026-12-28T00:54:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.6-flash"
   }
  ],

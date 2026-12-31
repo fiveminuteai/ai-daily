@@ -1,0 +1,346 @@
+{
+ "at": "2026-12-31T00:58:35+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:0",
+    "fierce-health": "ok:0",
+    "medcity": "ok:1",
+    "kff": "ok:0",
+    "npr-health": "ok:0",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:1",
+    "medicalxpress-ai": "ok:0",
+    "hitconsultant": "ok:5"
+   },
+   "candidates": 7,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Four Clinical Trial Trends Heading into 2027: Execution Modernization, Site Capacity, ICH E6(R3), and AI ROI",
+     "url": "https://hitconsultant.net/2026/12/29/clinical-trial-execution-trends-2027-trialblazer-surpass-ich-e6-r3-ai/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "In Physical Therapy, What Are We Doing With the Time AI Gives Us Back?",
+     "url": "https://hitconsultant.net/2026/12/28/in-physical-therapy-what-are-we-doing-with-the-time-ai-gives-us-back/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "MCP Could Connect Health AI. Can It Make the Data Trustworthy in 2027?",
+     "url": "https://hitconsultant.net/2026/12/28/mcp-could-connect-health-ai-trustworthy-data-bryan-barash/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 14,
+   "dropped": 0
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:4",
+    "krebs": "ok:0",
+    "securityweek": "ok:2",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:8",
+    "register-sec": "ok:3"
+   },
+   "candidates": 17,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "How AI can help federal cyber defenders outpace adversaries",
+     "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+     "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Hidden Claude Code data collector used on less than 10% of users",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 5",
+     "text": "Five United States federal agencies warned that AI lab discoveries threaten common encryption algorithms.",
+     "sources": [
+      "S5"
+     ],
+     "status": "dropped",
+     "problems": [
+      "name 'United' not in cited source",
+      "name 'States' not in cited source"
+     ]
+    }
+   ],
+   "checked": 14,
+   "dropped": 1
+  },
+  {
+   "field": "finance",
+   "feeds": {
+    "cnbc-fin": "ok:2",
+    "businessline": "ok:4",
+    "insurancejournal": "ok:5",
+    "pymnts": "ok:2",
+    "bbc-business": "ok:0",
+    "fortune": "ok:0",
+    "tc-fintech": "ok:0",
+    "fintechtimes": "ok:0"
+   },
+   "candidates": 13,
+   "written": 2,
+   "rejected": [
+    {
+     "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/30/897431.htm",
+     "why": "same event as a brief already shown"
+    },
+    {
+     "title": "Top International Stories of 2026: US-Iran War, Zurich-Beazley Merger, AI",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/30/897414.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Underwriting Profit, Data Centers, AI, Cyberattacks: Top National Stories of 2026",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/30/897379.htm",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 20,
+   "dropped": 0
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:0",
+    "edsurge": "ok:0",
+    "hechinger": "ok:0",
+    "chalkbeat": "ok:0",
+    "the74": "ok:0",
+    "hindu-edu": "ok:8"
+   },
+   "candidates": 8,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Campus hiring’s AI problem is a design problem",
+     "url": "https://www.thehindu.com/education/campus-hirings-ai-problem-is-a-design-problem/article71871722.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Why students need to be able to work on real cloud and AI environments",
+     "url": "https://www.thehindu.com/education/why-students-need-to-be-able-to-work-on-real-cloud-and-ai-environments/article71840490.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "A learning workshop that explores models of learning and collaboration",
+     "url": "https://www.thehindu.com/society/a-learning-workshop-that-explores-modelsoflearningandcollaboration/article69712911.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Looking back at the trends that impacted higher education in the past year",
+     "url": "https://www.thehindu.com/education/looking-back-at-the-trends-that-impacted-higher-education-in-the-past-year/article71841812.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 9,
+   "dropped": 0
+  },
+  {
+   "field": "law",
+   "feeds": {
+    "techpolicy": "ok:1",
+    "eff": "ok:2",
+    "lawnext": "ok:0",
+    "politico-eu": "error:HTTPError",
+    "medianama": "ok:1",
+    "fedscoop": "ok:1",
+    "statescoop": "ok:2",
+    "verge-policy": "ok:2",
+    "ars-policy": "ok:0",
+    "tc-policy": "ok:1"
+   },
+   "candidates": 10,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Meeting the Moment and Building the Future in 2027",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "why": "its first sentence was cut, so the rest has no beginning"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 3",
+     "text": "At least 16 researchers and engineers left major AI labs in 2026 over safety concerns.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states that 'many' left warning about safety concerns, not all 16, and specifically notes that Joshua Achiam did not attribute his departure to safety failings."
+     ]
+    },
+    {
+     "where": "story 3",
+     "text": "However, AI labs continue to face commercial pressure to prioritize speed and profits over safety.",
+     "sources": [
+      "S3"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The claim states commercial pressure as a confirmed fact, whereas the source presents it only as a concern or belief expressed by resigning workers."
+     ]
+    }
+   ],
+   "checked": 15,
+   "dropped": 2
+  },
+  {
+   "field": "work",
+   "feeds": {
+    "computerweekly": "ok:0",
+    "fastcompany": "ok:5",
+    "hrkatha": "ok:5",
+    "bbc-tech": "ok:0",
+    "npr-tech": "ok:1",
+    "cio": "ok:2",
+    "computerworld": "ok:0",
+    "mint-tech": "ok:2",
+    "hindu-tech": "ok:1",
+    "conversation-ai": "ok:0"
+   },
+   "candidates": 16,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Will AI create more work for software engineers rather than take away their jobs?",
+     "url": "https://www.hrkatha.com/news/tools-technology/will-ai-create-more-work-for-software-engineers-rather-than-take-away-their-jobs/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI employees invited to screening of film portraying Sam Altman",
+     "url": "https://www.hrkatha.com/news/openai-employees-invited-to-screening-of-film-portraying-sam-altman/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 21,
+   "dropped": 0
+  },
+  {
+   "field": "science",
+   "feeds": {
+    "nature": "ok:0",
+    "sciencedaily": "ok:2",
+    "mit-ai": "ok:0",
+    "quanta": "ok:0",
+    "techxplore-ml": "ok:6",
+    "physorg": "ok:0"
+   },
+   "candidates": 8,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+     "url": "https://techxplore.com/news/2026-12-musk-zuckerberg-altman-congress-ai.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Hollywood inches toward acceptance of AI",
+     "url": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "OpenAI reveals details on virtual wedding arranged by agents",
+     "url": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 2",
+     "text": "The team trained the AI using 300,000 driving videos and more than 30,000 simulated drives.",
+     "sources": [
+      "S2"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The team did not train the AI using all 300,000 videos; they selected about 1,400 clips from those videos for training."
+     ]
+    }
+   ],
+   "checked": 7,
+   "dropped": 1
+  },
+  {
+   "field": "robotics",
+   "feeds": {
+    "tc-robotics": "ok:1",
+    "tc-transport": "ok:1",
+    "verge-transport": "ok:0",
+    "techxplore-robots": "ok:0",
+    "freightwaves": "ok:1",
+    "robot-news": "ok:10",
+    "electrek": "ok:3",
+    "dronelife": "ok:2",
+    "robohub": "ok:2"
+   },
+   "candidates": 20,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "Robotic lab sets up and runs optics experiments on demand",
+     "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering",
+     "url": "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [
+    {
+     "where": "story 1",
+     "text": "It uses an AI model called WITA-Omni to coordinate spoken responses, gaze, gestures, and microexpressions.",
+     "sources": [
+      "S1"
+     ],
+     "status": "dropped",
+     "problems": [
+      "model check: The source states WITA-Omni coordinates facial expressions, gaze, and gestures, not microexpressions (which are separately produced by artificial facial muscles)."
+     ]
+    }
+   ],
+   "checked": 21,
+   "dropped": 1
+  }
+ ]
+}

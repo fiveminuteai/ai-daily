@@ -1,6 +1,6 @@
 {
  "id": "robotics",
- "updated": "2026-12-30T00:55:25+00:00",
+ "updated": "2026-12-31T00:58:35+00:00",
  "stories": [
   {
    "title": "XPeng aims for humanoid robots to exceed car profits in three to four years",
@@ -49,26 +49,23 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Tesla delivers first Cybercab to private customer",
-   "brief": "Tesla delivered its first Cybercab to Matt Holm, the founder of the Tesla Owners Club of Austin, Texas. The two-seater robotaxi has no steering wheel or pedals. Tesla sells the Cybercab to selected private buyers for $29,990 plus a monthly subscription of $299. The vehicles can only be used in approved areas, including Austin, Dallas, and Miami. The delivery comes while federal regulators investigate whether the vehicle meets safety standards. Elon Musk previously stated the vehicle is designed for ride-hailing rather than private ownership.",
-   "read": "This might mean new challenges for logistics and operations staff managing public and private autonomous vehicle fleets.",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-   "publisher": "TechCrunch",
-   "source_title": "Tesla delivers its first Cybercab to a private customer",
-   "published": "2026-12-23T19:27:01+00:00",
-   "weight": 0.7500000000000001,
-   "also": [
-    "Electrek",
-    "The Verge"
-   ],
+   "title": "Agibot unveils NORA humanoid robot for entertainment",
+   "brief": "Agibot unveiled a concept humanoid robot named NORA in Shanghai on December 29. The machine is 1.74 meters tall, weighs 49 kilograms, and is built for live entertainment and audience interaction. Agibot expects to introduce a market-ready version in 2027. A key challenge for venue operators will be managing how visitor personal information is collected.",
+   "read": "This could offer venue operators a new option for interactive entertainment and promotional displays.",
+   "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+   "publisher": "Robotics & Automation News",
+   "source_title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+   "published": "2026-12-30T19:00:27+00:00",
+   "weight": 1.0,
+   "also": [],
    "links": [
     {
-     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-     "publisher": "TechCrunch",
-     "title": "Tesla delivers its first Cybercab to a private customer"
+     "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+     "publisher": "Robotics & Automation News",
+     "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment"
     }
    ],
-   "written": "2026-12-24T02:52:13+00:00",
+   "written": "2026-12-31T00:58:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
@@ -94,23 +91,23 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "FF EAI Robotics begins pilot production at San Bernardino factory",
-   "brief": "FF EAI Robotics Ecosystem has started pilot production at its new factory in San Bernardino, California. The facility is designed for an eventual annual capacity of 10,000 robots. Pilot production marks a step toward domestic manufacturing, but full-scale capacity has not yet been reached. The factory supports research, prototype construction, production, and testing across multiple robot models. Future manufacturing plans depend on funding, equipment, staffing, and validation of suppliers and processes. FFR has not confirmed when the facility will reach its target capacity.",
-   "read": "This may provide factory and logistics teams with quadruped and inspection robots once full production begins.",
-   "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
-   "publisher": "Robotics & Automation News",
-   "source_title": "FF EAI Robotics begins pilot production at California factory",
-   "published": "2026-12-29T20:03:00+00:00",
-   "weight": 1.0,
+   "title": "Tesla engineers briefly lost access to Anthropic AI model",
+   "brief": "Tesla engineers lost access to Anthropic's Claude AI model for a few days in November. SpaceX engineers secretly used Anthropic's models to train Grok, which violated terms of service. Anthropic complained to SpaceX, causing access to be disabled for both SpaceX and Tesla staff. Tesla regained access days later, while the SpaceX engineers involved were permanently cut off. Tesla had capped employee AI spending at $200 a week, but engineers still preferred Claude.",
+   "read": "This could affect software development workflows for engineers working on autonomous vehicles and robotics.",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+   "publisher": "Electrek",
+   "source_title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "published": "2026-12-30T16:08:42+00:00",
+   "weight": 0.9,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
-     "publisher": "Robotics & Automation News",
-     "title": "FF EAI Robotics begins pilot production at California factory"
+     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+     "publisher": "Electrek",
+     "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report"
     }
    ],
-   "written": "2026-12-30T00:55:25+00:00",
+   "written": "2026-12-31T00:58:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }

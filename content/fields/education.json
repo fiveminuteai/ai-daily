@@ -1,7 +1,28 @@
 {
  "id": "education",
- "updated": "2026-12-30T00:55:25+00:00",
+ "updated": "2026-12-31T00:58:35+00:00",
  "stories": [
+  {
+   "title": "Institutions adopt AI examination tools as cheating concerns persist",
+   "brief": "Governments and private firms are adopting AI tools to monitor examinations and mark student tests. The Delhi High Court ruled in November that using AI tools like ChatGPT to answer examination questions constitutes unfair means. Meanwhile, Accenture withdrew offers to some IIT students after suspected unfair means in online assessments. Venkatraman Umakanth of Meta-i Technologies notes that online proctoring features help control malpractice. However, Umakanth cautions that AI proctoring is not foolproof because students can cheat using external devices. Prof. Shilpa Joshi suggests that universities combine practical projects with oral presentations to deter cheating.",
+   "read": "This could push university staff to rethink high-stakes testing and rely more on in-person oral assessments.",
+   "url": "https://www.thehindu.com/newsletter/thedge/can-ai-tools-prevent-cheating/article71872073.ece",
+   "publisher": "The Hindu",
+   "source_title": "Can AI tools prevent cheating?",
+   "published": "2026-12-30T12:54:00+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.thehindu.com/newsletter/thedge/can-ai-tools-prevent-cheating/article71872073.ece",
+     "publisher": "The Hindu",
+     "title": "Can AI tools prevent cheating?"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "Students must check generative AI answers for mistakes",
    "brief": "Students need to build a new study habit of checking AI answers. Generative AI produces confident, structured text that can be wrong. A suggested framework asks students to verify references and check if cited sources exist. Students should treat an AI response as a first draft rather than a final authority. The approach requires distinguishing evidence from assertion and calculation from approximation.",
@@ -41,27 +62,6 @@
     }
    ],
    "written": "2026-12-28T00:54:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "AI tools cut traditional entry-level coding jobs in India",
-   "brief": "AI tools perform routine coding work that previously required teams of fresh engineering graduates. The shift creates new roles in AI security, governance, and resilience as companies deploy autonomous AI agents. Senior and hybrid roles are expanding in India. Traditional entry-level IT and customer service jobs are visibly shrinking. No Indian university currently prepares students for these new positions.",
-   "read": "This could mean engineering students must learn to audit and debug AI outputs alongside core subjects.",
-   "url": "https://www.thehindu.com/education/ai-jobs-boom-are-indian-engineering-graduates-ready/article71772341.ece",
-   "publisher": "The Hindu",
-   "source_title": "AI jobs boom: are Indian engineering graduates ready?",
-   "published": "2026-12-26T07:48:49+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.thehindu.com/education/ai-jobs-boom-are-indian-engineering-graduates-ready/article71772341.ece",
-     "publisher": "The Hindu",
-     "title": "AI jobs boom: are Indian engineering graduates ready?"
-    }
-   ],
-   "written": "2026-12-30T00:55:25+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }

@@ -1,6 +1,6 @@
 {
  "id": "finance",
- "updated": "2026-12-30T00:55:25+00:00",
+ "updated": "2026-12-31T00:58:35+00:00",
  "stories": [
   {
    "title": "Indian banks seek expanded cyber insurance over AI risk",
@@ -24,6 +24,48 @@
    "written": "2026-12-29T00:43:23+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "WazirX introduces research tool WazirX AI and algo trading",
+   "brief": "WazirX rolled out new products in 2026 including an AI research tool called WazirX AI to evaluate crypto tokens. Company Vice President Rajagopal Menon said AI has become like a crypto butler or co-pilot for investors making decisions. The exchange also introduced automated algo trading, tax reporting, and futures trading. Menon cautioned that crypto remains very volatile and warned that final decisions still rest with users.",
+   "read": "This could prompt retail trading platforms to add AI research assistants while leaving final execution risk with investors.",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/wazirx-consolidates-in-2026-with-new-launches-ai-turning-co-pilot-for-crypto-investors-vp/article71872020.ece",
+   "publisher": "BusinessLine",
+   "source_title": "WazirX consolidates in 2026 with new launches; AI turning 'co-pilot' for crypto investors: VP",
+   "published": "2026-12-30T09:45:09+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/wazirx-consolidates-in-2026-with-new-launches-ai-turning-co-pilot-for-crypto-investors-vp/article71872020.ece",
+     "publisher": "BusinessLine",
+     "title": "WazirX consolidates in 2026 with new launches; AI turning 'co-pilot' for crypto investors: VP"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Experienced AI users rely on models for financial choices",
+   "brief": "PYMNTS Intelligence reported that experienced users increasingly rely on AI models to guide money decisions. A survey of 2,226 U.S. adults found 31% of veteran users consider generative AI essential for managing banking. Only 13% of newcomers view the technology as essential for their personal finances. Experienced users often turn to platforms like ChatGPT and Google's Gemini before opening a banking app. The report noted financial firms face an opening to supply trusted data and human escalation controls.",
+   "read": "This might drive banks to connect their financial data to external AI models as consumers consult them before banking apps.",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/",
+   "publisher": "PYMNTS",
+   "source_title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
+   "published": "2026-12-30T22:02:56+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/",
+     "publisher": "PYMNTS",
+     "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   },
   {
    "title": "Federal Reserve shifts policy as Wall Street weighs AI spending",
@@ -61,48 +103,6 @@
      "url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
      "publisher": "Insurance Journal",
      "title": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats"
-    }
-   ],
-   "written": "2026-12-30T00:55:25+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
-  },
-  {
-   "title": "Financial firms face higher cyber risks from AI tools",
-   "brief": "Financial companies face increasing pressure as hackers use AI to spot software vulnerabilities. Insurers Allstate, MetLife and Athene reported cybersecurity incidents in December. Principal Financial experienced a nearly two-week outage that disrupted retirement accounts. The chief executive officers of Allstate and Principal Financial said AI aided the malicious attacks. BofA Global Research analysts noted that the speed and scale of attacks force banks to rethink their defenses.",
-   "read": "This may force financial institutions to spend more money updating old computer systems to protect customer funds.",
-   "url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
-   "publisher": "Insurance Journal",
-   "source_title": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?",
-   "published": "2026-12-28T13:17:57+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
-     "publisher": "Insurance Journal",
-     "title": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?"
-    }
-   ],
-   "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Banks accelerate encryption replacements after AI models expose code flaws",
-   "brief": "Banks are speeding up migrations to post-quantum encryption after AI research exposed mathematical weaknesses in internet Security codes. Anthropic and OpenAI separately identified these vulnerabilities while testing unreleased AI models. JPMorganChase aims to move parts of its operations to the new encryption standard by July 1, 2027. Switching could cost the global banking industry 12 billion to 25 billion dollars, according to Boston Consulting Group estimates. A European Banking Authority survey found only 8% of European banks currently have an operational migration plan.",
-   "read": "This may require banking and payments institutions to redirect capital away from new product development to fund complex encryption overhauls.",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/",
-   "publisher": "PYMNTS",
-   "source_title": "Anthropic and OpenAI Put Banks on the Encryption Clock",
-   "published": "2026-12-29T21:04:30+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/",
-     "publisher": "PYMNTS",
-     "title": "Anthropic and OpenAI Put Banks on the Encryption Clock"
     }
    ],
    "written": "2026-12-30T00:55:25+00:00",

@@ -1,7 +1,31 @@
 {
  "id": "cybersecurity",
- "updated": "2026-12-30T00:55:25+00:00",
+ "updated": "2026-12-31T00:58:35+00:00",
  "stories": [
+  {
+   "title": "Google says hackers stole Gemini 4 code in cloud breach",
+   "brief": "Alphabet reported that an attacker breached a cloud testing environment on December 24 and 25. The intruder used a compromised employee credential to access the standalone system. Google confirmed the theft of code from two public AI models named Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no evidence of model tampering or unauthorized access to customer data. Google has not disclosed the specific vulnerability or whether attackers used AI tools.",
+   "read": "This may remind security teams to secure employee credentials and isolate test cloud environments holding proprietary AI model assets.",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "publisher": "BleepingComputer",
+   "source_title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "published": "2026-12-29T15:00:16+00:00",
+   "weight": 1.2,
+   "also": [
+    "CyberScoop",
+    "SecurityWeek"
+   ],
+   "links": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "publisher": "BleepingComputer",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "Mistral AI warns users of breach in Vibe sandbox environments",
    "brief": "Mistral AI notified customers about a security breach affecting its temporary Vibe sandboxes. Unidentified attackers accessed a limited number of sandboxes created on November 3 and 4. The company asked affected customers to revoke or rotate credentials used in those environments. Compromised data might include source code, uploaded files, and session history. Mistral AI stated that the unauthorized access was contained within hours and affected sandboxes were decommissioned.",
@@ -24,29 +48,6 @@
    "written": "2026-12-29T00:43:23+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Palo Alto Networks plans to acquire Terra Security",
-   "brief": "Palo Alto Networks announced plans to acquire Terra Security to add offensive testing capabilities to its defense platform. The platform runs groups of AI agents to test web applications, networks, and cloud services. These agents identify exploitable attack paths and can apply temporary virtual patches. Calcalist reported that Palo Alto Networks will pay $550 million for the startup. The transaction is expected to close in the fiscal third quarter of 2027, subject to customary conditions.",
-   "read": "This could help security teams automatically identify and temporarily block complex attack paths across connected systems.",
-   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-   "publisher": "CyberScoop",
-   "source_title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-   "published": "2026-12-23T16:55:31+00:00",
-   "weight": 1.2,
-   "also": [
-    "SecurityWeek"
-   ],
-   "links": [
-    {
-     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-     "publisher": "CyberScoop",
-     "title": "Palo Alto Networks to buy offensive AI security startup Terra Security"
-    }
-   ],
-   "written": "2026-12-25T00:59:16+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.5-flash"
   },
   {
    "title": "Hackers exploit maximum severity flaw in ByteDance UI-TARS AI agent",
@@ -87,27 +88,6 @@
     }
    ],
    "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Orlando Health confirms IT disruption caused by ARTEX AI attack",
-   "brief": "Orlando Health confirmed a cyberattack involving the AI-enabled hacking tool ARTEX forced IT systems offline on December 20. The healthcare system purposefully disconnected select technology systems to protect patients, staff, and operations. Staff switched to pen and paper records while emergency rooms remained open. The organization partially restored access to its MyChart patient portal On Thursday. Orlando Health believes the cyberattack has been contained as of Saturday. The organization has not disclosed how attackers gained access or if data was stolen.",
-   "read": "",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "publisher": "BleepingComputer",
-   "source_title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "published": "2026-12-26T16:49:38+00:00",
-   "weight": 1.2,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-     "publisher": "BleepingComputer",
-     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
-    }
-   ],
-   "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   }

@@ -1,6 +1,6 @@
 {
  "id": "science",
- "updated": "2026-12-30T00:55:25+00:00",
+ "updated": "2026-12-31T00:58:35+00:00",
  "stories": [
   {
    "title": "Skoltech AI builds 3D rock models from unannotated scans",
@@ -66,6 +66,27 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "KAIST autonomous driving AI wins Innovation Prize in challenge",
+   "brief": "Researchers at KAIST built an AI system that learned to drive by observing human drivers. To prepare training materials, the software created 3D road maps and labeled objects automatically. The system evaluated candidate paths to avoid collisions before selecting a trajectory. This integrated pipeline earned the Innovation Prize in the AlpaSim E2E Closed Loop Challenge 2026.",
+   "read": "This could help researchers train autonomous vehicles safely for rare road emergencies using simulated environments.",
+   "url": "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+   "publisher": "Tech Xplore",
+   "source_title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+   "published": "2026-12-29T14:00:05+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+     "publisher": "Tech Xplore",
+     "title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Researchers test AI chatbot persuasion on false beliefs",
    "brief": "Natasha Goel and colleagues tested how AI chatbots influence false beliefs held by 1,730 American citizens. Five minutes of conversation with a chatbot powered by GPT-4o led 29 percent of participants to change their minds. The chatbot proved most persuasive when participants believed they were speaking with a human expert. The authors note that low public credibility of AI itself could limit its real-world effectiveness.",
    "read": "This might help Social scientists understand how interactive software influences public false beliefs.",
@@ -80,27 +101,6 @@
      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
      "publisher": "ScienceDaily",
      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
-    }
-   ],
-   "written": "2026-12-28T00:54:35+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "FOLBench uses first-order logic to evaluate open-ended AI text",
-   "brief": "Gosuddin Kamaruddin Siddiqi created FOLBench to evaluate open-ended AI text using formal logic. The framework fine-tunes a Phi-3.5-mini model to translate English text into first-order logic formulas. It builds semantic graphs and compares candidate text against ground truth using deterministic code. Tests on ConjNLI and AMR-LE showed it detected subtle logical flips that word-overlap metrics missed. Siddiqi notes formal logic will not replace human judgment for creative writing or tone.",
-   "read": "This may offer computer science researchers a deterministic method to evaluate factual reasoning in text.",
-   "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
-   "publisher": "Tech Xplore",
-   "source_title": "First-order logic offers a new way to evaluate open-ended AI responses",
-   "published": "2026-12-24T14:00:06+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
-     "publisher": "Tech Xplore",
-     "title": "First-order logic offers a new way to evaluate open-ended AI responses"
     }
    ],
    "written": "2026-12-28T00:54:35+00:00",

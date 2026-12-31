@@ -1,6 +1,6 @@
 {
  "id": "law",
- "updated": "2026-12-30T00:55:25+00:00",
+ "updated": "2026-12-31T00:58:35+00:00",
  "stories": [
   {
    "title": "Federal agencies consider introducing agentic AI to handle routine tasks",
@@ -24,6 +24,27 @@
    "checker": "gemini:gemini-3.5-flash"
   },
   {
+   "title": "Five governors propose framework for frontier AI regulation",
+   "brief": "Five Democratic governors proposed a framework to regulate advanced AI development on 30 December 2026. Mikie Sherrill, Josh Shapiro, Matt Meyer, Abigail Spanberger and Wes Moore called for mandatory risk disclosures and emergency shutdown powers. Their five principles also demand corporate liability for harms, human control over model development, and independent safety testing. The governors argued state action is necessary because federal oversight is lacking following recent cyberattacks. However, critics assert that regulating AI could stifle innovation and create national security risks.",
+   "read": "This could lead to state-level emergency shutdowns of AI systems following severe cyberattacks.",
+   "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/",
+   "publisher": "StateScoop",
+   "source_title": "‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development",
+   "published": "2026-12-30T18:56:25+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/",
+     "publisher": "StateScoop",
+     "title": "‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Trump will allow AI chip export control bill to become law",
    "brief": "President Donald Trump says he will not sign the Export Controls Modernization Act of 2026 but will allow it to become law. Congress passed the legislation to restrict China's access to advanced AI chips. The bill bans sales of Nvidia's advanced Blackwell chips to China and requires companies to verify chip locations before exporting. Trump claims the legislation is misguided and will cause serious damage to US relations with China. The bill automatically becomes law 10 days after reaching the president's desk if unsigned while Congress is in session.",
    "read": "This could affect how tech vendors and compliance teams monitor international exports of high-end hardware for AI systems.",
@@ -38,27 +59,6 @@
      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
      "publisher": "The Verge",
      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
-    }
-   ],
-   "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "California updates risk assessment process for government generative AI tools",
-   "brief": "The California Department of Technology released Technology Letter 26-04 to update statewide risk assessments for generative AI. The framework evaluates AI applications across five factors, including data types, decision influence, public safety, public exposure, and technical capabilities. State departments must document risks and obtain sign-offs from business sponsors, information security officers, and CIOs. Agencies no longer need to submit low-risk assessments to the central department but must keep records for audits. California has previously secured discounted access to ChatGPT Enterprise and Claude for state and local government entities.",
-   "read": "This may change how state agencies document compliance and assess risk when deploying generative AI systems.",
-   "url": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
-   "publisher": "StateScoop",
-   "source_title": "California revises AI oversight rules as agencies prepare for emerging technologies",
-   "published": "2026-12-28T13:00:00+00:00",
-   "weight": 0.9,
-   "also": [],
-   "links": [
-    {
-     "url": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
-     "publisher": "StateScoop",
-     "title": "California revises AI oversight rules as agencies prepare for emerging technologies"
     }
    ],
    "written": "2026-12-29T00:43:23+00:00",
@@ -87,25 +87,25 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Democrats prepare tech and AI regulation plans for the new Congress",
-   "brief": "Democratic lawmakers plan to advance tech and AI legislation starting January 3rd after winning congressional majorities. They intend to push legislation to President Donald Trump's desk and open oversight investigations. Planned inquiries target operations at the Department of Government Efficiency and actions involving Nvidia. It remains uncertain whether passed legislation will be signed by the president.",
-   "read": "This may signal increased legislative oversight and new compliance requirements for technology companies under the incoming congressional majority.",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "publisher": "The Verge",
-   "source_title": "A guide to Congress’ big plans for Big Tech",
-   "published": "2026-12-29T13:00:00+00:00",
-   "weight": 0.7500000000000001,
+   "title": "California updates risk assessment process for government generative AI tools",
+   "brief": "The California Department of Technology released Technology Letter 26-04 to update statewide risk assessments for generative AI. The framework evaluates AI applications across five factors, including data types, decision influence, public safety, public exposure, and technical capabilities. State departments must document risks and obtain sign-offs from business sponsors, information security officers, and CIOs. Agencies no longer need to submit low-risk assessments to the central department but must keep records for audits. California has previously secured discounted access to ChatGPT Enterprise and Claude for state and local government entities.",
+   "read": "This may change how state agencies document compliance and assess risk when deploying generative AI systems.",
+   "url": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
+   "publisher": "StateScoop",
+   "source_title": "California revises AI oversight rules as agencies prepare for emerging technologies",
+   "published": "2026-12-28T13:00:00+00:00",
+   "weight": 0.9,
    "also": [],
    "links": [
     {
-     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-     "publisher": "The Verge",
-     "title": "A guide to Congress’ big plans for Big Tech"
+     "url": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/",
+     "publisher": "StateScoop",
+     "title": "California revises AI oversight rules as agencies prepare for emerging technologies"
     }
    ],
-   "written": "2026-12-30T00:55:25+00:00",
+   "written": "2026-12-29T00:43:23+00:00",
    "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.5-flash"
+   "checker": "gemini:gemini-3.6-flash"
   }
  ],
  "removed": [
