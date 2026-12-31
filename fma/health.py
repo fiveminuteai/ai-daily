@@ -52,6 +52,11 @@ def _bgm_check(r, name: str, reel: dict) -> None:
     sc = (q or {}).get("show")           # 29 Dec 2026: the studio picture check (fma/show.py)
     if sc and not sc.get("ok"):
         r.fail("media", f"{name}: the picture doesn't show what the voice says: {'; '.join(sc.get('faults') or [])[:300]}")
+    seen = (q or {}).get("seen")         # 31 Dec 2026: the same, looked at in the finished file (fma/onscreen.py)
+    if seen and not seen.get("ok"):
+        from .onscreen import WARN_ONLY
+        missed = ", ".join(f"{m['number']} at {m['at']}s" for m in seen.get("missed") or [])[:200]
+        (r.warn if WARN_ONLY else r.fail)("media", f"{name}: a number is not on screen while it is said: {missed}")
 
 
 def _voice_check(r, name: str, reel: dict) -> None:

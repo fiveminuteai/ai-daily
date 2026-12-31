@@ -491,6 +491,20 @@ def remotion_render(post: dict, section: dict, pl: dict, audio: Path, out: Path)
         shutil.rmtree(job, ignore_errors=True)
 
 
+def seen_on_file(video: Path, tl: dict, rec: Path) -> None:
+    """31 Dec 2026: the finished file looked at 10 times a second (fma/onscreen.py): is each number Spark says up
+    while it is said? Written beside the plan check's answer as "seen"; never stops or changes the Reel."""
+    import json
+    try:
+        from . import onscreen
+        seen = onscreen.check(video, tl)
+        if seen is not None:
+            rec.write_text(json.dumps({**json.loads(rec.read_text(encoding="utf-8")), "seen": seen}), encoding="utf-8")
+    except Exception as exc:  # noqa: BLE001  (a check must never stop a Reel)
+        import logging
+        logging.getLogger(__name__).warning("on-screen check failed to run: %s", exc)
+
+
 def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: list[tuple], guest: str = "doubt",
              renderer: str = "auto") -> Path:
     """renderer: "auto" (Remotion when installed, else Python), "remotion" (fail if it fails) or "python"."""
@@ -559,6 +573,7 @@ def duo_reel(post: dict, section: dict, n: int, site: dict, out: Path, script: l
             remotion_render(post, section, pl, sound, out)
             for p in (music, vo, fx, sound):
                 p.unlink(missing_ok=True)
+            seen_on_file(out, timeline(post, section, pl), rec)
             return out
         except Exception as exc:  # noqa: BLE001
             if renderer == "remotion":

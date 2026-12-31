@@ -7,11 +7,16 @@ python ../channel-library/lib.py add AREA "Five Minute AI" "what went wrong" "th
 Run the first before each step of a new Reel, Short or film, and give its list to whoever writes or draws. After any mistake, run the second the same day, and add a row to `docs/LESSONS.md`.
 (The shared library is on the laptop, at Projects/AI/channel-library. Its rules: START-HERE.md there.)
 
+- This channel's learnings page (rebuilt by `lib.py pages`): `../channel-library/channels/five-minute-ai.md`; every channel
+  together: `../channel-library/ALL-LEARNINGS.md` (parts 1-3 first). Add lessons with `--found pavan|check|session|viewer`.
 - Pavan's orders for every channel: `../channel-lead/CHANNEL-MANDATE.md`; platform rules: `../CHANNEL-SAFETY-RULES.md`.
 - This channel's own lessons: `docs/LESSONS.md` (read before any build); monetisation state: `docs/MONETISATION-READINESS.md`.
 - Live checks on every Reel (29 Dec 2026): sound measured line by line (`fma/bgm.per_line`), the key object on screen
   when named (`fma/duo_reel.key_object`), the studio picture check (`fma/show.py`, a copy of the library's
   showcheck.py), and the cover look-alike guard (`fma/cover.py`). The daily health check fails on any of them.
+- 31 Dec 2026 (Pavan: "don't take anything for granted"): the finished file is looked at 10 times a second
+  (`fma/onscreen.py`, after every Remotion render, record key `seen`): each number Spark says must be up for 3 of
+  the 5 samples after its word. WARN only until a clean week of real Reels; then set `WARN_ONLY = False`.
 - Site, AI by field (31 Dec 2026): a field bar under the masthead on every page (the way in on a phone), fields first on
   the home page, and each brief has its own page `/ai-in/<field>/<slug>/` with its own share card. Share buttons (phone share
   sheet, or plain links on a computer; no third-party scripts) on posts, stories, fields and briefs. Briefs that leave the
