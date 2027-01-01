@@ -23,6 +23,11 @@ Run the first before each step of a new Reel, Short or film, and give its list t
   picker (tabs, remembered on the device in localStorage, plain links without JS) showing three brief cards each with Share,
   then This week. Posts get an "In this post" contents list and a share strip at the end. Masthead and field bar are one
   sticky block. The old "Night Signal" design is in git history (before this commit).
+  Same day, Pavan asked for the animation back: the home page's top band is now a night-to-dawn sky (always dark)
+  where each of today's stories is a star in its topic colour and the streamlines swirl around the stars; pointing at a
+  story in "In today's post" lights its star. The sky has its own strip above the headline on every screen size, so
+  nothing moves behind text. Phone budget: no warm-up loop, ~200 particles, 30 fps, pauses while scrolling; 6x-throttled
+  check showed no long tasks.
 - Site, AI by field (31 Dec 2026): a field bar under the masthead on every page (the way in on a phone), fields first on
   the home page, and each brief has its own page `/ai-in/<field>/<slug>/` with its own share card. Share buttons (phone share
   sheet, or plain links on a computer; no third-party scripts) on posts, stories, fields and briefs. Briefs that leave the

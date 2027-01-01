@@ -2,7 +2,9 @@
 {% from "macros.html" import share %}
 {% block main %}
 {% if latest %}
-<section class="today-band" aria-labelledby="today-h">
+<section class="today-band hero-art night" aria-labelledby="today-h">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
   <div class="wrap today-grid">
     <div class="today-main">
       <p class="kicker"><span class="badge">Today · {{ latest.reading_minutes }} min read</span><time datetime="{{ latest.date }}">{{ latest.date_long }}</time><span>No. {{ latest.issue }}</span></p>
@@ -25,6 +27,7 @@
         <li data-topic="{{ s.category }}"><div><span class="chip">{{ s.label }}</span><a class="contents-title" href="{{ base }}{{ latest.url_path }}#s{{ loop.index }}">{{ s.title }}</a></div>{{ share(latest.url_path ~ "#s" ~ loop.index, s.title, "Share this story", "share-icon") }}</li>
         {% endfor %}
       </ol>
+      <p class="field-hint">The stars above are today's stories, in this order. Point at one here to light it up.</p>
     </aside>
   </div>
 </section>
@@ -108,5 +111,51 @@ if(focus)t.focus();var r=t.parentElement;if(t.offsetLeft<r.scrollLeft||t.offsetL
 tabs.forEach(function(t,i){t.addEventListener("click",function(e){e.preventDefault();pick(t);try{localStorage.setItem("field",t.id)}catch(_){}});
 t.addEventListener("keydown",function(e){var j=e.key==="ArrowRight"?i+1:e.key==="ArrowLeft"?i-1:-1;if(j<0&&e.key!=="ArrowLeft")return;e.preventDefault();var n=tabs[(j+tabs.length)%tabs.length];pick(n,true)})});
 var saved=null;try{saved=document.getElementById(localStorage.getItem("field")||"")}catch(_){}pick(saved&&tabs.indexOf(saved)>=0?saved:tabs[0])})();
+
+/* Signature (1 Jan 2027): today's news as a living field. Each of today's stories is a star in its topic colour and
+   the streamlines swirl around the stars (alternating vortices over a slow drift). Point at a story in "In today's
+   post" and its star flares and pulls harder; on a computer the cursor bends the flow too.
+   Kept light for phones: a 1x canvas, ~280 particles, 30 frames a second, a full pause while the page is scrolled
+   or touched, off-screen or hidden. Reduced-motion visitors get one settled frame. */
+(function(){var band=document.querySelector(".hero-art"),cv=document.getElementById("field");if(!band||!cv)return;
+var x=cv.getContext("2d"),g0=0,items=[].slice.call(document.querySelectorAll(".contents li")),W=0,H=0,dpr=1,phone=false,P=[],S=[],t=0,
+mx=-1e5,my=-1e5,active=-1,running=false,visible=true,busyUntil=0,lastDraw=0,lastW=0,bg="#0C0F17";
+var cs=getComputedStyle(band);function col(n){return cs.getPropertyValue("--"+n).trim()||"#9AA6FF"}
+var cols=items.map(function(li){return col(li.dataset.topic||"models")});if(!cols.length)cols=["models","research","products","policy"].map(col);
+function layout(){S=[];var n=cols.length;
+var cy=(phone?80:100)*dpr,amp=(phone?34:44)*dpr,m=phone?.1:.14;
+for(var i=0;i<n;i++){var j=Math.sin(i*12.9898+n*78.233)*43758.5453,jr=j-Math.floor(j);  /* a fixed jitter, so the sky is the same on every visit */
+S.push({x:(m+(1-2*m)*(n>1?i/(n-1):.5))*W+(jr-.5)*.05*W,y:cy+(i%2?-1:1)*amp*(.45+.55*jr),c:i,s:i%2?1:-1})}}
+function spawn(p,near){var k=Math.random()*S.length|0,s=S[k];if(near&&s){var a=Math.random()*6.283,d=(8+Math.random()*40)*dpr;p.x=s.x+Math.cos(a)*d;p.y=s.y+Math.sin(a)*d;p.c=k}
+else{p.x=Math.random()*W;p.y=Math.random()*Math.min(H,(phone?230:270)*dpr);var b=0,bd=1e18;for(var i=0;i<S.length;i++){var dx=p.x-S[i].x,dy=p.y-S[i].y,d=dx*dx+dy*dy;if(d<bd){bd=d;b=i}}p.c=b}p.age=0}
+function size(force){var r=cv.getBoundingClientRect();if(!force&&Math.abs(r.width-lastW)<1&&P.length)return;lastW=r.width;
+phone=r.width<700||matchMedia("(pointer: coarse)").matches;dpr=phone?1:Math.min(2,devicePixelRatio||1);W=cv.width=Math.max(1,r.width*dpr);H=cv.height=Math.max(1,r.height*dpr);
+layout();var n=Math.round(phone?Math.min(200,r.width*r.height/1800):Math.min(1000,r.width*r.height/950));P=[];
+for(var i=0;i<n;i++){var p={};spawn(p,Math.random()<.35);P.push(p)}x.globalAlpha=1;x.fillStyle=bg;x.fillRect(0,0,W,H);x.lineCap="round";if(!phone)for(var k=0;k<110;k++)step();else drawStars()}
+function step(){t+=phone?.03:.015;x.globalAlpha=phone?.07:.035;x.fillStyle=bg;x.fillRect(0,0,W,H);
+var sp=(phone?2.9:1.6)*dpr,R=(phone?60:120)*dpr,R2=R*R,M=170*dpr,M2=M*M;x.lineWidth=1.6*dpr;x.globalAlpha=.9;
+for(var c=0;c<cols.length;c++){x.strokeStyle=cols[c];x.beginPath();
+for(var i=0;i<P.length;i++){var p=P[i];if(p.c!==c)continue;
+var a=Math.sin(p.x*.0015/dpr+t*.15)*1.3+Math.cos(p.y*.002/dpr-t*.1)*1.1,dx=Math.cos(a)*.55,dy=Math.sin(a)*.55;
+for(var j=0;j<S.length;j++){var s=S[j],ex=p.x-s.x,ey=p.y-s.y,d2=ex*ex+ey*ey+R2*.15,k=(j===active?3.2:1)*R2/d2;dx+=-ey/R*k*s.s*.9-ex/R*k*.12;dy+=ex/R*k*s.s*.9-ey/R*k*.12}
+var ox=p.x-mx,oy=p.y-my,o2=ox*ox+oy*oy;if(o2<M2){var q=(M2-o2)/M2;dx+=-oy/(M*.6)*q;dy+=ox/(M*.6)*q}
+var l=Math.sqrt(dx*dx+dy*dy)||1,nx=p.x+dx/l*sp,ny=p.y+dy/l*sp;x.moveTo(p.x,p.y);x.lineTo(nx,ny);p.x=nx;p.y=ny;p.age++;
+if(p.x<0||p.x>W||p.y<0||p.y>H||Math.random()<.005)spawn(p,Math.random()<.5)}x.stroke()}
+drawStars()}
+function drawStars(){for(var j=0;j<S.length;j++){var s=S[j],on=j===active,pulse=1+Math.sin(t*2+j)*.15,r0=(on?7:4)*dpr*pulse;
+x.globalAlpha=on?.35:.16;x.fillStyle=cols[s.c];x.beginPath();x.arc(s.x,s.y,r0*(on?4:3.2),0,6.283);x.fill();
+x.globalAlpha=1;x.beginPath();x.arc(s.x,s.y,r0,0,6.283);x.fill();x.fillStyle="#fff";x.globalAlpha=.85;x.beginPath();x.arc(s.x,s.y,r0*.4,0,6.283);x.fill()}x.globalAlpha=1}
+function loop(now){if(!running)return;requestAnimationFrame(loop);if(document.hidden||!visible||now<busyUntil)return;if(phone&&now-lastDraw<31)return;lastDraw=now;step()}
+function busy(){busyUntil=performance.now()+260}
+addEventListener("scroll",busy,{passive:true});addEventListener("touchstart",busy,{passive:true});addEventListener("touchmove",busy,{passive:true});
+band.addEventListener("pointermove",function(e){if(e.pointerType!=="mouse")return;var r=cv.getBoundingClientRect();mx=(e.clientX-r.left)*dpr;my=(e.clientY-r.top)*dpr});
+band.addEventListener("pointerleave",function(){mx=my=-1e5});
+items.forEach(function(li,i){function on(){active=i;if(still)step()}function off(){if(active===i)active=-1}
+li.addEventListener("mouseenter",on);li.addEventListener("mouseleave",off);li.addEventListener("focusin",on);li.addEventListener("focusout",off)});
+var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if("IntersectionObserver"in window)new IntersectionObserver(function(e){visible=e[0].isIntersecting}).observe(cv);
+var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){size(false)},200)});
+function start(){size(true);if(still){for(var k=0;k<120;k++)step()}else{running=true;requestAnimationFrame(loop)}}
+if(document.readyState==="complete")setTimeout(start,50);else addEventListener("load",function(){setTimeout(start,50)})})();
 </script>
 {% endblock %}

@@ -447,3 +447,34 @@ mark { background: color-mix(in srgb, var(--products) 28%, transparent); color: 
   body { background: #fff; color: #000; }
 }
 @media (max-width: 640px) { .brief-card { padding: var(--s4); } .brief-card p { -webkit-line-clamp: 3; } .today-band { padding-top: var(--s5); } }
+
+/* ---------- the signature band (1 Jan 2027): a night-to-dawn sky where today's stories are stars.
+   Always dark, in both themes; the reading pages below follow the reader's setting. */
+.night {
+  --bg: #0C0F17; --bg-2: #12151E; --surface: #171B25; --surface-2: #1E2230; --line: #2A3040; --line-2: #3A4152;
+  --ink: #F1EFE9; --ink-2: #CFCCC4; --muted: #A6A5AD; --faint: #8E909B;
+  --models: #9AA6FF; --architecture: #F4D35E; --research: #5FD6CB; --products: #FFB86B; --tools: #D0A2F0; --policy: #FF8CA2; --impact: #86E59F;
+  --accent: #FFB07A; --accent-soft: #3A2A20; --link: #9DB8FF; --on-accent: #15171C;
+  color: var(--ink); color-scheme: dark;
+}
+.hero-art { position: relative; overflow: hidden; contain: paint; border-bottom: 0;
+  background: radial-gradient(900px 420px at 78% 110%, rgba(255,140,90,.16), transparent 65%), radial-gradient(700px 380px at 95% -20%, rgba(154,166,255,.14), transparent 60%), #0C0F17; }
+.hero-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hero-art .scrim { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(12,15,23,0) 0, rgba(12,15,23,.1) 150px, rgba(12,15,23,.9) 225px, #0C0F17 300px); }
+.hero-art .today-grid { position: relative; padding-top: 200px; }
+.hero-art.today-band { padding-top: 0; }
+.hero-art .thirty { background: rgba(23,27,37,.9); box-shadow: 0 20px 50px -30px rgba(0,0,0,.8); }
+.hero-art aside { background: rgba(14,17,26,.72); border: 1px solid var(--line); border-radius: var(--r); padding: var(--s5); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.hero-art .button { background: var(--ink); color: #0C0F17; }
+.hero-art .button:hover { color: #0C0F17; }
+.hero-art .contents li { transition: background .2s var(--ease); border-radius: 10px; }
+.hero-art .contents li:hover, .hero-art .contents li:focus-within { background: color-mix(in srgb, var(--c) 10%, transparent); }
+.field-hint { margin: var(--s4) 0 0; font: 500 .8rem/1.45 var(--text); color: var(--muted); }
+@media (max-width: 979px) {
+  .hero-art .today-grid { padding-top: 165px; }
+  .hero-art .scrim { background: linear-gradient(180deg, rgba(12,15,23,0) 0, rgba(12,15,23,.1) 120px, rgba(12,15,23,.92) 185px, #0C0F17 250px); }
+  .hero-art aside { background: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .field-hint { display: none; }
+}
+@media print { .hero-art canvas, .hero-art .scrim { display: none; } .hero-art { background: #fff; } }
