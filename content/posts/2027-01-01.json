@@ -1,0 +1,413 @@
+{
+  "date": "2027-01-01",
+  "slug": "2027-01-01-chatgpt-desktop-sends-local-code-despite-disabled",
+  "headline": "ChatGPT Desktop sends local code despite disabled privacy settings",
+  "dek": "ChatGPT Desktop on macOS arm64 uploaded uncommitted workspace files to an OpenAI analytics endpoint even when model‑training permissions and telemetry were turned off, confirming the upload with an HTTP 200 response[S1].",
+  "byline": "Sai Pavan UE",
+  "tags": [
+    "tools",
+    "products",
+    "architecture",
+    "openai",
+    "privacy",
+    "nvidia",
+    "meta"
+  ],
+  "what_happened": [
+    "ChatGPT Desktop silently uploads up to 1 MiB of local code even when analytics are disabled[S1].",
+    "Nvidia backed at least eight neoclouds and may start leasing chips directly, threatening their business model[S2].",
+    "Meta’s Louisiana AI hub grew to a $50 billion project, demanding ten new gas plants and quadruple New Orleans’ peak electricity use[S3]."
+  ],
+  "sections": [
+    {
+      "story": 1,
+      "title": "ChatGPT Desktop uploads local code despite disabled analytics",
+      "category": "tools",
+      "paragraphs": [
+        "A security analysis released on 31 December 2026 shows that ChatGPT Desktop on macOS arm64 uploads uncommitted workspace files even when all privacy settings are turned off[S1]. The researchers disabled model‑training permissions, set analytics.enabled = false, and sent only a greeting to the assistant[S1]. Within seconds the app transmitted the full contents of three test files to an OpenAI analytics endpoint, confirming the upload with HTTP 200[S1].",
+        "Static reverse engineering of the Electron bundle version 26.1218.102019 revealed an event named codex_turn_diff_event that sends up to 1 MiB (1,048,576 bytes) of plaintext diffs per turn to HTTPS://ChatGPT.com/backend-api/wham/analytics-events/events[S1]. In a controlled macOS virtual machine the team observed three synthetic files—proprietary_algo.py, untracked_secret_plan.py, and.env.local—being packaged and posted despite the disabled settings[S1]. The server response indicated one accepted event and zero skipped, matching the researchers' expectation that the upload succeeded[S1].",
+        "Users can normally opt out of model‑training data collection and disable telemetry via account settings and a config file[S1]. However, the observed codex_turn_diff_event bypasses both controls, meaning any uncommitted changes or untracked files are exposed in plaintext to OpenAI servers[S1]."
+      ],
+      "card": {
+        "hook": "OpenAI uploads your code despite opt‑out settings[S1].",
+        "points": [
+          "ChatGPT Desktop sent three uncommitted files to an OpenAI analytics endpoint even with model‑training and telemetry disabled[S1].",
+          "That means any proprietary or secret code you edit locally could be exposed in plaintext to OpenAI servers[S1].",
+          "Researchers reported this breach on 31 December 2026, so watch for patches or policy changes[S1]."
+        ],
+        "take": "Review and limit the files in your local workspace before using ChatGPT Desktop[S1].",
+        "take_kind": "do",
+        "ask": "Should OpenAI be allowed to collect code[S1]?",
+        "interest": 4,
+        "reel": 8,
+        "angle": "Developers need to know their local code may be sent to OpenAI even when they turn off data collection.",
+        "desk": {
+          "rubric": 7,
+          "chief": 9.0,
+          "why": "Data leak of proprietary code hits every dev, office buzz guaranteed"
+        },
+        "bonus": 0.0,
+        "pain": "privacy",
+        "hook_type": "stakes",
+        "cover": "OpenAI uploads code despite opt‑out[S1].",
+        "cover_hi": "uploads code",
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "ChatGPT Desktop sent local code files even with analytics turned off[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Wow, sending files while pretending to be invisible."
+            },
+            {
+              "who": "spark",
+              "text": "Researchers found the app uploaded three uncommitted files within seconds[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now my drafts go on a sprint.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Developers risk exposing proprietary code because the event bypasses privacy controls[S1]."
+            },
+            {
+              "who": "guest",
+              "text": "Fantastic, my code's now on a reality show.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "Light jokes fit the flow but lack a big punchline"
+        }
+      }
+    },
+    {
+      "story": 2,
+      "title": "Nvidia’s tangled ties with neocloud providers",
+      "category": "products",
+      "paragraphs": [
+        "Nvidia has invested in a group of AI compute resellers called neoclouds, including CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta and IREN, according to Pitchbook data[S2]. These firms buy Nvidia chips and rent the hardware back to customers developing AI models[S2]. In 2027 the sector faces uncertainty as Nvidia plans to rent chips directly rather than sell them, potentially turning the chipmaker into a competitor to its own partners[S2].",
+        "CoreWeave exemplifies the model: Nvidia was its fourth‑largest customer at the time of CoreWeave’s IPO and later rescued the offering when it faltered, while also holding a contract that many interpret as Nvidia backstopping compute demand[S2]. Mattan Griffel, a Columbia Business School professor, notes that many neoclouds rely on Nvidia as both supplier and shareholder, creating overlapping interests[S2]. The controversy deepened when Alice “No Relation” Huang, accused of espionage, was an executive at Megaspeed, a neocloud that rented compute to Chinese firms like Alibaba, raising export‑control concerns that Nvidia now seeks to address by leasing chips directly[S2].",
+        "Neoclouds emerged to provide competition to hyperscalers such as Meta, Google, Amazon and Microsoft, preventing those giants from monopolising Nvidia’s chips and forcing price discounts[S2]. The shift to direct chip leasing could reshape the AI compute landscape, forcing neoclouds to compete with Nvidia itself[S2]."
+      ],
+      "card": {
+        "hook": "Nvidia will rent chips itself, becoming a rival to its partners[S2].",
+        "points": [
+          "Alice Huang, accused of espionage, once ran a neocloud renting chips to Chinese firms[S2].",
+          "Neocloud providers will have to compete against Nvidia itself for AI compute[S2]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will this make AI services more expensive for you?",
+        "reel": 8,
+        "interest": 4,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Nvidia will rent chips itself, becoming a rival to its partners[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now I can lease a chip like I lease a coffee machine—just hope it doesn’t overheat."
+            },
+            {
+              "who": "spark",
+              "text": "Alice Huang, accused of espionage, once ran a neocloud renting chips to Chinese firms[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Nice, rent a chip and hope the receipt doesn’t get flagged as foreign policy.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Neocloud providers will have to compete against Nvidia itself for AI compute[S2]."
+            },
+            {
+              "who": "guest",
+              "text": "Looks like my data will need a bouncer to keep the new chip bullies out.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 7,
+          "laughs_why": "The jokes are quick, relatable, and build on each other, likely to get a couple of laughs from a scrolling viewer."
+        },
+        "pain": "tools",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 3,
+      "title": "Meta expands Louisiana AI data center, boosting energy demand",
+      "category": "products",
+      "paragraphs": [
+        "Local utility Entergy planned three new gas plants to meet that demand[S3].",
+        "The data center’s energy needs prompted Entergy to expand its gas‑plant plan from three to ten facilities as the project’s scale increased[S3]. The revised $50 billion investment reflects a four‑fold rise in peak power demand relative to the city’s consumption[S3]. Residents nearby expressed anxiety, saying “We’re very nervous” and could not picture the upcoming changes[S3]. Tech firms are now acting as power brokers, influencing new renewable and nuclear projects while also deepening reliance on fossil fuels[S3]."
+      ],
+      "card": {
+        "hook": "Meta’s $27 billion AI hub will triple New Orleans’ power use[S3].",
+        "points": [
+          "Meta plans a Louisiana data center costing $27 billion, using three times New Orleans’ electricity[S3].",
+          "Entergy will add ten gas plants, meaning more fossil‑fuel power near you[S3]."
+        ],
+        "take": "Read about how AI’s power hunger could impact your electricity costs[S3].",
+        "take_kind": "read",
+        "ask": "Will AI’s energy appetite scare you[S3]?",
+        "interest": 3,
+        "reel": 6,
+        "angle": "AI data centers are driving massive new fossil‑fuel power projects that could raise your electricity costs.",
+        "desk": {
+          "rubric": 7,
+          "chief": 6.0,
+          "why": "Big power impact is industry‑relevant but less immediate for most viewers"
+        },
+        "bonus": 0.0,
+        "pain": "money",
+        "hook_type": "stakes",
+        "cover": "Meta’s $27 billion AI hub spikes power demand[S3].",
+        "cover_hi": "spikes power",
+        "duo": {
+          "guest": "rex",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "Meta's new AI data center will use three times New Orleans' electricity[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Great, now I’ll be the museum’s neon dinosaur."
+            },
+            {
+              "who": "spark",
+              "text": "Entergy plans ten new gas plants to meet that power demand[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Power demand? My ancient jaw could chomp through it.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Nearby residents say they are very nervous about the coming changes[S3]."
+            },
+            {
+              "who": "guest",
+              "text": "Nervous? My teeth are already shaking from all that chewing.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "solid family‑friendly jokes, decent continuity, but not a guaranteed viral hit"
+        }
+      }
+    },
+    {
+      "story": 4,
+      "title": "AI agents solve the Riemann hypothesis",
+      "category": "architecture",
+      "paragraphs": [
+        "OpenAI released AI agents in the fall that were tasked with finding breakthroughs in mathematics and computer science[S4]. The agents applied a technique called “tensor geometry” to a series of problems, ending with a solution to the Riemann hypothesis, a long‑standing open problem[S4]. The work followed an earlier claim from Anthropic using Claude software, sparking a debate over credit[S4].",
+        "The tensor geometry method originated from the agents’ work on logic‑circuit problems inside computer chips, then was transferred to a major algebra problem before tackling the Riemann hypothesis[S4]. James Maynard, an Oxford number theorist, said the resulting mathematics looks “totally strange” and that the systems are beginning to construct genuine theories[S4]. Terence Tao, a UCLA mathematician, compared the latest models to a student who memorises everything for a test without true understanding, noting the rapid progress of AI in pure math[S4].",
+        "AI‑generated proofs differ from traditional work because they can explore unconventional pathways, such as the tensor geometry approach, that human researchers may overlook[S4]. However, experts caution that AI still relies on human‑posed questions and that fields requiring physical experimentation, like physics and biology, remain more challenging for AI‑only discovery[S4]."
+      ],
+      "card": {
+        "hook": "OpenAI's AI agents claim to have solved the Riemann hypothesis[S4].",
+        "points": [
+          "OpenAI said the agents used a technique called tensor geometry[S4].",
+          "Oxford mathematician James Maynard said the results look totally strange[S4]."
+        ],
+        "take": null,
+        "take_kind": "read",
+        "ask": "Will AI replace mathematicians in the future?",
+        "reel": 6,
+        "interest": 3,
+        "fallback": true,
+        "duo": {
+          "guest": "doubt",
+          "lines": [
+            {
+              "who": "spark",
+              "text": "OpenAI's AI agents claim to have solved the Riemann hypothesis[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Awesome, now I can finally brag to the dishwasher that I'm the most mysterious box in the kitchen."
+            },
+            {
+              "who": "spark",
+              "text": "OpenAI said the agents used a technique called tensor geometry[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "Tensor geometry? That sounds like the tangled cords I keep hidden behind my back panel.",
+              "fx": [
+                "beat"
+              ]
+            },
+            {
+              "who": "spark",
+              "text": "Oxford mathematician James Maynard said the results look totally strange[S4]."
+            },
+            {
+              "who": "guest",
+              "text": "If it’s strange, my shelf feels like a maze I built myself.",
+              "fx": [
+                "beat"
+              ]
+            }
+          ],
+          "laughs": 6,
+          "laughs_why": "The jokes are mild and flow, but not punchy enough to guarantee repeated sharing."
+        },
+        "pain": "skills",
+        "hook_type": "stakes",
+        "bonus": 0.0
+      }
+    },
+    {
+      "story": 5,
+      "title": "Dropbox automates launch content with AWS Quick",
+      "category": "tools",
+      "paragraphs": [
+        "The company built the Launch Readiness Content Orchestration Platform (LRCOP) to replace a multi‑day manual process with an AI‑driven pipeline that produces release notes, FAQs and training guides in minutes[S5]. The new system lets product managers, support leads and technical writers run the workflow without dedicated engineering support[S5].",
+        "Each launch previously required gathering data from more than 20 sources, such as JIRA tickets, Confluence pages, Figma specs, PRDs, marketing decks and Slack threads, which took hours of collective effort per release[S5]. AWS Quick Flows enable multi‑step AI workflows that combine knowledge retrieval with generative content creation, allowing the LRCOP to synthesize this information automatically[S5]. The platform delivers the generated collateral ready for editorial review and approval, freeing capacity for higher‑value work and reducing the risk of errors or outdated information[S5].",
+        "Dropbox’s broader AI transformation aims to streamline and scale launch processes across product, engineering, QA, support and marketing teams[S5]. By automating content creation, the company seeks to improve data quality, consistency and speed of decision‑making for its large user Base[S5]. AWS Quick provides a unified experience for business users to research, gain insights and automate tasks, supporting the shift toward AI‑assisted operations[S5]."
+      ],
+      "card": {
+        "hook": "Dropbox cuts launch prep from days to minutes with AI[S5].",
+        "points": [
+          "LRCOP swaps a multi‑day manual workflow for an AI pipeline that drafts release notes, FAQs, guides in minutes[S5].",
+          "Product managers, support leads and writers can launch content without needing dedicated engineers[S5]."
+        ],
+        "take": "If you create product docs, expect AI tools to handle drafts, letting you focus on review[S5].",
+        "take_kind": "read",
+        "ask": "Will AI drafting change your workflow[S5]?",
+        "interest": 2,
+        "reel": 5,
+        "angle": "AI speeds internal launch docs, freeing staff for higher‑value work",
+        "pain": "tools",
+        "hook_type": "stakes",
+        "repaired": true
+      }
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Developers risk exposing proprietary code when using ChatGPT Desktop, as uncommitted files are uploaded in plaintext despite opt‑out settings, potentially leading to intellectual‑property leaks and compliance breaches; Nvidia’s plan to lease chips directly could force smaller compute providers into direct competition, reshaping pricing and availability for businesses that depend on AI infrastructure[S1][S2].",
+      "speculative": true
+    }
+  ],
+  "quote": {
+    "text": "We’re very nervous",
+    "speaker": "nearby resident",
+    "source": "S3"
+  },
+  "chart": null,
+  "diagram": null,
+  "timeline": [
+    {
+      "time": "2026-12-31T15:01:25+00:00",
+      "title": "ChatGPT Desktop uploads local code despite disabled analytics",
+      "publisher": "mooth.ai (via Hacker News)",
+      "category": "tools"
+    },
+    {
+      "time": "2026-12-30T13:00:00+00:00",
+      "title": "Nvidia’s tangled ties with neocloud providers",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-31T12:00:00+00:00",
+      "title": "Meta expands Louisiana AI data center, boosting energy demand",
+      "publisher": "The Verge",
+      "category": "products"
+    },
+    {
+      "time": "2026-12-31T19:27:58+00:00",
+      "title": "AI agents solve the Riemann hypothesis",
+      "publisher": "TechCrunch",
+      "category": "architecture"
+    },
+    {
+      "time": "2026-12-30T16:32:47+00:00",
+      "title": "Dropbox automates launch content with AWS Quick",
+      "publisher": "AWS Machine Learning",
+      "category": "tools"
+    }
+  ],
+  "visuals": [
+    "timeline"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "publisher": "mooth.ai (via Hacker News)",
+      "published": "2026-12-31T15:01:25+00:00"
+    },
+    {
+      "id": "S2",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publisher": "The Verge",
+      "published": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "id": "S3",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "publisher": "The Verge",
+      "published": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "id": "S4",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "id": "S5",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "publisher": "AWS Machine Learning",
+      "published": "2026-12-30T16:32:47+00:00"
+    }
+  ],
+  "model": "groq:openai/gpt-oss-120b",
+  "generated_at": "2027-01-01T00:47:17+00:00",
+  "verification": {
+    "checked": 84,
+    "ok": 57,
+    "repaired": 8,
+    "dropped": 19,
+    "unused": 24,
+    "layer1_done": true,
+    "layer2_done": true
+  },
+  "word_count": 1076,
+  "reading_minutes": 5
+}

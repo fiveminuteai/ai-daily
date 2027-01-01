@@ -1,7 +1,28 @@
 {
  "id": "education",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-01T00:52:33+00:00",
  "stories": [
+  {
+   "title": "Delhi High Court upholds penalty for students using AI tools in exams",
+   "brief": "The Delhi High Court upheld penalties against four Delhi Technological University students who used AI tools during examinations. Delhi Technological University cancelled all end-term examination papers and failed the four BTech students caught in May 2026. The court ruled on November 19 that AI-generated answers conferred an unfair advantage as unauthorized external assistance. In a separate incident, Accenture withdrew campus selections at several IITs citing suspected recruitment malpractice. The Union Education Ministry subsequently sought details from the IITs while allegations remained under examination.",
+   "read": "This could mean university students face strict academic penalties and legal validation of anti-cheating rules when using AI during exams.",
+   "url": "https://www.thehindu.com/education/the-crisis-of-trust-in-evaluation-in-the-ai-era/article71868102.ece",
+   "publisher": "The Hindu",
+   "source_title": "The crisis of trust in evaluation in the AI era",
+   "published": "2026-12-31T06:53:27+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.thehindu.com/education/the-crisis-of-trust-in-evaluation-in-the-ai-era/article71868102.ece",
+     "publisher": "The Hindu",
+     "title": "The crisis of trust in evaluation in the AI era"
+    }
+   ],
+   "written": "2027-01-01T00:52:33+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Institutions adopt AI examination tools as cheating concerns persist",
    "brief": "Governments and private firms are adopting AI tools to monitor examinations and mark student tests. The Delhi High Court ruled in November that using AI tools like ChatGPT to answer examination questions constitutes unfair means. Meanwhile, Accenture withdrew offers to some IIT students after suspected unfair means in online assessments. Venkatraman Umakanth of Meta-i Technologies notes that online proctoring features help control malpractice. However, Umakanth cautions that AI proctoring is not foolproof because students can cheat using external devices. Prof. Shilpa Joshi suggests that universities combine practical projects with oral presentations to deter cheating.",
@@ -43,7 +64,10 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
+  }
+ ],
+ "removed": [],
+ "past": [
   {
    "title": "Shanghai researchers present autonomous laboratory platform AutoDNA",
    "brief": "Researchers from Shanghai Jiao Tong University presented an Agentic laboratory platform called AutoDNA in Nature. The system uses AI agents to perform complex physical experiments in a lab. Agentic AI can command pipettes, heat tubes, read fluorescence, and interpret results. These automated tasks previously required human researchers with years of training.",
@@ -64,10 +88,7 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  }
- ],
- "removed": [],
- "past": [
+  },
   {
    "title": "AI tools cut traditional entry-level coding jobs in India",
    "brief": "AI tools perform routine coding work that previously required teams of fresh engineering graduates. The shift creates new roles in AI security, governance, and resilience as companies deploy autonomous AI agents. Senior and hybrid roles are expanding in India. Traditional entry-level IT and customer service jobs are visibly shrinking. No Indian university currently prepares students for these new positions.",

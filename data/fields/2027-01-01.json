@@ -1,0 +1,128 @@
+{
+ "at": "2027-01-01T00:52:33+00:00",
+ "fields": [
+  {
+   "field": "healthcare",
+   "feeds": {
+    "stat": "ok:0",
+    "stat-tech": "ok:0",
+    "fierce-health": "ok:0",
+    "medcity": "ok:0",
+    "kff": "ok:0",
+    "npr-health": "ok:0",
+    "bbc-health": "ok:0",
+    "hc-innovation": "ok:1",
+    "medicalxpress-ai": "ok:0",
+    "hitconsultant": "ok:5"
+   },
+   "candidates": 6,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Four Clinical Trial Trends Heading into 2027: Execution Modernization, Site Capacity, ICH E6(R3), and AI ROI",
+     "url": "https://hitconsultant.net/2026/12/29/clinical-trial-execution-trends-2027-trialblazer-surpass-ich-e6-r3-ai/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "In Physical Therapy, What Are We Doing With the Time AI Gives Us Back?",
+     "url": "https://hitconsultant.net/2026/12/28/in-physical-therapy-what-are-we-doing-with-the-time-ai-gives-us-back/",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "MCP Could Connect Health AI. Can It Make the Data Trustworthy in 2027?",
+     "url": "https://hitconsultant.net/2026/12/28/mcp-could-connect-health-ai-trustworthy-data-bryan-barash/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 8,
+   "dropped": 0
+  },
+  {
+   "field": "cybersecurity",
+   "feeds": {
+    "bleeping": "ok:4",
+    "krebs": "ok:0",
+    "securityweek": "ok:4",
+    "therecord": "ok:0",
+    "cyberscoop": "ok:6",
+    "register-sec": "ok:3"
+   },
+   "candidates": 17,
+   "written": 3,
+   "rejected": [
+    {
+     "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+     "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "How AI can help federal cyber defenders outpace adversaries",
+     "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 24,
+   "dropped": 0
+  },
+  {
+   "field": "finance",
+   "error": "LLMError: all providers failed: gemini: gemini HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n] | gemini: HTTPSConnectionPool(host='generativelangua"
+  },
+  {
+   "field": "education",
+   "feeds": {
+    "insidehighered": "ok:0",
+    "edsurge": "ok:0",
+    "hechinger": "ok:0",
+    "chalkbeat": "ok:0",
+    "the74": "ok:0",
+    "hindu-edu": "ok:9"
+   },
+   "candidates": 9,
+   "written": 1,
+   "rejected": [
+    {
+     "title": "Campus hiring’s AI problem is a design problem",
+     "url": "https://www.thehindu.com/education/campus-hirings-ai-problem-is-a-design-problem/article71871722.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "AI jobs boom: are Indian engineering graduates ready?",
+     "url": "https://www.thehindu.com/education/ai-jobs-boom-are-indian-engineering-graduates-ready/article71772341.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "Why students need to be able to work on real cloud and AI environments",
+     "url": "https://www.thehindu.com/education/why-students-need-to-be-able-to-work-on-real-cloud-and-ai-environments/article71840490.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    },
+    {
+     "title": "A learning workshop that explores models of learning and collaboration",
+     "url": "https://www.thehindu.com/society/a-learning-workshop-that-explores-modelsoflearningandcollaboration/article69712911.ece",
+     "why": "not about AI in this field, or nothing usable written"
+    }
+   ],
+   "entries": [],
+   "checked": 7,
+   "dropped": 0
+  },
+  {
+   "field": "law",
+   "error": "LLMError: out of time for this run"
+  },
+  {
+   "field": "work",
+   "error": "LLMError: out of time for this run"
+  },
+  {
+   "field": "science",
+   "error": "LLMError: out of time for this run"
+  },
+  {
+   "field": "robotics",
+   "error": "LLMError: out of time for this run"
+  }
+ ]
+}

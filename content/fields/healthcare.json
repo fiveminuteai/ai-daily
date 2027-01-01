@@ -1,6 +1,6 @@
 {
  "id": "healthcare",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-01T00:52:33+00:00",
  "stories": [
   {
    "title": "UT Medical Branch deploys 22 AI agents across clinical workflows",
@@ -45,6 +45,30 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "XiFin acquires ImageMover to link clinical workflows with billing",
+   "brief": "XiFin, Inc. acquired ImageMoverMD, Inc., including its Workflow Services platform, technology, and intellectual property. ImageMover is now a wholly owned subsidiary, though financial terms remain undisclosed. The purchase pairs ImageMover Clinical Documentation tools with XiFin Empower AI revenue cycle management system. This integration reaches upstream to capture billing elements directly during point-of-care services. Former ImageMover CEO Kevin Houlihan joined XiFin as General Manager, Digital Health Technology. The companies also advocate for the Main Street Pharmacy Access Act to establish Medicare Part B reimbursement for pharmacist care.",
+   "read": "This may help pharmacy staff capture billing data during care and reduce manual re-entry into health records.",
+   "url": "https://hitconsultant.net/2026/12/30/xifin-acquires-imagemover-pharmacy-clinical-workflow-medical-billing/",
+   "publisher": "HIT Consultant",
+   "source_title": "XiFin Acquires ImageMover to Expand Pharmacy Clinical Workflow and Medical Billing Solutions",
+   "published": "2026-12-30T05:29:56+00:00",
+   "weight": 0.45000000000000007,
+   "also": [],
+   "links": [
+    {
+     "url": "https://hitconsultant.net/2026/12/30/xifin-acquires-imagemover-pharmacy-clinical-workflow-medical-billing/",
+     "publisher": "HIT Consultant",
+     "title": "XiFin Acquires ImageMover to Expand Pharmacy Clinical Workflow and Medical Billing Solutions"
+    }
+   ],
+   "written": "2027-01-01T00:52:33+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  }
+ ],
+ "removed": [],
+ "past": [
+  {
    "title": "Kaiser nurses dispute AI use in staffing and call centers",
    "brief": "Nurses at Kaiser Permanente in California are disputing management over the use of AI in hospital units and call centers. Intensive care nurse Angela Karanja-Schmid says an Epic AI scheduling tool chronically understaffs hospital units. Karanja-Schmid claims this understaffing delays pain medicine treatments and increases patient falls. Call center nurse Pa Vue states a Nexidia application secretly collects nurse tone and sentiment data. Vue adds that Kaiser uses low-quality AI scores to counsel nurses during performance reviews.",
    "read": "This may lead healthcare staff to challenge AI scheduling and monitoring systems that affect patient safety and performance evaluations.",
@@ -64,10 +88,7 @@
    "written": "2026-12-26T01:00:05+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  }
- ],
- "removed": [],
- "past": [
+  },
   {
    "title": "Hospitals expand clinical AI tools while confronting documentation errors",
    "brief": "Cleveland Clinic rolled out an ambient AI scribe to more than 4,000 ambulatory clinicians within four months. In a CHIME survey, 93% of participating healthcare organizations reported using AI in clinical or operational workflows. Yet only 16% of those using AI had fully documented procedures to monitor models after deployment.",

@@ -1,6 +1,6 @@
 {
  "id": "cybersecurity",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-01T00:52:33+00:00",
  "stories": [
   {
    "title": "Google says hackers stole Gemini 4 code in cloud breach",
@@ -50,23 +50,44 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Hackers exploit maximum severity flaw in ByteDance UI-TARS AI agent",
-   "brief": "Attackers are actively exploiting a critical flaw in ByteDance's open-source UI-TARS AI agent. The vulnerability, CVE-2026-81735, allows remote command execution without authentication. Pluto Security reported the issue in June, but ByteDance failed to publish the patch to npm. ByteDance later archived the UI-TARS project on November 9. A second DNS rebinding security issue in the software also remains unpatched.",
-   "read": "This might require IT staff to remove affected UI-TARS servers or switch them to stdio mode.",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "publisher": "BleepingComputer",
-   "source_title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "published": "2026-12-29T19:17:32+00:00",
-   "weight": 1.2,
+   "title": "Google adds cryptanalysis safeguards to Gemini AI models",
+   "brief": "Google added safeguards to its Gemini Carbon and Neon AI models to prevent breaking cryptographic algorithms. The company also plans to update its AI usage policy to prohibit such activities. Anthropic CEO Dario Amodei confirmed The company thwarted cyberattacks around the time of a Google breach. Anthropic found no evidence of data theft or model compromise. Florida healthcare provider Orlando Health took IT systems offline following an attack involving an AI tool named Artex. The organization believes it contained the incident.",
+   "read": "This may mean security teams can continue using Gemini models for legitimate defensive work like post-quantum cryptography migration.",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "publisher": "SecurityWeek",
+   "source_title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "published": "2026-12-31T10:47:21+00:00",
+   "weight": 1.1,
    "also": [],
    "links": [
     {
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-     "publisher": "BleepingComputer",
-     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+     "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+     "publisher": "SecurityWeek",
+     "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor"
     }
    ],
-   "written": "2026-12-30T00:55:25+00:00",
+   "written": "2027-01-01T00:52:33+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "US agencies name cryptographic algorithms vulnerable to AI discoveries",
+   "brief": "US government agencies identified cryptographic algorithms that organizations should prioritize replacing due to recent AI discoveries. The NSA, CISA, NIST, ONCD, and ODNI issued a joint statement recommending immediate action. The Digital Signature Algorithm, deprecated Diffie-Hellman groups, and elliptic curve pairing-based cryptography are most vulnerable. Agencies also urged faster migration away from specific prime-field elliptic curves like P-256. NIST plans to phase out quantum-vulnerable public-key cryptography by 2032. OpenAI and Anthropic previously stated their discoveries pose no immediate public threat.",
+   "read": "This could force IT staff to thoroughly inventory their cryptographic infrastructure to locate vulnerable algorithms like DSA.",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "publisher": "SecurityWeek",
+   "source_title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "published": "2026-12-31T08:33:19+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+     "publisher": "SecurityWeek",
+     "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries"
+    }
+   ],
+   "written": "2027-01-01T00:52:33+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
@@ -94,6 +115,48 @@
  ],
  "removed": [],
  "past": [
+  {
+   "title": "Virginia governor declares state of emergency over AI cyberattacks",
+   "brief": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday due to escalating cyberattacks fueled by AI. The declaration authorizes up to $12 million in funding and activates the Virginia National Guard. Recent cyberattacks targeted Virginia unemployment systems, the Department of Social Services, and a third-party vendor. An executive order warned that AI increases attack speed, scale, and effectiveness beyond existing state response capabilities. The declaration allows state agencies to bypass normal procurement rules for cybersecurity services. Virginia is at least the fifth state to declare an emergency over AI cyberattacks this month.",
+   "read": "This could force security teams to automate their defenses to withstand rapid AI-driven intrusion frameworks.",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "publisher": "BleepingComputer",
+   "source_title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "published": "2026-12-31T20:56:54+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "publisher": "BleepingComputer",
+     "title": "Virginia declares state of emergency over escalating AI cyberattacks"
+    }
+   ],
+   "written": "2027-01-01T00:52:33+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Hackers exploit maximum severity flaw in ByteDance UI-TARS AI agent",
+   "brief": "Attackers are actively exploiting a critical flaw in ByteDance's open-source UI-TARS AI agent. The vulnerability, CVE-2026-81735, allows remote command execution without authentication. Pluto Security reported the issue in June, but ByteDance failed to publish the patch to npm. ByteDance later archived the UI-TARS project on November 9. A second DNS rebinding security issue in the software also remains unpatched.",
+   "read": "This might require IT staff to remove affected UI-TARS servers or switch them to stdio mode.",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "publisher": "BleepingComputer",
+   "source_title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "published": "2026-12-29T19:17:32+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "publisher": "BleepingComputer",
+     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+    }
+   ],
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Orlando Health confirms IT disruption caused by ARTEX AI attack",
    "brief": "Orlando Health confirmed a cyberattack involving the AI-enabled hacking tool ARTEX forced IT systems offline on December 20. The healthcare system purposefully disconnected select technology systems to protect patients, staff, and operations. Staff switched to pen and paper records while emergency rooms remained open. The organization partially restored access to its MyChart patient portal On Thursday. Orlando Health believes the cyberattack has been contained as of Saturday. The organization has not disclosed how attackers gained access or if data was stolen.",

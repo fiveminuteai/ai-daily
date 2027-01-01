@@ -1,0 +1,421 @@
+{
+ "date": "2027-01-01",
+ "started_at": "2027-01-01T00:15:40+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 5.1,
+   "items": 663,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 6
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 5
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 10
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 1
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 2
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 9
+    },
+    "github": {
+     "status": "ok",
+     "items": 18
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.5,
+   "stories": 210,
+   "editor": true,
+   "top": [
+    {
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "score": 6.94,
+     "interest": 7.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "mooth.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "score": 6.41,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "2026’s biggest power play",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "score": 5.65,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI is coming up with math that even experts find strange",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "score": 5.44,
+     "interest": 7.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "The year AI hacked it all",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "score": 5.4,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "How to get the AI pop-ups in your Google Docs to go away",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "score": 5.23,
+     "interest": 6.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "score": 5.2,
+     "interest": 6.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "score": 5.04,
+     "interest": 4.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "github.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Dropbox transforms product launch process with AWS Quick",
+     "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+     "score": 4.95,
+     "interest": 5.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": true
+    },
+    {
+     "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+     "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+     "score": 4.8,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "score": 4.57,
+     "interest": 6.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+     "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+     "score": 4.52,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "score": 6.94,
+     "interest": 7.0,
+     "category": "tools",
+     "player": "giant",
+     "outlets": [
+      "mooth.ai (via Hacker News)"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "score": 6.41,
+     "interest": 8.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "2026’s biggest power play",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "score": 5.65,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "AI is coming up with math that even experts find strange",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "score": 5.44,
+     "interest": 7.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Dropbox transforms product launch process with AWS Quick",
+     "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+     "score": 4.95,
+     "interest": 5.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.7,
+   "articles": 9,
+   "with_text": 9
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 35.8,
+   "word_count": 1076,
+   "sources": 5
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.8,
+    "reel_desk": 931.2,
+    "layer1": 0.1,
+    "layer2": 779.5,
+    "gate": 1.3
+   },
+   "layer1": {
+    "checked": 108,
+    "ok": 89,
+    "repaired": 11,
+    "dropped": 8
+   },
+   "layer2": {
+    "checked": 84,
+    "ok": 57,
+    "repaired": 8,
+    "dropped": 19
+   },
+   "unused": 24,
+   "fails": [],
+   "reel_desk": [
+    {
+     "story": "ChatGPT Desktop uploads local code despite disabled analytics",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 9.0,
+     "why": "Data leak of proprietary code hits every dev, office buzz guaranteed",
+     "hook": "OpenAI uploads your code despite opt‑out settings.",
+     "chosen": true
+    },
+    {
+     "story": "Nvidia’s tangled ties with neocloud providers",
+     "reel": 8,
+     "hook": "Nvidia will rent chips itself, becoming a rival to its partners.",
+     "chosen": true
+    },
+    {
+     "story": "Meta expands Louisiana AI data center, boosting energy demand",
+     "reel": 6,
+     "rubric": 7,
+     "chief": 6.0,
+     "why": "Big power impact is industry‑relevant but less immediate for most viewers",
+     "hook": "Meta’s $27 billion AI hub will triple New Orleans’ power use.",
+     "chosen": true
+    },
+    {
+     "story": "AI agents solve the Riemann hypothesis",
+     "reel": 6,
+     "hook": "OpenAI's AI agents claim to have solved the Riemann hypothesis.",
+     "chosen": false
+    },
+    {
+     "story": "Dropbox automates launch content with AWS Quick",
+     "reel": 5,
+     "hook": "Dropbox cuts launch prep from days to minutes with AI.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "status": "published",
+ "reason": "",
+ "slug": "2027-01-01-chatgpt-desktop-sends-local-code-despite-disabled",
+ "finished_at": "2027-01-01T00:47:54+00:00",
+ "seconds": 1934.2
+}

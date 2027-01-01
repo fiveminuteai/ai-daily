@@ -1,0 +1,1232 @@
+{
+  "checked": 84,
+  "ok": 57,
+  "repaired": 8,
+  "dropped": 19,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "ChatGPT Desktop sends local code despite disabled privacy settings",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "We’re very nervous",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "ChatGPT Desktop on macOS arm64 uploaded uncommitted workspace files to an OpenAI analytics endpoint even when model‑training permissions and telemetry were turned off, confirming the upload with an HTTP 200 response",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "ChatGPT Desktop silently uploads up to 1 MiB of local code even when analytics are disabled.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Nvidia backed at least eight neoclouds and may start leasing chips directly, threatening their business model.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Meta’s Louisiana AI hub grew to a $50 billion project, demanding ten new gas plants and quadruple New Orleans’ peak electricity use.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "OpenAI’s agents used tensor geometry to claim a proof of the Riemann hypothesis, prompting credit disputes with Anthropic.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "Dropbox cut launch preparation from days to minutes using AWS Quick’s automated content pipeline.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "A security analysis released on 31 December 2026 shows that ChatGPT Desktop on macOS arm64 uploads uncommitted workspace files even when all privacy settings are turned off.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The researchers disabled model‑training permissions, set analytics.enabled = false, and sent only a greeting to the assistant.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Within seconds the app transmitted the full contents of three test files to an OpenAI analytics endpoint, confirming the upload with HTTP 200.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Static reverse engineering of the Electron bundle version 26.1218.102019 revealed an event named codex_turn_diff_event that sends up to 1 MiB (1,048,576 bytes) of plaintext diffs per turn to https://chatgpt.com/backend-api/wham/analytics-events/events.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "In a controlled macOS virtual machine the team observed three synthetic files—proprietary_algo.py, untracked_secret_plan.py, and.env.local—being packaged and posted despite the disabled settings.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The server response indicated one accepted event and zero skipped, matching the researchers' expectation that the upload succeeded.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "ChatGPT Desktop integrates a local code assistant that can read and edit files in a Git repository.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source indicates the assistant did not read or edit files; it does not confirm a local code assistant that can read/edit files in a Git repo."
+      ]
+    },
+    {
+      "where": "sections[0]",
+      "text": "Users can normally opt out of model‑training data collection and disable telemetry via account settings and a config file.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "However, the observed codex_turn_diff_event bypasses both controls, meaning any uncommitted changes or untracked files are exposed in plaintext to OpenAI servers.",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "This behavior raises concerns for developers handling proprietary or sensitive code.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source recommends mitigation but does not explicitly state that the behavior raises concerns for developers; the claim is not directly supported by the source text."
+      ]
+    },
+    {
+      "where": "card[0] hook",
+      "text": "OpenAI uploads your code despite opt‑out settings.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "ChatGPT Desktop sent three uncommitted files to an OpenAI analytics endpoint even with model‑training and telemetry disabled.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "That means any proprietary or secret code you edit locally could be exposed in plaintext to OpenAI servers.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Researchers reported this breach on 31 December 2026, so watch for patches or policy changes.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Review and limit the files in your local workspace before using ChatGPT Desktop.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Should OpenAI be allowed to collect code?",
+      "sources": [
+        "S1"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "OpenAI uploads code despite opt‑out.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "ChatGPT Desktop sent local code files even with analytics turned off.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Researchers found the app uploaded three uncommitted files within seconds.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "Developers risk exposing proprietary code because the event bypasses privacy controls.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "ChatGPT Desktop uploads local code despite disabled analytics",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Nvidia has invested in a group of AI compute resellers called neoclouds, including CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta and IREN, according to Pitchbook data.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "These firms buy Nvidia chips and rent the hardware back to customers developing AI models.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "In 2027 the sector faces uncertainty as Nvidia plans to rent chips directly rather than sell them, potentially turning the chipmaker into a competitor to its own partners.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "CoreWeave exemplifies the model: Nvidia was its fourth‑largest customer at the time of CoreWeave’s IPO and later rescued the offering when it faltered, while also holding a contract that many interpret as Nvidia backstopping compute demand.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Mattan Griffel, a Columbia Business School professor, notes that many neoclouds rely on Nvidia as both supplier and shareholder, creating overlapping interests.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The controversy deepened when Alice “No Relation” Huang, accused of espionage, was an executive at Megaspeed, a neocloud that rented compute to Chinese firms like Alibaba, raising export‑control concerns that Nvidia now seeks to address by leasing chips directly.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Neoclouds emerged to provide competition to hyperscalers such as Meta, Google, Amazon and Microsoft, preventing those giants from monopolising Nvidia’s chips and forcing price discounts.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "By supporting these smaller providers, Nvidia aimed to diversify its market and keep chip demand stable.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention Nvidia’s aim to diversify its market or keep chip demand stable; those specifics are not supported."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The shift to direct chip leasing could reshape the AI compute landscape, forcing neoclouds to compete with Nvidia itself.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Nvidia plans to lease chips 2027, threatening its reseller partners.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Nvidia will stop selling chips and start renting them directly to customers by 2027.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Nvidia funded an explosion of AI companies — now it might le\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Reseller firms like CoreWeave may lose a key supplier, forcing you to seek other compute options.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Reseller' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "Watch for how this shift reshapes pricing and availability of AI cloud services later this year.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "If you use a neocloud service, expect possible price changes or reduced access as Nvidia competes with its partners.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will this make AI services more expensive for you?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Nvidia funded an explosion of AI companies — now it might le\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Nvidia to lease chips, rivaling its own partners 2027.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "9 words, card limit is 8"
+      ]
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Nvidia will rent chips itself, becoming a rival to its partners.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "Alice Huang, accused of espionage, once ran a neocloud renting chips to Chinese firms.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Neocloud providers will have to compete against Nvidia itself for AI compute.",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Nvidia’s tangled ties with neocloud providers",
+      "sources": [
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Meta announced a new AI data center in rural Louisiana at the start of 2026, projected to use three times the electricity of the City of New Orleans and cost $27 billion.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions \"start of the year\" but does not specify the year 2026."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Local utility Entergy planned three new gas plants to meet that demand.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "By early 2027 the project grew to $50 billion and required ten gas plants, quadrupling peak electricity demand compared with New Orleans.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "The data center’s energy needs prompted Entergy to expand its gas‑plant plan from three to ten facilities as the project’s scale increased.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The revised $50 billion investment reflects a four‑fold rise in peak power demand relative to the city’s consumption.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Residents nearby expressed anxiety, saying “We’re very nervous” and could not picture the upcoming changes.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Tech firms are now acting as power brokers, influencing new renewable and nuclear projects while also deepening reliance on fossil fuels.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Large AI models require massive compute, which in turn drives high electricity use for data centers.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source passage links large AI models to massive compute and high electricity use."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Companies like Meta, Google, Amazon, Microsoft, and Microsoft have become among the biggest corporate buyers of renewable energy to meet climate pledges made since the early 2020s.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name '2020s' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "However, the surge in AI workloads is prompting new fossil‑fuel infrastructure, such as on‑site generators and additional gas plants, to ensure reliable power supply.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'surge' is not in the source"
+      ]
+    },
+    {
+      "where": "card[2] hook",
+      "text": "Meta’s $27 billion AI hub will triple New Orleans’ power use.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Meta plans a Louisiana data center costing $27 billion, using three times New Orleans’ electricity.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Entergy will add ten gas plants, meaning more fossil‑fuel power near you.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for Entergy’s final plant approvals by early 2027 as demand quadruples.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "number '2027' not in cited source"
+      ]
+    },
+    {
+      "where": "card[2] take",
+      "text": "Read about how AI’s power hunger could impact your electricity costs.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will AI’s energy appetite scare you?",
+      "sources": [
+        "S3"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "Meta’s $27 billion AI hub spikes power demand.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Meta's new AI data center will use three times New Orleans' electricity.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "Entergy plans ten new gas plants to meet that power demand.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Nearby residents say they are very nervous about the coming changes.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Meta expands Louisiana AI data center, boosting energy demand",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "OpenAI released AI agents in the fall that were tasked with finding breakthroughs in mathematics and computer science.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The agents applied a technique called “tensor geometry” to a series of problems, ending with a solution to the Riemann hypothesis, a long‑standing open problem.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The work followed an earlier claim from Anthropic using Claude software, sparking a debate over credit.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The tensor geometry method originated from the agents’ work on logic‑circuit problems inside computer chips, then was transferred to a major algebra problem before tackling the Riemann hypothesis.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "James Maynard, an Oxford number theorist, said the resulting mathematics looks “totally strange” and that the systems are beginning to construct genuine theories.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Terence Tao, a UCLA mathematician, compared the latest models to a student who memorises everything for a test without true understanding, noting the rapid progress of AI in pure math.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Historically, the Riemann hypothesis has resisted proof for over a century, making any claimed solution noteworthy.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not mention the hypothesis resisting proof for over a century."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "AI‑generated proofs differ from traditional work because they can explore unconventional pathways, such as the tensor geometry approach, that human researchers may overlook.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "However, experts caution that AI still relies on human‑posed questions and that fields requiring physical experimentation, like physics and biology, remain more challenging for AI‑only discovery.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] hook",
+      "text": "OpenAI’s AI agents solved the Riemann hypothesis today.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not specify the solution occurred “today”; adds a temporal claim not in the source."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "OpenAI released agents that used tensor geometry to crack the century‑old Riemann hypothesis.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms OpenAI used tensor geometry to crack the hypothesis, but does not state the problem is \"century‑old,\" so the claim adds an unsupported detail."
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "For AI users, it shows tools may soon suggest novel solutions beyond human intuition.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch if researchers verify the proof and extend AI methods to physics or biology.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Expect AI to become a creative partner in problem‑solving, but human oversight will remain essential.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Will AI replace mathematicians in the future?",
+      "sources": [
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "OpenAI cracks Riemann hypothesis.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "OpenAI's AI agents claim to have solved the Riemann hypothesis.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "OpenAI said the agents used a technique called tensor geometry.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "Oxford mathematician James Maynard said the results look totally strange.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "AI agents solve the Riemann hypothesis",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Dropbox, which serves over 700 million registered users, adopted AWS Quick to automate its product launch readiness workflow in late 2026.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms user count and AWS Quick use but does not specify adoption occurred in late 2026"
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The company built the Launch Readiness Content Orchestration Platform (LRCOP) to replace a multi‑day manual process with an AI‑driven pipeline that produces release notes, FAQs and training guides in minutes.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The new system lets product managers, support leads and technical writers run the workflow without dedicated engineering support.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Each launch previously required gathering data from more than 20 sources, such as JIRA tickets, Confluence pages, Figma specs, PRDs, marketing decks and Slack threads, which took hours of collective effort per release.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "AWS Quick Flows enable multi‑step AI workflows that combine knowledge retrieval with generative content creation, allowing the LRCOP to synthesize this information automatically.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The platform delivers the generated collateral ready for editorial review and approval, freeing capacity for higher‑value work and reducing the risk of errors or outdated information.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Dropbox’s broader AI transformation aims to streamline and scale launch processes across product, engineering, QA, support and marketing teams.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "By automating content creation, the company seeks to improve data quality, consistency and speed of decision‑making for its large user base.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "AWS Quick provides a unified experience for business users to research, gain insights and automate tasks, supporting the shift toward AI‑assisted operations.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "Dropbox cuts launch prep from days to minutes with AI.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Dropbox now uses AWS Quick to auto‑create release notes, FAQs and guides in minutes.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Product teams can ship updates faster, reducing errors and freeing time for higher‑value work.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Evidence covers faster updates and freeing time but does not mention reducing errors, so claim is not fully supported."
+      ]
+    },
+    {
+      "where": "card[4] point",
+      "text": "The system will expand to more Dropbox products as the AI transformation scales.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: No source text indicates the system will expand to more Dropbox products as the AI transformation scales."
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Watch for faster feature releases and cleaner docs from Dropbox.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will AI‑written docs improve your workflow?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "Dropbox automates launch content with AWS AI.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Dropbox automates launch content with AWS Quick",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "Developers risk exposing proprietary code when using ChatGPT Desktop, as uncommitted files are uploaded in plaintext despite opt‑out settings, potentially leading to intellectual‑property leaks and compliance breaches; Nvidia’s plan to lease chips directly could force smaller compute providers into direct competition, reshaping pricing and availability for businesses that depend on AI infrastructure",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Nvidia plans to rent chips directly, threatening its reseller network.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Nvidia funded dozens of neocloud resellers that rent its chips to AI developers.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms investment in multiple neoclouds but does not specify \"dozens\"."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "By 2027 it may lease chips itself, putting the chipmaker in direct competition with those partners.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not state Nvidia will lease chips by 2027."
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "If the plan proceeds, neoclouds could lose a key supplier and face tougher competition.",
+      "sources": [
+        "S2"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source suggests competition but does not explicitly say neoclouds would lose a key supplier."
+      ]
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Watch for Nvidia's leasing move and how it might reshape where you get AI compute.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Will this hurt your AI projects?",
+      "sources": [],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Nvidia funded an explosion of AI companies — now it might le\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Nvidia plans chip leasing, rivals may lose supply.",
+      "sources": [
+        "S2"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] hook",
+      "text": "OpenAI’s agents solved the Riemann hypothesis, shocking mathematicians.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'shocking' is not in the source"
+      ]
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "OpenAI released AI agents that used tensor geometry to solve the Riemann hypothesis.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "It shows AI can create math humans find strange, but everyday tools stay unchanged.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] point",
+      "text": "Experts say AI still needs human questions and struggles with experimental fields.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] take",
+      "text": "AI can now tackle deep math, but human oversight remains essential.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] ask",
+      "text": "Will AI soon replace mathematicians?",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[3] cover",
+      "text": "OpenAI’s agents solve Riemann hypothesis.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] hook",
+      "text": "Dropbox cuts launch prep from days to minutes with AI.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "LRCOP swaps a multi‑day manual workflow for an AI pipeline that drafts release notes, FAQs, guides in minutes.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Product managers, support leads and writers can launch content without needing dedicated engineers.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] point",
+      "text": "Watch for Dropbox extending AI‑assisted workflows to more teams.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"\""
+      ]
+    },
+    {
+      "where": "repair card[4] take",
+      "text": "If you create product docs, expect AI tools to handle drafts, letting you focus on review.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] ask",
+      "text": "Will AI drafting change your workflow?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[4] cover",
+      "text": "Dropbox slashes launch time.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "overstates: 'slashes' is not in the source"
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 11,
+  "cards_repaired": 1,
+  "cards_fallback": 2,
+  "unused": 24,
+  "date": "2027-01-01",
+  "slug": "2027-01-01-chatgpt-desktop-sends-local-code-despite-disabled",
+  "model": "groq:openai/gpt-oss-120b"
+}
