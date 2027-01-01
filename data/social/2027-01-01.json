@@ -147,9 +147,9 @@
    "cover": "OpenAI uploads code despite opt‑out[S1].",
    "text": "OpenAI uploads your code despite opt-out settings.\n\nChatGPT Desktop sent three uncommitted files to an OpenAI analytics endpoint even with model-training and telemetry disabled.\n\nThat means any proprietary or secret code you edit locally could be exposed in plaintext to OpenAI servers.\n\nResearchers reported this breach on 31 December 2026, so watch for patches or policy changes.\n\nDo this: Review and limit the files in your local workspace before using ChatGPT Desktop.\n\nSave this for when you need it.\n\nEvery claim sourced at fiveminuteai.net\n\n#ai #ainews #openai #chatgpt",
    "edited_text": null,
-   "status": "approved",
-   "decided_at": null,
-   "posted_url": null,
+   "status": "posted",
+   "decided_at": "2027-01-01T15:00:59+00:00",
+   "posted_url": "https://www.youtube.com/shorts/cyz1BJ7u2d0",
    "media": [
     "https://fiveminuteai.net/share/2027-01-01/youtube.mp4",
     "https://fiveminuteai.net/share/2027-01-01/reels/01.mp4"
@@ -160,7 +160,11 @@
     "time": "20:30",
     "title": "cover"
    },
-   "test": null
+   "test": null,
+   "youtube_url": "https://www.youtube.com/shorts/cyz1BJ7u2d0",
+   "error": null,
+   "own_cut": true,
+   "youtube_playlist": true
   }
  ]
 }
