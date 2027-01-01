@@ -17,6 +17,12 @@ Run the first before each step of a new Reel, Short or film, and give its list t
 - 31 Dec 2026 (Pavan: "don't take anything for granted"): the finished file is looked at 10 times a second
   (`fma/onscreen.py`, after every Remotion render, record key `seen`): each number Spark says must be up for 3 of
   the 5 samples after its word. WARN only until a clean week of real Reels; then set `WARN_ONLY = False`.
+- Site redesign "Morning Edition" (1 Jan 2027, Pavan: "easy to access and read"): paper-and-ink look that follows the
+  reader's light/dark setting (toggle still there), one ~38rem text column, no animation behind text (the hero canvas is
+  gone). Home = today's headline + 30-second list + "In today's post" contents with a share button per story, then a field
+  picker (tabs, remembered on the device in localStorage, plain links without JS) showing three brief cards each with Share,
+  then This week. Posts get an "In this post" contents list and a share strip at the end. Masthead and field bar are one
+  sticky block. The old "Night Signal" design is in git history (before this commit).
 - Site, AI by field (31 Dec 2026): a field bar under the masthead on every page (the way in on a phone), fields first on
   the home page, and each brief has its own page `/ai-in/<field>/<slug>/` with its own share card. Share buttons (phone share
   sheet, or plain links on a computer; no third-party scripts) on posts, stories, fields and briefs. Briefs that leave the

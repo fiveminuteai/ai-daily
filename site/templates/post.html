@@ -5,7 +5,7 @@
 <article class="post wrap-narrow">
   <header class="post-head">
     <p class="kicker"><span class="badge">{{ post.reading_minutes }} min read</span><time datetime="{{ post.date }}">{{ post.date_long }}</time></p>
-    <h1 class="headline">{{ post.head_a }}{% if post.head_b %} <span class="glow">{{ post.head_b }}</span>{% endif %}</h1>
+    <h1 class="headline">{{ post.headline }}</h1>
     <p class="dek">{{ post.dek_html }}</p>
     {% if post.edition == "short" %}<p class="meta">Short edition: fewer stories passed our source checks today, so this one is shorter. Every claim is still checked.</p>{% endif %}
     <p class="byline">By <strong>{{ post.byline }}</strong> · drafted with AI, every line checked against its source. The small numbers<sup class="cite"><a href="#src-h">1</a></sup> link to the source list at the bottom.</p>
@@ -18,10 +18,14 @@
   </header>
 
   <section class="thirty" aria-labelledby="thirty-h">
-    <h2 id="thirty-h" class="eyebrow">The 30-second version</h2>
-    <p class="hint">Short on time? Today in three lines. The full stories follow below.</p>
+    <h2 id="thirty-h" class="eyebrow">Today in 30 seconds</h2>
     <ol>{% for b in post.what_post %}<li data-topic="{{ b.topic }}">{{ b.html }}</li>{% endfor %}</ol>
   </section>
+
+  <nav class="toc" aria-labelledby="toc-h">
+    <h2 id="toc-h" class="eyebrow">In this post</h2>
+    <ol>{% for s in post.sections_r %}<li><a href="#s{{ loop.index }}">{{ s.title }}</a></li>{% endfor %}<li><a href="#why-h">Why it matters</a></li><li><a href="#src-h">Sources</a></li></ol>
+  </nav>
 
   {% if post.timeline_svg %}
   <figure class="figure">{{ post.timeline_svg }}<figcaption>Times are when each source published, in India time.</figcaption></figure>
@@ -76,6 +80,8 @@
     </ul>
   </nav>
   {% endif %}
+
+  <div class="share-strip"><p>Useful? Send it to someone who'd want it.</p>{{ share(post.url_path, post.headline, "Share today's post", "share-lg") }}</div>
 
   <nav class="pager" aria-label="More posts">
     {% if older %}<a class="pager-prev" href="{{ base }}{{ older.url_path }}"><span class="muted">Previous day</span>{{ older.headline }}</a>{% else %}<span></span>{% endif %}

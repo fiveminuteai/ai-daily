@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros.html" import share %}
 {% block main %}
-<article class="post wrap-narrow">
+<article class="post wrap-narrow field-head" data-topic="{{ field.color }}">
   <header class="post-head">
     <p class="kicker"><a class="badge" href="{{ base }}ai-in/">AI by field</a><span>Updated <time datetime="{{ field.updated }}">{{ field.updated_long }}</time></span></p>
     <h1 class="headline">AI in {{ field.name|lower }}</h1>
@@ -11,16 +11,18 @@
     {% for c in field.corrections %}<p class="correction"><strong>Correction, {{ c.date }}.</strong> We removed "{{ c.title }}": {{ c.reason }}</p>
     {% endfor %}
   </header>
+  <ol class="field-list">
   {% for s in field.stories %}
-  <section class="story" id="{{ s.slug }}" data-topic="{{ field.color }}" aria-labelledby="f{{ loop.index }}">
-    <span class="chip">{{ loop.index }} · {{ s.date_short }}</span>
-    <h2 id="f{{ loop.index }}"><a href="{{ base }}{{ s.path }}">{{ s.title }}</a></h2>
+  <li class="field-item" id="{{ s.slug }}" data-topic="{{ field.color }}">
+    <p class="kicker"><time datetime="{{ s.published[:10] }}">{{ s.date_short }}</time></p>
+    <h2><a href="{{ base }}{{ s.path }}">{{ s.title }}</a></h2>
     <p>{{ s.brief }}</p>
     {% if s.read %}<p class="spec"><span class="spec-label">Our read · analysis, not reported fact</span>{{ s.read }}</p>{% endif %}
     <p class="field-src">Source: {% for l in s.links %}<a href="{{ l.url }}" rel="noopener">{{ l.publisher }}: {{ l.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
-    <div class="story-actions">{{ share(s.path, s.title) }}<a class="story-link" href="{{ base }}{{ s.path }}">Story page <span aria-hidden="true">→</span></a></div>
-  </section>
+    <div class="story-actions">{{ share(s.path, s.title, "Share this story") }}<a class="story-link" href="{{ base }}{{ s.path }}">Story page <span aria-hidden="true">→</span></a></div>
+  </li>
   {% endfor %}
+  </ol>
   {% if field.past %}
   <section class="earlier" aria-labelledby="earlier-h">
     <h2 id="earlier-h" class="eyebrow">Earlier in AI in {{ field.name|lower }}</h2>
