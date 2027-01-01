@@ -1,10 +1,10 @@
 {
  "date": "2027-01-01",
- "collected_at": "2026-12-31T23:21:54+00:00",
+ "collected_at": "2027-01-01T18:00:38+00:00",
  "website": {
   "status": "ok",
-  "visitors_28d": 84,
-  "visitors_day": 0,
+  "visitors_28d": 88,
+  "visitors_day": 4,
   "daily": [
    {
     "day": "2026-12-05",
@@ -116,7 +116,7 @@
    },
    {
     "day": "2027-01-01",
-    "visitors": 0
+    "visitors": 4
    },
    {
     "day": "2027-01-02",
@@ -127,7 +127,7 @@
    {
     "path": "/",
     "title": "Five Minute AI",
-    "visitors": 11
+    "visitors": 15
    },
    {
     "path": "/posts/2026-12-30-meta-ai-chief-s-blunt-remarks-spark",
@@ -178,7 +178,7 @@
   "top_refs": [
    {
     "name": "(direct)",
-    "visitors": 13
+    "visitors": 16
    },
    {
     "name": "fiveminuteai.net",
@@ -187,6 +187,10 @@
    {
     "name": "fiveminuteai.net/ai-in/robotics",
     "visitors": 2
+   },
+   {
+    "name": "www.facebook.com",
+    "visitors": 1
    },
    {
     "name": "www.youtube.com",
@@ -203,10 +207,6 @@
    {
     "name": "fiveminuteai.net/ai-in/science",
     "visitors": 1
-   },
-   {
-    "name": "fiveminuteai.net/posts/2026-12-31-spacex-uses-anthropic-models-to-train-its",
-    "visitors": 1
    }
   ],
   "reads_7d": {
@@ -221,14 +221,99 @@
   "status": "ok",
   "username": "fiveminute_ai",
   "followers": 17,
-  "media_count": 221,
+  "media_count": 226,
   "day": {
-   "reach": null,
-   "views": null,
-   "accounts_engaged": null,
-   "total_interactions": null
+   "reach": 241,
+   "views": 265,
+   "accounts_engaged": 1,
+   "total_interactions": 1
   },
   "posts": [
+   {
+    "id": "17944059975124436",
+    "timestamp": "2027-01-01T13:31:29+0000",
+    "permalink": "https://www.instagram.com/reel/Dhp6gBaqLMX/",
+    "type": "VIDEO",
+    "caption": "OpenAI's AI agents claim to have solved the Riemann hypothesis.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 1,
+    "views": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 1.2,
+    "skip_rate": 100,
+    "reposts": 0
+   },
+   {
+    "id": "18117691325228877",
+    "timestamp": "2027-01-01T10:31:34+0000",
+    "permalink": "https://www.instagram.com/reel/Dhpl7M4zxyx/",
+    "type": "VIDEO",
+    "caption": "Meta’s $27 billion AI hub will triple New Orleans’ power use.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 8,
+    "views": 10,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 3.2,
+    "skip_rate": 70,
+    "reposts": 0
+   },
+   {
+    "id": "17902356852418529",
+    "timestamp": "2027-01-01T07:31:32+0000",
+    "permalink": "https://www.instagram.com/reel/DhpRTo7xy_d/",
+    "type": "VIDEO",
+    "caption": "Nvidia will rent chips itself, becoming a rival to its partners.",
+    "likes": 1,
+    "comments": 0,
+    "reach": 144,
+    "views": 159,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "avg_watch_s": 8.8,
+    "skip_rate": 45.5,
+    "reposts": 0
+   },
+   {
+    "id": "18119769644334687",
+    "timestamp": "2027-01-01T05:31:11+0000",
+    "permalink": "https://www.instagram.com/p/DhpDnGTG0hF/",
+    "type": "CAROUSEL_ALBUM",
+    "caption": "ChatGPT Desktop sends local code despite disabled privacy settings",
+    "likes": 0,
+    "comments": 0,
+    "reach": 1,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": null,
+    "skip_rate": null,
+    "reposts": null
+   },
+   {
+    "id": "17900930001617739",
+    "timestamp": "2027-01-01T04:31:55+0000",
+    "permalink": "https://www.instagram.com/reel/Dho8v-eheSe/",
+    "type": "VIDEO",
+    "caption": "OpenAI uploads your code despite opt-out settings.",
+    "likes": 0,
+    "comments": 0,
+    "reach": 124,
+    "views": 132,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "avg_watch_s": 7.3,
+    "skip_rate": 40.5,
+    "reposts": 0
+   },
    {
     "id": "18183610339452773",
     "timestamp": "2026-12-31T13:31:32+0000",
@@ -237,13 +322,13 @@
     "caption": "ChatGPT now scans your Gmail for replies, risking privacy.",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 0,
+    "reach": 3,
+    "views": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 0.0,
-    "skip_rate": 0,
+    "avg_watch_s": 1.8,
+    "skip_rate": 100,
     "reposts": 0
    },
    {
@@ -254,13 +339,13 @@
     "caption": "Anthropic removed hidden scanner that spied on your PC.",
     "likes": 0,
     "comments": 0,
-    "reach": 0,
-    "views": 2,
+    "reach": 2,
+    "views": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 1.9,
-    "skip_rate": 100,
+    "avg_watch_s": 3.4,
+    "skip_rate": 75,
     "reposts": 0
    },
    {
@@ -271,13 +356,13 @@
     "caption": "Google breach exposes Gemini code, FBI investigates now.",
     "likes": 0,
     "comments": 0,
-    "reach": 8,
-    "views": 8,
+    "reach": 10,
+    "views": 10,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "avg_watch_s": 4.5,
-    "skip_rate": 50,
+    "avg_watch_s": 3.8,
+    "skip_rate": 60,
     "reposts": 0
    },
    {
@@ -288,8 +373,8 @@
     "caption": "SpaceX uses Anthropic models to train its Grok chatbot",
     "likes": 0,
     "comments": 0,
-    "reach": 1,
-    "views": 2,
+    "reach": 2,
+    "views": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
@@ -1333,91 +1418,6 @@
     "avg_watch_s": 9.3,
     "skip_rate": 33.3,
     "reposts": 0
-   },
-   {
-    "id": "18127894124512324",
-    "timestamp": "2026-12-17T13:32:38+0000",
-    "permalink": "https://www.instagram.com/reel/DhDSqxchuZd/",
-    "type": "VIDEO",
-    "caption": "Meta now forces 15-minute break alerts for teens.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 1,
-    "views": 2,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 18.2,
-    "skip_rate": 0,
-    "reposts": 0
-   },
-   {
-    "id": "18118385279155370",
-    "timestamp": "2026-12-17T10:31:31+0000",
-    "permalink": "https://www.instagram.com/reel/DhC9-y2KiWo/",
-    "type": "VIDEO",
-    "caption": "DeepSeek Flash solves 113 tasks, costing just $14.86.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 21,
-    "views": 21,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 7.7,
-    "skip_rate": 57.1,
-    "reposts": 0
-   },
-   {
-    "id": "18125463881282687",
-    "timestamp": "2026-12-17T08:31:14+0000",
-    "permalink": "https://www.instagram.com/reel/DhCwPhYhVrt/",
-    "type": "VIDEO",
-    "caption": "Google pays $1 billion, letting schools turn off AI.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 104,
-    "views": 123,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 15.8,
-    "skip_rate": 32.1,
-    "reposts": 0
-   },
-   {
-    "id": "18103640660095797",
-    "timestamp": "2026-12-17T05:31:01+0000",
-    "permalink": "https://www.instagram.com/p/DhCbqvDj413/",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "Google to let schools disable AI features in Search after $1 billion FTC settlement",
-    "likes": 0,
-    "comments": 0,
-    "reach": 4,
-    "views": 12,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": null,
-    "skip_rate": null,
-    "reposts": null
-   },
-   {
-    "id": "18085452122534410",
-    "timestamp": "2026-12-17T04:31:22+0000",
-    "permalink": "https://www.instagram.com/reel/DhCUy4DOpnk/",
-    "type": "VIDEO",
-    "caption": "Mira Murati secures $2 billion to open AI models.",
-    "likes": 0,
-    "comments": 0,
-    "reach": 4,
-    "views": 5,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "avg_watch_s": 2.1,
-    "skip_rate": 100,
-    "reposts": 0
    }
   ]
  },
@@ -1428,8 +1428,15 @@
    "note": "python -m fma.youtube_auth, with the YouTube Analytics API enabled"
   },
   "subscribers": 7,
-  "channel_views": 771,
+  "channel_views": 772,
   "shorts": {
+   "cyz1BJ7u2d0": {
+    "title": "OpenAI uploads code despite opt‑out",
+    "published": "2027-01-01T15:01:18Z",
+    "viewCount": 0,
+    "likeCount": 0,
+    "commentCount": 1
+   },
    "MGNqz1qM2K8": {
     "title": "Anthropic could pay SpaceX about $3.1 billion monthly",
     "published": "2026-12-31T15:01:20Z",
@@ -1628,8 +1635,8 @@
    }
   },
   "summary": {
-   "shorts": 28,
-   "zero_views": 4,
+   "shorts": 29,
+   "zero_views": 5,
    "median_views": 3
   }
  }
