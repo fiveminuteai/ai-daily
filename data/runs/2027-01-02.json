@@ -1,0 +1,431 @@
+{
+ "date": "2027-01-02",
+ "started_at": "2027-01-02T00:15:41+00:00",
+ "stages": {
+  "collect": {
+   "status": "ok",
+   "seconds": 4.9,
+   "items": 646,
+   "sources": {
+    "openai": {
+     "status": "ok",
+     "items": 40
+    },
+    "deepmind": {
+     "status": "ok",
+     "items": 40
+    },
+    "google-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "msr": {
+     "status": "ok",
+     "items": 10
+    },
+    "nvidia": {
+     "status": "ok",
+     "items": 12
+    },
+    "aws-ml": {
+     "status": "ok",
+     "items": 20
+    },
+    "google-research": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-blog": {
+     "status": "ok",
+     "items": 40
+    },
+    "hf-papers": {
+     "status": "ok",
+     "items": 50
+    },
+    "arxiv-ai": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-cl": {
+     "status": "ok",
+     "items": 60
+    },
+    "arxiv-lg": {
+     "status": "ok",
+     "items": 60
+    },
+    "hf-models": {
+     "status": "ok",
+     "items": 8
+    },
+    "raschka": {
+     "status": "ok",
+     "items": 20
+    },
+    "lilianweng": {
+     "status": "ok",
+     "items": 40
+    },
+    "verge-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "techcrunch": {
+     "status": "ok",
+     "items": 20
+    },
+    "ars-ai": {
+     "status": "ok",
+     "items": 20
+    },
+    "mittr-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "wired-ai": {
+     "status": "ok",
+     "items": 10
+    },
+    "ieee-ai": {
+     "status": "ok",
+     "items": 30
+    },
+    "verge-all": {
+     "status": "ok",
+     "items": 5
+    },
+    "techcrunch-all": {
+     "status": "ok",
+     "items": 10
+    },
+    "ars-all": {
+     "status": "ok",
+     "items": 1
+    },
+    "engadget": {
+     "status": "ok",
+     "items": 5
+    },
+    "venturebeat": {
+     "status": "disabled",
+     "items": 0
+    },
+    "hn": {
+     "status": "ok",
+     "items": 5
+    },
+    "github": {
+     "status": "ok",
+     "items": 0
+    }
+   }
+  },
+  "rank": {
+   "status": "ok",
+   "seconds": 1.4,
+   "stories": 201,
+   "editor": true,
+   "top": [
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "score": 7.64,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "score": 6.71,
+     "interest": 7.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "lesswrong.com (via Hacker News)"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "score": 5.53,
+     "interest": 6.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "FCC grants second approval for an orbital AI data center",
+     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "score": 5.34,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+     "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+     "score": 4.63,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Meet the new tech laws of 2027",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "score": 4.47,
+     "interest": 6.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "The Verge"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+     "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+     "score": 4.35,
+     "interest": 5.0,
+     "category": "products",
+     "player": "giant",
+     "outlets": [
+      "AWS Machine Learning"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "score": 3.85,
+     "interest": 5.0,
+     "category": "impact",
+     "player": "",
+     "outlets": [
+      "Ars Technica"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "score": 3.65,
+     "interest": 5.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "score": 3.52,
+     "interest": 5.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+     "score": 3.52,
+     "interest": 5.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "TechCrunch"
+     ],
+     "picked": false
+    },
+    {
+     "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+     "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+     "score": 3.2,
+     "interest": 4.0,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "Ahead of AI (Sebastian Raschka)"
+     ],
+     "picked": false
+    }
+   ],
+   "lineup": [
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "score": 7.64,
+     "interest": 8.0,
+     "category": "models",
+     "player": "giant",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "score": 5.53,
+     "interest": 6.0,
+     "category": "policy",
+     "player": "",
+     "outlets": [
+      "Engadget",
+      "The Verge"
+     ],
+     "picked": true
+    },
+    {
+     "title": "FCC grants second approval for an orbital AI data center",
+     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "score": 5.34,
+     "interest": 8.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+     "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+     "score": 4.63,
+     "interest": 7.0,
+     "category": "products",
+     "player": "",
+     "outlets": [
+      "Engadget"
+     ],
+     "picked": true
+    },
+    {
+     "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+     "url": "https://arxiv.org/abs/2612.50643",
+     "score": 0.35,
+     "interest": null,
+     "category": "architecture",
+     "player": "",
+     "outlets": [
+      "arXiv"
+     ],
+     "picked": true
+    }
+   ]
+  },
+  "extract": {
+   "status": "ok",
+   "seconds": 1.2,
+   "articles": 10,
+   "with_text": 10
+  },
+  "publish": {
+   "status": "ok",
+   "seconds": 36.4,
+   "word_count": 953,
+   "sources": 7
+  }
+ },
+ "attempts": [
+  {
+   "n": 1,
+   "model": "groq:openai/gpt-oss-120b",
+   "seconds": {
+    "write": 177.9,
+    "reel_desk": 1081.5,
+    "layer1": 0.1,
+    "layer2": 718.8,
+    "gate": 1.4
+   },
+   "layer1": {
+    "checked": 108,
+    "ok": 87,
+    "repaired": 14,
+    "dropped": 7
+   },
+   "layer2": {
+    "checked": 89,
+    "ok": 62,
+    "repaired": 9,
+    "dropped": 18
+   },
+   "unused": 20,
+   "fails": [
+    "no 'why it matters'"
+   ],
+   "reel_desk": [
+    {
+     "story": "Anthropic unintentionally shared Claude data with fraud‑detection vendor",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 8.0,
+     "why": "Major privacy breach at a well‑known AI startup, direct impact on user chats",
+     "hook": "Anthropic sent chat data to Sift, exposing your privacy.",
+     "chosen": true
+    },
+    {
+     "story": "Plaud voice recorder breach exposes user recordings",
+     "reel": 6,
+     "hook": "Hackers accessed private voice recordings, transcripts, and AI summaries of Plaud users.",
+     "chosen": false
+    },
+    {
+     "story": "Starcloud receives FCC approval for 88,000‑satellite AI data centre",
+     "reel": 7,
+     "hook": "Starcloud gets FCC nod for up to 88,000 satellites.",
+     "chosen": true
+    },
+    {
+     "story": "NSA warns AI can break legacy encryption",
+     "reel": 8,
+     "rubric": 7,
+     "chief": 9.0,
+     "why": "AI potentially breaking encryption threatens corporate security, urgent and high‑stakes",
+     "hook": "NSA warns AI can break encryption, urging urgent upgrades.",
+     "chosen": true
+    },
+    {
+     "story": "General‑purpose multimodal LLM handles spatial transcriptomics",
+     "reel": 4,
+     "rubric": 3,
+     "chief": 6.0,
+     "why": "Breakthrough multimodal LLM for bio research, big for scientists but niche for general audience",
+     "hook": "38 tasks show a multimodal LLM mapping brain sections without bio Tools.",
+     "chosen": false
+    }
+   ]
+  }
+ ],
+ "published_attempt": 1,
+ "status": "published",
+ "reason": "",
+ "slug": "2027-01-02-nsa-warns-ai-can-break-legacy-encryption",
+ "finished_at": "2027-01-02T00:49:25+00:00",
+ "seconds": 2023.7
+}

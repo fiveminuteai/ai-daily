@@ -1,28 +1,47 @@
 {
  "id": "finance",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
   {
-   "title": "Indian banks seek expanded cyber insurance over AI risk",
-   "brief": "Indian banks are negotiating with insurers to increase their cyber insurance coverage. State Bank of India, Bank of Baroda, ICICI Bank Ltd. and Axis Bank Ltd. are among the firms involved in these discussions. However, a Deloitte report notes that limited actuarial data complicates the pricing of these insurance policies.",
-   "read": "This might push financial institutions to increase their risk management budgets as cyber coverage prices adjust.",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+   "title": "RBI finds banks deploy AI least on cyber security",
+   "brief": "The Reserve Bank of India reported that banks deploy AI least on cyber and market risk management. Banks and non-banking financial companies deploy AI mostly on sales, marketing, and credit underwriting. Over 88 per cent of surveyed institutions deploy generative AI, while slightly more than half use agentic AI. AI deployment remains concentrated, with the top three respondents accounting for nearly 60 per cent of systems. Additionally, gaps remain in inventory management, cyber resilience, and insurance coverage regarding AI deployment.",
+   "read": "This may mean banks face ongoing cyber risks until institutions expand AI deployment beyond sales, marketing, and underwriting.",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/banks-nbfcs-deploy-ai-the-least-on-cyber-security-rbi/article71873226.ece",
    "publisher": "BusinessLine",
-   "source_title": "Indian banks seek to expand cyber insurance as AI risks mount",
-   "published": "2026-12-24T07:09:59+00:00",
+   "source_title": "Banks, NBFCs deploy AI the least on cyber security: RBI",
+   "published": "2026-12-30T16:34:24+00:00",
    "weight": 1.2,
-   "also": [
-    "Insurance Journal"
-   ],
+   "also": [],
    "links": [
     {
-     "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/banks-nbfcs-deploy-ai-the-least-on-cyber-security-rbi/article71873226.ece",
      "publisher": "BusinessLine",
-     "title": "Indian banks seek to expand cyber insurance as AI risks mount"
+     "title": "Banks, NBFCs deploy AI the least on cyber security: RBI"
     }
    ],
-   "written": "2026-12-29T00:43:23+00:00",
-   "model": "gemini:gemini-3.6-flash",
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.5-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Chubb hires Zachary Korman for AI liability and cyber insurance",
+   "brief": "Chubb hired Zachary Korman as chairman of global cyber insurance and underwriting officer for AI liability. Korman previously co-founded and led Embroidery, an AI oversight company focused on monitoring autonomous AI agents. He also served as chief technology officer and vice president of engineering at cybersecurity company Pistachio. In his new role, Korman will report to executive officers Evan Greenberg, Fran O’Brien, and John Keogh. Greenberg stated that evolving underwriting insights is important to better manage exposure to AI opportunities and threats.",
+   "read": "This could mean insurers are expanding coverage options and underwriting capabilities specifically tailored to corporate AI liabilities.",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/31/897556.htm",
+   "publisher": "Insurance Journal",
+   "source_title": "People Moves: Chubb Hires Korman to Oversee AI Liability, Cyber Insurance",
+   "published": "2026-12-31T05:30:43+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.insurancejournal.com/news/national/2026/12/31/897556.htm",
+     "publisher": "Insurance Journal",
+     "title": "People Moves: Chubb Hires Korman to Oversee AI Liability, Cyber Insurance"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.5-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
   {
@@ -47,25 +66,25 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
-   "title": "Experienced AI users rely on models for financial choices",
-   "brief": "PYMNTS Intelligence reported that experienced users increasingly rely on AI models to guide money decisions. A survey of 2,226 U.S. adults found 31% of veteran users consider generative AI essential for managing banking. Only 13% of newcomers view the technology as essential for their personal finances. Experienced users often turn to platforms like ChatGPT and Google's Gemini before opening a banking app. The report noted financial firms face an opening to supply trusted data and human escalation controls.",
-   "read": "This might drive banks to connect their financial data to external AI models as consumers consult them before banking apps.",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/",
+   "title": "AI developers release tools for software security and back-office tasks",
+   "brief": "OpenAI released GPT-6.2 Cyber to select security customers to find and patch software vulnerabilities. The model patches finished software without needing access to human-readable source code. During Christmas week, Chinese developers Z.ai, Tencent, and Ant Group released open-weight models for enterprise document handling. Tencent reported its Hy4.1 flash model improved slide, document, and spreadsheet editing performance. Moonshot AI released Kimi K3.2 Flash to run as a subagent for high-volume document processing on Chinese accelerators. Moonshot cautioned that its model may explore files outside a task scope, recommending sandboxing controls.",
+   "read": "This could allow banks to patch vendor software vulnerabilities faster while using open-weight models to automate back-office operations.",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2027/new-ai-tools-could-cut-bank-costs-and-speed-up-security-fixes/",
    "publisher": "PYMNTS",
-   "source_title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
-   "published": "2026-12-30T22:02:56+00:00",
+   "source_title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes",
+   "published": "2027-01-01T09:02:38+00:00",
    "weight": 0.9,
    "also": [],
    "links": [
     {
-     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2027/new-ai-tools-could-cut-bank-costs-and-speed-up-security-fixes/",
      "publisher": "PYMNTS",
-     "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions"
+     "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes"
     }
    ],
-   "written": "2026-12-31T00:58:35+00:00",
-   "model": "gemini:gemini-3.8-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.5-flash",
+   "checker": "gemini:gemini-3.6-flash"
   },
   {
    "title": "Federal Reserve shifts policy as Wall Street weighs AI spending",
@@ -87,6 +106,51 @@
    "written": "2026-12-29T00:43:23+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
+  }
+ ],
+ "removed": [],
+ "past": [
+  {
+   "title": "FCA survey finds 12 per cent of UK adults would let AI invest for them",
+   "brief": "The Financial Conduct Authority published research showing one in eight UK adults would let a personal AI agent invest money. Eight per cent would allow an agent to act within set limits, while four per cent required no limits or approval. Almost a third of respondents did not expect protection if an AI agent lost money. Wealth manager Saltus noted that 22 per cent of high net worth individuals now trust AI advice enough to act. However, half of surveyed adults were uncomfortable letting an AI agent move money between their bank accounts.",
+   "read": "This might prompt investing firms and banks to establish clearer accountability frameworks and operational permissions for customer AI agents.",
+   "url": "https://thefintechtimes.com/ai-ml/one-eight-uk-adults-would-let-ai-agent-invest-them",
+   "publisher": "The Fintech Times",
+   "source_title": "One in eight UK adults would let an AI agent invest for them",
+   "published": "2026-12-31T23:13:10+00:00",
+   "weight": 0.8,
+   "also": [],
+   "links": [
+    {
+     "url": "https://thefintechtimes.com/ai-ml/one-eight-uk-adults-would-let-ai-agent-invest-them",
+     "publisher": "The Fintech Times",
+     "title": "One in eight UK adults would let an AI agent invest for them"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.5-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Experienced AI users rely on models for financial choices",
+   "brief": "PYMNTS Intelligence reported that experienced users increasingly rely on AI models to guide money decisions. A survey of 2,226 U.S. adults found 31% of veteran users consider generative AI essential for managing banking. Only 13% of newcomers view the technology as essential for their personal finances. Experienced users often turn to platforms like ChatGPT and Google's Gemini before opening a banking app. The report noted financial firms face an opening to supply trusted data and human escalation controls.",
+   "read": "This might drive banks to connect their financial data to external AI models as consumers consult them before banking apps.",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/",
+   "publisher": "PYMNTS",
+   "source_title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
+   "published": "2026-12-30T22:02:56+00:00",
+   "weight": 0.9,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/",
+     "publisher": "PYMNTS",
+     "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
   },
   {
    "title": "Banks redirect budgets toward cybersecurity as AI expands hacking risks",
@@ -108,10 +172,30 @@
    "written": "2026-12-30T00:55:25+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.8-flash"
-  }
- ],
- "removed": [],
- "past": [
+  },
+  {
+   "title": "Indian banks seek expanded cyber insurance over AI risk",
+   "brief": "Indian banks are negotiating with insurers to increase their cyber insurance coverage. State Bank of India, Bank of Baroda, ICICI Bank Ltd. and Axis Bank Ltd. are among the firms involved in these discussions. However, a Deloitte report notes that limited actuarial data complicates the pricing of these insurance policies.",
+   "read": "This might push financial institutions to increase their risk management budgets as cyber coverage prices adjust.",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+   "publisher": "BusinessLine",
+   "source_title": "Indian banks seek to expand cyber insurance as AI risks mount",
+   "published": "2026-12-24T07:09:59+00:00",
+   "weight": 1.2,
+   "also": [
+    "Insurance Journal"
+   ],
+   "links": [
+    {
+     "url": "https://www.thehindubusinessline.com/money-and-banking/indian-banks-seek-to-expand-cyber-insurance-as-ai-risks-mount/article71851807.ece",
+     "publisher": "BusinessLine",
+     "title": "Indian banks seek to expand cyber insurance as AI risks mount"
+    }
+   ],
+   "written": "2026-12-29T00:43:23+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Banks accelerate encryption replacements after AI models expose code flaws",
    "brief": "Banks are speeding up migrations to post-quantum encryption after AI research exposed mathematical weaknesses in internet Security codes. Anthropic and OpenAI separately identified these vulnerabilities while testing unreleased AI models. JPMorganChase aims to move parts of its operations to the new encryption standard by July 1, 2027. Switching could cost the global banking industry 12 billion to 25 billion dollars, according to Boston Consulting Group estimates. A European Banking Authority survey found only 8% of European banks currently have an operational migration plan.",

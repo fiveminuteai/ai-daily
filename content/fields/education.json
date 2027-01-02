@@ -1,6 +1,6 @@
 {
  "id": "education",
- "updated": "2027-01-01T00:52:33+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
   {
    "title": "Delhi High Court upholds penalty for students using AI tools in exams",
@@ -45,6 +45,30 @@
    "checker": "gemini:gemini-3.8-flash"
   },
   {
+   "title": "Accenture withdraws 80 job offers across ten IITs over test concerns",
+   "brief": "Accenture withdrew about 80 job offers given to students across ten IITs during this placement season. The company took action after citing suspected unfair means during its online assessment. Scale forces uniformity as thousands of students sit for near-identical online tests on their own laptops. These uniform tests are easy to share and easy for machines to answer. Some people view the event as proof of students gaming the system.",
+   "read": "This may force university staff and students to reconsider how online technical assessments are conducted during placement seasons.",
+   "url": "https://www.thehindu.com/education/campus-hirings-ai-problem-is-a-design-problem/article71871722.ece",
+   "publisher": "The Hindu",
+   "source_title": "Campus hiring’s AI problem is a design problem",
+   "published": "2026-12-30T12:04:04+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.thehindu.com/education/campus-hirings-ai-problem-is-a-design-problem/article71871722.ece",
+     "publisher": "The Hindu",
+     "title": "Campus hiring’s AI problem is a design problem"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  }
+ ],
+ "removed": [],
+ "past": [
+  {
    "title": "Students must check generative AI answers for mistakes",
    "brief": "Students need to build a new study habit of checking AI answers. Generative AI produces confident, structured text that can be wrong. A suggested framework asks students to verify references and check if cited sources exist. Students should treat an AI response as a first draft rather than a final authority. The approach requires distinguishing evidence from assertion and calculation from approximation.",
    "read": "This could mean students and university staff will spend more time verifying sources cited in AI answers.",
@@ -64,10 +88,7 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  }
- ],
- "removed": [],
- "past": [
+  },
   {
    "title": "Shanghai researchers present autonomous laboratory platform AutoDNA",
    "brief": "Researchers from Shanghai Jiao Tong University presented an Agentic laboratory platform called AutoDNA in Nature. The system uses AI agents to perform complex physical experiments in a lab. Agentic AI can command pipettes, heat tubes, read fluorescence, and interpret results. These automated tasks previously required human researchers with years of training.",

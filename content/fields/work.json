@@ -1,6 +1,6 @@
 {
  "id": "work",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
   {
    "title": "AI IPOs create new generation of technology philanthropists",
@@ -17,6 +17,27 @@
      "url": "https://www.fastcompany.com/91662425/ai-is-creating-a-new-generation-of-would-be-philanthropists-heres-how-they-can-make-the-biggest-impact-ai-technology-philanthropy?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
      "publisher": "Fast Company",
      "title": "AI is creating a new generation of would-be philanthropists. Here’s how they can make the biggest impact"
+    }
+   ],
+   "written": "2026-12-30T00:55:25+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
+  {
+   "title": "Workers report spending more time on tasks despite AI use",
+   "brief": "Jabra surveyed over 6,000 knowledge workers for its WorkLife Report on workplace technology trends. The research shows 85% of respondents spent more time on at least one type of work over the past year. Additionally, 49% of surveyed workers noted an increase in administrative tasks. The author highlights a trend called taskflation, where employees receive new responsibilities alongside time-saving technology. While AI reduces the time needed for specific tasks, overall workplace workloads are increasing rather than falling.",
+   "read": "This may mean managers face pressure to reconsider how they assign work when teams adopt AI tools.",
+   "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+   "publisher": "Fast Company",
+   "source_title": "AI was supposed to save time. Instead, it’s creating more work",
+   "published": "2026-12-29T11:04:00+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+     "publisher": "Fast Company",
+     "title": "AI was supposed to save time. Instead, it’s creating more work"
     }
    ],
    "written": "2026-12-30T00:55:25+00:00",
@@ -43,27 +64,6 @@
    "written": "2026-12-31T00:58:35+00:00",
    "model": "gemini:gemini-3.8-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
-  {
-   "title": "Workers report spending more time on tasks despite AI use",
-   "brief": "Jabra surveyed over 6,000 knowledge workers for its WorkLife Report on workplace technology trends. The research shows 85% of respondents spent more time on at least one type of work over the past year. Additionally, 49% of surveyed workers noted an increase in administrative tasks. The author highlights a trend called taskflation, where employees receive new responsibilities alongside time-saving technology. While AI reduces the time needed for specific tasks, overall workplace workloads are increasing rather than falling.",
-   "read": "This may mean managers face pressure to reconsider how they assign work when teams adopt AI tools.",
-   "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-   "publisher": "Fast Company",
-   "source_title": "AI was supposed to save time. Instead, it’s creating more work",
-   "published": "2026-12-29T11:04:00+00:00",
-   "weight": 1.1,
-   "also": [],
-   "links": [
-    {
-     "url": "https://www.fastcompany.com/91646771/ai-was-supposed-to-save-time-instead-its-creating-more-work-ai-productivity-innovation?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-     "publisher": "Fast Company",
-     "title": "AI was supposed to save time. Instead, it’s creating more work"
-    }
-   ],
-   "written": "2026-12-30T00:55:25+00:00",
-   "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
   },
   {
    "title": "Microsoft AI leader forecasts work automation by August 2027",
@@ -111,9 +111,9 @@
  "removed": [],
  "past": [
   {
-   "title": "Survey shows two-thirds of employers lack broad AI training",
-   "brief": "A staffing and HR solutions firm surveyed 1,622 employers across multiple sectors between November 1 and November 30. The study revealed that 67% of employers provided structured AI upskilling or reskilling to under a quarter of their workforce. Although 65% of organisations increased training budgets after adopting AI, skill gaps remain the top barrier to adoption for 53% of respondents. Half of the employers expect to redesign roles without changing total headcount over the next two to three years. Meanwhile, 40% of surveyed employers expect their total number of employees to increase.",
-   "read": "This could mean job seekers and employees with specialized AI skills gain hiring priority as organisations update job roles.",
+   "title": "Most employers offer structured AI training to under a quarter of staff",
+   "brief": "A survey of 1,622 employers found that 67 per cent gave structured AI training to under a quarter of staff. The report showed 65 per cent of organisations increased upskilling budgets after adopting AI. Still, 53 per cent of respondents named employee skill gaps as the main obstacle to AI integration. About 42 per cent of employers use AI to automate existing workplace processes. Half of respondents expect role redesigns without major workforce cuts over the next two to three years.",
+   "read": "This could mean HR teams must address employee skill gaps as companies spend more on AI.",
    "url": "https://www.hrkatha.com/news/67-of-employers-say-fewer-than-a-quarter-of-employees-have-received-structured-ai-training-survey/",
    "publisher": "HRKatha",
    "source_title": "67% of employers say fewer than a quarter of employees have received structured AI training: Survey",
@@ -127,9 +127,9 @@
      "title": "67% of employers say fewer than a quarter of employees have received structured AI training: Survey"
     }
    ],
-   "written": "2026-12-30T00:55:25+00:00",
+   "written": "2027-01-02T00:54:40+00:00",
    "model": "gemini:gemini-3.6-flash",
-   "checker": "gemini:gemini-3.8-flash"
+   "checker": "gemini:gemini-3.6-flash"
   },
   {
    "title": "Andhra Pradesh unveils AI Living Labs platform for technology skilling",

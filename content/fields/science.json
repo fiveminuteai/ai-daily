@@ -1,7 +1,28 @@
 {
  "id": "science",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
+  {
+   "title": "AI models defect patterns to increase superconductor current",
+   "brief": "MIT researchers developed an AI approach using reinforcement learning to simulate defect arrangements in superconducting magnets. The approach aims to improve the current density of magnets used in fusion reactors, particle accelerators, and medical imaging. By modeling defects, the researchers increased the maximum current density of thin films 15-fold over random configurations. The method offers a faster way to explore vast design spaces, though fusion reactors using these materials are not yet built.",
+   "read": "This could help scientists design better materials for fusion energy and quantum devices.",
+   "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "publisher": "MIT News",
+   "source_title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "published": "2026-12-31T16:00:00+00:00",
+   "weight": 1.2,
+   "also": [],
+   "links": [
+    {
+     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+     "publisher": "MIT News",
+     "title": "AI-powered approach could unlock more powerful magnets for fusion energy"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.5-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
   {
    "title": "Skoltech AI builds 3D rock models from unannotated scans",
    "brief": "Skoltech researchers taught a neural network to create three-dimensional rock models from unannotated scans. The team trained The network on 180,000 unlabeled tomograms to learn void structures before fine-tuning it with a small labeled dataset. This method cut rock permeability estimation error from 17% to 4% compared to fully supervised training. The model's validation remains limited to five rock types and single-phase fluid flow.",
@@ -85,7 +106,10 @@
    "written": "2026-12-31T00:58:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
+  }
+ ],
+ "removed": [],
+ "past": [
   {
    "title": "Researchers test AI chatbot persuasion on false beliefs",
    "brief": "Natasha Goel and colleagues tested how AI chatbots influence false beliefs held by 1,730 American citizens. Five minutes of conversation with a chatbot powered by GPT-4o led 29 percent of participants to change their minds. The chatbot proved most persuasive when participants believed they were speaking with a human expert. The authors note that low public credibility of AI itself could limit its real-world effectiveness.",
@@ -106,10 +130,7 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  }
- ],
- "removed": [],
- "past": [
+  },
   {
    "title": "Combining storm motion and deep learning improves rain nowcasting",
    "brief": "Mindo Jeong and co-authors created a rain forecast method combining storm motion and two deep learning models. The three-model blend beat two-model blends in 140 of 162 comparisons across different rain intensities and lead times. It achieved statistically significant improvements in 126 of those tests. When fed into a hydrological model for South Korea's Soyang River Basin, the blended forecasts overestimated all three peak river flows. The authors could not isolate how much error came from the rain forecast versus the river model.",

@@ -1,0 +1,1199 @@
+{
+  "checked": 89,
+  "ok": 62,
+  "repaired": 9,
+  "dropped": 18,
+  "entries": [
+    {
+      "where": "headline",
+      "text": "NSA warns AI can break legacy encryption standards",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "quote",
+      "text": "We act today to advance America's leadership in space",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "dek",
+      "text": "The NSA says frontier AI models can now solve the mathematical problems behind older cryptographic protocols, urging firms to adopt post‑quantum algorithms quickly.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[0]",
+      "text": "Anthropic unintentionally sent Claude chat titles and limited location data to Sift from mid‑2024 to late‑2026, affecting all user plans.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[1]",
+      "text": "Plaud disclosed a breach where a hacker accessed recordings, transcriptions, and AI summaries of some users, offering free service extensions while details remain limited.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[2]",
+      "text": "Starcloud can now deploy up to 88,000 satellites for an AI data centre, with a deadline of 2040.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "what_happened[3]",
+      "text": "NSA warns AI can break current encryption, urging immediate shift to post‑quantum standards.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "what_happened[4]",
+      "text": "A multimodal LLM solved 38 spatial transcriptomics tasks without dedicated bioinformatics tools, using only figures and tables.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Anthropic disclosed that its Claude chat and location data were unintentionally sent to the fraud‑prevention platform Sift for more than two years, affecting users on all plans from June 2024 to December 2026.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The company said the data included chat, project and artifact titles as well as limited mobile location information.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Anthropic announced it is working with Sift to delete the data and will publish new privacy principles.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The shared data comprised automatically generated chat titles, which can sometimes quote prompts verbatim, and webpage addresses that could reveal prompt content.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Mobile app location data was transmitted only when users granted location access, between September 2025 and July 2026.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Anthropic clarified that Sift does not need this data, did not use it for training, and that the data was not shared with Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code, Claude Desktop third‑party mode, or Claude for Government.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Claude is Anthropic’s conversational AI product available on web, desktop and mobile platforms.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "Sift is a third‑party service used by Anthropic to detect fake accounts and fraud, collecting interaction information from platforms it serves.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[0]",
+      "text": "The issue surfaced shortly after Anthropic removed other device‑fingerprinting modules, highlighting ongoing challenges in balancing anti‑fraud measures with user privacy.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] hook",
+      "text": "Anthropic sent chat data to Sift, exposing your privacy.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "For over two years, Claude chats and location info went to fraud‑prevention vendor Sift.",
+      "sources": [
+        "S1"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source specifies location data was only shared Sep 2025–Jul 2026, not over two years as claim states."
+      ]
+    },
+    {
+      "where": "card[0] point",
+      "text": "Your conversation titles and occasional location could be visible to a third party, even if you allowed location.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] point",
+      "text": "Anthropic says it will delete the data and publish new privacy principles.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] take",
+      "text": "Watch for Anthropic’s upcoming privacy updates and consider limiting location permissions on AI apps.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] ask",
+      "text": "Should AI firms be allowed to share data like this?",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[0] cover",
+      "text": "Anthropic leaked Claude data to Sift.",
+      "sources": [
+        "S1"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 1",
+      "text": "Anthropic accidentally sent Claude chat data to Sift for over two years.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 3",
+      "text": "Anthropic said the data included chat titles that quoted prompts verbatim and limited location info.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[0] duo line 5",
+      "text": "All users on every plan from June 2024 to December 2026 were impacted.",
+      "sources": [
+        "S1"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Anthropic unintentionally shared Claude data with fraud‑detection vendor",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "On December 15 Plaud detected a cybersecurity incident in which an unauthorized actor accessed certain recordings, transcriptions, and AI summaries belonging to a subset of its customers.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The company announced the breach on January 1, 2027 and said it had shut down the unauthorized access and notified law enforcement.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Plaud will inform affected users by email and within its app, and will offer 90 extra days of service for free.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Plaud sells AI pins, credit‑card‑shaped recorders and AI recording earbuds, and reports over 3 million users worldwide and sales that may have recently exceeded half a billion dollars.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "The breach involved Plaud’s AWS cloud storage and affected a limited portion of that storage, according to the company’s security notice.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Plaud’s spokesperson Stella Hall declined to disclose how many customers or files were compromised, and the company has not provided details on how long the hacker had access or what was done with the data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Independent cybersecurity experts confirmed the unauthorized access was remediated and Plaud’s global operations continue without disruption.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[1]",
+      "text": "Plaud’s devices continuously record audio and generate AI‑summarized notes, meaning personal conversations can be stored in the cloud.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions recordings were accessed but does not state devices continuously record audio or generate AI‑summarized notes."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "Users cannot opt out of being recorded by such devices, raising privacy concerns that existing laws struggle to address.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms users cannot opt out, but does not explicitly state that existing laws struggle to address the privacy concerns."
+      ]
+    },
+    {
+      "where": "sections[1]",
+      "text": "The breach highlights the risk that third‑party cloud storage poses for consumer AI products that handle sensitive voice data.",
+      "sources": [
+        "S4"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source notes remediation of cloud‑storage breach but does not explicitly highlight the broader risk of third‑party cloud storage for consumer AI products."
+      ]
+    },
+    {
+      "where": "card[1] hook",
+      "text": "Plaud breach exposes 3 million users' recordings.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"over 3\"; keep \"over\"",
+        "every source hedges (\"Plaud says a hacker may have accessed your private recording\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "On Dec 15 Plaud detected unauthorized access to recordings, transcriptions, and AI summaries.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Dec' not in cited source"
+      ]
+    },
+    {
+      "where": "card[1] point",
+      "text": "The hack means your private talks could be stored in the cloud without your consent.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] point",
+      "text": "Plaud says it shut down access, notified law enforcement, and will email affected users.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] take",
+      "text": "Check your Plaud app for the breach notice and consider deleting sensitive voice data.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[1] ask",
+      "text": "Will you keep using voice‑recording AI?",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[1] cover",
+      "text": "Plaud breach exposes 3 million recordings.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"over 3\"; keep \"over\"",
+        "every source hedges (\"Plaud says a hacker may have accessed your private recording\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "card[1] duo line 1",
+      "text": "Hackers accessed private voice recordings, transcripts, and AI summaries of Plaud users.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 3",
+      "text": "The breach came through Plaud’s AWS cloud storage, affecting only a limited portion.",
+      "sources": [
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[1] duo line 5",
+      "text": "Plaud will email affected users and give them 90 extra free service days.",
+      "sources": [
+        "S3"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Plaud voice recorder breach exposes user recordings",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The US Federal Communications Commission gave Starcloud a second approval to launch up to 88,000 satellites for an orbital AI data centre.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The permission lets the company start deploying satellites by 30 December 2033 and finish the full constellation by 30 December 2040.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "This follows an earlier FCC authorisation for SpaceX’s Starmind constellation.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Starcloud designs proprietary technology for space‑based data centres and will place the satellites in low‑Earth orbit to provide AI compute power.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "The FCC says the constellation will help meet the rapidly growing demand for AI computing.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Critics note that cooling hardware in vacuum still requires large radiation panels and that thousands of satellites could increase collision risk and space‑debris concerns.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "Orbital AI data centres aim to deliver compute without the energy and water needed for ground‑based cooling, using solar power and minimal operating costs.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[2]",
+      "text": "SpaceX’s earlier Starmind approval covered up to one million satellites, highlighting a trend toward massive constellations for AI workloads.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source confirms the 1‑million‑satellite approval but does not mention a broader trend toward massive constellations."
+      ]
+    },
+    {
+      "where": "sections[2]",
+      "text": "Environmental and safety debates continue as the industry expands into space.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] hook",
+      "text": "FCC grants Starcloud 88,000 satellites for AI compute power.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"up to 88,000\"; keep \"up to\""
+      ]
+    },
+    {
+      "where": "card[2] point",
+      "text": "Starcloud got FCC green light to launch up to 88,000 low‑Earth orbit satellites by end‑2033.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "If you use AI tools, space‑based compute may lower latency and energy bills in future.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] point",
+      "text": "Watch for final constellation completion by December 2040 and ongoing debris safety debates.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] take",
+      "text": "Keep an eye on how orbital AI could change cloud pricing and performance.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] ask",
+      "text": "Will space AI lower your cloud costs?",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[2] cover",
+      "text": "FCC approves 88,000 Starcloud AI satellites.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "the source says \"up to 88,000\"; keep \"up to\""
+      ]
+    },
+    {
+      "where": "card[2] duo line 1",
+      "text": "Starcloud received FCC approval for up to 88,000 AI satellites.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 3",
+      "text": "The FCC says the constellation will meet rapidly growing AI computing demand.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[2] duo line 5",
+      "text": "Critics warn thousands of satellites could raise collision risk and space‑debris concerns.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "Starcloud receives FCC approval for 88,000‑satellite AI data centre",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The National Security Agency issued a follow‑up to its early‑December announcement warning that AI can crack existing cryptographic standards.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "It urged companies to upgrade to post‑quantum cryptography with higher urgency.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The advisory lists the standards most vulnerable and references a timeline from the National Institute of Standards and Technology for deprecation.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "The NSA and the Cybersecurity and Infrastructure Security Agency identified frontier AI models as able to solve the mathematical problems underlying many older protocols.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "They highlighted that post‑quantum algorithms are designed to resist threats from both quantum computers and advanced AI.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions resistance to quantum computing only, not to advanced AI."
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "NIST posted a schedule indicating when each at‑risk standard will be retired, prompting IT teams to plan migrations within the next month.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Post‑quantum cryptography replaces algorithms like RSA and ECC that rely on factoring or discrete logs, which AI can now accelerate.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'RSA' not in cited source",
+        "name 'ECC' not in cited source"
+      ]
+    },
+    {
+      "where": "sections[3]",
+      "text": "While quantum computers remain theoretical, AI models have reached capability to attack these math problems.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[3]",
+      "text": "Upgrading now avoids future security gaps and aligns with government recommendations for critical infrastructure protection.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not say upgrading now avoids future gaps or aligns with critical‑infrastructure recommendations."
+      ]
+    },
+    {
+      "where": "card[3] hook",
+      "text": "NSA warns AI can break encryption, urging urgent upgrades.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Frontier AI models can solve math behind RSA and ECC, the standards protecting most corporate data.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'RSA' not in cited source",
+        "name 'ECC' not in cited source"
+      ]
+    },
+    {
+      "where": "card[3] point",
+      "text": "Your company's IT team may need to switch to post‑quantum cryptography within the next month.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] point",
+      "text": "Watch NIST’s deprecation schedule to see which protocols will be retired soon.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] take",
+      "text": "Check if your organization’s security tools support post‑quantum algorithms and plan migration.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] ask",
+      "text": "Is your company ready for post‑quantum security?",
+      "sources": [
+        "S6"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[3] cover",
+      "text": "NSA warns AI can break encryption.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 1",
+      "text": "The NSA warns AI can crack current encryption standards, it says.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 3",
+      "text": "The NSA and CISA say frontier AI models solve math behind older protocols.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[3] duo line 5",
+      "text": "They urge companies to switch to post‑quantum Cryptography right away.",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "NSA warns AI can break legacy encryption",
+      "sources": [
+        "S6"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Researchers evaluated a general‑purpose multimodal large language model on 38 single‑cell, spatial and spatiotemporal transcriptomics tasks using only figures and tables.",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The model identified cells by hidden signature genes, reordered shuffled brain sections, and filled missing tissue maps without any specialized bioinformatics tools.",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "All experiments were run offline and the model generated its own prompts and answers directly.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "The study showed the model could select molecular landmarks in human cortex and quantify the rotation and translation needed for each section.",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "It also detected early signs of cell division in living cells.",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "No dedicated spatial‑transcriptomics models, pretrained bioinformatics LLMs, or hand‑crafted prompts were employed; only minimal statistical analysis and visualization code were allowed.",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Performance relied on the model’s inherent multimodal reasoning capabilities.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "sections[4]",
+      "text": "Spatial transcriptomics maps gene expression across tissue locations, requiring integration of image data and gene‑level information.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source does not describe spatial transcriptomics as mapping gene expression across tissue locations or requiring image‑gene integration."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "Traditionally this field uses custom pipelines and domain‑specific models trained on large biological datasets.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source makes no mention of traditional custom pipelines or domain‑specific models trained on large biological datasets."
+      ]
+    },
+    {
+      "where": "sections[4]",
+      "text": "The experiment demonstrates that a single, broadly trained multimodal LLM can interpret visual and textual cues in these datasets, suggesting a shift toward using general AI systems for specialized scientific analysis.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] hook",
+      "text": "38 tasks show a multimodal LLM mapping brain sections without bio tools.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "The model tackled 38 transcriptomics tasks using only figures and tables.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "It identified cells by hidden genes and filled missing tissue maps without specialized software.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] point",
+      "text": "Watch for broader AI use in labs as researchers explore this general‑purpose approach.",
+      "sources": [
+        "S7"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: checker's evidence quote is not in the source: \"\""
+      ]
+    },
+    {
+      "where": "card[4] take",
+      "text": "Your AI tools might soon handle complex bio data, so stay aware of emerging multimodal models.",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "card[4] ask",
+      "text": "Will general AI replace niche bio tools?",
+      "sources": [
+        "S7"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "card[4] cover",
+      "text": "38 tasks prove multimodal LLM maps brain tissue.",
+      "sources": [
+        "S7"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "section title",
+      "text": "General‑purpose multimodal LLM handles spatial transcriptomics",
+      "sources": [
+        "S7"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "why_it_matters[0]",
+      "text": "If companies delay upgrading, their data could be decrypted by AI tools, exposing personal and business information to attackers and potentially violating regulations, so immediate migration to post‑quantum cryptography is essential to maintain security and compliance.",
+      "sources": [
+        "S6"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "layer2",
+      "text": "If companies delay upgrading, their data could be decrypted by AI Tools, exposing personal and business information to attackers and potentially violating regulations, so immediate migration to post‑quantum Cryptography is essential to maintain security and compliance.",
+      "sources": [
+        "S6"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions AI capability but does not state data will be decrypted, regulatory violations, or that immediate migration is essential."
+      ]
+    },
+    {
+      "where": "repair card[1] hook",
+      "text": "Over 3 million Plaud users had recordings accessed by a hacker.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Plaud says a hacker may have accessed your private recording\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Plaud detected unauthorized access on Dec 15, affecting recordings, transcriptions, and AI summaries.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "name 'Dec' not in cited source"
+      ]
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "If you use Plaud, your private audio may have been exposed.",
+      "sources": [
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] point",
+      "text": "Watch for an email from Plaud offering 90 extra free service days.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] take",
+      "text": "Check your Plaud app for the breach notice and claim the 90‑day free extension.",
+      "sources": [
+        "S3"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] ask",
+      "text": "Should companies notify breaches faster?",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[1] cover",
+      "text": "Plaud breach hits over 3 million users.",
+      "sources": [
+        "S3"
+      ],
+      "status": "dropped",
+      "problems": [
+        "every source hedges (\"Plaud says a hacker may have accessed your private recording\"); say it is a plan or a report"
+      ]
+    },
+    {
+      "where": "repair card[2] hook",
+      "text": "Starcloud gets FCC nod for up to 88,000 satellites.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Starcloud received a second FCC approval to launch up to 88,000 low‑Earth‑orbit AI data‑center satellites.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "That could let cloud providers offer faster AI tools without the energy and water costs of ground‑based farms.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] point",
+      "text": "Full deployment may finish by 30 December 2040, so watch for new services after that date.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] take",
+      "text": "Watch for AI services that tout space‑based speed and lower costs.",
+      "sources": [
+        "S5"
+      ],
+      "status": "ok",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] ask",
+      "text": "Will space AI change your workflow?",
+      "sources": [
+        "S5"
+      ],
+      "status": "repaired",
+      "problems": []
+    },
+    {
+      "where": "repair card[2] cover",
+      "text": "Starcloud cleared for up to 88,000 AI satellites.",
+      "sources": [
+        "S5"
+      ],
+      "status": "unused",
+      "problems": []
+    },
+    {
+      "where": "repair layer2",
+      "text": "That could let cloud providers offer faster AI Tools without the energy and water costs of ground‑based farms.",
+      "sources": [
+        "S5"
+      ],
+      "status": "dropped",
+      "problems": [
+        "model check: Source mentions energy/water savings but does not state faster AI tools or cloud providers; claim adds unsupported specifics."
+      ]
+    }
+  ],
+  "layer1_done": true,
+  "layer2_done": true,
+  "headline_problems": [],
+  "layer2_flagged": 11,
+  "cards_repaired": 1,
+  "cards_fallback": 1,
+  "unused": 20,
+  "date": "2027-01-02",
+  "slug": "2027-01-02-nsa-warns-ai-can-break-legacy-encryption",
+  "model": "groq:openai/gpt-oss-120b"
+}

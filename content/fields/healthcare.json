@@ -1,7 +1,30 @@
 {
  "id": "healthcare",
- "updated": "2027-01-01T00:52:33+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
+  {
+   "title": "Industry executives share healthcare AI predictions for 2027",
+   "brief": "Healthcare executives shared their forecasts for AI adoption in 2027. Luke Hansen of Arcadia predicted that agentic AI could widen care management to more patients outside the highest-risk group. He noted behavioral health could be a promising use case. Jeff Gartland of Relatiant stated provider groups will demand tools that resolve entire task cycles. Nabla chief executive Brian Manning projected that clinical notes will increasingly trigger automated orders and billing workflows. However, health systems will demand clear limits on autonomy and measurable financial returns.",
+   "read": "This may help clinicians offload routine care coordination, but leaders will first require proof of positive financial returns.",
+   "url": "https://www.hcinnovationgroup.com/population-health-management/payers-providers/article/55425594/healthcares-2027-outlook-from-ai-automation-to-accountable-care",
+   "publisher": "Healthcare Innovation",
+   "source_title": "Healthcare’s 2027 Outlook: From AI Automation to Accountable Care",
+   "published": "2027-01-01T12:00:00+00:00",
+   "weight": 1.1,
+   "also": [
+    "HIT Consultant"
+   ],
+   "links": [
+    {
+     "url": "https://www.hcinnovationgroup.com/population-health-management/payers-providers/article/55425594/healthcares-2027-outlook-from-ai-automation-to-accountable-care",
+     "publisher": "Healthcare Innovation",
+     "title": "Healthcare’s 2027 Outlook: From AI Automation to Accountable Care"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.8-flash",
+   "checker": "gemini:gemini-3.8-flash"
+  },
   {
    "title": "UT Medical Branch deploys 22 AI agents across clinical workflows",
    "brief": "UT Medical Branch deployed 22 AI agents across clinical and administrative workflows. The health system uses Bunkerhill Health's Carebricks platform for tasks like patient triage and lung nodule detection. In addition, National Committee for Quality Assurance appointed Ari Robicsek as its first chief medical officer in June. Meanwhile, Providence evaluated the impact of Nuance's Dragon Ambient eXperience on clinician productivity. Senior clinical research scientist Canada Parrish noted that ambient tools cannot solve all administrative burdens.",

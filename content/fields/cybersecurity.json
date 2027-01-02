@@ -1,6 +1,6 @@
 {
  "id": "cybersecurity",
- "updated": "2027-01-01T00:52:33+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
   {
    "title": "Google says hackers stole Gemini 4 code in cloud breach",
@@ -116,9 +116,9 @@
  "removed": [],
  "past": [
   {
-   "title": "Virginia governor declares state of emergency over AI cyberattacks",
-   "brief": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday due to escalating cyberattacks fueled by AI. The declaration authorizes up to $12 million in funding and activates the Virginia National Guard. Recent cyberattacks targeted Virginia unemployment systems, the Department of Social Services, and a third-party vendor. An executive order warned that AI increases attack speed, scale, and effectiveness beyond existing state response capabilities. The declaration allows state agencies to bypass normal procurement rules for cybersecurity services. Virginia is at least the fifth state to declare an emergency over AI cyberattacks this month.",
-   "read": "This could force security teams to automate their defenses to withstand rapid AI-driven intrusion frameworks.",
+   "title": "Virginia declares state of emergency over AI cyberattacks",
+   "brief": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday due to escalating AI-driven cyberattacks. The emergency declaration authorizes up to $12 million in funding and activates the Virginia National Guard. Recent cyberattacks targeted Virginia social services, state unemployment systems, and an external software vendor. The order warns that AI increases the speed, scale, and impact of cyberattacks beyond state response capabilities. Agencies can bypass standard procurement procedures for 45 days to acquire necessary cybersecurity technology and services. Virginia is at least the fifth U.S. state to issue an emergency declaration over AI attacks this month.",
+   "read": "This could enable state agencies to rapidly deploy cybersecurity services and coordinate defenses against fast-moving AI cyberattacks.",
    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
    "publisher": "BleepingComputer",
    "source_title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -132,7 +132,28 @@
      "title": "Virginia declares state of emergency over escalating AI cyberattacks"
     }
    ],
-   "written": "2027-01-01T00:52:33+00:00",
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "brief": "Threat actors are actively exploiting a maximum-severity security vulnerability in ByteDance's open source UI-TARS AI agent. The missing authentication flaw is tracked as CVE-2026-81735 and holds a CVSS severity score of 10. The security issue allows unauthenticated attackers to execute shell commands and access files on affected systems. ByteDance merged a patch on GitHub but never updated the vulnerable project packages published on NPM. VulnCheck added the vulnerability to its exploited list After observing active attacks in the wild.",
+   "read": "This might allow remote attackers to compromise systems running unpatched AI agent software downloaded from public package repositories.",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "publisher": "SecurityWeek",
+   "source_title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "published": "2026-12-30T08:22:42+00:00",
+   "weight": 1.1,
+   "also": [],
+   "links": [
+    {
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "publisher": "SecurityWeek",
+     "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },

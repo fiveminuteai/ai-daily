@@ -1,6 +1,6 @@
 {
  "id": "law",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
   {
    "title": "Federal agencies consider introducing agentic AI to handle routine tasks",
@@ -45,6 +45,27 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
+   "title": "FAA secures warrant in air traffic AI startup",
+   "brief": "The Federal Aviation Administration secured a zero-cost warrant for up to 10% of Air Space Intelligence. The company provides AI software to assist with air traffic management. The FAA previously awarded the firm an $875 million contract for flight management systems. A whistleblower complaint alleges one software system was rolled out too quickly, creating safety risks. The FAA states the software is not a replacement for air traffic controllers.",
+   "read": "This might raise legal questions for government oversight bodies when agencies hold equity stakes in regulated contractors.",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "publisher": "TechCrunch",
+   "source_title": "The government squeezes in one more startup stake before 2027",
+   "published": "2027-01-01T00:27:13+00:00",
+   "weight": 0.7500000000000001,
+   "also": [],
+   "links": [
+    {
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+     "publisher": "TechCrunch",
+     "title": "The government squeezes in one more startup stake before 2027"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
    "title": "Trump will allow AI chip export control bill to become law",
    "brief": "President Donald Trump says he will not sign the Export Controls Modernization Act of 2026 but will allow it to become law. Congress passed the legislation to restrict China's access to advanced AI chips. The bill bans sales of Nvidia's advanced Blackwell chips to China and requires companies to verify chip locations before exporting. Trump claims the legislation is misguided and will cause serious damage to US relations with China. The bill automatically becomes law 10 days after reaching the president's desk if unsigned while Congress is in session.",
    "read": "This could affect how tech vendors and compliance teams monitor international exports of high-end hardware for AI systems.",
@@ -85,7 +106,12 @@
    "written": "2026-12-28T00:54:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  },
+  }
+ ],
+ "removed": [
+  "https://fedscoop.com/labor-white-house-ai-workforce-hub/"
+ ],
+ "past": [
   {
    "title": "California updates risk assessment process for government generative AI tools",
    "brief": "The California Department of Technology released Technology Letter 26-04 to update statewide risk assessments for generative AI. The framework evaluates AI applications across five factors, including data types, decision influence, public safety, public exposure, and technical capabilities. State departments must document risks and obtain sign-offs from business sponsors, information security officers, and CIOs. Agencies no longer need to submit low-risk assessments to the central department but must keep records for audits. California has previously secured discounted access to ChatGPT Enterprise and Claude for state and local government entities.",
@@ -106,12 +132,7 @@
    "written": "2026-12-29T00:43:23+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  }
- ],
- "removed": [
-  "https://fedscoop.com/labor-white-house-ai-workforce-hub/"
- ],
- "past": [
+  },
   {
    "title": "Democrats prepare tech and AI regulation plans for the new Congress",
    "brief": "Democratic lawmakers plan to advance tech and AI legislation starting January 3rd after winning congressional majorities. They intend to push legislation to President Donald Trump's desk and open oversight investigations. Planned inquiries target operations at the Department of Government Efficiency and actions involving Nvidia. It remains uncertain whether passed legislation will be signed by the president.",

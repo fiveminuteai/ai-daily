@@ -1,6 +1,6 @@
 {
  "id": "robotics",
- "updated": "2026-12-31T00:58:35+00:00",
+ "updated": "2027-01-02T00:54:40+00:00",
  "stories": [
   {
    "title": "XPeng aims for humanoid robots to exceed car profits in three to four years",
@@ -49,23 +49,44 @@
    "checker": "gemini:gemini-3.6-flash"
   },
   {
-   "title": "Agibot unveils NORA humanoid robot for entertainment",
-   "brief": "Agibot unveiled a concept humanoid robot named NORA in Shanghai on December 29. The machine is 1.74 meters tall, weighs 49 kilograms, and is built for live entertainment and audience interaction. Agibot expects to introduce a market-ready version in 2027. A key challenge for venue operators will be managing how visitor personal information is collected.",
-   "read": "This could offer venue operators a new option for interactive entertainment and promotional displays.",
-   "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+   "title": "All3 plans to deploy autonomous construction robots in Germany in 2027",
+   "brief": "All3 plans to put autonomous construction robots to work on commercial sites in Germany in 2027. The European robotics and artificial intelligence firm introduced its Mantis robot in London on December 2. All3 raised 25 million dollars in seed funding in April 2026. Rodion Shishkov said the company designs building environments to match the physical constraints of its robots. The company has not yet proven all of these automated operations on active commercial building sites.",
+   "read": "This might prompt factory and logistics staff to adjust structural site designs so automated equipment can function effectively.",
+   "url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
    "publisher": "Robotics & Automation News",
-   "source_title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
-   "published": "2026-12-30T19:00:27+00:00",
+   "source_title": "All3 launches ambitious bid to industrialise construction through robotics",
+   "published": "2027-01-01T00:01:34+00:00",
    "weight": 1.0,
    "also": [],
    "links": [
     {
-     "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+     "url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
      "publisher": "Robotics & Automation News",
-     "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment"
+     "title": "All3 launches ambitious bid to industrialise construction through robotics"
     }
    ],
-   "written": "2026-12-31T00:58:35+00:00",
+   "written": "2027-01-02T00:54:40+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
+  },
+  {
+   "title": "MIT researchers created a robotic system to run optics experiments",
+   "brief": "MIT scientists developed a robotic optics laboratory that autonomously builds and runs experiments on demand. The system uses a robotic arm with seven moveable joints to arrange optical components on a metallic tabletop. The robot can assemble a tabletop laser cavity, align light beams, and stabilize beams against physical disturbances. The team will present details of The system at the Intelligent Robots and Systems conference. However, the researchers are still working to improve the system's physical sensing, maneuvering, and overall space.",
+   "read": "This may allow lab engineers to automate repetitive optical alignment tasks and submit experimental protocols remotely.",
+   "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+   "publisher": "Robohub",
+   "source_title": "Robotic lab sets up and runs optics experiments on demand",
+   "published": "2026-12-30T16:59:57+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+     "publisher": "Robohub",
+     "title": "Robotic lab sets up and runs optics experiments on demand"
+    }
+   ],
+   "written": "2027-01-02T00:54:40+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
   },
@@ -89,6 +110,30 @@
    "written": "2026-12-30T00:55:25+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
+  }
+ ],
+ "removed": [],
+ "past": [
+  {
+   "title": "Agibot unveils NORA humanoid robot for entertainment",
+   "brief": "Agibot unveiled a concept humanoid robot named NORA in Shanghai on December 29. The machine is 1.74 meters tall, weighs 49 kilograms, and is built for live entertainment and audience interaction. Agibot expects to introduce a market-ready version in 2027. A key challenge for venue operators will be managing how visitor personal information is collected.",
+   "read": "This could offer venue operators a new option for interactive entertainment and promotional displays.",
+   "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+   "publisher": "Robotics & Automation News",
+   "source_title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+   "published": "2026-12-30T19:00:27+00:00",
+   "weight": 1.0,
+   "also": [],
+   "links": [
+    {
+     "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+     "publisher": "Robotics & Automation News",
+     "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment"
+    }
+   ],
+   "written": "2026-12-31T00:58:35+00:00",
+   "model": "gemini:gemini-3.6-flash",
+   "checker": "gemini:gemini-3.6-flash"
   },
   {
    "title": "Tesla engineers briefly lost access to Anthropic AI model",
@@ -110,10 +155,7 @@
    "written": "2026-12-31T00:58:35+00:00",
    "model": "gemini:gemini-3.6-flash",
    "checker": "gemini:gemini-3.6-flash"
-  }
- ],
- "removed": [],
- "past": [
+  },
   {
    "title": "FF EAI Robotics begins pilot production at San Bernardino factory",
    "brief": "FF EAI Robotics Ecosystem has started pilot production at its new factory in San Bernardino, California. The facility is designed for an eventual annual capacity of 10,000 robots. Pilot production marks a step toward domestic manufacturing, but full-scale capacity has not yet been reached. The factory supports research, prototype construction, production, and testing across multiple robot models. Future manufacturing plans depend on funding, equipment, staffing, and validation of suppliers and processes. FFR has not confirmed when the facility will reach its target capacity.",
